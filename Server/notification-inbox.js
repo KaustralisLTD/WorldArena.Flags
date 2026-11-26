@@ -38,8 +38,9 @@ function record(db,token,notification,explicitAlert) {
 }
 function install(app,db,authenticate) {
  initialize(db);
- app.get('/api/v1/notifications', (req,res)=>{
+ app.get('/api/v1/notifications', async (req,res)=>{
   const user=authenticate(req);if(!user)return res.status(401).json({error:'Sign in required'});
+  if(req.headers?.['x-inbox-news-version']==='1')await require('./news-release-gate').ensurePublished(db,'flags');
   localization.saveLocale(db,user.username,req.headers?.['accept-language']);
   const language=localization.recipientLocale(db,{username:user.username});
   reconcileResolvedInvitations(db,user.username);

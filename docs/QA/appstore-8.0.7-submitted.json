@@ -1,0 +1,531 @@
+{
+  "app": "6744296834",
+  "version": "8.0.7",
+  "build": "115",
+  "versionID": "e17f254e-abd7-4217-865f-41e4d3a694b9",
+  "buildID": "1a37d6c7-872d-451c-b9db-805bf4493004",
+  "locales": [
+    "ar-SA",
+    "bn-BD",
+    "ca",
+    "cs",
+    "de-DE",
+    "el",
+    "en-US",
+    "es-ES",
+    "fr-FR",
+    "hi",
+    "hu",
+    "id",
+    "it",
+    "ja",
+    "ko",
+    "nl-NL",
+    "pl",
+    "pt-BR",
+    "ro",
+    "ru",
+    "sv",
+    "ta-IN",
+    "te-IN",
+    "th",
+    "tr",
+    "uk",
+    "vi",
+    "zh-Hans",
+    "zh-Hant"
+  ],
+  "screenshots": {
+    "ca": [
+      {
+        "type": "APP_IPHONE_67",
+        "count": 9,
+        "states": [
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE"
+        ]
+      }
+    ],
+    "id": [],
+    "ro": [],
+    "th": [],
+    "pt-BR": [
+      {
+        "type": "APP_IPHONE_61",
+        "count": 10,
+        "states": [
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE"
+        ]
+      },
+      {
+        "type": "APP_IPHONE_67",
+        "count": 10,
+        "states": [
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE"
+        ]
+      },
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 10,
+        "states": [
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE"
+        ]
+      }
+    ],
+    "zh-Hans": [
+      {
+        "type": "APP_IPHONE_67",
+        "count": 9,
+        "states": [
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE"
+        ]
+      }
+    ],
+    "hu": [],
+    "sv": [],
+    "ja": [],
+    "hi": [],
+    "pl": [
+      {
+        "type": "APP_IPHONE_67",
+        "count": 10,
+        "states": [
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE"
+        ]
+      }
+    ],
+    "zh-Hant": [],
+    "ru": [
+      {
+        "type": "APP_IPHONE_67",
+        "count": 10,
+        "states": [
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE"
+        ]
+      },
+      {
+        "type": "APP_IPHONE_61",
+        "count": 10,
+        "states": [
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE"
+        ]
+      },
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 10,
+        "states": [
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE"
+        ]
+      }
+    ],
+    "ar-SA": [],
+    "it": [
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 10,
+        "states": [
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE"
+        ]
+      },
+      {
+        "type": "APP_IPHONE_61",
+        "count": 10,
+        "states": [
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE"
+        ]
+      },
+      {
+        "type": "APP_IPHONE_67",
+        "count": 10,
+        "states": [
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE"
+        ]
+      }
+    ],
+    "vi": [],
+    "te-IN": [],
+    "ko": [],
+    "en-US": [
+      {
+        "type": "APP_IPHONE_61",
+        "count": 10,
+        "states": [
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE"
+        ]
+      },
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 10,
+        "states": [
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE"
+        ]
+      },
+      {
+        "type": "APP_IPHONE_67",
+        "count": 10,
+        "states": [
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE"
+        ]
+      }
+    ],
+    "de-DE": [
+      {
+        "type": "APP_IPHONE_67",
+        "count": 10,
+        "states": [
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE"
+        ]
+      },
+      {
+        "type": "APP_IPHONE_61",
+        "count": 10,
+        "states": [
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE"
+        ]
+      },
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 10,
+        "states": [
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE"
+        ]
+      }
+    ],
+    "tr": [],
+    "cs": [],
+    "es-ES": [
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 10,
+        "states": [
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE"
+        ]
+      },
+      {
+        "type": "APP_IPHONE_61",
+        "count": 10,
+        "states": [
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE"
+        ]
+      },
+      {
+        "type": "APP_IPHONE_67",
+        "count": 10,
+        "states": [
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE"
+        ]
+      }
+    ],
+    "uk": [
+      {
+        "type": "APP_IPHONE_61",
+        "count": 10,
+        "states": [
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE"
+        ]
+      },
+      {
+        "type": "APP_IPHONE_67",
+        "count": 10,
+        "states": [
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE"
+        ]
+      },
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 10,
+        "states": [
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE"
+        ]
+      }
+    ],
+    "el": [],
+    "nl-NL": [
+      {
+        "type": "APP_IPHONE_67",
+        "count": 10,
+        "states": [
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE"
+        ]
+      }
+    ],
+    "bn-BD": [],
+    "ta-IN": [],
+    "fr-FR": [
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 10,
+        "states": [
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE"
+        ]
+      },
+      {
+        "type": "APP_IPHONE_61",
+        "count": 10,
+        "states": [
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE"
+        ]
+      },
+      {
+        "type": "APP_IPHONE_67",
+        "count": 10,
+        "states": [
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE",
+          "COMPLETE"
+        ]
+      }
+    ]
+  },
+  "releaseType": "AFTER_APPROVAL",
+  "submissionID": "667b3576-7170-454d-8bb3-6ebfd92174a2",
+  "submissionState": "WAITING_FOR_REVIEW",
+  "appStoreState": "WAITING_FOR_REVIEW"
+}

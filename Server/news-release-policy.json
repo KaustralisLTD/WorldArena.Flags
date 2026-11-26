@@ -1,0 +1,31 @@
+{
+  "flags": {
+    "enabled": true,
+    "appID": "6744296834",
+    "bundleID": "World-Arena.-Flags",
+    "minimumVersion": "8.0.7",
+    "campaignID": "map-guide-v1",
+    "countries": [
+      "us",
+      "es"
+    ],
+    "testCampaigns": [
+      "map-guide-v1-test"
+    ]
+  },
+  "capitals": {
+    "enabled": true,
+    "appID": "6822723067",
+    "bundleID": "games.worldarena.capitals",
+    "minimumVersion": "1.1.2",
+    "campaignID": "map-guide-v1",
+    "countries": [
+      "us",
+      "es"
+    ],
+    "testCampaigns": [
+      "map-guide-v1-test",
+      "map-guide-v1-test-sergii"
+    ]
+  }
+}

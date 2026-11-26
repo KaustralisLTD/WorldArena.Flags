@@ -1,0 +1,11 @@
+{
+  "flags": "waiting-for-release",
+  "capitals": "waiting-for-release",
+  "checks": "18 local tests, 4 release-gate tests on each production runtime; old public versions kept campaign private",
+  "newsActivation": "First compatible authenticated inbox request after public US+ES listings confirm release; cache 15 minutes",
+  "push": false,
+  "minimumBuild": {
+    "flags": 115,
+    "capitals": 13
+  }
+}
