@@ -344,6 +344,44 @@ class GameState: ObservableObject {
     let gameDuration: TimeInterval = 900 // 15 минут на игру
     
     private var startTime: Date?
+    /// Studying an answered card must not consume quiz/duel time or advance it.
+    @Published private(set) var isStudyingMap = false
+    private var resumeGameTimerAfterMap = false
+    private var timeoutTransitionWaitingForMap = false
+
+    func setStudyingMap(_ presented: Bool) {
+        guard isStudyingMap != presented else { return }
+        if presented {
+            resumeGameTimerAfterMap = timer != nil
+            isStudyingMap = true
+            if resumeGameTimerAfterMap { pauseTimer() }
+        } else {
+            isStudyingMap = false
+            let shouldResume = resumeGameTimerAfterMap
+            resumeGameTimerAfterMap = false
+            if shouldResume && isGameInProgress && !isPausedForOutOfLives { resumeTimer() }
+            if timeoutTransitionWaitingForMap {
+                timeoutTransitionWaitingForMap = false
+                if isGameInProgress { proceedToNextQuestionAfterTimeout() }
+            }
+        }
+    }
+
+    /// Count only time spent on the answer card; cancellation also cancels the transition.
+    func waitForAnswerTransition(nanoseconds: UInt64) async throws {
+        var remaining = Double(nanoseconds) / 1_000_000_000
+        while remaining > 0 || isStudyingMap {
+            try Task.checkCancellation()
+            let paused = isStudyingMap
+            let started = ProcessInfo.processInfo.systemUptime
+            try await Task.sleep(nanoseconds: 50_000_000)
+            if !paused && !isStudyingMap {
+                remaining -= ProcessInfo.processInfo.systemUptime - started
+            }
+        }
+        try Task.checkCancellation()
+    }
+
     private var timer: Timer?
     /// Сохранённое время при паузе (попап «жизни закончились», реклама). При возобновлении восстанавливаем с этого значения.
     private var savedElapsedTimeWhenPaused: TimeInterval?
@@ -3427,6 +3465,9 @@ class GameState: ObservableObject {
 
     // Мягкий сброс без изменения флага навигации при перезапуске внутри GameView
     func resetGameState(preserveNavigation: Bool, preserveDuelContext: Bool = false) {
+        isStudyingMap = false
+        resumeGameTimerAfterMap = false
+        timeoutTransitionWaitingForMap = false
         lifecycleSessionID = UUID().uuidString
         lifecycleOwner = AuthService.shared.authUsername
         print("\n=== Resetting Game State ===")
@@ -3832,6 +3873,7 @@ class GameState: ObservableObject {
 
     /// Возобновить таймер после паузы: восстанавливаем время из сохранённого и продолжаем отсчёт.
     func resumeTimer() {
+        guard !isStudyingMap else { return }
         if !isGameInProgress {
             guard savedElapsedTimeWhenPaused != nil else { return }
             isGameInProgress = true
@@ -4014,6 +4056,10 @@ class GameState: ObservableObject {
     }
 
     private func proceedToNextQuestionAfterTimeout() {
+        if isStudyingMap {
+            timeoutTransitionWaitingForMap = true
+            return
+        }
         defer { timeoutScheduledForQuestionIndex = nil }
         guard let scheduledFor = timeoutScheduledForQuestionIndex, currentQuestion == scheduledFor else {
             print("⏰ Proceed after timeout skipped — question index changed (user may have answered)")
@@ -4052,6 +4098,9 @@ class GameState: ObservableObject {
         stopQuestionTimer() // Также останавливаем таймер вопросов
         transitionTimer?.invalidate()
         transitionTimer = nil
+        isStudyingMap = false
+        resumeGameTimerAfterMap = false
+        timeoutTransitionWaitingForMap = false
         print("Game timer STOPPED (game ended)")
         print("Final time: \(formattedTime())")
         print("=====================\n")

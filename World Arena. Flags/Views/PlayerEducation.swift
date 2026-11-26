@@ -59,6 +59,7 @@ struct CountryFactMap: View {
     let coordinates: [Double]?
     let countryCode: String
     var countryName: String = ""
+    var onAtlasPresentationChanged: (Bool) -> Void = { _ in }
     @Environment(\.colorScheme) private var colorScheme
     @State private var showAtlas = false
     @State private var snapshot: UIImage?
@@ -95,7 +96,10 @@ struct CountryFactMap: View {
                 .frame(height: 130)
                 .clipShape(RoundedRectangle(cornerRadius: 12))
                 .overlay(alignment: .bottomTrailing) {
-                    Button { showAtlas = true } label: {
+                    Button {
+                        onAtlasPresentationChanged(true)
+                        showAtlas = true
+                    } label: {
                         Image(systemName: "arrow.up.left.and.arrow.down.right")
                             .font(.body.weight(.semibold)).padding(12)
                             .background(.regularMaterial, in: RoundedRectangle(cornerRadius: 10))
@@ -104,7 +108,7 @@ struct CountryFactMap: View {
                     .accessibilityLabel(LocalizationManager.shared.localizedString("facts.map"))
                     .accessibilityIdentifier("quiz.expandMap")
                 }
-                .sheet(isPresented: $showAtlas) {
+                .sheet(isPresented: $showAtlas, onDismiss: { onAtlasPresentationChanged(false) }) {
                     CountryAtlasView(coordinate: coordinate, countryCode: countryCode, countryName: countryName)
                 }
                 if CountryFactBoundaries.hasDetailedBoundary(for: countryCode) {

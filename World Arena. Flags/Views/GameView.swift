@@ -3057,10 +3057,10 @@ class GameViewModel: ObservableObject {
             return 3_000_000_000
         }()
         nextQuestionTask = Task {
-            try? await Task.sleep(nanoseconds: transitionNs)
-            if !Task.isCancelled {
+            do {
+                try await gameState.waitForAnswerTransition(nanoseconds: transitionNs)
                 await goToNextQuestion()
-            }
+            } catch { /* Game closed or restarted: do not advance. */ }
         }
     }
 
@@ -3099,6 +3099,7 @@ class GameViewModel: ObservableObject {
     }
 
     func goToNextQuestion() async {
+        guard !gameState.isStudyingMap else { return }
         nextQuestionTask?.cancel()
         nextQuestionTask = nil
 
