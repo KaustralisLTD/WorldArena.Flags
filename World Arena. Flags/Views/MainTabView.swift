@@ -9,6 +9,8 @@ struct MainTabView: View {
     @EnvironmentObject var gameState: GameState
     @StateObject private var userProfile = UserProfile.shared
     @ObservedObject private var guide = AppGuide.shared
+    @AppStorage("guide.pending") private var guidePending = false
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @ObservedObject private var friendRequests = FriendRequestsInbox.shared
     @Environment(\.scenePhase) private var scenePhase
     @ObservedObject private var notificationRouter = NotificationService.shared
@@ -20,6 +22,7 @@ struct MainTabView: View {
     @State private var showInboxAchievements = false
     @State private var selectedTab = 0
     @State private var pendingNudgeAlert: NudgeFromAPI?
+    @State private var dismissedNudgeIDs: Set<String> = []
     @State private var incomingDuelPopup: DuelChallenge?
     @State private var isAcceptingIncomingDuel = false
     @State private var duelActionErrorText: String?
@@ -71,6 +74,14 @@ struct MainTabView: View {
         )
     }
     
+    private var canPresentHomePopup: Bool {
+        guide.step == nil && !guidePending && !gameState.isNavigatingToGame &&
+        !showDuelAnnouncement && !showUnifiedInbox && !showNotificationInbox &&
+        !showInboxAchievements && notificationResult == nil && !friendRequests.showInbox &&
+        !openingNotification && duelActionErrorText == nil
+    }
+    private var showingNudge: Bool { canPresentHomePopup && pendingNudgeAlert != nil }
+
     var body: some View {
         GeometryReader { geometry in
             #if os(iOS)
@@ -86,26 +97,31 @@ struct MainTabView: View {
                     iPhoneMainLayout()
                 }
             }
-            .accessibilityHidden(guide.step != nil)
+            .accessibilityHidden(guide.step != nil || showingNudge)
+            .allowsHitTesting(guide.step == nil && !showingNudge)
             .overlay {
-                if guide.step == nil, let nudge = pendingNudgeAlert {
+                if showingNudge, let nudge = pendingNudgeAlert {
                     FriendNudgePopupView(
                         fromUsername: nudge.fromUsername,
                         phraseKey: nudge.phraseLocalizationKey,
                         onContinue: {
+                            dismissedNudgeIDs.insert(nudge.id)
                             Task {
+                                #if DEBUG
+                                if ProcessInfo.processInfo.arguments.contains("PopupContrastQA") { return }
+                                #endif
                                 try? await DuelAPIService.shared.markNudgesRead(userId: userProfile.username)
                             }
                             pendingNudgeAlert = nil
                         }
                     )
-                    .transition(.opacity.combined(with: .scale(scale: 0.94)))
+                    .transition(.opacity)
                     .zIndex(2000)
                 }
             }
-            .animation(.spring(response: 0.4, dampingFraction: 0.86), value: pendingNudgeAlert?.id)
+            .animation(reduceMotion ? nil : .easeOut(duration: 0.2), value: showingNudge)
             .overlay(alignment: .top) {
-                if guide.step == nil, !showDuelAnnouncement, !gameState.isNavigatingToGame, let duel = incomingDuelPopup {
+                if canPresentHomePopup, pendingNudgeAlert == nil, let duel = incomingDuelPopup {
                     GlobalIncomingDuelPopupView(
                         challenge: duel,
                         isAccepting: isAcceptingIncomingDuel,
@@ -254,6 +270,11 @@ struct MainTabView: View {
             userProfile.reloadFromPersistence()
         }
         .onAppear {
+            #if DEBUG
+            if ProcessInfo.processInfo.arguments.contains("PopupContrastQA") {
+                pendingNudgeAlert = NudgeFromAPI(from: ["id": "preview-nudge", "fromUsername": "mark", "phraseId": 0])
+            }
+            #endif
             if UserDefaults.standard.bool(forKey: "guide.pending") || ProcessInfo.processInfo.arguments.contains("UITestingTour") { guide.start() }
             userProfile.checkAndAwardBirthdayBonusIfNeeded()
             Task {
@@ -334,10 +355,14 @@ struct MainTabView: View {
     }
 
     private func checkNudgeInbox() async {
-        guard OnboardingView.hasCompletedOnboarding else { return }
+        guard OnboardingView.hasCompletedOnboarding, pendingNudgeAlert == nil else { return }
+        #if DEBUG
+        if ProcessInfo.processInfo.arguments.contains("PopupContrastQA") { return }
+        #endif
         let userId = userProfile.username
         guard !userId.isEmpty else { return }
-        guard let inbox = try? await DuelAPIService.shared.fetchNudgeInbox(userId: userId), let first = inbox.first else { return }
+        guard let inbox = try? await DuelAPIService.shared.fetchNudgeInbox(userId: userId),
+              let first = inbox.first(where: { !dismissedNudgeIDs.contains($0.id) }) else { return }
         await MainActor.run { pendingNudgeAlert = first }
     }
 

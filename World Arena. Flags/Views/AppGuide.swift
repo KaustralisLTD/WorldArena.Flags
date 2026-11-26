@@ -65,6 +65,8 @@ private struct GuideChromeHeights: PreferenceKey {
     }
 }
 struct AppGuideOverlay: View {
+    @Environment(\.colorScheme) private var colorScheme
+    private var appearance: PopupAppearance { PopupAppearance(scheme: colorScheme) }
     @State private var contentHeight: CGFloat = 240
     @State private var cardHeight: CGFloat = 340
     @State private var chromeHeights: [String: CGFloat] = [:]
@@ -78,7 +80,7 @@ struct AppGuideOverlay: View {
                 let target = AppGuide.targets[step]
                 let rect = anchors[target].map { geometry[$0] }
                 ZStack {
-                    Color.black.opacity(0.65)
+                    Color.black.opacity(appearance.dimming)
                         .overlay {
                             if let rect = rect {
                                 RoundedRectangle(cornerRadius: 18).fill(Color.white)
@@ -87,12 +89,17 @@ struct AppGuideOverlay: View {
                                     .blendMode(.destinationOut)
                             }
                         }.compositingGroup().onTapGesture {}
+                        .accessibilityHidden(true)
                     if let rect = rect {
-                        RoundedRectangle(cornerRadius: 18).stroke(Color.white, lineWidth: 3)
+                        RoundedRectangle(cornerRadius: 18).stroke(appearance.guideAccent, lineWidth: 3)
                             .frame(width: rect.width + 8, height: rect.height + 8)
                             .position(x: rect.midX, y: rect.midY)
+                            .allowsHitTesting(false)
+                            .accessibilityHidden(true)
                     }
-                    let availableHeight = max(120, geometry.size.height - 40)
+                    let topInset = geometry.safeAreaInsets.top + 20
+                    let bottomInset = geometry.safeAreaInsets.bottom + 20
+                    let availableHeight = max(120, geometry.size.height - topInset - bottomInset)
                     let placeAbove = (rect?.midY ?? 0) >= geometry.size.height / 2
                     let preferredY = rect.map {
                         placeAbove ? $0.minY - 18 - cardHeight / 2 : $0.maxY + 18 + cardHeight / 2
@@ -100,10 +107,14 @@ struct AppGuideOverlay: View {
                     VStack(alignment: .leading, spacing: 16) {
                         HStack {
                             Text("\(step + 1) / \(AppGuide.targets.count)")
-                                .font(.subheadline.bold()).foregroundColor(.secondary)
+                                .font(.subheadline.bold()).foregroundStyle(appearance.guideAccent)
+                                .padding(.horizontal, 12).padding(.vertical, 7)
+                                .background(appearance.guideAccent.opacity(0.12), in: Capsule())
                             Spacer()
                             Button(text("skip")) { guide.finish() }
+                                .foregroundStyle(.secondary)
                                 .frame(minHeight: 44)
+                                .accessibilityIdentifier("guide.skip")
                         }
                         .fixedSize(horizontal: false, vertical: true)
                         .background(GeometryReader { proxy in
@@ -111,8 +122,8 @@ struct AppGuideOverlay: View {
                         })
                         ScrollView {
                             VStack(alignment: .leading, spacing: 12) {
-                                Text(text(target + ".title")).font(.title2.bold())
-                                Text(text(target + ".body"))
+                                Text(text(target + ".title")).font(.title2.bold()).foregroundStyle(.primary).accessibilityAddTraits(.isHeader)
+                                Text(text(target + ".body")).foregroundStyle(.secondary)
                             }
                             .frame(maxWidth: .infinity, alignment: .leading)
                             .fixedSize(horizontal: false, vertical: true)
@@ -126,13 +137,17 @@ struct AppGuideOverlay: View {
                         HStack(spacing: 16) {
                             if step > 0 {
                                 Button(text("back")) { guide.step = step - 1 }
+                                    .foregroundStyle(appearance.guideAccent)
                                     .frame(minHeight: 44)
+                                    .accessibilityIdentifier("guide.back")
                             }
                             Spacer(minLength: 8)
                             Button(text(step == 4 ? "done" : "next")) {
                                 if step == 4 { guide.finish() } else { guide.step = step + 1 }
                             }
                             .buttonStyle(.borderedProminent)
+                            .tint(PopupAppearance.action)
+                            .controlSize(.large)
                             .frame(minHeight: 44)
                             .accessibilityIdentifier("guide.next")
                         }
@@ -144,21 +159,27 @@ struct AppGuideOverlay: View {
                     .onPreferenceChange(GuideChromeHeights.self) { chromeHeights = $0 }
                     .padding(24)
                     .frame(width: min(440, max(0, geometry.size.width - 40)))
-                    .background(Color(uiColor: .systemBackground), in: RoundedRectangle(cornerRadius: 24))
+                    .background {
+                        RoundedRectangle(cornerRadius: 24).fill(appearance.surface)
+                            .shadow(color: .black.opacity(0.35), radius: 28, y: 12)
+                    }
+                    .overlay(RoundedRectangle(cornerRadius: 24).strokeBorder(appearance.border, lineWidth: 1.5).allowsHitTesting(false))
                     .background(GeometryReader { proxy in
                         Color.clear
                             .onAppear { cardHeight = proxy.size.height }
                             .onChange(of: proxy.size.height) { cardHeight = $0 }
                     })
-                    .shadow(color: .black.opacity(0.15), radius: 20, y: 8)
                     .position(x: geometry.size.width / 2,
-                              y: max(cardHeight / 2 + 20,
-                                     min(geometry.size.height - cardHeight / 2 - 20, preferredY)))
+                              y: max(cardHeight / 2 + topInset,
+                                     min(geometry.size.height - cardHeight / 2 - bottomInset, preferredY)))
                     .accessibilityElement(children: .contain)
+                    .accessibilityAddTraits(.isModal)
+                    .accessibilityIdentifier("guide.card")
                 }
 
             }
         }
+        .ignoresSafeArea()
     }
 }
 struct AppGuideReplay: View {
