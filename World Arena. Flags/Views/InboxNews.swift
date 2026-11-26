@@ -11,7 +11,9 @@ struct InboxNews: Codable {
     let action: String
     let copy: [String: Copy]
     func localized(_ language: String) -> Copy? {
-        copy[language] ?? copy[language.components(separatedBy: "-").first ?? language] ?? copy["en"]
+        let normalized = language.replacingOccurrences(of: "_", with: "-")
+        let code = normalized == "zh" ? "zh-Hans" : normalized
+        return copy[code] ?? copy[code.components(separatedBy: "-").first ?? code] ?? copy["en"]
     }
     func imageURL(for copy: Copy) -> URL? {
         guard copy.imagePath.hasPrefix("/news/"), copy.imagePath.hasSuffix(".png"),

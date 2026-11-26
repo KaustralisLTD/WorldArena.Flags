@@ -14,6 +14,9 @@ final class AppDelegate: NSObject, UIApplicationDelegate {
     private static let apnsDeviceTokenKey = "apns.deviceToken"
 
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]? = nil) -> Bool {
+        #if DEBUG
+        if CommandLine.arguments.contains("NewsResetMapQA") { UserDefaults.standard.set(false, forKey: "facts.map") }
+        #endif
         LocalProgressICloudMirror.restoreFromICloudIntoUserDefaultsIfMissing()
         LocalProgressICloudMirror.registerForRemoteUpdates()
         // ATT: запрашиваем сразу после старта приложения, чтобы системный попап гарантированно появлялся и на iPad.
@@ -120,6 +123,9 @@ struct FlagsWorldApp: App {
             NavigationView { ScrollView { InboxNewsContent(news: news).padding(24) } }
         } else if CommandLine.arguments.contains("NewsMapSettingsQA") {
             CountryFactsSettings(highlightMap: true)
+                .frame(height: 520)
+                .accessibilityElement(children: .contain)
+                .accessibilityIdentifier("news.settingsScreenshot")
                 .environment(\.layoutDirection, LocalizationManager.shared.currentBundleLanguageCode == "ar" ? .rightToLeft : .leftToRight)
         } else if CommandLine.arguments.contains("CountryAtlasQA") {
             CountryFactMap(coordinates: [49, 32], countryCode: "UKR", countryName: LocalizationManager.shared.localizedCountryDisplayName(iso2Code: "UA", englishFallback: "Ukraine"))

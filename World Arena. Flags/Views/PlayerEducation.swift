@@ -51,10 +51,10 @@ struct CountryFactsSettings: View {
                     Toggle(text("map"), isOn: $map)
                         .accessibilityIdentifier("facts.map.toggle")
                         .listRowBackground(highlightMap ? Color.blue.opacity(0.10) : Color(UIColor.secondarySystemGroupedBackground))
-                        .overlay(RoundedRectangle(cornerRadius: 8).stroke(highlightMap ? Color.blue : .clear, lineWidth: 2).padding(-5))
+                        .overlay(RoundedRectangle(cornerRadius: 8).stroke(highlightMap ? Color.blue : .clear, lineWidth: 2).padding(-5).allowsHitTesting(false))
                 }
-            }.navigationTitle(text("settings")).navigationBarTitleDisplayMode(.inline)
-                .toolbar { ToolbarItem(placement: .confirmationAction) { Button(LocalizationManager.shared.localizedString("friends.requests.done")) { dismiss() }.accessibilityIdentifier("facts.settings.done") } }
+            }.accessibilityIdentifier("facts.settings.form").navigationTitle(text("settings")).navigationBarTitleDisplayMode(.inline)
+                .toolbar { ToolbarItem(placement: .confirmationAction) { Button { dismiss() } label: { Image(systemName: "checkmark").font(.body.weight(.semibold)) }.accessibilityLabel(LocalizationManager.shared.localizedString("friends.requests.done")).accessibilityIdentifier("facts.settings.done") } }
         }.navigationViewStyle(.stack)
     }
 }
