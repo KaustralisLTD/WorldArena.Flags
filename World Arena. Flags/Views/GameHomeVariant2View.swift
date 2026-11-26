@@ -754,50 +754,91 @@ struct GameHomeVariant2View: View {
         }
     }
 
+    private var gentleWelcome: some View {
+        VStack(spacing: 16) {
+            Image(systemName: "globe.europe.africa.fill")
+                .font(.system(size: 48)).foregroundStyle(.blue)
+            Text(localizationManager.localizedString("guide.play.title"))
+                .font(.title2.bold())
+            Text(localizationManager.localizedString("guide.play.body"))
+                .font(.body).foregroundStyle(.secondary)
+        }
+        .multilineTextAlignment(.center)
+        .frame(maxWidth: .infinity).padding(28)
+        .background(Color.blue.opacity(0.08), in: RoundedRectangle(cornerRadius: 24))
+        .accessibilityIdentifier("home.firstGame")
+    }
+
+    private var hasDiscoveredSocialPlay: Bool {
+        !UserDefaults.standard.bool(forKey: "education.gentleStart") || userProfile.totalGamesPlayed >= 3
+    }
+
+    private var gentleFirstGame: Bool {
+        UserDefaults.standard.bool(forKey: "education.gentleStart") && userProfile.totalGamesPlayed == 0
+    }
+
     private var phoneStackMainColumn: some View {
         VStack(alignment: .leading, spacing: compactPhone ? 14 : 18) {
-            FriendRequestsHomeNotice()
+            if gentleFirstGame {
+                gentleWelcome
+                settingsCompactRow
+            } else {
+            if hasDiscoveredSocialPlay { FriendRequestsHomeNotice() }
             FBucksFirstRewardCard()
             welcomeLivesNotice
-            RemoteCampaignBanner()
-            challengesButton
+            if hasDiscoveredSocialPlay { RemoteCampaignBanner() }
+            if hasDiscoveredSocialPlay { challengesButton }
             heroBlock
             settingsCompactRow
             if !(isDailyRewardTemporarilyHidden && !userProfile.canClaimDailyFBucksBonus()) || isDailyRewardDismissing {
                 dailyRewardBlock
             }
             prideMomentBlock
-            earnTodayBlock
+            if hasDiscoveredSocialPlay { earnTodayBlock }
             nextGoalBlock(tabletEmphasis: false)
-            gameSettingsPromoBanner
+            if hasDiscoveredSocialPlay { gameSettingsPromoBanner }
+        }
         }
     }
 
     /// Две колонки на iPad: слева Today (earn), справа Next goal — и в книжной, и в альбомной ориентации.
     private var tabletWideMainColumn: some View {
         HStack(alignment: .top, spacing: 26) {
+            if gentleFirstGame {
+                VStack(spacing: 22) {
+                    gentleWelcome
+                    settingsCompactRow
+                    if embedContinueInTabletHero, let play = onContinuePlay {
+                        Button(action: play) {
+                            Label(localizationManager.localizedString("onboarding_start_playing"), systemImage: "play.fill")
+                                .frame(maxWidth: .infinity).padding()
+                        }.buttonStyle(.borderedProminent).accessibilityIdentifier("home.play")
+                    }
+                }
+            } else {
             VStack(alignment: .leading, spacing: 22) {
-                FriendRequestsHomeNotice()
+                if hasDiscoveredSocialPlay { FriendRequestsHomeNotice() }
                 FBucksFirstRewardCard()
-                RemoteCampaignBanner()
+                if hasDiscoveredSocialPlay { RemoteCampaignBanner() }
                 heroBlockTabletPrimary
                 if !(isDailyRewardTemporarilyHidden && !userProfile.canClaimDailyFBucksBonus()) || isDailyRewardDismissing {
                     dailyRewardBlockTablet
                 }
-                earnTodayBlockTablet
-                socialMotivationBlock
+                if hasDiscoveredSocialPlay { earnTodayBlockTablet }
+                if hasDiscoveredSocialPlay { socialMotivationBlock }
                 prideMomentBlock
             }
             .frame(width: tabletSplitLeftWidth, alignment: .leading)
             VStack(alignment: .leading, spacing: 22) {
                 nextGoalBlock(tabletEmphasis: true)
                 welcomeLivesNotice
-                challengesButton
+                if hasDiscoveredSocialPlay { challengesButton }
                 quickPlayModesBlock
                 settingsCompactRow
-                gameSettingsPromoBanner
+                if hasDiscoveredSocialPlay { gameSettingsPromoBanner }
             }
             .frame(maxWidth: .infinity, alignment: .leading)
+        }
         }
         .frame(maxWidth: homeTabletContentMaxWidth)
         .frame(maxWidth: .infinity)

@@ -65,7 +65,7 @@ struct OnboardingView: View {
     }
 
     private var isLastSlide: Bool {
-        currentPage == OnboardingSlide.loop.rawValue
+        currentPage == OnboardingSlide.reward.rawValue
     }
 
     private var accentGradient: LinearGradient {
@@ -173,8 +173,6 @@ struct OnboardingView: View {
                         .tag(OnboardingSlide.hook.rawValue)
                     rewardPage
                         .tag(OnboardingSlide.reward.rawValue)
-                    loopPage
-                        .tag(OnboardingSlide.loop.rawValue)
                 }
                 .tabViewStyle(.page(indexDisplayMode: .never))
                 .animation(.easeInOut(duration: 0.32), value: currentPage)
@@ -308,16 +306,6 @@ struct OnboardingView: View {
             wasWrong: selectedWrongISO2 != nil,
             correctCountryName: countryName(for: hookQuestion.correctISO2)
         )
-        .onAppear {
-            Task { @MainActor in
-                try? await Task.sleep(nanoseconds: 2_200_000_000)
-                if currentPage == OnboardingSlide.reward.rawValue {
-                    withAnimation(.easeInOut(duration: 0.35)) {
-                        currentPage = OnboardingSlide.loop.rawValue
-                    }
-                }
-            }
-        }
     }
 
     // MARK: Page 3 — Loop
@@ -355,6 +343,7 @@ struct OnboardingView: View {
                             .scaleEffect(ctaPulseScale)
                     }
                     .buttonStyle(.plain)
+                    .accessibilityIdentifier("onboarding.play")
                     Spacer(minLength: 0)
                 }
             } else {
@@ -373,7 +362,7 @@ struct OnboardingView: View {
 
     private var pageIndicator: some View {
         HStack(spacing: 8) {
-            ForEach(OnboardingSlide.allCases, id: \.rawValue) { slide in
+            ForEach([OnboardingSlide.hook, .reward], id: \.rawValue) { slide in
                 let active = currentPage == slide.rawValue
                 Group {
                     if active {
@@ -395,7 +384,13 @@ struct OnboardingView: View {
         #if os(iOS)
         UIImpactFeedbackGenerator(style: .medium).impactOccurred()
         #endif
-        UserDefaults.standard.set(true, forKey: "guide.pending")
+        UserDefaults.standard.set(false, forKey: "guide.pending")
+        if UserProfile.shared.totalGamesPlayed == 0 {
+            UserDefaults.standard.set(true, forKey: "education.gentleStart")
+            gameState.selectedPlayMode = .classic
+            gameState.selectedDifficulty = .easy
+            gameState.selectedRegions = [.all]
+        }
         OnboardingView.markCompleted()
         NotificationCenter.default.post(name: Notification.Name("OnboardingDidFinish"), object: nil)
         withAnimation(.easeOut(duration: 0.35)) {
@@ -542,6 +537,7 @@ private struct OnboardingHookPageView: View {
         }
         .buttonStyle(.plain)
         .disabled(interactionLocked)
+        .accessibilityIdentifier("onboarding.answer.\(iso2)")
     }
 
     private func countryDisplayName(iso2: String) -> String {

@@ -58,7 +58,9 @@ struct CountryFactsSettings: View {
 struct CountryFactMap: View {
     let coordinates: [Double]?
     let countryCode: String
+    var countryName: String = ""
     @Environment(\.colorScheme) private var colorScheme
+    @State private var showAtlas = false
     @State private var snapshot: UIImage?
     @State private var snapshotter: MKMapSnapshotter?
     @State private var requestID = UUID()
@@ -92,7 +94,19 @@ struct CountryFactMap: View {
                 }
                 .frame(height: 130)
                 .clipShape(RoundedRectangle(cornerRadius: 12))
-                .allowsHitTesting(false)
+                .overlay(alignment: .bottomTrailing) {
+                    Button { showAtlas = true } label: {
+                        Image(systemName: "arrow.up.left.and.arrow.down.right")
+                            .font(.body.weight(.semibold)).padding(12)
+                            .background(.regularMaterial, in: RoundedRectangle(cornerRadius: 10))
+                    }
+                    .buttonStyle(.plain).padding(6)
+                    .accessibilityLabel(LocalizationManager.shared.localizedString("facts.map"))
+                    .accessibilityIdentifier("quiz.expandMap")
+                }
+                .sheet(isPresented: $showAtlas) {
+                    CountryAtlasView(coordinate: coordinate, countryCode: countryCode, countryName: countryName)
+                }
                 if CountryFactBoundaries.hasDetailedBoundary(for: countryCode) {
                     Link("© OpenStreetMap", destination: URL(string: "https://www.openstreetmap.org/copyright")!)
                         .font(.system(size: 9))

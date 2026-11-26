@@ -141,7 +141,7 @@ struct FlagCardView: View {
                             }
 
                             }
-                            if showMap { CountryFactMap(coordinates: country.latlng, countryCode: country.id) }
+                            if showMap { CountryFactMap(coordinates: country.latlng, countryCode: country.id, countryName: getLocalizedName()) }
                             // Подсказка сразу после субрегиона
                             if isShowingInfo && presentationSize == nil {
                                 HStack {

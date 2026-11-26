@@ -5,7 +5,7 @@ final class PopupPresentationUITests: XCTestCase {
     func testGuideQueuesReminderInBothThemes() throws {
         for theme in ["dark", "light"] {
             let app = XCUIApplication()
-            app.launchArguments = ["UITesting", "UITestingTour", "PopupContrastQA", "-onboarding.hasCompletedFullScreen.v2", "YES", "-selectedLanguage", "uk", "-selectedTheme", theme, "-AppleInterfaceStyle", theme == "dark" ? "Dark" : "Light"]
+            app.launchArguments = ["UITesting", "UITestingTour", "PopupContrastQA", "-education.gentleStart", "NO", "-onboarding.hasCompletedFullScreen.v2", "YES", "-selectedLanguage", "uk", "-selectedTheme", theme, "-AppleInterfaceStyle", theme == "dark" ? "Dark" : "Light"]
             app.launch()
             let next = app.buttons["guide.next"]
             XCTAssertTrue(next.waitForExistence(timeout: 30))

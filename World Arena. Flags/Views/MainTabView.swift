@@ -76,6 +76,7 @@ struct MainTabView: View {
     
     private var canPresentHomePopup: Bool {
         guide.step == nil && !guidePending && !gameState.isNavigatingToGame &&
+        !(UserDefaults.standard.bool(forKey: "education.gentleStart") && userProfile.totalGamesPlayed == 0) &&
         !showDuelAnnouncement && !showUnifiedInbox && !showNotificationInbox &&
         !showInboxAchievements && notificationResult == nil && !friendRequests.showInbox &&
         !openingNotification && duelActionErrorText == nil
@@ -259,7 +260,7 @@ struct MainTabView: View {
             selectedTab = 1
         }
         .onReceive(NotificationCenter.default.publisher(for: Notification.Name("OnboardingDidFinish"))) { _ in
-            DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) { guide.start() }
+            // First launch goes straight to play; the full guide remains available in settings.
         }
         .onReceive(NotificationCenter.default.publisher(for: Notification.Name("apnsDeviceTokenUpdated"))) { _ in
             Task { await registerAndSaveFriendCodeIfNeeded() }
