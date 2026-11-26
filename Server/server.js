@@ -46,6 +46,7 @@ app.use((req, _res, next) => {
 });
 
 // Статические файлы: `public/flags/AF.png` → GET /flags/AF.png (тот же хост, что и /api у nginx)
+app.use('/api/v1/news-assets', express.static(path.join(__dirname, 'public/news'), { index: false, dotfiles: 'deny', maxAge: '1y', immutable: true }));
 app.use(express.static(path.join(__dirname, 'public')));
 app.get('/.well-known/apple-app-site-association', (_, res) => {
   res.json({ applinks: { apps: [], details: [{ appID: '8QK64BF264.World-Arena.-Flags', paths: ['/profile/*'] }] } });

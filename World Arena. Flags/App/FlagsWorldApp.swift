@@ -114,7 +114,14 @@ struct FlagsWorldApp: App {
 
     @ViewBuilder private var launchContent: some View {
         #if targetEnvironment(simulator) && DEBUG
-        if CommandLine.arguments.contains("CountryAtlasQA") {
+        if CommandLine.arguments.contains("InboxNewsQA"),
+           let json = ProcessInfo.processInfo.environment["NEWS_QA_JSON"],
+           let news = try? JSONDecoder().decode(InboxNews.self, from: Data(json.utf8)) {
+            NavigationView { ScrollView { InboxNewsContent(news: news).padding(24) } }
+        } else if CommandLine.arguments.contains("NewsMapSettingsQA") {
+            CountryFactsSettings(highlightMap: true)
+                .environment(\.layoutDirection, LocalizationManager.shared.currentBundleLanguageCode == "ar" ? .rightToLeft : .leftToRight)
+        } else if CommandLine.arguments.contains("CountryAtlasQA") {
             CountryFactMap(coordinates: [49, 32], countryCode: "UKR", countryName: LocalizationManager.shared.localizedCountryDisplayName(iso2Code: "UA", englishFallback: "Ukraine"))
                 .padding(24)
         } else if CommandLine.arguments.contains("GoogleSignInQA") {

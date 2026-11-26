@@ -137,6 +137,8 @@ class NotificationService: NSObject, ObservableObject {
 
     @MainActor private func remoteInbox(token: String) async -> RemoteInbox? {
         var request = URLRequest(url: URL(string: "https://flags.worldarena.games/api/v1/notifications")!)
+        request.setValue("1", forHTTPHeaderField: "X-Inbox-News-Version")
+        request.setValue(Bundle.main.infoDictionary?["CFBundleVersion"] as? String ?? "0", forHTTPHeaderField: "X-App-Build")
         request.setValue("Bearer " + token, forHTTPHeaderField: "Authorization")
         request.setValue(LocalizationManager.shared.apiLanguageCode, forHTTPHeaderField: "Accept-Language")
         request.timeoutInterval = 15
@@ -512,7 +514,7 @@ struct AppNotificationLogItem: Identifiable, Codable {
     var kind: String = "message"
     var target: String? = nil
     var readAt: Date? = nil
-    struct Details: Codable { var opponentName: String?; var myScore: Int?; var opponentScore: Int?; var iWon: Bool?; var level: Int? = nil; var xp: Int? = nil; var rank: Int? = nil; var participants: Int? = nil; var league: String? = nil; var reward: Int? = nil; var achievementID: String? = nil; var week: String? = nil; var myTimeMs: Int? = nil; var opponentTimeMs: Int? = nil; var senderName: String? = nil; var phraseID: Int? = nil; var leagueID: String? = nil; var titleKey: String? = nil; var bodyKey: String? = nil; var titleArgs: [String]? = nil; var bodyArgs: [String]? = nil; var localizedTitles: [String: String]? = nil; var localizedBodies: [String: String]? = nil }
+    struct Details: Codable { var opponentName: String?; var myScore: Int?; var opponentScore: Int?; var iWon: Bool?; var level: Int? = nil; var xp: Int? = nil; var rank: Int? = nil; var participants: Int? = nil; var league: String? = nil; var reward: Int? = nil; var achievementID: String? = nil; var week: String? = nil; var myTimeMs: Int? = nil; var opponentTimeMs: Int? = nil; var senderName: String? = nil; var phraseID: Int? = nil; var leagueID: String? = nil; var titleKey: String? = nil; var bodyKey: String? = nil; var titleArgs: [String]? = nil; var bodyArgs: [String]? = nil; var localizedTitles: [String: String]? = nil; var localizedBodies: [String: String]? = nil; var news: InboxNews? = nil }
     var details: Details? = nil
     var deduplicationKey: String {
         if isDuel, let target { return kind + ":" + target }
@@ -536,6 +538,7 @@ struct AppNotificationLogItem: Identifiable, Codable {
     }
     var isUnread: Bool { readAt == nil }
     @MainActor var displayTitle: String {
+        if let copy = details?.news?.localized(LocalizationManager.shared.currentBundleLanguageCode) { return copy.title }
         let lm = LocalizationManager.shared
         if let translated = details?.localizedTitles?[lm.currentBundleLanguageCode] { return translated }
         if let key = details?.titleKey { return NotificationTextLocalization.format(key, args: details?.titleArgs ?? []) }
@@ -552,6 +555,7 @@ struct AppNotificationLogItem: Identifiable, Codable {
         return title
     }
     @MainActor var displayBody: String {
+        if let copy = details?.news?.localized(LocalizationManager.shared.currentBundleLanguageCode) { return copy.body }
         let lm = LocalizationManager.shared
         if let translated = details?.localizedBodies?[lm.currentBundleLanguageCode] { return translated }
         if let key = details?.bodyKey { return NotificationTextLocalization.format(key, args: details?.bodyArgs ?? []) }

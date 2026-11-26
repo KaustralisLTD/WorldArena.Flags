@@ -21,6 +21,7 @@ function reconcileResolvedInvitations(db,username) {
   }
 }
 function unreadCount(db,username) {
+ require('./inbox-news').retire(db);
  reconcileResolvedInvitations(db,username);
  return db.prepare('SELECT COUNT(*) AS n FROM (SELECT read_at FROM notification_inbox WHERE username=? ORDER BY created_at DESC,id DESC LIMIT 200) WHERE read_at IS NULL').get(username).n;
 }
@@ -42,7 +43,8 @@ function install(app,db,authenticate) {
   localization.saveLocale(db,user.username,req.headers?.['accept-language']);
   const language=localization.recipientLocale(db,{username:user.username});
   reconcileResolvedInvitations(db,user.username);
-  const rows=db.prepare('SELECT id,title,body,kind,target,details,created_at AS createdAt,read_at AS readAt FROM notification_inbox WHERE username=? ORDER BY created_at DESC,id DESC LIMIT 200').all(user.username);
+  const visibleNews=require('./inbox-news').sync(db,user.username,req,'flags',recordForUser);
+  const rows=db.prepare('SELECT id,title,body,kind,target,details,created_at AS createdAt,read_at AS readAt FROM notification_inbox WHERE username=? ORDER BY created_at DESC,id DESC LIMIT 200').all(user.username).filter(r=>r.kind!=='news'||visibleNews.has(r.target));
   // Hydrate historical result notifications without changing their read state.
   const duelColumns=db.prepare('PRAGMA table_info(duel_challenges)').all().map(c=>c.name);
   const canHydrate=['id','challenger_id','opponent_id','challenger_time_ms','opponent_time_ms'].every(c=>duelColumns.includes(c));

@@ -32,6 +32,7 @@ struct CountryFactsSettingsEntry: View {
     }
 }
 struct CountryFactsSettings: View {
+    var highlightMap = false
     @Environment(\.dismiss) private var dismiss
     @AppStorage("facts.capital") private var capital = true
     @AppStorage("facts.population") private var population = true
@@ -48,9 +49,12 @@ struct CountryFactsSettings: View {
                     Toggle(text("area"), isOn: $area)
                     Toggle(text("region"), isOn: $region)
                     Toggle(text("map"), isOn: $map)
+                        .accessibilityIdentifier("facts.map.toggle")
+                        .listRowBackground(highlightMap ? Color.blue.opacity(0.10) : Color(UIColor.secondarySystemGroupedBackground))
+                        .overlay(RoundedRectangle(cornerRadius: 8).stroke(highlightMap ? Color.blue : .clear, lineWidth: 2).padding(-5))
                 }
             }.navigationTitle(text("settings")).navigationBarTitleDisplayMode(.inline)
-                .toolbar { ToolbarItem(placement: .confirmationAction) { Button(LocalizationManager.shared.localizedString("friends.requests.done")) { dismiss() } } }
+                .toolbar { ToolbarItem(placement: .confirmationAction) { Button(LocalizationManager.shared.localizedString("friends.requests.done")) { dismiss() }.accessibilityIdentifier("facts.settings.done") } }
         }.navigationViewStyle(.stack)
     }
 }

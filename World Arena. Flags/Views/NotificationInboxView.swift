@@ -112,7 +112,9 @@ struct MyNotificationsView: View {
                 NavigationView {
                     ScrollView {
                         VStack(alignment: .leading, spacing: 24) {
-                            if item.kind == "duel_result" {
+                            if item.kind == "news", let news = item.details?.news {
+                                InboxNewsContent(news: news)
+                            } else if item.kind == "duel_result" {
                                 DuelInboxResultContent(item: item) { openDuelsAfterDetail = true; selected = nil }
                             } else {
                             InboxCelebrationArtwork(item: item).frame(height: 210)
@@ -202,6 +204,7 @@ struct MyNotificationsView: View {
         }.frame(maxWidth: .infinity, alignment: .leading).padding(14).background(Color.blue.opacity(0.08), in: RoundedRectangle(cornerRadius: 16))
     }
     private func icon(_ item: AppNotificationLogItem) -> String {
+        if item.kind == "news" { return "megaphone.fill" }
         if (item.id.hasPrefix("league_") || item.details?.league != nil) { return "trophy.fill" }
         if (item.id.hasPrefix("level_") || item.details?.level != nil) { return "star.circle.fill" }
         if item.id.hasPrefix("achievement_") { return "medal.fill" }
