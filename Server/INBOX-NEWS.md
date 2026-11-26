@@ -26,3 +26,7 @@ Optional `users` selects exact usernames; omit it for all eligible signed-in use
 Images live under `public/news/map-guide-v1/` and are served from each app's own HTTPS host at `/api/v1/news-assets/map-guide-v1/`. The existing API reverse-proxy route handles them. Deployment scripts package the module, draft and images, but never publish a draft automatically. Retraction/expiry takes effect on the next inbox refresh; offline clients retain their cached view until reconnecting.
 
 Push delivery is intentionally separate and is not implemented by this news command. No notifications are sent during tests. Validate on a test account before a future broad publication.
+
+## Owner test deployment — 2026-11-26
+
+A separate test campaign `map-guide-v1-test` is active only for `sspilberg`. The original `map-guide-v1.json` remains the unpublished general-audience draft. Withdraw the test campaign before a later broad publication to avoid showing the owner two copies. No push was sent.

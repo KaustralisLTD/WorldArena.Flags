@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-26",
+  "app": "flags",
+  "campaign": "map-guide-v1-test",
+  "audience": [
+    "sspilberg"
+  ],
+  "languages": 30,
+  "deployed": true,
+  "health": "HTTP 200",
+  "assetRoute": "HTTP 200; all 30 assets checked locally on server",
+  "unauthenticatedInbox": "HTTP 401",
+  "isolatedServerTests": {
+    "passed": 4,
+    "failed": 0
+  },
+  "pushSent": false,
+  "broadAudiencePublished": false,
+  "authenticatedProductionCheck": "Not performed: automatic approval review rejected using live session tokens. User will verify through TestFlight."
+}

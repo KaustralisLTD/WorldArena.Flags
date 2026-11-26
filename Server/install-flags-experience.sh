@@ -15,10 +15,7 @@ rollback() {
  cp "$backup/code/"*.js "$backup/code/"*.json "$api_dir/"
  if [ -f "$backup/env" ]; then cp "$backup/env" "$api_dir/.env"; else rm -f "$api_dir/.env"; fi
  if [ -d "$backup/shared" ]; then cp -a "$backup/shared/." "$(dirname "$api_dir")/shared/"; fi
- if [ -d "$backup/lifecycle-assets" ]; then mkdir -p "$api_dir/public/news" "$api_dir/news-drafts"
-cp -a "$package_dir/Server/public/news/." "$api_dir/public/news/"
-cp -a "$package_dir/Server/news-drafts/." "$api_dir/news-drafts/"
-mkdir -p "$api_dir/lifecycle-assets"; cp -a "$backup/lifecycle-assets/." "$api_dir/lifecycle-assets/"; fi
+ if [ -d "$backup/lifecycle-assets" ]; then mkdir -p "$api_dir/lifecycle-assets"; cp -a "$backup/lifecycle-assets/." "$api_dir/lifecycle-assets/"; fi
  pm2 restart "$name" || true
  printf '\nUpdate failed; previous Flags code restored. Backup: %s\n' "$backup" >&2
 }
@@ -41,6 +38,9 @@ for(const [key,value] of Object.entries({LIFECYCLE_EMAILS_ENABLED:'true',LIFECYC
 JS
 fi
 cp "$package_dir/Server/"*.js "$package_dir/Server/"*.json "$api_dir/"
+mkdir -p "$api_dir/public/news" "$api_dir/news-drafts"
+cp -a "$package_dir/Server/public/news/." "$api_dir/public/news/"
+cp -a "$package_dir/Server/news-drafts/." "$api_dir/news-drafts/"
 mkdir -p "$api_dir/lifecycle-assets"
 cp -a "$package_dir/Server/lifecycle-assets/." "$api_dir/lifecycle-assets/"
 mkdir -p "$(dirname "$api_dir")/shared"

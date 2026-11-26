@@ -1,6 +1,6 @@
 # Server news — preparation complete (2026-11-26)
 
-The first map-guide campaign is prepared in both repositories, not published or sent.
+The general-audience campaign remains a draft. A separate test campaign is deployed for the owner account only (see inbox-news-deployment.json).
 
 ## Verified
 
@@ -20,4 +20,4 @@ Added six missing settings labels to 27 Capitals locales. Removed a standalone s
 
 Server-managed news uses the existing authenticated inbox, per-account read receipts and badge. The CLI validates the draft without database writes. Deployment packages include draft and assets but do not publish automatically. The first campaign requires compatible clients: Flags 8.0.7 (115)+ or Capitals 1.1.2 (12)+ and the news capability header.
 
-No server deployment, news publication, push, TestFlight upload, or App Store submission was performed for this feature. Previously submitted Flags 8.0.6 (114) and Capitals 1.1.1 (11) remain unchanged and do not support the news UI. Release the compatible clients and deploy the server feature before publishing this campaign.
+On 2026-11-26 both servers were updated with backups and health/asset/authentication checks. A separate campaign `map-guide-v1-test` is active only for `sspilberg`. Both signed archives were uploaded to App Store Connect for TestFlight; individual TestFlight readiness records are saved separately. The general-audience draft is not published; no push was sent. No App Store submission was made for these new builds. Existing submissions remain unchanged. Authenticated production inbox testing with live session tokens was rejected by automatic approval review and was not performed; the user will verify through TestFlight. Four isolated news tests passed on each server runtime.
