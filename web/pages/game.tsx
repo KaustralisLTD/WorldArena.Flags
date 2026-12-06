@@ -1,4 +1,5 @@
-import { useState, useEffect } from 'react';
+import {getSiteCopy} from '../src/lib/siteLocales';
+import { useState, useEffect, useRef, CSSProperties } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useRouter } from 'next/router';
 import { useGameStore } from '../src/lib/gameStore';
@@ -34,45 +35,41 @@ export default function GamePage() {
   const [showGameResultModal, setShowGameResultModal] = useState(false);
   const [isClient, setIsClient] = useState(false);
 
+  const [textScale,setTextScale]=useState(100);
+  const advanceTimer=useRef<ReturnType<typeof setTimeout>|null>(null);
+  const leaving=useRef(false);
+  const [pendingExit,setPendingExit]=useState<string|null>(null);
+  const pausedAt=useRef(0);
+  const pendingRef=useRef<string|null>(null);
+  const exitCopy=getSiteCopy(language).exit;
+  const stayInGame=()=>{setQuestionStartTime(time=>time+Date.now()-pausedAt.current);pendingRef.current=null;setPendingExit(null)};
+  const leaveGame=()=>{if(!pendingExit)return;leaving.current=true;const url=pendingExit;if(advanceTimer.current)clearTimeout(advanceTimer.current);pendingRef.current=null;setPendingExit(null);resetGame();router.push(url)};
+  useEffect(()=>{const stored=Number(localStorage.getItem('quiz-text-scale'));if(stored>=100&&stored<=160)setTextScale(stored);return()=>{if(advanceTimer.current)clearTimeout(advanceTimer.current)}},[]);
+  useEffect(()=>{
+    if(!currentSession||currentSession.isCompleted||showGameResultModal)return;
+    const requestExit=(url:string)=>{if(!pendingRef.current){pausedAt.current=Date.now();pendingRef.current=url;setPendingExit(url)}};
+    const click=(event:MouseEvent)=>{
+      const anchor=(event.target as Element).closest?.('a');
+      if(!anchor||anchor.target==='_blank'||anchor.hasAttribute('download')||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey||leaving.current)return;
+      const target=new URL(anchor.href,location.href);
+      if(target.pathname===location.pathname&&target.search===location.search)return;
+      event.preventDefault();event.stopImmediatePropagation();requestExit(anchor.href);
+    };
+    const unload=(event:BeforeUnloadEvent)=>{if(!leaving.current){event.preventDefault();event.returnValue=''}};
+    document.addEventListener('click',click,true);window.addEventListener('beforeunload',unload);
+    router.beforePopState(({as})=>{if(leaving.current)return true;requestExit(as);history.go(1);return false});
+    return()=>{document.removeEventListener('click',click,true);window.removeEventListener('beforeunload',unload);router.beforePopState(()=>true)};
+  },[currentSession?.isCompleted,!!currentSession,showGameResultModal,resetGame,router]);
+  useEffect(()=>{
+    if(!pendingExit)return;
+    const dialog=document.getElementById('quiz-exit-dialog') as HTMLDialogElement|null;
+    dialog?.showModal();return()=>dialog?.close();
+  },[pendingExit]);
+
   // Проверка клиентской гидратации
   useEffect(() => {
     setIsClient(true);
   }, []);
-
-  console.log('🎮 GamePage rendered');
-  console.log('📊 Current session exists:', !!currentSession);
-  console.log('📈 Countries loaded:', countries.length);
-  console.log('⏳ Is loading:', isLoading);
-  console.log('🖥️ Is client:', isClient);
-  
-  if (currentSession) {
-    console.log('🎯 Session details:', {
-      id: currentSession.id,
-      questionsCount: currentSession.questions.length,
-      currentIndex: currentSession.currentQuestionIndex,
-      isCompleted: currentSession.isCompleted
-    });
-  } else {
-    console.log('❌ No current session found!');
-    console.log('🔍 Checking localStorage...');
-    if (typeof window !== 'undefined') {
-      const stored = localStorage.getItem('flags-world-game-store');
-      if (stored) {
-        try {
-          const parsed = JSON.parse(stored);
-          console.log('💾 Found in localStorage:', {
-            hasState: !!parsed.state,
-            hasCurrentSession: !!parsed.state?.currentSession,
-            sessionId: parsed.state?.currentSession?.id
-          });
-        } catch (e) {
-          console.log('❌ Failed to parse localStorage:', e);
-        }
-      } else {
-        console.log('💾 No data in localStorage');
-      }
-    }
-  }
 
   // Load countries if not loaded
   useEffect(() => {
@@ -97,7 +94,7 @@ export default function GamePage() {
 
   useEffect(() => {
     // Ждем гидратации клиента перед проверкой сессии
-    if (!isClient) return;
+    if (!isClient || leaving.current) return;
     
     console.log('🔄 useEffect triggered - checking session');
     console.log('📊 Current session in effect:', !!currentSession);
@@ -118,7 +115,7 @@ export default function GamePage() {
   }, [isClient, currentSession?.currentQuestionIndex]);
 
   useEffect(() => {
-    if (!currentSession || timeLeft <= 0) return;
+    if (!currentSession || currentSession.isCompleted || showResult || showGameResultModal || pendingExit || timeLeft <= 0) return;
 
     const timer = setInterval(() => {
       setTimeLeft(prev => {
@@ -132,7 +129,7 @@ export default function GamePage() {
     }, 1000);
 
     return () => clearInterval(timer);
-  }, [timeLeft, currentSession]);
+  }, [timeLeft, currentSession, showResult, showGameResultModal, pendingExit]);
 
   const handleTimeUp = () => {
     if (!currentSession) return;
@@ -150,7 +147,9 @@ export default function GamePage() {
     answerQuestion(answer);
     setShowResult(true);
     
-    setTimeout(() => {
+    advanceTimer.current = setTimeout(function advance() {
+      if(pendingRef.current){advanceTimer.current=setTimeout(advance,250);return}
+      if(leaving.current)return;
       if (currentSession.currentQuestionIndex < currentSession.questions.length - 1) {
         nextQuestion();
       } else {
@@ -182,11 +181,13 @@ export default function GamePage() {
     if (isCorrect) {
       toast.success(t.correct);
     } else {
-      toast.error(`${t.incorrect} ${currentQuestion.country.name}`);
+      toast.error(`${t.incorrect} ${new Intl.DisplayNames([language],{type:'region'}).of(currentQuestion.country.code)||currentQuestion.country.name}`);
     }
 
     // Переход к следующему вопросу или завершение игры
-    setTimeout(() => {
+    advanceTimer.current = setTimeout(function advance() {
+      if(pendingRef.current){advanceTimer.current=setTimeout(advance,250);return}
+      if(leaving.current)return;
       if (currentSession && currentSession.currentQuestionIndex < currentSession.questions.length - 1) {
         nextQuestion();
       } else {
@@ -226,7 +227,7 @@ export default function GamePage() {
       <Layout title={t.gameNotFound} showBackButton>
         <div className="flex items-center justify-center min-h-96">
           <div className="text-center">
-            <h1 className="text-2xl font-bold text-gray-900 dark:text-white mb-4">
+            <h1 className="quiz-question text-2xl font-bold text-gray-900 dark:text-white mb-4">
               {t.gameNotFound}
             </h1>
             <button
@@ -246,10 +247,11 @@ export default function GamePage() {
   const currentScore = currentSession.answers.filter(a => a.isCorrect).length;
 
   return (
-    <Layout title={`${t.question} ${currentSession.currentQuestionIndex + 1}`} showBackButton hideLanguageSelector>
-      <div className="container mx-auto px-4 py-8">
+    <Layout title={`${t.question} ${currentSession.currentQuestionIndex + 1}`} showBackButton>
+      <div className="quiz-stage container mx-auto px-4 py-8" style={{'--quiz-scale':textScale/100} as CSSProperties}>
+        <div className="quiz-tools"><label htmlFor="quiz-text-size">{exitCopy.size}</label><span aria-hidden="true">A</span><input id="quiz-text-size" type="range" min="100" max="160" step="10" value={textScale} onChange={e=>{const value=Number(e.target.value);setTextScale(value);localStorage.setItem('quiz-text-scale',String(value))}}/><span aria-hidden="true" className="quiz-large-a">A</span><output htmlFor="quiz-text-size">{textScale}%</output></div>
         {/* Game Stats */}
-        <div className="flex justify-between items-center mb-8">
+        <div className="quiz-stats flex justify-between items-center mb-8">
           <div className="text-sm text-gray-600 dark:text-gray-400">
             {t.question} {currentSession.currentQuestionIndex + 1} {t.of} {currentSession.questions.length}
           </div>
@@ -258,7 +260,7 @@ export default function GamePage() {
               {t.score}: {currentScore}
             </div>
             <div className="text-sm text-gray-600 dark:text-gray-400">
-              {t.time}: {timeLeft}с
+              {t.time}: {new Intl.NumberFormat(language,{style:'unit',unit:'second',unitDisplay:'short'}).format(timeLeft)}
             </div>
           </div>
         </div>
@@ -275,7 +277,7 @@ export default function GamePage() {
 
         {/* Question */}
         <div className="text-center mb-8">
-          <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-6">
+          <h2 className="quiz-question text-2xl font-bold text-gray-900 dark:text-white mb-6">
             {currentQuestion.type === 'flag-to-name' ? t.whichCountryFlag : t.selectCountryFlag}
           </h2>
           
@@ -283,19 +285,19 @@ export default function GamePage() {
             <div className="mb-8">
               <img
                 src={currentQuestion.country.flag}
-                alt="Flag"
-                className="w-48 h-30 object-cover rounded-lg shadow-lg mx-auto border-2 border-gray-200 dark:border-gray-700"
+                alt={t.whichCountryFlag}
+                className="quiz-flag mx-auto"
               />
             </div>
           ) : (
-            <div className="text-xl font-semibold text-gray-800 dark:text-gray-200 mb-8">
-              {currentQuestion.country.name}
+            <div className="quiz-country-name text-xl font-semibold text-gray-800 dark:text-gray-200 mb-8">
+              {new Intl.DisplayNames([language],{type:'region'}).of(currentQuestion.country.code)||currentQuestion.country.name}
             </div>
           )}
         </div>
 
         {/* Answer Options */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-2xl mx-auto">
+        <div className="quiz-answers grid grid-cols-1 md:grid-cols-2 gap-4 mx-auto">
           {currentQuestion.options.map((option: any, index: number) => {
             const isSelected = selectedAnswer === option.name;
             const isCorrect = option.name === currentQuestion.country.name;
@@ -307,7 +309,7 @@ export default function GamePage() {
                 key={option.code}
                 onClick={() => handleAnswerSelect(option.name)}
                 disabled={showResult}
-                className={`p-4 rounded-lg border-2 transition-all duration-200 ${
+                className={`quiz-answer p-4 rounded-lg border-2 transition-all duration-200 ${
                   showCorrect
                     ? 'border-green-500 bg-green-50 dark:bg-green-900/20'
                     : showIncorrect
@@ -324,12 +326,12 @@ export default function GamePage() {
                     <img
                       src={option.flag}
                       alt={`Flag ${index + 1}`}
-                      className="w-24 h-16 object-cover rounded border border-gray-300"
+                      className="quiz-answer-flag"
                     />
                   </div>
                 ) : (
                   <span className="font-medium text-gray-900 dark:text-white">
-                    {option.name}
+                    {new Intl.DisplayNames([language],{type:'region'}).of(option.code)||option.name}
                   </span>
                 )}
                 
@@ -345,6 +347,10 @@ export default function GamePage() {
         </div>
       </div>
 
+      <dialog id="quiz-exit-dialog" className="quiz-exit-dialog" aria-labelledby="quiz-exit-title" onCancel={e=>{e.preventDefault();stayInGame()}}>
+        <h2 id="quiz-exit-title">{exitCopy.title}</h2><p>{exitCopy.prompt}</p>
+        <div><button autoFocus className="arena-primary" onClick={stayInGame}>{exitCopy.stay}</button><button className="quiz-exit-secondary" onClick={leaveGame}>{exitCopy.leave}</button></div>
+      </dialog>
       {/* Game Result Modal */}
       {currentSession && (
         <GameResultModal

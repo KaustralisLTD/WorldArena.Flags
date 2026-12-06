@@ -1,0 +1,816 @@
+{
+  "languages": [
+    {
+      "code": "en",
+      "name": "English"
+    },
+    {
+      "code": "uk",
+      "name": "Українська"
+    },
+    {
+      "code": "ru",
+      "name": "Русский"
+    },
+    {
+      "code": "es",
+      "name": "Español"
+    },
+    {
+      "code": "de",
+      "name": "Deutsch"
+    },
+    {
+      "code": "fr",
+      "name": "Français"
+    },
+    {
+      "code": "it",
+      "name": "Italiano"
+    },
+    {
+      "code": "pt-BR",
+      "name": "Português (Brasil)"
+    },
+    {
+      "code": "nl",
+      "name": "Nederlands"
+    },
+    {
+      "code": "pl",
+      "name": "Polski"
+    },
+    {
+      "code": "sv",
+      "name": "Svenska"
+    },
+    {
+      "code": "cs",
+      "name": "Čeština"
+    },
+    {
+      "code": "ca",
+      "name": "Català"
+    },
+    {
+      "code": "zh",
+      "name": "简体中文"
+    },
+    {
+      "code": "zh-Hant",
+      "name": "繁體中文"
+    },
+    {
+      "code": "ar",
+      "name": "العربية"
+    },
+    {
+      "code": "hi",
+      "name": "हिन्दी"
+    },
+    {
+      "code": "bn",
+      "name": "বাংলা"
+    },
+    {
+      "code": "ja",
+      "name": "日本語"
+    },
+    {
+      "code": "ko",
+      "name": "한국어"
+    },
+    {
+      "code": "hu",
+      "name": "Magyar"
+    },
+    {
+      "code": "vi",
+      "name": "Tiếng Việt"
+    },
+    {
+      "code": "el",
+      "name": "Ελληνικά"
+    },
+    {
+      "code": "id",
+      "name": "Bahasa Indonesia"
+    },
+    {
+      "code": "ro",
+      "name": "Română"
+    },
+    {
+      "code": "th",
+      "name": "ไทย"
+    },
+    {
+      "code": "ta",
+      "name": "தமிழ்"
+    },
+    {
+      "code": "te",
+      "name": "తెలుగు"
+    },
+    {
+      "code": "tr",
+      "name": "Türkçe"
+    },
+    {
+      "code": "fil",
+      "name": "Filipino"
+    }
+  ],
+  "locales": {
+    "en": {
+      "startGame": "Start Game",
+      "language": "Language",
+      "selectGameMode": "Choose your game",
+      "classic": "Classic",
+      "timeAttack": "Time Attack",
+      "survival": "Survival",
+      "hero": [
+        "One world.",
+        "Two challenges."
+      ],
+      "bridge": "Same country. A different way to see it.",
+      "flags": "Flags",
+      "capitals": "Capitals",
+      "intro": "Discover the world. Play together.",
+      "close": "Your next discovery starts here.",
+      "source": "Photo & credits",
+      "cities": [
+        "Paris",
+        "Tokyo",
+        "Brasília"
+      ]
+    },
+    "uk": {
+      "startGame": "Почати гру",
+      "language": "Мова",
+      "selectGameMode": "Оберіть гру",
+      "classic": "Класичний",
+      "timeAttack": "На час",
+      "survival": "Виживання",
+      "hero": [
+        "Один світ.",
+        "Два виклики."
+      ],
+      "bridge": "Одна країна. Два способи її пізнати.",
+      "flags": "Прапори",
+      "capitals": "Столиці",
+      "intro": "Відкривайте світ. Грайте разом.",
+      "close": "Наступне відкриття починається тут.",
+      "source": "Фото й авторство",
+      "cities": [
+        "Париж",
+        "Токіо",
+        "Бразиліа"
+      ]
+    },
+    "ru": {
+      "startGame": "Начать игру",
+      "language": "Язык",
+      "selectGameMode": "Выберите игру",
+      "classic": "Классический",
+      "timeAttack": "На время",
+      "survival": "Выживание",
+      "hero": [
+        "Один мир.",
+        "Два вызова."
+      ],
+      "bridge": "Одна страна. Два способа её узнать.",
+      "flags": "Флаги",
+      "capitals": "Столицы",
+      "intro": "Открывайте мир. Играйте вместе.",
+      "close": "Следующее открытие начинается здесь.",
+      "source": "Фото и авторство",
+      "cities": [
+        "Париж",
+        "Токио",
+        "Бразилиа"
+      ]
+    },
+    "es": {
+      "startGame": "Empezar",
+      "language": "Idioma",
+      "selectGameMode": "Elige tu juego",
+      "classic": "Clásico",
+      "timeAttack": "Ataque de Tiempo",
+      "survival": "Supervivencia",
+      "hero": [
+        "Un mundo.",
+        "Dos desafíos."
+      ],
+      "bridge": "Un país. Dos formas de descubrirlo.",
+      "flags": "Banderas",
+      "capitals": "Capitales",
+      "intro": "Descubre el mundo. Juega en compañía.",
+      "close": "Tu próximo descubrimiento empieza aquí.",
+      "source": "Foto y créditos",
+      "cities": [
+        "París",
+        "Tokio",
+        "Brasilia"
+      ]
+    },
+    "de": {
+      "startGame": "Spiel starten",
+      "language": "Sprache",
+      "selectGameMode": "Wähle dein Spiel",
+      "classic": "Klassiker",
+      "timeAttack": "Zeit-Herausforderung",
+      "survival": "Uberleben",
+      "hero": [
+        "Eine Welt.",
+        "Zwei Challenges."
+      ],
+      "bridge": "Ein Land. Zwei Wege, es zu entdecken.",
+      "flags": "Flaggen",
+      "capitals": "Hauptstädte",
+      "intro": "Entdecke die Welt. Spielt gemeinsam.",
+      "close": "Deine nächste Entdeckung beginnt hier.",
+      "source": "Foto und Bildnachweis",
+      "cities": [
+        "Paris",
+        "Tokio",
+        "Brasília"
+      ]
+    },
+    "fr": {
+      "startGame": "Commencer",
+      "language": "Langue",
+      "selectGameMode": "Choisissez votre jeu",
+      "classic": "Classique",
+      "timeAttack": "Défi contre la montre",
+      "survival": "Survie",
+      "hero": [
+        "Un monde.",
+        "Deux défis."
+      ],
+      "bridge": "Un pays. Deux façons de le découvrir.",
+      "flags": "Drapeaux",
+      "capitals": "Capitales",
+      "intro": "Découvrez le monde. Jouez ensemble.",
+      "close": "Votre prochaine découverte commence ici.",
+      "source": "Photo et crédits",
+      "cities": [
+        "Paris",
+        "Tokyo",
+        "Brasília"
+      ]
+    },
+    "it": {
+      "startGame": "Inizia",
+      "language": "Lingua",
+      "selectGameMode": "Scegli il tuo gioco",
+      "classic": "Classico",
+      "timeAttack": "Sfida a Tempo",
+      "survival": "Sopravvivenza",
+      "hero": [
+        "Un mondo.",
+        "Due sfide."
+      ],
+      "bridge": "Un paese. Due modi per scoprirlo.",
+      "flags": "Bandiere",
+      "capitals": "Capitali",
+      "intro": "Scopri il mondo. Gioca insieme agli altri.",
+      "close": "La tua prossima scoperta inizia qui.",
+      "source": "Foto e crediti",
+      "cities": [
+        "Parigi",
+        "Tokyo",
+        "Brasilia"
+      ]
+    },
+    "pt-BR": {
+      "startGame": "Jogar",
+      "language": "Idioma",
+      "selectGameMode": "Escolha seu jogo",
+      "classic": "Clássico",
+      "timeAttack": "Desafio contra o tempo",
+      "survival": "Sobrevivencia",
+      "hero": [
+        "Um mundo.",
+        "Dois desafios."
+      ],
+      "bridge": "Um país. Duas formas de descobrir.",
+      "flags": "Bandeiras",
+      "capitals": "Capitais",
+      "intro": "Descubra o mundo. Jogue junto.",
+      "close": "Sua próxima descoberta começa aqui.",
+      "source": "Foto e créditos",
+      "cities": [
+        "Paris",
+        "Tóquio",
+        "Brasília"
+      ]
+    },
+    "nl": {
+      "startGame": "Spelen",
+      "language": "Taal",
+      "selectGameMode": "Kies je spel",
+      "classic": "Klassiek",
+      "timeAttack": "Tijdsuitdaging",
+      "survival": "Overleving",
+      "hero": [
+        "Eén wereld.",
+        "Twee uitdagingen."
+      ],
+      "bridge": "Eén land. Twee manieren om het te ontdekken.",
+      "flags": "Vlaggen",
+      "capitals": "Hoofdsteden",
+      "intro": "Ontdek de wereld. Speel samen.",
+      "close": "Je volgende ontdekking begint hier.",
+      "source": "Foto en bron",
+      "cities": [
+        "Parijs",
+        "Tokio",
+        "Brasília"
+      ]
+    },
+    "pl": {
+      "startGame": "Rozpocznij grę",
+      "language": "Język",
+      "selectGameMode": "Wybierz grę",
+      "classic": "Klasyczny",
+      "timeAttack": "Wyzwanie czasowe",
+      "survival": "Przetrwanie",
+      "hero": [
+        "Jeden świat.",
+        "Dwa wyzwania."
+      ],
+      "bridge": "Jeden kraj. Dwa sposoby, by go poznać.",
+      "flags": "Flagi",
+      "capitals": "Stolice",
+      "intro": "Odkrywaj świat. Graj razem z innymi.",
+      "close": "Twoje kolejne odkrycie zaczyna się tutaj.",
+      "source": "Zdjęcie i autorstwo",
+      "cities": [
+        "Paryż",
+        "Tokio",
+        "Brasília"
+      ]
+    },
+    "sv": {
+      "startGame": "Spela",
+      "language": "Språk",
+      "selectGameMode": "Välj ditt spel",
+      "classic": "Klassisk",
+      "timeAttack": "Tidsutmaning",
+      "survival": "Överlevnad",
+      "hero": [
+        "En värld.",
+        "Två utmaningar."
+      ],
+      "bridge": "Ett land. Två sätt att upptäcka det.",
+      "flags": "Flaggor",
+      "capitals": "Huvudstäder",
+      "intro": "Upptäck världen. Spela tillsammans.",
+      "close": "Din nästa upptäckt börjar här.",
+      "source": "Foto och källa",
+      "cities": [
+        "Paris",
+        "Tokyo",
+        "Brasília"
+      ]
+    },
+    "cs": {
+      "startGame": "Hrát",
+      "language": "Jazyk",
+      "selectGameMode": "Vyberte si hru",
+      "classic": "Klasický",
+      "timeAttack": "Časová výzva",
+      "survival": "Přežití",
+      "hero": [
+        "Jeden svět.",
+        "Dvě výzvy."
+      ],
+      "bridge": "Jedna země. Dva způsoby, jak ji poznat.",
+      "flags": "Vlajky",
+      "capitals": "Hlavní města",
+      "intro": "Objevujte svět. Hrajte společně.",
+      "close": "Váš další objev začíná tady.",
+      "source": "Fotografie a autorství",
+      "cities": [
+        "Paříž",
+        "Tokio",
+        "Brasília"
+      ]
+    },
+    "ca": {
+      "startGame": "Comença",
+      "language": "Idioma",
+      "selectGameMode": "Tria el teu joc",
+      "classic": "Clàssic",
+      "timeAttack": "Atac de Temps",
+      "survival": "Supervivència",
+      "hero": [
+        "Un món.",
+        "Dos reptes."
+      ],
+      "bridge": "Un país. Dues maneres de descobrir-lo.",
+      "flags": "Banderes",
+      "capitals": "Capitals",
+      "intro": "Descobreix el món. Juga en companyia.",
+      "close": "La teva pròxima descoberta comença aquí.",
+      "source": "Foto i crèdits",
+      "cities": [
+        "París",
+        "Tòquio",
+        "Brasília"
+      ]
+    },
+    "zh": {
+      "startGame": "开始游戏",
+      "language": "语言",
+      "selectGameMode": "选择你的游戏",
+      "classic": "经典",
+      "timeAttack": "限时挑战",
+      "survival": "生存",
+      "hero": [
+        "一个世界。",
+        "两种挑战。"
+      ],
+      "bridge": "同一个国家，两种探索方式。",
+      "flags": "国旗",
+      "capitals": "首都",
+      "intro": "探索世界，一起游戏。",
+      "close": "下一次发现，从这里开始。",
+      "source": "照片与来源",
+      "cities": [
+        "巴黎",
+        "东京",
+        "巴西利亚"
+      ]
+    },
+    "zh-Hant": {
+      "startGame": "開始遊戲",
+      "language": "語言",
+      "selectGameMode": "選擇你的遊戲",
+      "classic": "經典的",
+      "timeAttack": "限時挑戰",
+      "survival": "生存",
+      "hero": [
+        "一個世界。",
+        "兩種挑戰。"
+      ],
+      "bridge": "同一個國家，兩種探索方式。",
+      "flags": "國旗",
+      "capitals": "首都",
+      "intro": "探索世界，一起遊戲。",
+      "close": "下一次發現，從這裡開始。",
+      "source": "照片與來源",
+      "cities": [
+        "巴黎",
+        "東京",
+        "巴西利亞"
+      ]
+    },
+    "ar": {
+      "startGame": "ابدأ اللعب",
+      "language": "اللغة",
+      "selectGameMode": "اختر لعبتك",
+      "classic": "كلاسيكي",
+      "timeAttack": "تحدي الوقت",
+      "survival": "بقاء",
+      "hero": [
+        "عالم واحد.",
+        "تحدّيان."
+      ],
+      "bridge": "بلد واحد. طريقتان لاكتشافه.",
+      "flags": "الأعلام",
+      "capitals": "العواصم",
+      "intro": "اكتشف العالم. العب مع الآخرين.",
+      "close": "اكتشافك القادم يبدأ هنا.",
+      "source": "الصورة والمصدر",
+      "cities": [
+        "باريس",
+        "طوكيو",
+        "برازيليا"
+      ]
+    },
+    "hi": {
+      "startGame": "खेल शुरू करें",
+      "language": "भाषा",
+      "selectGameMode": "अपना खेल चुनें",
+      "classic": "क्लासिक",
+      "timeAttack": "समय चुनौती",
+      "survival": "उत्तरजीविता",
+      "hero": [
+        "एक दुनिया।",
+        "दो चुनौतियाँ।"
+      ],
+      "bridge": "एक देश। उसे जानने के दो तरीके।",
+      "flags": "झंडे",
+      "capitals": "राजधानियाँ",
+      "intro": "दुनिया की खोज करें। साथ खेलें।",
+      "close": "आपकी अगली खोज यहाँ शुरू होती है।",
+      "source": "फ़ोटो और स्रोत",
+      "cities": [
+        "पेरिस",
+        "टोक्यो",
+        "ब्रासीलिया"
+      ]
+    },
+    "bn": {
+      "startGame": "খেলা শুরু করুন",
+      "language": "ভাষা",
+      "selectGameMode": "আপনার খেলা বেছে নিন",
+      "classic": "ক্লাসিক",
+      "timeAttack": "সময় চ্যালেঞ্জ",
+      "survival": "বেঁচে থাকা",
+      "hero": [
+        "একটি বিশ্ব।",
+        "দুটি চ্যালেঞ্জ।"
+      ],
+      "bridge": "একটি দেশ। আবিষ্কারের দুটি উপায়।",
+      "flags": "পতাকা",
+      "capitals": "রাজধানী",
+      "intro": "বিশ্ব আবিষ্কার করুন। একসঙ্গে খেলুন।",
+      "close": "আপনার পরবর্তী আবিষ্কার এখানেই শুরু।",
+      "source": "ছবি ও উৎস",
+      "cities": [
+        "প্যারিস",
+        "টোকিও",
+        "ব্রাসিলিয়া"
+      ]
+    },
+    "ja": {
+      "startGame": "ゲーム開始",
+      "language": "言語",
+      "selectGameMode": "ゲームを選ぼう",
+      "classic": "クラシック",
+      "timeAttack": "タイムチャレンジ",
+      "survival": "サバイバル",
+      "hero": [
+        "ひとつの世界。",
+        "ふたつの挑戦。"
+      ],
+      "bridge": "ひとつの国。ふたつの発見。",
+      "flags": "国旗",
+      "capitals": "首都",
+      "intro": "世界を発見。一緒に遊ぼう。",
+      "close": "次の発見は、ここから。",
+      "source": "写真と出典",
+      "cities": [
+        "パリ",
+        "東京",
+        "ブラジリア"
+      ]
+    },
+    "ko": {
+      "startGame": "게임 시작",
+      "language": "언어",
+      "selectGameMode": "게임을 선택하세요",
+      "classic": "권위 있는",
+      "timeAttack": "시간 도전",
+      "survival": "활착",
+      "hero": [
+        "하나의 세계.",
+        "두 가지 도전."
+      ],
+      "bridge": "하나의 나라, 두 가지 발견.",
+      "flags": "국기",
+      "capitals": "수도",
+      "intro": "세계를 발견하세요. 함께 즐기세요.",
+      "close": "다음 발견은 여기서 시작됩니다.",
+      "source": "사진과 출처",
+      "cities": [
+        "파리",
+        "도쿄",
+        "브라질리아"
+      ]
+    },
+    "hu": {
+      "startGame": "Játék indítása",
+      "language": "Nyelv",
+      "selectGameMode": "Válassz játékot",
+      "classic": "Klasszikus",
+      "timeAttack": "Idő kihívás",
+      "survival": "Túlélés",
+      "hero": [
+        "Egy világ.",
+        "Két kihívás."
+      ],
+      "bridge": "Egy ország. Két mód a felfedezésére.",
+      "flags": "Zászlók",
+      "capitals": "Fővárosok",
+      "intro": "Fedezd fel a világot. Játsszatok együtt.",
+      "close": "A következő felfedezésed itt kezdődik.",
+      "source": "Fotó és forrás",
+      "cities": [
+        "Párizs",
+        "Tokió",
+        "Brazíliaváros"
+      ]
+    },
+    "vi": {
+      "startGame": "Bắt đầu chơi",
+      "language": "Ngôn ngữ",
+      "selectGameMode": "Chọn trò chơi",
+      "classic": "Cổ điển",
+      "timeAttack": "Thử thách thời gian",
+      "survival": "Sống sót",
+      "hero": [
+        "Một thế giới.",
+        "Hai thử thách."
+      ],
+      "bridge": "Một quốc gia. Hai cách khám phá.",
+      "flags": "Quốc kỳ",
+      "capitals": "Thủ đô",
+      "intro": "Khám phá thế giới. Cùng nhau chơi.",
+      "close": "Khám phá tiếp theo bắt đầu ở đây.",
+      "source": "Ảnh và nguồn",
+      "cities": [
+        "Paris",
+        "Tokyo",
+        "Brasília"
+      ]
+    },
+    "el": {
+      "startGame": "Έναρξη παιχνιδιού",
+      "language": "Γλώσσα",
+      "selectGameMode": "Διάλεξε παιχνίδι",
+      "classic": "Κλασσικός",
+      "timeAttack": "Πρόκληση χρόνου",
+      "survival": "Επιβίωση",
+      "hero": [
+        "Ένας κόσμος.",
+        "Δύο προκλήσεις."
+      ],
+      "bridge": "Μία χώρα. Δύο τρόποι να την ανακαλύψεις.",
+      "flags": "Σημαίες",
+      "capitals": "Πρωτεύουσες",
+      "intro": "Ανακαλύψτε τον κόσμο. Παίξτε μαζί.",
+      "close": "Η επόμενη ανακάλυψή σας αρχίζει εδώ.",
+      "source": "Φωτογραφία και πηγή",
+      "cities": [
+        "Παρίσι",
+        "Τόκιο",
+        "Μπραζίλια"
+      ]
+    },
+    "id": {
+      "startGame": "Mulai bermain",
+      "language": "Bahasa",
+      "selectGameMode": "Pilih permainanmu",
+      "classic": "Klasik",
+      "timeAttack": "Tantangan waktu",
+      "survival": "Kelangsungan hidup",
+      "hero": [
+        "Satu dunia.",
+        "Dua tantangan."
+      ],
+      "bridge": "Satu negara. Dua cara untuk mengenalnya.",
+      "flags": "Bendera",
+      "capitals": "Ibu Kota",
+      "intro": "Temukan dunia. Bermain bersama.",
+      "close": "Penemuan berikutnya dimulai di sini.",
+      "source": "Foto dan sumber",
+      "cities": [
+        "Paris",
+        "Tokyo",
+        "Brasília"
+      ]
+    },
+    "ro": {
+      "startGame": "Începe jocul",
+      "language": "Limbă",
+      "selectGameMode": "Alege jocul",
+      "classic": "Clasic",
+      "timeAttack": "Provocare contra timpului",
+      "survival": "Supravieţuire",
+      "hero": [
+        "O lume.",
+        "Două provocări."
+      ],
+      "bridge": "O țară. Două moduri de a o descoperi.",
+      "flags": "Steaguri",
+      "capitals": "Capitale",
+      "intro": "Descoperă lumea. Joacă împreună.",
+      "close": "Următoarea descoperire începe aici.",
+      "source": "Fotografie și sursă",
+      "cities": [
+        "Paris",
+        "Tokyo",
+        "Brasília"
+      ]
+    },
+    "th": {
+      "startGame": "เริ่มเล่น",
+      "language": "ภาษา",
+      "selectGameMode": "เลือกเกมของคุณ",
+      "classic": "คลาสสิค",
+      "timeAttack": "ความท้าทายตามเวลา",
+      "survival": "การอยู่รอด",
+      "hero": [
+        "โลกเดียวกัน",
+        "สองความท้าทาย"
+      ],
+      "bridge": "ประเทศเดียวกัน สองวิธีในการค้นพบ",
+      "flags": "ธงชาติ",
+      "capitals": "เมืองหลวง",
+      "intro": "ค้นพบโลก เล่นไปด้วยกัน",
+      "close": "การค้นพบครั้งต่อไปเริ่มต้นที่นี่",
+      "source": "ภาพและแหล่งที่มา",
+      "cities": [
+        "ปารีส",
+        "โตเกียว",
+        "บราซิเลีย"
+      ]
+    },
+    "ta": {
+      "startGame": "விளையாட்டைத் தொடங்கு",
+      "language": "மொழி",
+      "selectGameMode": "விளையாட்டைத் தேர்ந்தெடுக்கவும்",
+      "classic": "கிளாசிக்",
+      "timeAttack": "நேர சவால்",
+      "survival": "உயிர் பிழைத்தல்",
+      "hero": [
+        "ஒரே உலகம்.",
+        "இரு சவால்கள்."
+      ],
+      "bridge": "ஒரே நாடு. அறிந்துகொள்ள இரு வழிகள்.",
+      "flags": "கொடிகள்",
+      "capitals": "தலைநகரங்கள்",
+      "intro": "உலகை அறியுங்கள். ஒன்றாக விளையாடுங்கள்.",
+      "close": "அடுத்த கண்டுபிடிப்பு இங்கே தொடங்குகிறது.",
+      "source": "படமும் ஆதாரமும்",
+      "cities": [
+        "பாரிஸ்",
+        "டோக்கியோ",
+        "பிரேசிலியா"
+      ]
+    },
+    "te": {
+      "startGame": "ఆట ప్రారంభించు",
+      "language": "భాష",
+      "selectGameMode": "మీ ఆటను ఎంచుకోండి",
+      "classic": "క్లాసిక్",
+      "timeAttack": "సమయ సవాలు",
+      "survival": "మనుగడ",
+      "hero": [
+        "ఒక ప్రపంచం.",
+        "రెండు సవాళ్లు."
+      ],
+      "bridge": "ఒక దేశం. తెలుసుకునేందుకు రెండు మార్గాలు.",
+      "flags": "జెండాలు",
+      "capitals": "రాజధానులు",
+      "intro": "ప్రపంచాన్ని తెలుసుకోండి. కలిసి ఆడండి.",
+      "close": "మీ తదుపరి ఆవిష్కరణ ఇక్కడే మొదలవుతుంది.",
+      "source": "ఫోటో మరియు మూలం",
+      "cities": [
+        "పారిస్",
+        "టోక్యో",
+        "బ్రసీలియా"
+      ]
+    },
+    "tr": {
+      "startGame": "Oyuna başla",
+      "language": "Dil",
+      "selectGameMode": "Oyununu seç",
+      "classic": "Klasik",
+      "timeAttack": "Zaman Mücadelesi",
+      "survival": "Hayatta kalma",
+      "hero": [
+        "Tek dünya.",
+        "İki meydan okuma."
+      ],
+      "bridge": "Bir ülke. Onu keşfetmenin iki yolu.",
+      "flags": "Bayraklar",
+      "capitals": "Başkentler",
+      "intro": "Dünyayı keşfet. Birlikte oyna.",
+      "close": "Bir sonraki keşfin burada başlıyor.",
+      "source": "Fotoğraf ve kaynak",
+      "cities": [
+        "Paris",
+        "Tokyo",
+        "Brasília"
+      ]
+    },
+    "fil": {
+      "startGame": "Simulan ang laro",
+      "language": "Wika",
+      "selectGameMode": "Piliin ang laro mo",
+      "classic": "Classic",
+      "timeAttack": "Hamon sa Oras",
+      "survival": "Kaligtasan",
+      "hero": [
+        "Isang mundo.",
+        "Dalawang hamon."
+      ],
+      "bridge": "Isang bansa. Dalawang paraan para makilala ito.",
+      "flags": "Mga watawat",
+      "capitals": "Mga Kabisera",
+      "intro": "Tuklasin ang mundo. Maglaro nang sama-sama.",
+      "close": "Dito nagsisimula ang susunod mong pagtuklas.",
+      "source": "Larawan at pinagmulan",
+      "cities": [
+        "Paris",
+        "Tokyo",
+        "Brasília"
+      ]
+    }
+  }
+}

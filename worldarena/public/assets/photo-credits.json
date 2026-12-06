@@ -1,0 +1,32 @@
+{
+  "FRA": {
+    "imageName": "capital_photo_FRA",
+    "imageURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/960px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques,_Paris_ao%C3%BBt_2014_(2).jpg",
+    "capital": "Paris",
+    "articleURL": "https://en.wikipedia.org/wiki/Paris",
+    "creator": "Yann Caradec from Paris, France",
+    "license": "CC BY-SA 2.0",
+    "localPhoto": "assets/FRA.jpg"
+  },
+  "JPN": {
+    "imageName": "capital_photo_JPN",
+    "imageURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Skyscrapers_of_Shinjuku_2009_January.jpg/960px-Skyscrapers_of_Shinjuku_2009_January.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Skyscrapers_of_Shinjuku_2009_January.jpg",
+    "capital": "Tokyo",
+    "articleURL": "https://en.wikipedia.org/wiki/Tokyo",
+    "creator": "Morio",
+    "license": "CC BY-SA 3.0",
+    "localPhoto": "assets/JPN.jpg"
+  },
+  "BRA": {
+    "imageName": "capital_photo_BRA",
+    "imageURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Planalto_Central_%28cropped%29.jpg/960px-Planalto_Central_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Planalto_Central_(cropped).jpg",
+    "capital": "Brasília",
+    "articleURL": "https://en.wikipedia.org/wiki/Bras%C3%ADlia",
+    "creator": "Arturdiasr",
+    "license": "CC BY-SA 4.0",
+    "localPhoto": "assets/BRA.jpg"
+  }
+}

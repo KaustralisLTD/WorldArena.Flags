@@ -65,3 +65,22 @@ Server/node_modules/better-sqlite3/build/
 
 # Private production diagnostics
 Server/flags-server-diagnostics.txt
+
+# Local dependencies, outputs and private release diagnostics
+**/node_modules/
+**/.next/
+**/out/
+**/__pycache__/
+*.pyc
+*.tsbuildinfo
+.remotion/
+.planning/
+.worktrees/
+Capitals.Repository/
+artifacts/
+reports/
+Server/data/
+Server/*diagnostics.txt
+worldarena/deployment/*.tar.gz
+web/public/sw.js
+web/public/workbox-*.js

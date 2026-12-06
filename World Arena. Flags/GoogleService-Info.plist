@@ -2,8 +2,12 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>CLIENT_ID</key>
+	<string>102161276081-22rs203f55pda09h8cbvicuf6hkpc0pk.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.102161276081-22rs203f55pda09h8cbvicuf6hkpc0pk</string>
 	<key>API_KEY</key>
-	<string>AIzaSyAHPoCaIQzH_lmfIjGtwSJDcCCwLvNwiUw</string>
+	<string>REMOVED_GOOGLE_API_KEY</string>
 	<key>GCM_SENDER_ID</key>
 	<string>102161276081</string>
 	<key>PLIST_VERSION</key>
@@ -24,7 +28,10 @@
 	<true></true>
 	<key>IS_SIGNIN_ENABLED</key>
 	<true></true>
+	<!-- Sample AdMob App ID: ca-app-pub-3940256099942544~1458002511 -->
 	<key>GOOGLE_APP_ID</key>
 	<string>1:102161276081:ios:701058f7b4711895739690</string>
+	<key>GADApplicationIdentifier</key>
+	<string>ca-app-pub-7269040792290642~4603725149</string>
 </dict>
 </plist>
