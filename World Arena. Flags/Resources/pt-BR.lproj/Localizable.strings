@@ -1981,3 +1981,21 @@
 "duel.picker.friends" = "Amigos";
 "duel.picker.search" = "Buscar amigos";
 "duel.picker.empty" = "Nenhum amigo encontrado.";
+
+"auth.identity.link" = "Vincular forma de acesso";
+"auth.identity.linkHelp" = "Entre com Apple ou Google para vincular esse acesso ao perfil. Seu progresso ficará nesta conta.";
+"auth.identity.lastLogin" = "Acesso anterior: %@ · %@";
+"auth.identity.notFound" = "Nenhuma conta está vinculada a este acesso. Use a forma anterior ou escolha cadastrar-se para criar um perfil separado.";
+"auth.identity.conflict" = "Este acesso pertence a outra conta. Use a forma de acesso original. As contas não foram unificadas.";
+
+"Clear Statistics" = "Limpar estatísticas";
+
+"Факт" = "Curiosidade";
+
+// Retrospective freeze repair
+"streak.freeze.repair_day" = "Congelar este dia";
+"streak.freeze.select_day" = "Selecione um dia perdido no calendário. Cada dia custa um congelamento. Você pode comprar depois de perder um dia.";
+
+// Retrospective full streak repair
+"streak.freeze.restore_all" = "Recuperar toda a sequência";
+"streak.freeze.restore_all_help" = "Cubra todos os dias perdidos desde a primeira partida registrada até ontem por 3 congelamentos. Ou selecione um dia perdido e use 1 congelamento. Dias congelados não acrescentam partidas nem XP.";

@@ -313,7 +313,7 @@ final class DuelAPIService {
         let encoded = code.trimmingCharacters(in: .whitespacesAndNewlines)
             .addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? code
         let url = URL(string: "\(baseURL)/users/by-code/\(encoded)")!
-        let (data, response) = try await session.data(for: URLRequest(url: url))
+        let (data, response) = try await authorizedData(for: URLRequest(url: url))
         guard let http = response as? HTTPURLResponse else { return nil }
         if http.statusCode == 404 { return nil }
         guard http.statusCode == 200 else { throw DuelAPIError.serverError(String(data: data, encoding: .utf8) ?? "") }
@@ -326,7 +326,7 @@ final class DuelAPIService {
         let encoded = username.trimmingCharacters(in: .whitespacesAndNewlines)
             .addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? username
         let url = URL(string: "\(baseURL)/users/by-username/\(encoded)")!
-        let (data, response) = try await session.data(for: URLRequest(url: url))
+        let (data, response) = try await authorizedData(for: URLRequest(url: url))
         guard let http = response as? HTTPURLResponse else { return nil }
         if http.statusCode == 404 { return nil }
         guard http.statusCode == 200 else { throw DuelAPIError.serverError(String(data: data, encoding: .utf8) ?? "") }

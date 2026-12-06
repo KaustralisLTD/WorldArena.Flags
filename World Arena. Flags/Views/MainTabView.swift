@@ -249,6 +249,29 @@ struct MainTabView: View {
                 gameState.abandonActiveGameIfFullScreenDismissed()
             }
         }
+        .onReceive(NotificationCenter.default.publisher(for: Notification.Name("OpenNewsMainTab"))) { event in
+            guard let screen = event.object as? String, !gameState.isNavigatingToGame else { return }
+            let route = {
+                showUnifiedInbox = false
+                showNotificationInbox = false
+                switch screen {
+                case "home": selectedTab = 0
+                case "quests": selectedTab = 1
+                case "profile": selectedTab = 4
+                case "leagues": selectedTab = gameState.isPremium ? 3 : 2
+                case "learning": if gameState.isPremium { selectedTab = 2 }
+                default: break
+                }
+            }
+            #if os(iOS)
+            let root = UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }
+                .flatMap(\.windows).first(where: \.isKeyWindow)?.rootViewController
+            if let root, root.presentedViewController != nil { root.dismiss(animated: true, completion: route) }
+            else { route() }
+            #else
+            route()
+            #endif
+        }
         .onReceive(NotificationCenter.default.publisher(for: Notification.Name("SwitchToLeagueTab"))) { _ in
             // Премиум: вкладка «Обучение» = 2, «Лиги» = 3. Раньше всегда ставили 2 → открывалось Обучение.
             selectedTab = gameState.isPremium ? 3 : 2

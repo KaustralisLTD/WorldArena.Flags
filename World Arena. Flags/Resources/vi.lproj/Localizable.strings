@@ -1986,3 +1986,21 @@
 "duel.picker.friends" = "Bạn bè";
 "duel.picker.search" = "Tìm bạn bè";
 "duel.picker.empty" = "Không tìm thấy bạn bè.";
+
+"auth.identity.link" = "Liên kết cách đăng nhập";
+"auth.identity.linkHelp" = "Đăng nhập bằng Apple hoặc Google để liên kết với hồ sơ này. Tiến trình vẫn được giữ trong tài khoản này.";
+"auth.identity.lastLogin" = "Lần đăng nhập trước: %@ · %@";
+"auth.identity.notFound" = "Chưa có tài khoản liên kết với cách đăng nhập này. Hãy dùng cách trước đây hoặc đăng ký để tạo hồ sơ riêng.";
+"auth.identity.conflict" = "Cách đăng nhập này thuộc tài khoản khác. Hãy dùng cách đăng nhập ban đầu. Các tài khoản chưa được hợp nhất.";
+
+"Clear Statistics" = "Xóa thống kê";
+
+"Факт" = "Thông tin";
+
+// Retrospective freeze repair
+"streak.freeze.repair_day" = "Đóng băng ngày này";
+"streak.freeze.select_day" = "Chọn một ngày đã bỏ lỡ trên lịch. Mỗi ngày cần một lượt đóng băng. Bạn có thể mua sau khi bỏ lỡ ngày đó.";
+
+// Retrospective full streak repair
+"streak.freeze.restore_all" = "Khôi phục toàn bộ chuỗi";
+"streak.freeze.restore_all_help" = "Bù tất cả ngày bỏ lỡ từ lần chơi đầu tiên được ghi nhận đến hôm qua với 3 lượt đóng băng. Hoặc chọn một ngày bỏ lỡ và dùng 1 lượt đóng băng. Ngày đóng băng không tăng số lượt chơi hay XP.";

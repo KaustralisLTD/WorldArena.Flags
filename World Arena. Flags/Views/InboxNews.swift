@@ -9,6 +9,7 @@ struct InboxNews: Codable {
         let imagePath: String
     }
     let action: String
+    var destination: NewsDestination? = nil
     let copy: [String: Copy]
     func localized(_ language: String) -> Copy? {
         let normalized = language.replacingOccurrences(of: "_", with: "-")
@@ -27,6 +28,10 @@ struct InboxNewsContent: View {
     let news: InboxNews
     @ObservedObject private var language = LocalizationManager.shared
     @State private var showSettings = false
+    @State private var showFriends = false
+    @State private var showDestination = false
+    @EnvironmentObject private var gameState: GameState
+    @EnvironmentObject private var userProfile: UserProfile
     var body: some View {
         if let copy = news.localized(language.currentBundleLanguageCode) {
             VStack(alignment: .leading, spacing: 20) {
@@ -47,6 +52,25 @@ struct InboxNewsContent: View {
                     }.clipShape(RoundedRectangle(cornerRadius: 18))
                         .overlay(RoundedRectangle(cornerRadius: 18).stroke(Color.primary.opacity(0.12), lineWidth: 1))
                 }
+                if news.action == "navigate", let target = news.destination, target.valid {
+                    Button {
+                        if ["home","quests","profile","leagues"].contains(target.screen) || (target.screen == "learning" && gameState.isPremium) {
+                            NotificationCenter.default.post(name: Notification.Name("OpenNewsMainTab"), object: target.screen)
+                        } else { showDestination = true }
+                    } label: {
+                        Label(copy.button, systemImage: "arrow.up.forward.app")
+                            .font(.headline).frame(maxWidth: .infinity).padding(.vertical, 10)
+                    }.buttonStyle(.borderedProminent)
+                        .accessibilityIdentifier("news.navigate")
+                        .disabled(gameState.isNavigatingToGame)
+                }
+                if news.action == "friends" {
+                    Button { showFriends = true } label: {
+                        Label(copy.button, systemImage: "person.2.fill")
+                            .font(.headline).frame(maxWidth: .infinity).padding(.vertical, 10)
+                    }.buttonStyle(.borderedProminent)
+                        .accessibilityIdentifier("news.openFriends")
+                }
                 if news.action == "country-facts-settings" {
                     Button { showSettings = true } label: {
                         Label(copy.button, systemImage: "map.fill")
@@ -55,7 +79,15 @@ struct InboxNewsContent: View {
                         .accessibilityIdentifier("news.configureMap")
                 }
             }
+            .sheetOrFullScreenOnIPad(isPresented: $showDestination) {
+                if let target = news.destination {
+                    NewsDestinationView(destination: target).environmentObject(gameState).environmentObject(userProfile)
+                }
+            }
             .sheet(isPresented: $showSettings) { CountryFactsSettings(highlightMap: true) }
+            .sheetOrFullScreenOnIPad(isPresented: $showFriends) {
+                AddFriendsView().environmentObject(gameState).environmentObject(userProfile)
+            }
         }
     }
 }

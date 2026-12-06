@@ -1986,3 +1986,21 @@
 "duel.picker.friends" = "Prieteni";
 "duel.picker.search" = "Caută prieteni";
 "duel.picker.empty" = "Nu s-au găsit prieteni.";
+
+"auth.identity.link" = "Asociază o metodă de conectare";
+"auth.identity.linkHelp" = "Conectează-te cu Apple sau Google pentru a o asocia acestui profil. Progresul rămâne în acest cont.";
+"auth.identity.lastLogin" = "Conectare anterioară: %@ · %@";
+"auth.identity.notFound" = "Niciun cont nu este asociat acestei conectări. Folosește metoda anterioară sau înregistrează un profil separat.";
+"auth.identity.conflict" = "Această conectare aparține altui cont. Folosește metoda inițială. Conturile nu au fost unite.";
+
+"Clear Statistics" = "Șterge statisticile";
+
+"Факт" = "Curiozitate";
+
+// Retrospective freeze repair
+"streak.freeze.repair_day" = "Îngheață această zi";
+"streak.freeze.select_day" = "Selectează o zi ratată din calendar. Fiecare zi costă o înghețare. Poți cumpăra înghețări și după ce ai ratat o zi.";
+
+// Retrospective full streak repair
+"streak.freeze.restore_all" = "Recuperează întreaga serie";
+"streak.freeze.restore_all_help" = "Acoperă toate zilele ratate de la primul joc înregistrat până ieri pentru 3 înghețări. Sau alege o zi ratată și folosește 1 înghețare. Zilele înghețate nu adaugă jocuri sau XP.";

@@ -1986,3 +1986,21 @@
 "duel.picker.friends" = "Teman";
 "duel.picker.search" = "Cari teman";
 "duel.picker.empty" = "Teman tidak ditemukan.";
+
+"auth.identity.link" = "Tautkan metode masuk";
+"auth.identity.linkHelp" = "Masuk dengan Apple atau Google untuk menautkannya ke profil ini. Progresmu tetap di akun ini.";
+"auth.identity.lastLogin" = "Login sebelumnya: %@ · %@";
+"auth.identity.notFound" = "Belum ada akun yang tertaut ke login ini. Gunakan metode sebelumnya atau pilih Daftar untuk membuat profil terpisah.";
+"auth.identity.conflict" = "Login ini milik akun lain. Gunakan metode masuk semula. Akun belum digabungkan.";
+
+"Clear Statistics" = "Hapus statistik";
+
+"Факт" = "Fakta";
+
+// Retrospective freeze repair
+"streak.freeze.repair_day" = "Bekukan hari ini";
+"streak.freeze.select_day" = "Pilih tanggal yang terlewat di kalender. Setiap tanggal membutuhkan satu pembekuan. Kamu bisa membelinya setelah melewatkan hari.";
+
+// Retrospective full streak repair
+"streak.freeze.restore_all" = "Pulihkan seluruh rentetan";
+"streak.freeze.restore_all_help" = "Tutup semua hari yang terlewat dari permainan pertama yang tercatat hingga kemarin dengan 3 pembekuan. Atau pilih satu hari yang terlewat dan gunakan 1 pembekuan. Hari yang dibekukan tidak menambah permainan atau XP.";

@@ -1011,6 +1011,7 @@ function getTimeChallengeRank(period = 'daily', username, score) {
 }
 
 module.exports = {
+  createSession,
   setDuelNotificationPreferences,
   db,
   registerUser,

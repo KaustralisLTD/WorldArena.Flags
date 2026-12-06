@@ -2346,11 +2346,11 @@ struct StreakRecoveryOfferBanner: View {
     @ObservedObject private var localizationManager = LocalizationManager.shared
 
     var body: some View {
-        if userProfile.canRepairYesterdayWithFreeze {
+        if (userProfile.streakRecoveryLostChain ?? 0) > 0 {
             HStack(spacing: 12) {
                 Image(systemName: "snowflake").font(.title2).foregroundColor(.cyan)
                 VStack(alignment: .leading, spacing: 4) {
-                    Text(localizationManager.localizedString("streak.freeze.repair")).font(.headline)
+                    Text(localizationManager.localizedString("streak.freeze.title")).font(.headline)
                     Text(localizationManager.localizedString("streak.freeze.title") + ": \(userProfile.streakFreezes)")
                         .font(.subheadline).foregroundColor(.secondary)
                 }

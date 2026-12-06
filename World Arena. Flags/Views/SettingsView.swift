@@ -25,6 +25,7 @@ struct SettingsView: View {
     @State private var showingThemeSelection = false
     @State private var showingPremium = false
     @State private var showingAuth = false
+    @State private var showingLinkLogin = false
     @State private var showingChangePassword = false
     @State private var showingResetPassword = false
     @State private var showingLoginInfoSheet = false
@@ -246,6 +247,9 @@ struct SettingsView: View {
                     }
                     
                     if !authService.isGuestMode {
+                        SettingsRow(title: LocalizationManager.shared.localizedString("auth.identity.link"), icon: "person.badge.key.fill", hasArrow: true) {
+                            showingLinkLogin = true
+                        }
                         Button(action: {
                             signOut()
                         }) {
@@ -313,6 +317,7 @@ struct SettingsView: View {
         }
         // fullScreenCover: вложенный .sheet(Настройки) + .sheet(вход) на iPhone при фокусе в поле почты
         // иногда срывает верхний sheet; полноэкранный вход стабильнее с клавиатурой.
+        .fullScreenCover(isPresented: $showingLinkLogin) { AuthGatewayView(linking: true) }
         .fullScreenCover(isPresented: $showingAuth) {
             AuthGatewayView()
         }

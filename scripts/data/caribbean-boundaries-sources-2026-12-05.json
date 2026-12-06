@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-05",
+  "license": "ODbL 1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "countries": [
+    "BLM",
+    "SXM",
+    "MAF"
+  ],
+  "simplificationMetres": 2,
+  "sources": [
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-62.96,17.87,-62.9125,17.8975",
+      "sha256": "918b9238e2d3f2d0a2aab0f421181c3eaf1af10b71000c6102c16fed77a89c03"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-62.96,17.8975,-62.9125,17.925",
+      "sha256": "e0666cd1b726dfb948b45c56f1bdbf9574a93d3e4e8246440e9f07fc00fd6c70"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-62.96,17.925,-62.9125,17.9525",
+      "sha256": "5828407dc64a5ed1648305435f68f6c9aa4827327fe95faf183f4a0ccb72cfc8"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-62.96,17.9525,-62.9125,17.98",
+      "sha256": "dd37b286d867a639bbcf1955e83a9352165325e6cfd481899105b56ceac744b1"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-62.9125,17.87,-62.865,17.8975",
+      "sha256": "fc750965e64ab7b33606c6d6c768832b8c4b9d2845dc2ca1c187665c6c4a2771"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-62.9125,17.8975,-62.865,17.925",
+      "sha256": "98ad56d0c8998e60757966be1a434585e44d4dfdea5e9dec79b3b6d4aac07a8f"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-62.9125,17.925,-62.865,17.9525",
+      "sha256": "f548ac729b7a05bb08606574add386d4d6d2d22994c801c8ef839887691d5a7f"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-62.9125,17.9525,-62.865,17.98",
+      "sha256": "c5ab9bc253d34549eb38bc50368e2696567da41c95a98bc0f1321f9f853a95ab"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-62.865,17.87,-62.8175,17.8975",
+      "sha256": "179a5de331ca61f6ee3ff43eac477b41c1b12e2f418e0e3835f8ba8c948cdc68"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-62.865,17.8975,-62.8175,17.925",
+      "sha256": "74aaed5f49338d477bfdf9e052d177c1407bed34d496c8c7bc4a56b92e528073"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-62.865,17.925,-62.8175,17.9525",
+      "sha256": "6cb6eb8793ac4f6f7075e71fad2f52cd65623bd2bb0f9147dbbef5274d76ddbd"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-62.865,17.9525,-62.8175,17.98",
+      "sha256": "9401484810b986316bcbbafca5c35f12a08349ea50e479a87c32dcb34a095c09"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-62.8175,17.87,-62.77,17.8975",
+      "sha256": "edb09cb4c8d7f5516582907e7d9c23d6a838dc26bb9d4e1dbc5ec9ab25cf94ce"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-62.8175,17.8975,-62.77,17.925",
+      "sha256": "77e16104918d913b2b539524b505ca3df9b99bd867f9f8013bb91e8dc7f515ca"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-62.8175,17.925,-62.77,17.9525",
+      "sha256": "718c1065217ae4818cb46e987908cc8134868fe7982b2e531d28bc5ae79fd6cc"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-62.8175,17.9525,-62.77,17.98",
+      "sha256": "6b3b6d05646b068cb126de059af07075335b13b6e01cf8616b582ddb9938be3c"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-63.18,17.98,-63.1275,18.02",
+      "sha256": "a3f64dfec14c293655cfd4f606b2dc71920c02a0b0e2ee1697844e5b0b889ce7"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-63.18,18.02,-63.1275,18.06",
+      "sha256": "d4817c494044a945daf0e00157326e02e5139ed49933cf65cc42f3f3514dc7f7"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-63.18,18.06,-63.1275,18.1",
+      "sha256": "d369c3752974a9318cd65b0db5933544ce41f534b2f5c3aec37d3e8664faf64d"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-63.18,18.1,-63.1275,18.14",
+      "sha256": "4a3beacc170d60178c50ee58c49c08fbe039ac8882e7bd6f73b3f08546b02361"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-63.1275,17.98,-63.075,18.02",
+      "sha256": "651594fbfdcf0b07ec15b410fe42c525e352a937ac846eb3e3808a474b452853"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-63.1275,18.02,-63.075,18.06",
+      "sha256": "f63e557300f67b55061c2d6693b3d21881b5128ca5ceb586e7b8ed59c91d8cdf"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-63.1275,18.06,-63.075,18.1",
+      "sha256": "b6591df4af518f1b267e26f6c1ca7bb1247581119df77936adf1ab3215f5ba0d"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-63.1275,18.1,-63.075,18.14",
+      "sha256": "665f3d31d9a47142a6781b33a4e99653fdede332f56de09a06ca5853f10b6569"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-63.075,17.98,-63.0225,18.02",
+      "sha256": "0278d5661a2ec3ee2baf5b6591333e97c2c56349a50a7c90a37dfcda3e1f5661"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-63.075,18.02,-63.0225,18.06",
+      "sha256": "1b5c9441a2351e44fc060beeb3766e9085f28b4e84cfdefa2b330554a0f6bc35"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-63.075,18.06,-63.0225,18.1",
+      "sha256": "da7568e13ce0a11a931e0d3daf1e3be8ab93ac940f478ff62fb0d18df80b11a0"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-63.075,18.1,-63.0225,18.14",
+      "sha256": "c5c6a9d666134188de756baa77f57e342b73941a4a5976811d224ccf2a2df2e4"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-63.0225,17.98,-62.97,18.02",
+      "sha256": "eac85f01c800b1357b3802194de1177bf39cd386119e759481b518d102137e2d"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-63.0225,18.02,-62.97,18.06",
+      "sha256": "187da622655fae0b0fc58645169a49db131117e4c10a552c0fbe94a3f08d455b"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-63.0225,18.06,-62.97,18.1",
+      "sha256": "dbab738b0a1d238762aeb3c776d63f29ae2169f00e74d10c535845b7f3a6aa00"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-63.0225,18.1,-62.97,18.14",
+      "sha256": "20b91c18d63c9462ef7734e0ef4eecf1d86dc4941e6d396a748ea958a68ae55f"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/537967/full",
+      "sha256": "3fd1efd2095fdbb9dde28e5639b83550b95e20c14ad816e2b6c83ee0bfdfb43b"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/1231790/full",
+      "sha256": "e1f96772198cc846dbacf12c8cfa32c34fb501fbe39d58b22e88fbd31d0119dd"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/1891583/full",
+      "sha256": "3748b257ac378ae7ef447cf0a97d80dbc9f12bbb558f9257a59d3fb88d57244f"
+    }
+  ]
+}

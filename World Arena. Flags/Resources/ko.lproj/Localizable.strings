@@ -1986,3 +1986,21 @@
 "duel.picker.friends" = "친구";
 "duel.picker.search" = "친구 검색";
 "duel.picker.empty" = "친구를 찾을 수 없습니다.";
+
+"auth.identity.link" = "로그인 방법 연결";
+"auth.identity.linkHelp" = "Apple 또는 Google로 로그인하여 이 프로필에 연결하세요. 진행 상황은 이 계정에 유지됩니다.";
+"auth.identity.lastLogin" = "이전 로그인: %@ · %@";
+"auth.identity.notFound" = "이 로그인 방법에 연결된 계정이 없습니다. 이전 방법을 사용하거나 가입하여 별도의 프로필을 만드세요.";
+"auth.identity.conflict" = "이 로그인 방법은 다른 계정에 연결되어 있습니다. 원래 로그인 방법을 사용하세요. 계정은 병합되지 않았습니다.";
+
+"Clear Statistics" = "통계 지우기";
+
+"Факт" = "상식";
+
+// Retrospective freeze repair
+"streak.freeze.repair_day" = "이 날짜 동결하기";
+"streak.freeze.select_day" = "달력에서 놓친 날짜를 선택하세요. 하루에 동결 1개가 필요합니다. 날짜를 놓친 후에도 구매할 수 있습니다.";
+
+// Retrospective full streak repair
+"streak.freeze.restore_all" = "연속 기록 전체 복구";
+"streak.freeze.restore_all_help" = "처음 기록된 플레이부터 어제까지 빠뜨린 모든 날을 프리즈 3개로 복구하세요. 또는 빠뜨린 하루를 선택해 프리즈 1개를 사용할 수 있습니다. 동결된 날은 게임 수나 XP를 추가하지 않습니다.";

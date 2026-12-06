@@ -1985,3 +1985,21 @@
 "duel.picker.friends" = "好友";
 "duel.picker.search" = "搜尋好友";
 "duel.picker.empty" = "找不到好友。";
+
+"auth.identity.link" = "連結登入方式";
+"auth.identity.linkHelp" = "使用 Apple 或 Google 登入，將其連結至此個人資料。遊戲進度會保留在目前帳號中。";
+"auth.identity.lastLogin" = "上次登入：%@ · %@";
+"auth.identity.notFound" = "此登入方式尚未連結帳號。請使用之前的方式，或選擇註冊以建立獨立的個人資料。";
+"auth.identity.conflict" = "此登入方式屬於另一個帳號。請使用原來的登入方式。帳號尚未合併。";
+
+"Clear Statistics" = "清除統計";
+
+"Факт" = "知識";
+
+// Retrospective freeze repair
+"streak.freeze.repair_day" = "凍結這一天";
+"streak.freeze.select_day" = "在日曆中選擇漏玩的日期。每天消耗一個凍結道具。漏玩後也可以購買。";
+
+// Retrospective full streak repair
+"streak.freeze.restore_all" = "恢復完整連續紀錄";
+"streak.freeze.restore_all_help" = "使用3個凍結道具，補回從首次記錄的遊戲到昨天之間所有錯過的日期。也可以選擇某個錯過的日期，使用1個凍結道具。凍結日期不會增加遊戲次數或XP。";

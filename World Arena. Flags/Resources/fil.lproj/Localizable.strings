@@ -1986,3 +1986,21 @@
 "duel.picker.friends" = "Mga kaibigan";
 "duel.picker.search" = "Maghanap ng kaibigan";
 "duel.picker.empty" = "Walang nahanap na kaibigan.";
+
+"auth.identity.link" = "Iugnay ang paraan ng pag-sign in";
+"auth.identity.linkHelp" = "Mag-sign in gamit ang Apple o Google para iugnay ito sa profile na ito. Mananatili sa account na ito ang progreso mo.";
+"auth.identity.lastLogin" = "Nakaraang pag-sign in: %@ · %@";
+"auth.identity.notFound" = "Walang account na naka-link sa pag-sign in na ito. Gamitin ang dating paraan o magrehistro para gumawa ng hiwalay na profile.";
+"auth.identity.conflict" = "Ang pag-sign in na ito ay naka-link sa ibang account. Gamitin ang orihinal na paraan. Hindi pinagsama ang mga account.";
+
+"Clear Statistics" = "Burahin ang mga istatistika";
+
+"Факт" = "Kaalaman";
+
+// Retrospective freeze repair
+"streak.freeze.repair_day" = "I-freeze ang araw na ito";
+"streak.freeze.select_day" = "Pumili ng napalampas na araw sa kalendaryo. Kailangan ng isang freeze bawat araw. Maaari kang bumili kahit lumipas na ang araw.";
+
+// Retrospective full streak repair
+"streak.freeze.restore_all" = "Ibalik ang buong sunod-sunod na tala";
+"streak.freeze.restore_all_help" = "Punan ang lahat ng napalampas na araw mula sa unang naitalang laro hanggang kahapon gamit ang 3 freeze. O pumili ng isang napalampas na araw at gumamit ng 1 freeze. Hindi nagdadagdag ng laro o XP ang mga araw na naka-freeze.";

@@ -137,7 +137,7 @@ class NotificationService: NSObject, ObservableObject {
 
     @MainActor private func remoteInbox(token: String) async -> RemoteInbox? {
         var request = URLRequest(url: URL(string: "https://flags.worldarena.games/api/v1/notifications")!)
-        request.setValue("1", forHTTPHeaderField: "X-Inbox-News-Version")
+        request.setValue("2", forHTTPHeaderField: "X-Inbox-News-Version")
         request.setValue(Bundle.main.infoDictionary?["CFBundleVersion"] as? String ?? "0", forHTTPHeaderField: "X-App-Build")
         request.setValue("Bearer " + token, forHTTPHeaderField: "Authorization")
         request.setValue(LocalizationManager.shared.apiLanguageCode, forHTTPHeaderField: "Accept-Language")

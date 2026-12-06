@@ -6,7 +6,9 @@ function initialize(db) {
 }
 function validate(n) {
  if (!n || !/^[a-z0-9_-]{1,80}$/.test(n.id || '')) throw Error('Invalid news ID');
- if (n.action !== 'country-facts-settings') throw Error('Unsupported news action');
+ if (!['country-facts-settings','friends','navigate'].includes(n.action)) throw Error('Unsupported news action');
+ if(n.action==='navigate')require('./news-routes').validateDestination(n.destination);
+ else if(n.destination!=null)throw Error('Unexpected destination');
  if (!Array.isArray(n.apps) || !n.apps.length || n.apps.some(a=>!['flags','capitals'].includes(a))) throw Error('Invalid apps');
  if (!n.minimumBuild || n.apps.some(a=>!Number.isSafeInteger(n.minimumBuild[a]) || n.minimumBuild[a]<1)) throw Error('Minimum build required');
  if (n.startsAt!=null && (!Number.isSafeInteger(n.startsAt)||n.startsAt<0)) throw Error('Invalid start');
@@ -47,12 +49,13 @@ function retire(db,now=Date.now()) {
 }
 function sync(db,username,req,app,record,now=Date.now()) {
  const all=retire(db,now);
- if(req.headers?.['x-inbox-news-version']!=='1')return new Set();
+ const capability=req.headers?.['x-inbox-news-version'];
+ if(!['1','2'].includes(capability))return new Set();
  const build=Number(req.headers?.['x-app-build']);if(!Number.isSafeInteger(build)||build<1)return new Set();
- const visible=all.filter(r=>r.news.apps.includes(app)&&build>=r.news.minimumBuild[app]&&(!r.news.users||r.news.users.includes(username)));
+ const visible=all.filter(r=>(!['friends','navigate'].includes(r.news.action)||capability==='2')&&r.news.apps.includes(app)&&build>=r.news.minimumBuild[app]&&(!r.news.users||r.news.users.includes(username)));
  db.transaction(()=>{for(const r of visible){
   const id='news:'+crypto.createHash('sha256').update(r.id+'\0'+username).digest('hex');
-  record(db,username,{id,title:r.news.copy.en.title,body:r.news.copy.en.body,kind:'news',target:r.id,createdAt:r.published_at,details:{news:{action:r.news.action,copy:r.news.copy}}});
+  record(db,username,{id,title:r.news.copy.en.title,body:r.news.copy.en.body,kind:'news',target:r.id,createdAt:r.published_at,details:{news:{action:r.news.action,copy:r.news.copy,...(r.news.destination?{destination:r.news.destination}:{})}}});
  }})();
  return new Set(visible.map(r=>r.id));
 }

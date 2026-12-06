@@ -127,6 +127,7 @@
 				3A7379262D6F36E70075C1D9 /* Sources */,
 				3A7379272D6F36E70075C1D9 /* Frameworks */,
 				3A7379282D6F36E70075C1D9 /* Resources */,
+                A12700000000000000000001 /* Validate Release SDK */,
                 A80400000000000000000112 /* Validate Google Sign-In */,
 			);
 			buildRules = (
@@ -309,6 +310,18 @@
             shellPath = /bin/sh;
             shellScript = "set -eu\n/usr/bin/python3 \"$SRCROOT/scripts/validate_google_signin.py\" \"$TARGET_BUILD_DIR/$INFOPLIST_PATH\" \"$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/GoogleService-Info.plist\"\n";
         };
+        A12700000000000000000001 /* Validate Release SDK */ = {
+            isa = PBXShellScriptBuildPhase;
+            alwaysOutOfDate = 1;
+            buildActionMask = 2147483647;
+            files = ();
+            inputPaths = ("$(SRCROOT)/scripts/validate_release_toolchain.sh");
+            name = "Validate Release SDK";
+            outputPaths = ();
+            runOnlyForDeploymentPostprocessing = 0;
+            shellPath = /bin/sh;
+            shellScript = "/bin/sh \"$SRCROOT/scripts/validate_release_toolchain.sh\"\n";
+        };
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -484,7 +497,7 @@
 				CODE_SIGN_IDENTITY = "Apple Development";
 				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 115;
+				CURRENT_PROJECT_VERSION = 120;
 				DEAD_CODE_STRIPPING = YES;
 				DEVELOPMENT_ASSET_PATHS = "\"World Arena. Flags/Preview Content\"";
 				DEVELOPMENT_TEAM = 8QK64BF264;
@@ -523,7 +536,7 @@
 				);
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 12.4;
-				MARKETING_VERSION = 8.0.7;
+				MARKETING_VERSION = 8.0.10;
 				PRODUCT_BUNDLE_IDENTIFIER = Kaustralis.WorldArena.Flags;
 				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = "World-Arena.-Flags";
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -549,7 +562,7 @@
 				CODE_SIGN_IDENTITY = "Apple Development";
 				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 115;
+				CURRENT_PROJECT_VERSION = 120;
 				DEAD_CODE_STRIPPING = YES;
 				DEVELOPMENT_ASSET_PATHS = "\"World Arena. Flags/Preview Content\"";
 				DEVELOPMENT_TEAM = 8QK64BF264;
@@ -588,7 +601,7 @@
 				);
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 12.4;
-				MARKETING_VERSION = 8.0.7;
+				MARKETING_VERSION = 8.0.10;
 				PRODUCT_BUNDLE_IDENTIFIER = Kaustralis.WorldArena.Flags;
 				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = "World-Arena.-Flags";
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -768,7 +781,7 @@
 			repositoryURL = "https://github.com/googleads/swift-package-manager-google-mobile-ads";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 13.0.0;
+				minimumVersion = 13.13.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

@@ -1949,3 +1949,19 @@
 "duel.picker.friends" = "Amics";
 "duel.picker.search" = "Cerca amics";
 "duel.picker.empty" = "No s’ha trobat cap amic.";
+
+"auth.identity.link" = "Vincula un mètode d’accés";
+"auth.identity.linkHelp" = "Inicia sessió amb Apple o Google per vincular-lo a aquest perfil. El progrés es conservarà en aquest compte.";
+"auth.identity.lastLogin" = "Accés anterior: %@ · %@";
+"auth.identity.notFound" = "No hi ha cap compte vinculat a aquest accés. Fes servir el mètode anterior o registra’t per crear un perfil separat.";
+"auth.identity.conflict" = "Aquest accés pertany a un altre compte. Fes servir el mètode original. Els comptes no s’han fusionat.";
+
+"Факт" = "Curiositat";
+
+// Retrospective freeze repair
+"streak.freeze.repair_day" = "Congela aquest dia";
+"streak.freeze.select_day" = "Selecciona un dia perdut al calendari. Cada dia costa una congelació. Pots comprar-ne després de faltar.";
+
+// Retrospective full streak repair
+"streak.freeze.restore_all" = "Recupera tota la ratxa";
+"streak.freeze.restore_all_help" = "Cobreix tots els dies perduts des de la primera partida registrada fins ahir per 3 congelacions. O tria un dia perdut i fes servir 1 congelació. Els dies congelats no afegeixen partides ni XP.";

@@ -31,6 +31,15 @@ final class DuelAPIService {
 
     init(session: URLSession) { self.session = session }
 
+    private func authorizedData(for request: URLRequest) async throws -> (Data, URLResponse) {
+        var authenticated = request
+        if authenticated.value(forHTTPHeaderField: "Authorization") == nil,
+           let token = await MainActor.run(body: { AuthService.shared.authToken }) {
+            authenticated.setValue("Bearer " + token, forHTTPHeaderField: "Authorization")
+        }
+        return try await session.data(for: authenticated)
+    }
+
     struct DuelSetup: Sendable {
         let regions: [String]
         let difficulty: String
@@ -87,7 +96,7 @@ final class DuelAPIService {
             }
         ]
         request.httpBody = try JSONSerialization.data(withJSONObject: body)
-        let (data, response) = try await session.data(for: request)
+        let (data, response) = try await authorizedData(for: request)
         guard let http = response as? HTTPURLResponse, http.statusCode == 201 else {
             throw DuelAPIError.serverError(String(data: data, encoding: .utf8) ?? "")
         }
@@ -104,7 +113,7 @@ final class DuelAPIService {
         components.queryItems = [URLQueryItem(name: "userId", value: userId)]
         var request = URLRequest(url: components.url!)
         request.setValue(Self.identityHeader(userId), forHTTPHeaderField: "X-User-Id")
-        let (data, response) = try await session.data(for: request)
+        let (data, response) = try await authorizedData(for: request)
         guard let http = response as? HTTPURLResponse, http.statusCode == 200 else {
             throw DuelAPIError.serverError(String(data: data, encoding: .utf8) ?? "")
         }
@@ -145,7 +154,7 @@ final class DuelAPIService {
             request.setValue(Self.identityHeader(userId), forHTTPHeaderField: "X-User-Id")
         }
         request.httpBody = try JSONSerialization.data(withJSONObject: ["challengeId": challengeId])
-        let (data, response) = try await session.data(for: request)
+        let (data, response) = try await authorizedData(for: request)
         guard let http = response as? HTTPURLResponse, http.statusCode == 200 else {
             throw DuelAPIError.serverError(String(data: data, encoding: .utf8) ?? "")
         }
@@ -193,7 +202,7 @@ final class DuelAPIService {
         request.setValue(Self.identityHeader(userId), forHTTPHeaderField: "X-User-Id")
         request.httpBody = try JSONSerialization.data(withJSONObject: ["challengeId": challengeId])
 
-        let (_, response) = try await session.data(for: request)
+        let (_, response) = try await authorizedData(for: request)
         guard let http = response as? HTTPURLResponse, (200...299).contains(http.statusCode) else {
             throw DuelAPIError.serverError("decline failed")
         }
@@ -223,7 +232,7 @@ final class DuelAPIService {
             request.setValue("Bearer " + token, forHTTPHeaderField: "Authorization")
         }
         request.httpBody = try JSONSerialization.data(withJSONObject: ["challengeId": challengeId])
-        let (data, response) = try await session.data(for: request)
+        let (data, response) = try await authorizedData(for: request)
         guard let http = response as? HTTPURLResponse, (200...299).contains(http.statusCode) else {
             throw DuelAPIError.serverError(String(data: data, encoding: .utf8) ?? "")
         }
@@ -240,7 +249,7 @@ final class DuelAPIService {
         var body: [String: Any] = ["challengeId": challengeId, "score": score, "side": side]
         if let ms = elapsedMs { body["elapsedMs"] = ms }
         request.httpBody = try JSONSerialization.data(withJSONObject: body)
-        let (data, response) = try await session.data(for: request)
+        let (data, response) = try await authorizedData(for: request)
         guard let http = response as? HTTPURLResponse, (200...299).contains(http.statusCode) else {
             throw DuelAPIError.serverError(String(data: data, encoding: .utf8) ?? "")
         }
@@ -281,7 +290,7 @@ final class DuelAPIService {
         request.setValue("application/json", forHTTPHeaderField: "Content-Type")
         request.setValue(Self.identityHeader(myUserId), forHTTPHeaderField: "X-User-Id")
         request.httpBody = try JSONSerialization.data(withJSONObject: ["friendUsername": friendUsername])
-        let (data, response) = try await session.data(for: request)
+        let (data, response) = try await authorizedData(for: request)
         guard let http = response as? HTTPURLResponse, (200...299).contains(http.statusCode) else {
             throw DuelAPIError.serverError(String(data: data, encoding: .utf8) ?? "")
         }
@@ -305,7 +314,7 @@ final class DuelAPIService {
         if let stats = stats { body["stats"] = stats }
         if let cc = countryCode, !cc.isEmpty { body["countryCode"] = cc }
         request.httpBody = try JSONSerialization.data(withJSONObject: body)
-        let (data, response) = try await session.data(for: request)
+        let (data, response) = try await authorizedData(for: request)
         guard let http = response as? HTTPURLResponse, (200...299).contains(http.statusCode) else {
             throw DuelAPIError.serverError(String(data: data, encoding: .utf8) ?? "register failed")
         }
@@ -333,7 +342,7 @@ final class DuelAPIService {
         let encoded = code.trimmingCharacters(in: .whitespacesAndNewlines)
             .addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? code
         let url = URL(string: "\(baseURL)/users/by-code/\(encoded)")!
-        let (data, response) = try await session.data(for: URLRequest(url: url))
+        let (data, response) = try await authorizedData(for: URLRequest(url: url))
         guard let http = response as? HTTPURLResponse else { return nil }
         if http.statusCode == 404 { return nil }
         guard http.statusCode == 200 else { throw DuelAPIError.serverError(String(data: data, encoding: .utf8) ?? "") }
@@ -346,7 +355,7 @@ final class DuelAPIService {
         let encoded = username.trimmingCharacters(in: .whitespacesAndNewlines)
             .addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? username
         let url = URL(string: "\(baseURL)/users/by-username/\(encoded)")!
-        let (data, response) = try await session.data(for: URLRequest(url: url))
+        let (data, response) = try await authorizedData(for: URLRequest(url: url))
         guard let http = response as? HTTPURLResponse else { return nil }
         if http.statusCode == 404 { return nil }
         guard http.statusCode == 200 else { throw DuelAPIError.serverError(String(data: data, encoding: .utf8) ?? "") }
@@ -362,7 +371,7 @@ final class DuelAPIService {
         request.setValue("application/json", forHTTPHeaderField: "Content-Type")
         request.setValue(Self.identityHeader(myUserId), forHTTPHeaderField: "X-User-Id")
         request.httpBody = try JSONSerialization.data(withJSONObject: ["friendCode": friendCode])
-        let (data, response) = try await session.data(for: request)
+        let (data, response) = try await authorizedData(for: request)
         guard let http = response as? HTTPURLResponse, (200...299).contains(http.statusCode) else {
             throw DuelAPIError.serverError(String(data: data, encoding: .utf8) ?? "")
         }
@@ -379,7 +388,7 @@ final class DuelAPIService {
         request.setValue("application/json", forHTTPHeaderField: "Content-Type")
         request.setValue(Self.identityHeader(userId), forHTTPHeaderField: "X-User-Id")
         request.httpBody = try JSONSerialization.data(withJSONObject: ["displayName": displayName])
-        let (_, response) = try await session.data(for: request)
+        let (_, response) = try await authorizedData(for: request)
         guard let http = response as? HTTPURLResponse, (200...299).contains(http.statusCode) else {
             throw DuelAPIError.serverError("update display name failed")
         }
@@ -393,7 +402,7 @@ final class DuelAPIService {
         request.setValue("application/json", forHTTPHeaderField: "Content-Type")
         request.setValue(Self.identityHeader(userId), forHTTPHeaderField: "X-User-Id")
         request.httpBody = try JSONSerialization.data(withJSONObject: ["countryCode": countryCode])
-        let (_, response) = try await session.data(for: request)
+        let (_, response) = try await authorizedData(for: request)
         guard let http = response as? HTTPURLResponse, (200...299).contains(http.statusCode) else {
             throw DuelAPIError.serverError("update countryCode failed")
         }
@@ -426,7 +435,7 @@ final class DuelAPIService {
             "customAvatarBase64": uploadData.base64EncodedString()
         ]
         request.httpBody = try JSONSerialization.data(withJSONObject: payload)
-        let (_, response) = try await session.data(for: request)
+        let (_, response) = try await authorizedData(for: request)
         guard let http = response as? HTTPURLResponse, (200...299).contains(http.statusCode) else {
             throw DuelAPIError.serverError("update custom photo failed")
         }
@@ -454,7 +463,7 @@ final class DuelAPIService {
             payload["customAvatarBase64"] = data.base64EncodedString()
         }
         request.httpBody = try JSONSerialization.data(withJSONObject: payload)
-        let (_, response) = try await session.data(for: request)
+        let (_, response) = try await authorizedData(for: request)
         guard let http = response as? HTTPURLResponse, (200...299).contains(http.statusCode) else {
             throw DuelAPIError.serverError("update avatarConfig failed")
         }
@@ -470,7 +479,7 @@ final class DuelAPIService {
             request.setValue("application/json", forHTTPHeaderField: "Content-Type")
             request.httpBody = try JSONSerialization.data(withJSONObject: body)
         }
-        let (data, response) = try await session.data(for: request)
+        let (data, response) = try await authorizedData(for: request)
         guard let http = response as? HTTPURLResponse, (200...299).contains(http.statusCode) else {
             throw DuelAPIError.serverError("Friend request unavailable")
         }
@@ -494,7 +503,7 @@ final class DuelAPIService {
         components.queryItems = [URLQueryItem(name: "userId", value: userId)]
         var request = URLRequest(url: components.url!)
         request.setValue(Self.identityHeader(userId), forHTTPHeaderField: "X-User-Id")
-        let (data, response) = try await session.data(for: request)
+        let (data, response) = try await authorizedData(for: request)
         guard let http = response as? HTTPURLResponse, http.statusCode == 200 else {
             throw DuelAPIError.serverError(String(data: data, encoding: .utf8) ?? "")
         }
@@ -514,7 +523,7 @@ final class DuelAPIService {
             "toUsername": toUsername,
             "phraseId": phraseId
         ])
-        let (data, response) = try await session.data(for: request)
+        let (data, response) = try await authorizedData(for: request)
         guard let http = response as? HTTPURLResponse, (200...299).contains(http.statusCode) else {
             throw DuelAPIError.serverError(String(data: data, encoding: .utf8) ?? "")
         }
@@ -529,7 +538,7 @@ final class DuelAPIService {
         components.queryItems = [URLQueryItem(name: "userId", value: userId)]
         var request = URLRequest(url: components.url!)
         request.setValue(Self.identityHeader(userId), forHTTPHeaderField: "X-User-Id")
-        let (data, response) = try await session.data(for: request)
+        let (data, response) = try await authorizedData(for: request)
         guard let http = response as? HTTPURLResponse, http.statusCode == 200 else {
             throw DuelAPIError.serverError(String(data: data, encoding: .utf8) ?? "")
         }
@@ -546,7 +555,7 @@ final class DuelAPIService {
         request.setValue("application/json", forHTTPHeaderField: "Content-Type")
         request.setValue(Self.identityHeader(userId), forHTTPHeaderField: "X-User-Id")
         request.httpBody = try JSONSerialization.data(withJSONObject: ["userId": userId])
-        let (data, response) = try await session.data(for: request)
+        let (data, response) = try await authorizedData(for: request)
         guard let http = response as? HTTPURLResponse, (200...299).contains(http.statusCode) else {
             throw DuelAPIError.serverError(String(data: data, encoding: .utf8) ?? "")
         }
@@ -585,7 +594,7 @@ final class DuelAPIService {
         let body: [String: Any] = ["type": type]
         request.httpBody = try JSONSerialization.data(withJSONObject: body)
 
-        let (data, response) = try await session.data(for: request)
+        let (data, response) = try await authorizedData(for: request)
         guard let http = response as? HTTPURLResponse else {
             throw DuelAPIError.invalidResponse
         }
@@ -611,7 +620,7 @@ final class DuelAPIService {
         components.queryItems = [URLQueryItem(name: "userId", value: userId)]
         var request = URLRequest(url: components.url!)
         request.setValue(Self.identityHeader(userId), forHTTPHeaderField: "X-User-Id")
-        let (data, response) = try await session.data(for: request)
+        let (data, response) = try await authorizedData(for: request)
         guard let http = response as? HTTPURLResponse, http.statusCode == 200 else {
             throw DuelAPIError.serverError(String(data: data, encoding: .utf8) ?? "")
         }
@@ -628,7 +637,7 @@ final class DuelAPIService {
         request.setValue("application/json", forHTTPHeaderField: "Content-Type")
         request.setValue(Self.identityHeader(userId), forHTTPHeaderField: "X-User-Id")
         request.httpBody = try JSONSerialization.data(withJSONObject: ["userId": userId])
-        let (data, response) = try await session.data(for: request)
+        let (data, response) = try await authorizedData(for: request)
         guard let http = response as? HTTPURLResponse, (200...299).contains(http.statusCode) else {
             throw DuelAPIError.serverError(String(data: data, encoding: .utf8) ?? "")
         }
@@ -644,6 +653,18 @@ final class DuelAPIService {
     }
 
     // MARK: - Auth
+    func openGuestSession(credential: String) async throws -> AuthResponse {
+        var request = URLRequest(url: URL(string: baseURL + "/auth/guest")!)
+        request.httpMethod = "POST"
+        request.setValue("application/json", forHTTPHeaderField: "Content-Type")
+        request.httpBody = try JSONSerialization.data(withJSONObject: ["credential": credential])
+        let (data, response) = try await authorizedData(for: request)
+        guard let http = response as? HTTPURLResponse, http.statusCode == 200,
+              let json = try JSONSerialization.jsonObject(with: data) as? [String: Any],
+              let result = AuthResponse(from: json) else { throw DuelAPIError.invalidResponse }
+        return result
+    }
+
     func authRegister(email: String, password: String, username: String?, localeCode: String? = nil) async throws -> AuthResponse {
         let url = URL(string: "\(baseURL)/auth/register")!
         var request = URLRequest(url: url)
@@ -654,7 +675,7 @@ final class DuelAPIService {
         if let username, !username.isEmpty { body["username"] = username }
         Self.mergeAuthClientInfo(into: &body)
         request.httpBody = try JSONSerialization.data(withJSONObject: body)
-        let (data, response) = try await session.data(for: request)
+        let (data, response) = try await authorizedData(for: request)
         guard let http = response as? HTTPURLResponse, (200...299).contains(http.statusCode) else {
             throw DuelAPIError.serverError(String(data: data, encoding: .utf8) ?? "")
         }
@@ -672,7 +693,7 @@ final class DuelAPIService {
         var loginBody: [String: Any] = ["email": email, "password": password]
         Self.mergeAuthClientInfo(into: &loginBody)
         request.httpBody = try JSONSerialization.data(withJSONObject: loginBody)
-        let (data, response) = try await session.data(for: request)
+        let (data, response) = try await authorizedData(for: request)
         guard let http = response as? HTTPURLResponse, (200...299).contains(http.statusCode) else {
             throw DuelAPIError.serverError(String(data: data, encoding: .utf8) ?? "")
         }
@@ -681,25 +702,25 @@ final class DuelAPIService {
         return parsed
     }
 
-    func authSocialLogin(provider: String, providerUserId: String, email: String?, displayName: String?, localeCode: String? = nil) async throws -> AuthResponse {
-        let url = URL(string: "\(baseURL)/auth/social-login")!
-        var request = URLRequest(url: url)
+    func authSocialLogin(provider: String, identityToken: String, displayName: String?, intent: String, token: String?, localeCode: String? = nil) async throws -> AuthResponse {
+        var request = URLRequest(url: URL(string: "\(baseURL)/auth/social-session")!)
         request.httpMethod = "POST"
         request.setValue("application/json", forHTTPHeaderField: "Content-Type")
         request.setValue(Self.acceptLanguageValue(localeCode: localeCode), forHTTPHeaderField: "Accept-Language")
-        var body: [String: Any] = [
-            "provider": provider,
-            "providerUserId": providerUserId
-        ]
-        if let email, !email.isEmpty { body["email"] = email }
-        if let displayName, !displayName.isEmpty { body["displayName"] = displayName }
+        if let token { request.setValue("Bearer " + token, forHTTPHeaderField: "Authorization") }
+        var body: [String: Any] = ["provider": provider, "identityToken": identityToken, "intent": intent]
+        if let displayName { body["displayName"] = displayName }
         Self.mergeAuthClientInfo(into: &body)
         request.httpBody = try JSONSerialization.data(withJSONObject: body)
-        let (data, response) = try await session.data(for: request)
+        let (data, response) = try await authorizedData(for: request)
+        let json = (try? JSONSerialization.jsonObject(with: data)) as? [String: Any] ?? [:]
         guard let http = response as? HTTPURLResponse, (200...299).contains(http.statusCode) else {
-            throw DuelAPIError.serverError(String(data: data, encoding: .utf8) ?? "")
+            let code = json["error"] as? String ?? "invalid_identity"
+            let key = code == "account_not_found" ? "auth.identity.notFound" :
+                (["identity_in_use", "account_link_required"].contains(code) ? "auth.identity.conflict" : "friends.requests.error")
+            let message = await MainActor.run { LocalizationManager.shared.localizedString(key) }
+            throw NSError(domain: "auth", code: 1, userInfo: [NSLocalizedDescriptionKey: message])
         }
-        let json = try JSONSerialization.jsonObject(with: data) as? [String: Any] ?? [:]
         guard let parsed = AuthResponse(from: json) else { throw DuelAPIError.invalidResponse }
         return parsed
     }
@@ -715,7 +736,7 @@ final class DuelAPIService {
             "currentPassword": currentPassword,
             "newPassword": newPassword
         ])
-        let (data, response) = try await session.data(for: request)
+        let (data, response) = try await authorizedData(for: request)
         guard let http = response as? HTTPURLResponse, (200...299).contains(http.statusCode) else {
             throw DuelAPIError.serverError(String(data: data, encoding: .utf8) ?? "")
         }
@@ -729,7 +750,7 @@ final class DuelAPIService {
         request.setValue("application/json", forHTTPHeaderField: "Content-Type")
         request.setValue(Self.acceptLanguageValue(localeCode: localeCode), forHTTPHeaderField: "Accept-Language")
         request.httpBody = try JSONSerialization.data(withJSONObject: ["email": email])
-        let (data, response) = try await session.data(for: request)
+        let (data, response) = try await authorizedData(for: request)
         guard let http = response as? HTTPURLResponse, (200...299).contains(http.statusCode) else {
             let body = String(data: data, encoding: .utf8) ?? ""
             let code = (response as? HTTPURLResponse)?.statusCode ?? 0
@@ -751,7 +772,7 @@ final class DuelAPIService {
             "code": code,
             "newPassword": newPassword
         ])
-        let (data, response) = try await session.data(for: request)
+        let (data, response) = try await authorizedData(for: request)
         guard let http = response as? HTTPURLResponse, (200...299).contains(http.statusCode) else {
             throw DuelAPIError.serverError(String(data: data, encoding: .utf8) ?? "")
         }
@@ -767,7 +788,7 @@ final class DuelAPIService {
         }
 
         var request = URLRequest(url: primaryURL)
-        let (data, response) = try await session.data(for: request)
+        let (data, response) = try await authorizedData(for: request)
         if let http = response as? HTTPURLResponse, (200...299).contains(http.statusCode) {
             return parseSessions(data)
         }
@@ -778,7 +799,7 @@ final class DuelAPIService {
             let hostBase = baseURL.replacingOccurrences(of: "/api/v1", with: "")
             let fallbackURL = URL(string: "\(hostBase)/auth/sessions?userId=\(escaped)")!
             request = URLRequest(url: fallbackURL)
-            let (fallbackData, fallbackResponse) = try await session.data(for: request)
+            let (fallbackData, fallbackResponse) = try await authorizedData(for: request)
             guard let fallbackHttp = fallbackResponse as? HTTPURLResponse, (200...299).contains(fallbackHttp.statusCode) else {
                 throw DuelAPIError.serverError(String(data: fallbackData, encoding: .utf8) ?? "")
             }
@@ -808,7 +829,7 @@ final class DuelAPIService {
             "bestCombo": bestCombo,
             "durationSec": durationSec
         ])
-        let (data, response) = try await session.data(for: request)
+        let (data, response) = try await authorizedData(for: request)
         guard let http = response as? HTTPURLResponse, (200...299).contains(http.statusCode) else {
             throw DuelAPIError.serverError(String(data: data, encoding: .utf8) ?? "")
         }

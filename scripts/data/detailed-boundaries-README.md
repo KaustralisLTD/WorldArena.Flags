@@ -37,3 +37,20 @@ a different coastline date/generalization, particularly around reclamation and
 tidal rocks. Validation includes actual Apple snapshot alignment for all ten,
 not merely checking that polygons close. The preview runs MapKit on macOS; it is
 not a screenshot of the iOS quiz screen.
+
+## 2026-12-02 extension
+
+Five further replacements: Christmas Island, Macau, Nauru, Norfolk Island
+(including Phillip Island), and Niue. Sources and hashes are recorded in
+`island-boundaries-sources-2026-12-02.json`. Extract each source with
+`extract_osm_country_land.py`; for NRU/NFK/NIU write each extracted coast's
+coordinates to a matching `CODE-*.coast.json`, then run
+`extend_island_boundaries.py INPUT country-boundaries-detailed.json`.
+The oriented OSM coastline distinguishes land cells from marine cells; Macau
+uses its administrative boundary to close the land border. Regression checks
+cover area ranges, land/sea points and Norfolk's southern island.
+These five additions have geometry validation; Apple snapshot visual alignment
+is still pending and is not included in the earlier ten-country visual claim.
+
+## 2026-12-05 Caribbean extension
+Added BLM, SXM, MAF using OSM coastline cells clipped to complete national administrative relations, preserving separate islands and holes. Simplification: 2 metres in local metric projection. All 18 detailed territories visually compared with fresh Apple MapKit snapshots, including Christmas Island and Macau. Small reclaimed-land differences between background dates remain possible; no blanket claim of cadastral precision. Source manifest: caribbean-boundaries-sources-2026-12-05.json.

@@ -1982,3 +1982,21 @@
 "duel.picker.friends" = "Vrienden";
 "duel.picker.search" = "Vrienden zoeken";
 "duel.picker.empty" = "Geen vrienden gevonden.";
+
+"auth.identity.link" = "Inlogmethode koppelen";
+"auth.identity.linkHelp" = "Log in met Apple of Google om deze aan dit profiel te koppelen. Je voortgang blijft in dit account.";
+"auth.identity.lastLogin" = "Vorige login: %@ · %@";
+"auth.identity.notFound" = "Er is geen account aan deze login gekoppeld. Gebruik je vorige methode of registreer je voor een apart profiel.";
+"auth.identity.conflict" = "Deze login hoort bij een ander account. Gebruik de oorspronkelijke inlogmethode. De accounts zijn niet samengevoegd.";
+
+"Clear Statistics" = "Statistieken wissen";
+
+"Факт" = "Weetje";
+
+// Retrospective freeze repair
+"streak.freeze.repair_day" = "Deze dag bevriezen";
+"streak.freeze.select_day" = "Kies een gemiste dag in de kalender. Elke dag kost één bevriezing. Je kunt deze ook achteraf kopen.";
+
+// Retrospective full streak repair
+"streak.freeze.restore_all" = "Hele reeks herstellen";
+"streak.freeze.restore_all_help" = "Dek alle gemiste dagen vanaf je eerste geregistreerde spel tot en met gisteren met 3 bevriezingen. Of kies een gemiste dag en gebruik 1 bevriezing. Bevroren dagen voegen geen spellen of XP toe.";

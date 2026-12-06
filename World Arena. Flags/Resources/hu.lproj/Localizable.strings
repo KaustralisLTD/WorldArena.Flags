@@ -1986,3 +1986,21 @@
 "duel.picker.friends" = "Barátok";
 "duel.picker.search" = "Barátok keresése";
 "duel.picker.empty" = "Nem található barát.";
+
+"auth.identity.link" = "Bejelentkezési mód összekapcsolása";
+"auth.identity.linkHelp" = "Jelentkezz be Apple- vagy Google-fiókkal, hogy ehhez a profilhoz kapcsold. Az eredményeid ebben a fiókban maradnak.";
+"auth.identity.lastLogin" = "Korábbi bejelentkezés: %@ · %@";
+"auth.identity.notFound" = "Ehhez a bejelentkezéshez nem tartozik fiók. Használd a korábbi módot, vagy regisztrálj külön profilt.";
+"auth.identity.conflict" = "Ez a bejelentkezés másik fiókhoz tartozik. Használd az eredeti módot. A fiókok nem lettek egyesítve.";
+
+"Clear Statistics" = "Statisztikák törlése";
+
+"Факт" = "Érdekesség";
+
+// Retrospective freeze repair
+"streak.freeze.repair_day" = "Nap befagyasztása";
+"streak.freeze.select_day" = "Válassz egy kihagyott napot a naptárban. Minden nap egy fagyasztásba kerül. Utólag is vásárolhatsz fagyasztást.";
+
+// Retrospective full streak repair
+"streak.freeze.restore_all" = "Teljes sorozat helyreállítása";
+"streak.freeze.restore_all_help" = "Pótold az első rögzített játéktól tegnapig az összes kihagyott napot 3 fagyasztásért. Vagy válassz egy kihagyott napot, és használj 1 fagyasztást. A fagyasztott napok nem adnak játékot vagy XP-t.";

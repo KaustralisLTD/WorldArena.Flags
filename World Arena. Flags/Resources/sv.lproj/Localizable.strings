@@ -1986,3 +1986,21 @@
 "duel.picker.friends" = "Vänner";
 "duel.picker.search" = "Sök vänner";
 "duel.picker.empty" = "Inga vänner hittades.";
+
+"auth.identity.link" = "Koppla inloggningsmetod";
+"auth.identity.linkHelp" = "Logga in med Apple eller Google för att koppla den till profilen. Dina framsteg stannar på det här kontot.";
+"auth.identity.lastLogin" = "Tidigare inloggning: %@ · %@";
+"auth.identity.notFound" = "Inget konto är kopplat till denna inloggning. Använd din tidigare metod eller registrera en separat profil.";
+"auth.identity.conflict" = "Denna inloggning tillhör ett annat konto. Använd den ursprungliga metoden. Kontona har inte slagits ihop.";
+
+"Clear Statistics" = "Rensa statistik";
+
+"Факт" = "Fakta";
+
+// Retrospective freeze repair
+"streak.freeze.repair_day" = "Frys den här dagen";
+"streak.freeze.select_day" = "Välj en missad dag i kalendern. Varje dag kostar en frysning. Du kan köpa frysningar i efterhand.";
+
+// Retrospective full streak repair
+"streak.freeze.restore_all" = "Återställ hela sviten";
+"streak.freeze.restore_all_help" = "Täck alla missade dagar från ditt första registrerade spel till igår med 3 frysningar. Eller välj en missad dag och använd 1 frysning. Frysta dagar ger inga spel eller XP.";

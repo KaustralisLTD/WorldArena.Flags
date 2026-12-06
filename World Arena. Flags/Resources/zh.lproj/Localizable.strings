@@ -1963,3 +1963,19 @@
 "duel.picker.friends" = "好友";
 "duel.picker.search" = "搜索好友";
 "duel.picker.empty" = "未找到好友。";
+
+"auth.identity.link" = "关联登录方式";
+"auth.identity.linkHelp" = "使用 Apple 或 Google 登录，将其关联到此个人资料。游戏进度将保留在当前账号中。";
+"auth.identity.lastLogin" = "上次登录：%@ · %@";
+"auth.identity.notFound" = "此登录方式尚未关联账号。请使用之前的方式，或选择注册以创建独立的个人资料。";
+"auth.identity.conflict" = "此登录方式属于另一个账号。请使用原来的登录方式。账号尚未合并。";
+
+"Факт" = "知识";
+
+// Retrospective freeze repair
+"streak.freeze.repair_day" = "冻结这一天";
+"streak.freeze.select_day" = "在日历中选择漏玩的日期。每天消耗一个冻结道具。漏玩后也可以购买。";
+
+// Retrospective full streak repair
+"streak.freeze.restore_all" = "恢复完整连续记录";
+"streak.freeze.restore_all_help" = "使用3个冻结道具，补回从首次记录的游戏到昨天之间所有错过的日期。也可以选择某个错过的日期，使用1个冻结道具。冻结日期不会增加游戏次数或XP。";

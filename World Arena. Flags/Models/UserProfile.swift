@@ -479,36 +479,104 @@ class UserProfile: ObservableObject {
         return true
     }
 
-    var canRepairYesterdayWithFreeze: Bool {
-        let cal = Calendar.current
-        let today = cal.startOfDay(for: Date())
-        guard let yesterday = cal.date(byAdding: .day, value: -1, to: today),
-              !hasPlayedOnDate(yesterday), !isFrozen(yesterday),
-              (streakRecoveryLostChain ?? 0) > 0 else { return false }
-        // Only a single missing day; older breaks cannot be erased by one freeze.
-        guard let before = cal.date(byAdding: .day, value: -1, to: yesterday) else { return false }
-        return hasPlayedOnDate(before) || isFrozen(before)
+    static let streakRepairFreezeCost = 3
+
+    /// Recorded activity is authoritative, even if an account was created later.
+    var firstRecordedGameDate: Date? {
+        let formatter = DateFormatter()
+        formatter.locale = Locale(identifier: "en_US_POSIX")
+        formatter.calendar = Calendar(identifier: .gregorian)
+        formatter.dateFormat = "yyyy-MM-dd"
+        let recorded = playedDates.min().flatMap { formatter.date(from: $0) }
+        return [recorded, lastGameDate].compactMap { $0 }.min()
+    }
+
+    func missedStreakDays(now: Date = Date()) -> [Date] {
+        guard let first = firstRecordedGameDate else { return [] }
+        let calendar = Calendar.current
+        let today = calendar.startOfDay(for: now)
+        var day = calendar.startOfDay(for: first)
+        var missing: [Date] = []
+        while let next = calendar.date(byAdding: .day, value: 1, to: day), next < today {
+            day = next
+            if !hasPlayedOnDate(day) && !isFrozen(day) { missing.append(day) }
+        }
+        return missing
+    }
+
+    /// Any recorded-history gap can be repaired, with no 3/7/19-day cutoff.
+    func canRepairWithFreeze(on date: Date, now: Date = Date()) -> Bool {
+        let calendar = Calendar.current
+        let day = calendar.startOfDay(for: date)
+        guard let first = firstRecordedGameDate else { return false }
+        return day < calendar.startOfDay(for: now)
+            && day > calendar.startOfDay(for: first)
+            && !hasPlayedOnDate(day) && !isFrozen(day)
+    }
+
+    private func finishStreakRepair(now: Date) {
+        let restored = StreakFreezePlan.continuousPlayedDays(through: now,
+            calendar: Calendar.current, isPlayed: hasPlayedOnDate, isFrozen: isFrozen)
+        let reconnectsSeries = restored > streak
+        let allGapsRepaired = missedStreakDays(now: now).isEmpty
+        // Older profiles may retain a series length but only part of its daily history.
+        let legacyRestored = allGapsRepaired ? (streakRecoveryLostChain ?? 0) + streak : 0
+        streak = max(streak, restored, legacyRestored)
+        if reconnectsSeries || allGapsRepaired {
+            streakRecoveryLostChain = nil
+            streakRecoveryAwaitingPlay = false
+        }
+        // Explicit repair must not trigger extra automatic charges for historical gaps.
+        let today = Calendar.current.startOfDay(for: now)
+        freezeCheckedThrough = Calendar.current.date(byAdding: .day, value: -1, to: today)
+        saveToStorage()
     }
 
     @discardableResult
-    func repairYesterdayWithFreeze() -> Bool {
-        reconcileStreakFreezes()
-        guard streakFreezes > 0, canRepairYesterdayWithFreeze,
-              let lost = streakRecoveryLostChain,
-              let yesterday = Calendar.current.date(byAdding: .day, value: -1, to: Date()) else { return false }
+    func repairWithFreeze(on date: Date, now: Date = Date()) -> Bool {
+        guard pendingFreezeGiftID == nil, streakFreezes > 0,
+              canRepairWithFreeze(on: date, now: now) else { return false }
         streakFreezes -= 1
-        frozenDates.insert(dateStringFromDate(yesterday))
-        streak = lost + (hasPlayedToday ? 1 : 0)
-        streakRecoveryLostChain = nil
-        streakRecoveryAwaitingPlay = false
-        saveToStorage()
+        frozenDates.insert(dateStringFromDate(date))
+        finishStreakRepair(now: now)
+        return true
+    }
+
+    /// Flat price covers all past gaps; frozen dates never add games or XP.
+    @discardableResult
+    func repairStreakWithFreezes(now: Date = Date()) -> Bool {
+        guard pendingFreezeGiftID == nil, streakFreezes >= Self.streakRepairFreezeCost else { return false }
+        let missing = missedStreakDays(now: now)
+        guard !missing.isEmpty else { return false }
+        streakFreezes -= Self.streakRepairFreezeCost
+        frozenDates.formUnion(missing.map(dateStringFromDate))
+        finishStreakRepair(now: now)
+        return true
+    }
+
+    /// Server completions can arrive days later. Record their actual day, once.
+    @discardableResult
+    func recordCompletedGameDay(on date: Date, now: Date = Date()) -> Bool {
+        guard date <= now else { return false }
+        let key = dateStringFromDate(date)
+        guard !playedDates.contains(key) else { return false }
+        if Calendar.current.isDate(date, inSameDayAs: now) {
+            updateStreak(now: now)
+            return true
+        }
+        playedDates.insert(key)
+        if lastGameDate == nil || date > lastGameDate! { lastGameDate = date }
+        let restored = StreakFreezePlan.continuousPlayedDays(through: now,
+            calendar: Calendar.current, isPlayed: hasPlayedOnDate, isFrozen: isFrozen)
+        streak = max(streak, restored)
+        saveIfReady()
         return true
     }
 
     // MARK: - Streak Management
-    func updateStreak() {
-        reconcileStreakFreezes()
-        let today = Calendar.current.startOfDay(for: Date())
+    func updateStreak(now: Date = Date()) {
+        reconcileStreakFreezes(now: now)
+        let today = Calendar.current.startOfDay(for: now)
         
         // Если это первая игра
         if lastGameDate == nil {
@@ -602,7 +670,7 @@ class UserProfile: ObservableObject {
     
     func hasPlayedOnDate(_ date: Date) -> Bool {
         let dateString = dateStringFromDate(date)
-        return playedDates.contains(dateString)
+        return playedDates.contains(dateString) || lastGameDate.map { Calendar.current.isDate($0, inSameDayAs: date) } == true
     }
     
     var hasPlayedToday: Bool {
@@ -610,9 +678,10 @@ class UserProfile: ObservableObject {
     }
     
     private func dateStringFromDate(_ date: Date) -> String {
-        let formatter = DateFormatter()
-        formatter.dateFormat = "yyyy-MM-dd"
-        return formatter.string(from: date)
+        var calendar = Calendar(identifier: .gregorian)
+        calendar.timeZone = .current
+        let parts = calendar.dateComponents([.year, .month, .day], from: date)
+        return String(format: "%04d-%02d-%02d", parts.year!, parts.month!, parts.day!)
     }
     
     // MARK: - Daily XP Tracking
@@ -744,13 +813,15 @@ class UserProfile: ObservableObject {
         }
         for completion in completions where completion.total == 10 && (0...10).contains(completion.correct) && UUID(uuidString: completion.id) != nil {
             let key = owner + ":" + completion.id
+            let completedAt = Date(timeIntervalSince1970: Double(completion.completedAt) / 1000)
+            // Repair the calendar even for receipts already imported by older versions.
+            if recordCompletedGameDay(on: completedAt) { changed = true }
             guard !lifecycleCompletionReceipts.contains(key) else { continue }
             lifecycleCompletionReceipts.insert(key)
             totalGamesPlayed += 1
             totalAnswers += completion.total
             correctAnswers += completion.correct
             addXP(completion.correct * 10)
-            if Calendar.current.isDateInToday(Date(timeIntervalSince1970: Double(completion.completedAt) / 1000)) { updateStreak() }
             changed = true
         }
         applyingLifecycleReceipt = false
@@ -1676,6 +1747,23 @@ struct DuelChallenge: Identifiable, Codable {
 
 
 struct StreakFreezePlan {
+    /// Frozen days bridge a gap; only actual played days add to the series.
+    static func continuousPlayedDays(through now: Date, calendar: Calendar,
+                                     isPlayed: (Date) -> Bool, isFrozen: (Date) -> Bool) -> Int {
+        var day = calendar.startOfDay(for: now)
+        if !isPlayed(day) {
+            guard let yesterday = calendar.date(byAdding: .day, value: -1, to: day) else { return 0 }
+            day = yesterday
+        }
+        var count = 0
+        while isPlayed(day) || isFrozen(day) {
+            if isPlayed(day) { count += 1 }
+            guard let previous = calendar.date(byAdding: .day, value: -1, to: day), previous < day else { break }
+            day = previous
+        }
+        return count
+    }
+
     var remaining: Int
     var protectedDays: [Date] = []
     var checkedThrough: Date?
@@ -1684,18 +1772,19 @@ struct StreakFreezePlan {
     static func evaluate(from firstDay: Date, until today: Date, stock: Int, active: Bool,
                          calendar: Calendar, isPlayed: (Date) -> Bool, isFrozen: (Date) -> Bool) -> Self {
         var result = Self(remaining: stock, broken: !active)
+        var missing: [Date] = []
         var day = firstDay
         while day < today {
-            if !isPlayed(day) && !isFrozen(day) {
-                if !result.broken && result.remaining > 0 {
-                    result.remaining -= 1
-                    result.protectedDays.append(day)
-                } else { result.broken = true }
-            }
+            if !isPlayed(day) && !isFrozen(day) { missing.append(day) }
             result.checkedThrough = day
-            guard let next = calendar.date(byAdding: .day, value: 1, to: day) else { break }
+            guard let next = calendar.date(byAdding: .day, value: 1, to: day), next > day else { break }
             day = next
         }
+        // Never drain the inventory for a gap the automatic protection cannot cover.
+        if active && missing.count <= stock {
+            result.remaining -= missing.count
+            result.protectedDays = missing
+        } else if !missing.isEmpty { result.broken = true }
         return result
     }
 }

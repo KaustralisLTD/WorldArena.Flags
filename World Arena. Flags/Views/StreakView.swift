@@ -395,7 +395,7 @@ struct StreakCalendarView: View {
     private func status(_ day: Date) -> String {
         if profile.hasPlayedOnDate(day) { return "streak.calendar.played" }
         if profile.isFrozen(day) { return "streak.calendar.frozen" }
-        if calendar.startOfDay(for: day) < calendar.startOfDay(for: Date()), day >= calendar.startOfDay(for: profile.joinDate) { return "streak.calendar.missed" }
+        if calendar.startOfDay(for: day) < calendar.startOfDay(for: Date()), day >= calendar.startOfDay(for: profile.firstRecordedGameDate ?? profile.joinDate) { return "streak.calendar.missed" }
         return "streak.calendar.open_day"
     }
     private func color(_ day: Date) -> Color {
@@ -443,15 +443,24 @@ struct StreakCalendarView: View {
                                         .frame(maxWidth: .infinity, minHeight: 44)
                                         .foregroundColor(color(day))
                                         .background(color(day).opacity(0.10), in: RoundedRectangle(cornerRadius: 12))
-                                        .overlay(RoundedRectangle(cornerRadius: 12).stroke(calendar.isDateInToday(day) ? Color.accentColor : .clear, lineWidth: 1.5))
+                                        .overlay(RoundedRectangle(cornerRadius: 12).stroke(selectedDay.map { calendar.isDate($0, inSameDayAs: day) } == true ? Color.cyan : (calendar.isDateInToday(day) ? Color.accentColor : .clear), lineWidth: 2))
                                     }.buttonStyle(.plain)
                                         .accessibilityLabel(day.formatted(date: .complete, time: .omitted) + ", " + tr(status(day)))
+                                        .accessibilityIdentifier("streak.calendar.day.\(calendar.component(.day, from: day))")
                                 } else { Color.clear.frame(height: 44) }
                             }
                         }
                         if let day = selectedDay {
-                            Text(day.formatted(date: .abbreviated, time: .omitted) + " · " + tr(status(day)))
+                            Text(day.formatted(.dateTime.day().month(.abbreviated).year().locale(loc.currentLocale)) + " · " + tr(status(day)))
                                 .font(.subheadline).foregroundColor(color(day))
+                        if profile.canRepairWithFreeze(on: day) {
+                            Button { _ = profile.repairWithFreeze(on: day); Task { await gifts.sync(profile: profile) } } label: {
+                                Label(tr("streak.freeze.repair_day") + " · " + day.formatted(.dateTime.day().month().locale(loc.currentLocale)) + " · ❄︎ 1", systemImage: "arrow.counterclockwise")
+                                    .frame(maxWidth: .infinity, minHeight: 44)
+                            }.buttonStyle(.bordered)
+                                .disabled(profile.streakFreezes == 0 || profile.pendingFreezeGiftID != nil)
+                                .accessibilityIdentifier("streak.freeze.repair_day")
+                        }
                         }
                         HStack {
                             Label(tr("streak.calendar.played"), systemImage: "checkmark").foregroundColor(.orange)
@@ -463,9 +472,9 @@ struct StreakCalendarView: View {
                         HStack {
                             Label(tr("streak.freeze.title"), systemImage: "snowflake").font(.headline)
                             Spacer()
-                            Text("\(profile.streakFreezes) / \(UserProfile.freezeCapacity)").bold().monospacedDigit()
+                            Text("\(profile.streakFreezes) / \(UserProfile.freezeCapacity)").bold().monospacedDigit().accessibilityIdentifier("streak.freeze.inventory")
                         }
-                        Text(tr("streak.freeze.explanation")).font(.subheadline).foregroundColor(.secondary)
+                        Text(tr("streak.freeze.select_day")).font(.subheadline).foregroundColor(.secondary)
                         Text("F-Bucks: \(profile.fBucks)").font(.subheadline.bold())
                         Button { _ = profile.buyStreakFreeze(); Task { await gifts.sync(profile: profile) } } label: {
                             Text(tr("Купить") + " · \(UserProfile.freezePrice) F-Bucks")
@@ -473,12 +482,20 @@ struct StreakCalendarView: View {
                         }.buttonStyle(.borderedProminent)
                             .disabled(profile.pendingFreezeGiftID != nil || profile.streakFreezes >= UserProfile.freezeCapacity || profile.fBucks < UserProfile.freezePrice)
                             .accessibilityIdentifier("streak.freeze.buy")
-                        if profile.canRepairYesterdayWithFreeze {
-                            Button { _ = profile.repairYesterdayWithFreeze(); Task { await gifts.sync(profile: profile) } } label: {
-                                Label(tr("streak.freeze.repair"), systemImage: "arrow.counterclockwise")
+                        if !profile.missedStreakDays().isEmpty {
+                            Text(tr("streak.freeze.restore_all_help"))
+                                .font(.subheadline).foregroundColor(.secondary)
+                            Button {
+                                _ = profile.repairStreakWithFreezes()
+                                Task { await gifts.sync(profile: profile) }
+                            } label: {
+                                Label(tr("streak.freeze.restore_all") + " · ❄︎ \(UserProfile.streakRepairFreezeCost)", systemImage: "arrow.counterclockwise.circle")
                                     .frame(maxWidth: .infinity, minHeight: 44)
-                            }.buttonStyle(.bordered).disabled(profile.streakFreezes == 0)
+                            }.buttonStyle(.borderedProminent)
+                                .disabled(profile.streakFreezes < UserProfile.streakRepairFreezeCost || profile.pendingFreezeGiftID != nil)
+                                .accessibilityIdentifier("streak.freeze.restore_all")
                         }
+
                     }.padding(20).background(Color.cyan.opacity(0.08), in: RoundedRectangle(cornerRadius: 24))
                     VStack(alignment: .leading, spacing: 14) {
                         Text(tr("streak.freeze.friends")).font(.headline)

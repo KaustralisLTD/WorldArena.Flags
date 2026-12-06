@@ -1981,3 +1981,21 @@
 "duel.picker.friends" = "Freunde";
 "duel.picker.search" = "Freunde suchen";
 "duel.picker.empty" = "Keine Freunde gefunden.";
+
+"auth.identity.link" = "Anmeldemethode verknüpfen";
+"auth.identity.linkHelp" = "Melde dich mit Apple oder Google an, um die Anmeldung mit diesem Profil zu verknüpfen. Dein Fortschritt bleibt in diesem Konto.";
+"auth.identity.lastLogin" = "Letzte Anmeldung: %@ · %@";
+"auth.identity.notFound" = "Mit dieser Anmeldung ist kein Konto verknüpft. Nutze deine bisherige Methode oder registriere dich für ein separates Profil.";
+"auth.identity.conflict" = "Diese Anmeldung gehört zu einem anderen Konto. Nutze die ursprüngliche Anmeldemethode. Die Konten wurden nicht zusammengeführt.";
+
+"Clear Statistics" = "Statistik löschen";
+
+"Факт" = "Fakt";
+
+// Retrospective freeze repair
+"streak.freeze.repair_day" = "Diesen Tag einfrieren";
+"streak.freeze.select_day" = "Wähle einen verpassten Tag im Kalender. Jeder Tag kostet einen Serienschutz. Du kannst ihn auch nachträglich kaufen.";
+
+// Retrospective full streak repair
+"streak.freeze.restore_all" = "Gesamte Serie wiederherstellen";
+"streak.freeze.restore_all_help" = "Decke für 3 Einfrierungen alle verpassten Tage vom ersten erfassten Spiel bis gestern ab. Oder wähle einen verpassten Tag und nutze 1 Einfrierung. Eingefrorene Tage bringen keine Spiele oder XP.";

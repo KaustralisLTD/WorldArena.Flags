@@ -1985,3 +1985,21 @@
 "duel.picker.friends" = "Arkadaşlar";
 "duel.picker.search" = "Arkadaş ara";
 "duel.picker.empty" = "Arkadaş bulunamadı.";
+
+"auth.identity.link" = "Giriş yöntemini bağla";
+"auth.identity.linkHelp" = "Bu profile bağlamak için Apple veya Google ile giriş yap. İlerlemen bu hesapta kalır.";
+"auth.identity.lastLogin" = "Önceki giriş: %@ · %@";
+"auth.identity.notFound" = "Bu girişe bağlı hesap yok. Önceki yöntemini kullan veya ayrı bir profil oluşturmak için kaydol.";
+"auth.identity.conflict" = "Bu giriş başka bir hesaba ait. İlk giriş yöntemini kullan. Hesaplar birleştirilmedi.";
+
+"Clear Statistics" = "İstatistikleri temizle";
+
+"Факт" = "Bilgi";
+
+// Retrospective freeze repair
+"streak.freeze.repair_day" = "Bu günü dondur";
+"streak.freeze.select_day" = "Takvimden kaçırdığın bir günü seç. Her gün için bir dondurma gerekir. Dondurmaları günü kaçırdıktan sonra da satın alabilirsin.";
+
+// Retrospective full streak repair
+"streak.freeze.restore_all" = "Tüm seriyi geri yükle";
+"streak.freeze.restore_all_help" = "İlk kayıtlı oyundan düne kadar kaçırılan tüm günleri 3 dondurmayla tamamlayın. Ya da kaçırılan bir günü seçip 1 dondurma kullanın. Dondurulan günler oyun veya XP eklemez.";

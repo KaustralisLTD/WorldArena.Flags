@@ -6,6 +6,9 @@ struct AddFriendsView: View {
     @EnvironmentObject var gameState: GameState
     @StateObject private var friendsService = FriendsService.shared
     @AppStorage("user.serverFriendCode") private var serverFriendCodeStored: String = ""
+    @ObservedObject private var auth = AuthService.shared
+    @AppStorage("user.serverFriendCode.owner") private var serverFriendCodeOwner = ""
+    @State private var isLoadingCode = false
     @State private var friendCodeToAdd: String = ""
     @State private var friendUsernameToAdd: String = ""
     @State private var showCopyToast: Bool = false
@@ -15,16 +18,19 @@ struct AddFriendsView: View {
     @State private var errorMessage: String = ""
     @State private var isAddingFriend: Bool = false
 
+    init(initialUsername: String? = nil) {
+        _friendUsernameToAdd = State(initialValue: initialUsername ?? "")
+    }
+
     private func duelCount(with friend: Friend) -> Int {
         gameState.completedDuels(with: friend).count
     }
 
     private var lm: LocalizationManager { LocalizationManager.shared }
+    private var accountKey: String { auth.isAuthenticated ? (auth.authUsername ?? "") : "" }
     private var myFriendCode: String {
-        if let serverCode = UserDefaults.standard.string(forKey: "user.serverFriendCode"), !serverCode.isEmpty {
-            return serverCode
-        }
-        return friendsService.generateFriendCode(for: userProfile.username)
+        guard !accountKey.isEmpty, serverFriendCodeOwner == accountKey else { return "" }
+        return serverFriendCodeStored.trimmingCharacters(in: .whitespacesAndNewlines)
     }
 
     private var systemBackground: Color {
@@ -70,9 +76,9 @@ struct AddFriendsView: View {
                     // Ваш код — герой-карточка
                     myCodeCard
                     // Добавить по коду
-                    addByCodeCard
+                    addByCodeCard.disabled(accountKey.isEmpty)
                     // Добавить по имени
-                    addByUsernameCard
+                    addByUsernameCard.disabled(accountKey.isEmpty)
                     // Страна
                     countryCard
                 }
@@ -81,11 +87,8 @@ struct AddFriendsView: View {
                 .padding(.bottom, 40)
             }
             .background(systemBackground)
-            .task {
-                await friendsService.syncServerFriendCode(for: userProfile)
-                await refreshFriends()
-            }
-            .refreshable { await refreshFriends() }
+            .task(id: accountKey) { await reloadFriendData() }
+            .refreshable { await reloadFriendData() }
             .onChange(of: userProfile.selectedCountryCode) { newCode in
                 Task { await syncSelectedCountryToServer(newCode) }
             }
@@ -111,6 +114,16 @@ struct AddFriendsView: View {
                 }
             }
         }
+    }
+
+    @MainActor
+    private func reloadFriendData() async {
+        isLoadingCode = true
+        defer { isLoadingCode = false }
+        do { try await auth.ensureGuestSession() } catch { return }
+        await friendsService.syncServerFriendCode(for: userProfile)
+        guard !Task.isCancelled else { return }
+        await refreshFriends()
     }
 
     @MainActor
@@ -147,6 +160,7 @@ struct AddFriendsView: View {
                     .foregroundColor(.primary)
                 Spacer()
             }
+            if !myFriendCode.isEmpty {
             HStack(spacing: 12) {
                 Text(myFriendCode)
                     .font(.system(size: 20, weight: .bold, design: .rounded))
@@ -181,6 +195,17 @@ struct AddFriendsView: View {
                 }
             }
             .padding(.vertical, 4)
+
+            } else if isLoadingCode {
+                ProgressView(lm.localizedString("Loading..."))
+            } else {
+                Text(lm.localizedString("Check your internet connection"))
+                    .font(.subheadline).foregroundStyle(.secondary)
+                Button(lm.localizedString("Retry")) {
+                    Task { await reloadFriendData() }
+                }.buttonStyle(.bordered)
+            }
+
         }
         .padding(20)
         .background(
@@ -249,6 +274,7 @@ struct AddFriendsView: View {
                     .foregroundColor(.secondary)
                     .padding(.leading, 16)
                 TextField(lm.localizedString("Login without @"), text: $friendUsernameToAdd)
+                    .accessibilityIdentifier("friends.add.username")
                     .textInputAutocapitalization(.never)
                     .autocorrectionDisabled(true)
                     .font(.system(size: 17, weight: .medium, design: .rounded))

@@ -39,8 +39,9 @@ class FriendsService: ObservableObject {
     /// `maxAttempts` > 1 — паузы между попытками (сеть, гонка «друг только что зарегистрировался»). Для `scenePhase.active` используйте 1, чтобы не дёргать API лишний раз.
     @MainActor
     func syncServerFriendCode(for userProfile: UserProfile, maxAttempts: Int = 4) async {
-        let name = userProfile.username.trimmingCharacters(in: .whitespacesAndNewlines)
-        guard !name.isEmpty else { return }
+        guard AuthService.shared.isAuthenticated,
+              let owner = AuthService.shared.authUsername, !owner.isEmpty else { return }
+        let name = owner
         let delaysNs: [UInt64] = [0, 300_000_000, 800_000_000, 1_600_000_000]
         let n = min(max(1, maxAttempts), delaysNs.count)
         for attempt in 0..<n {
@@ -75,7 +76,9 @@ class FriendsService: ObservableObject {
                 }
             }
             if let c = code?.trimmingCharacters(in: .whitespacesAndNewlines), !c.isEmpty {
+                guard !Task.isCancelled, AuthService.shared.authUsername == owner else { return }
                 UserDefaults.standard.set(c, forKey: "user.serverFriendCode")
+                UserDefaults.standard.set(owner, forKey: "user.serverFriendCode.owner")
                 // Repair missing/stale remote photos; only mark a revision after a successful upload.
                 if userProfile.avatar == "custom_photo", let photo = userProfile.customAvatarImageData {
                     let fingerprint = SHA256.hash(data: photo).map { String(format: "%02x", $0) }.joined()
@@ -94,11 +97,9 @@ class FriendsService: ObservableObject {
     
     // MARK: - Friend Code Generation
     func generateFriendCode(for username: String) -> String {
-        // Создаем уникальный код на основе имени пользователя
-        let base = username.uppercased().replacingOccurrences(of: " ", with: "")
-        let timestamp = Int(Date().timeIntervalSince1970)
-        let hash = String(format: "%X", timestamp % 0xFFFF)
-        return String(base.prefix(8)) + hash
+        guard !username.isEmpty,
+              UserDefaults.standard.string(forKey: "user.serverFriendCode.owner") == username else { return "" }
+        return UserDefaults.standard.string(forKey: "user.serverFriendCode") ?? ""
     }
     
     // MARK: - Add Friend Result

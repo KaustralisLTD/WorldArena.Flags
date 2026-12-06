@@ -1986,3 +1986,21 @@
 "duel.picker.friends" = "दोस्त";
 "duel.picker.search" = "दोस्त खोजें";
 "duel.picker.empty" = "कोई दोस्त नहीं मिला।";
+
+"auth.identity.link" = "साइन-इन का तरीका जोड़ें";
+"auth.identity.linkHelp" = "इस प्रोफ़ाइल से जोड़ने के लिए Apple या Google से साइन इन करें। आपकी प्रगति इसी खाते में रहेगी।";
+"auth.identity.lastLogin" = "पिछला साइन-इन: %@ · %@";
+"auth.identity.notFound" = "इस साइन-इन से कोई खाता जुड़ा नहीं है। पिछला तरीका इस्तेमाल करें या अलग प्रोफ़ाइल बनाने के लिए रजिस्टर करें।";
+"auth.identity.conflict" = "यह साइन-इन किसी दूसरे खाते से जुड़ा है। पहले वाला तरीका इस्तेमाल करें। खाते मर्ज नहीं किए गए हैं।";
+
+"Clear Statistics" = "आँकड़े मिटाएँ";
+
+"Факт" = "तथ्य";
+
+// Retrospective freeze repair
+"streak.freeze.repair_day" = "इस दिन को फ़्रीज़ करें";
+"streak.freeze.select_day" = "कैलेंडर में छूटा हुआ दिन चुनें। हर दिन के लिए एक फ़्रीज़ चाहिए। दिन छूटने के बाद भी फ़्रीज़ खरीद सकते हैं।";
+
+// Retrospective full streak repair
+"streak.freeze.restore_all" = "पूरी श्रृंखला बहाल करें";
+"streak.freeze.restore_all_help" = "पहले दर्ज खेल से कल तक के सभी छूटे दिनों को 3 फ़्रीज़ से बहाल करें। या कोई छूटा दिन चुनकर 1 फ़्रीज़ इस्तेमाल करें। फ़्रीज़ किए गए दिन खेल या XP नहीं जोड़ते।";

@@ -1986,3 +1986,21 @@
 "duel.picker.friends" = "Přátelé";
 "duel.picker.search" = "Hledat přátele";
 "duel.picker.empty" = "Žádní přátelé nenalezeni.";
+
+"auth.identity.link" = "Propojit způsob přihlášení";
+"auth.identity.linkHelp" = "Přihlaste se přes Apple nebo Google a propojte přihlášení s tímto profilem. Postup zůstane na tomto účtu.";
+"auth.identity.lastLogin" = "Předchozí přihlášení: %@ · %@";
+"auth.identity.notFound" = "K tomuto přihlášení není přiřazen účet. Použijte původní způsob nebo se zaregistrujte a vytvořte samostatný profil.";
+"auth.identity.conflict" = "Toto přihlášení patří jinému účtu. Použijte původní způsob přihlášení. Účty nebyly sloučeny.";
+
+"Clear Statistics" = "Vymazat statistiky";
+
+"Факт" = "Zajímavost";
+
+// Retrospective freeze repair
+"streak.freeze.repair_day" = "Zmrazit tento den";
+"streak.freeze.select_day" = "Vyber vynechaný den v kalendáři. Každý den stojí jedno zmrazení. Zmrazení lze koupit i zpětně.";
+
+// Retrospective full streak repair
+"streak.freeze.restore_all" = "Obnovit celou sérii";
+"streak.freeze.restore_all_help" = "Pokryjte všechny vynechané dny od první zaznamenané hry do včerejška za 3 zmrazení. Nebo vyberte vynechaný den a použijte 1 zmrazení. Zmrazené dny nepřidávají hry ani XP.";

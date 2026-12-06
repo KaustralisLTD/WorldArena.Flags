@@ -1,0 +1,33 @@
+{
+  "version": "8.0.8",
+  "build": "116",
+  "baseCommit": "0e00ced3f7dc6238b813c8628c737af5013084d9",
+  "sourceHashes": {
+    "Views/NewsDestination.swift": "aec24b841638ead46cf87f161cb9ac83b9b48f90131782875bad1aa59633e74f",
+    "Views/InboxNews.swift": "5f697ea7e2b4118dde2ec80cce23ba3c2ba680a0e19e208fb4ea405ca4cc1f11",
+    "Views/AddFriendsView.swift": "45d1bb1b204e16c46acba0bc1b694e43f9c74c8e1c858cf99442e5b434c96d63",
+    "Views/MainTabView.swift": "a6eae94e5621b660e8a86d28cb59e772bdc50b194fbd2ea1fb539d39a1adc9a6",
+    "Services/AuthService.swift": "adbe6aa2fcd919c2c547958ace1b0dcd31f17830ec189ffca30200a618884923",
+    "Services/NotificationService.swift": "b18a6695e261a8a73351421232c99ee028dbbcd0caae4f2ce658245873f305af",
+    "Resources/country-boundaries-detailed.json": "2d5df8252bfbd889cb4121207b457cedabe9b3b1b233bc0b0f6edfa2427e22cf"
+  },
+  "scope": [
+    "Universal news destinations (39)",
+    "Duel news in 30 languages",
+    "Detailed island boundaries",
+    "Verified Apple/Google sign-in and explicit identity linking"
+  ],
+  "verification": {
+    "simulatorBuild": "passed",
+    "interactiveLogin": "requires device verification",
+    "newsUITest": "blocked by simulator installation error in previous turn",
+    "releaseArchive": "passed",
+    "identityServerTests": "6 passed on each server; 2 additional Capitals session-boundary tests passed"
+  },
+  "server": "News and social-session modules deployed with backups 2026-12-02",
+  "archive": {
+    "path": "artifacts/release-8.0.8-116/Flags-8.0.8-116.xcarchive.zip",
+    "sha256": "fb216a1ac6ca89cf44722cec18802c9954c68b00cfd03a1402fd222f115225af"
+  },
+  "upload": "succeeded"
+}

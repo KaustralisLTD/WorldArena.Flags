@@ -1,0 +1,227 @@
+{
+  "id": "duel-friends-v3",
+  "apps": [
+    "flags",
+    "capitals"
+  ],
+  "minimumBuild": {
+    "flags": 115,
+    "capitals": 13
+  },
+  "action": "navigate",
+  "copy": {
+    "en": {
+      "title": "Challenge your friends!",
+      "body": "Geography is more fun together! Add a friend by username or friend code, then open their profile and challenge them to a duel. Who will score more correct answers?",
+      "button": "Find friends",
+      "imageAlt": "Duel with friends",
+      "imagePath": "/news/duel-setup-v3/en.png"
+    },
+    "ru": {
+      "title": "Вызовите друзей на дуэль!",
+      "body": "География интереснее вместе! Добавьте друга по нику или коду друга, откройте его профиль и вызовите на дуэль. Кто даст больше правильных ответов?",
+      "button": "Найти друзей",
+      "imageAlt": "Дуэль с друзьями",
+      "imagePath": "/news/duel-setup-v3/ru.png"
+    },
+    "uk": {
+      "title": "Викличте друзів на дуель!",
+      "body": "Географія цікавіша разом! Додайте друга за ніком або кодом друга, відкрийте його профіль і викличте на дуель. Хто дасть більше правильних відповідей?",
+      "button": "Знайти друзів",
+      "imageAlt": "Дуель із друзями",
+      "imagePath": "/news/duel-setup-v3/uk.png"
+    },
+    "es": {
+      "title": "¡Reta a tus amigos!",
+      "body": "¡La geografía es más divertida en compañía! Añade a un amigo por su nombre de usuario o código de amigo, abre su perfil y rétalo a un duelo. ¿Quién acertará más respuestas?",
+      "button": "Buscar amigos",
+      "imageAlt": "Duelo con amigos",
+      "imagePath": "/news/duel-setup-v3/es.png"
+    },
+    "ca": {
+      "title": "Repta els teus amics!",
+      "body": "La geografia és més divertida en companyia! Afegeix un amic pel seu nom d’usuari o codi d’amic, obre el seu perfil i repta’l a un duel. Qui encertarà més respostes?",
+      "button": "Troba amics",
+      "imageAlt": "Duel amb amics",
+      "imagePath": "/news/duel-setup-v3/ca.png"
+    },
+    "fr": {
+      "title": "Défiez vos amis !",
+      "body": "La géographie est plus amusante à plusieurs ! Ajoutez un ami avec son pseudo ou son code ami, ouvrez son profil et défiez-le en duel. Qui donnera le plus de bonnes réponses ?",
+      "button": "Trouver des amis",
+      "imageAlt": "Duel entre amis",
+      "imagePath": "/news/duel-setup-v3/fr.png"
+    },
+    "de": {
+      "title": "Fordere deine Freunde heraus!",
+      "body": "Geografie macht gemeinsam mehr Spaß! Füge einen Freund über seinen Benutzernamen oder Freundescode hinzu, öffne sein Profil und fordere ihn zum Duell heraus. Wer gibt mehr richtige Antworten?",
+      "button": "Freunde finden",
+      "imageAlt": "Duell mit Freunden",
+      "imagePath": "/news/duel-setup-v3/de.png"
+    },
+    "it": {
+      "title": "Sfida i tuoi amici!",
+      "body": "La geografia è più divertente insieme! Aggiungi un amico tramite nome utente o codice amico, apri il suo profilo e sfidalo a duello. Chi darà più risposte corrette?",
+      "button": "Trova amici",
+      "imageAlt": "Duello con amici",
+      "imagePath": "/news/duel-setup-v3/it.png"
+    },
+    "pt-BR": {
+      "title": "Desafie seus amigos!",
+      "body": "Geografia é mais divertida em companhia! Adicione um amigo pelo nome de usuário ou código de amigo, abra o perfil dele e desafie-o para um duelo. Quem vai acertar mais respostas?",
+      "button": "Encontrar amigos",
+      "imageAlt": "Duelo com amigos",
+      "imagePath": "/news/duel-setup-v3/pt-BR.png"
+    },
+    "nl": {
+      "title": "Daag je vrienden uit!",
+      "body": "Aardrijkskunde is leuker samen! Voeg een vriend toe via de gebruikersnaam of vriendencode, open het profiel en daag diegene uit voor een duel. Wie geeft de meeste juiste antwoorden?",
+      "button": "Vrienden zoeken",
+      "imageAlt": "Duel met vrienden",
+      "imagePath": "/news/duel-setup-v3/nl.png"
+    },
+    "sv": {
+      "title": "Utmana dina vänner!",
+      "body": "Geografi är roligare tillsammans! Lägg till en vän med användarnamn eller vänkod, öppna profilen och utmana vännen på en duell. Vem får flest rätt?",
+      "button": "Hitta vänner",
+      "imageAlt": "Duell med vänner",
+      "imagePath": "/news/duel-setup-v3/sv.png"
+    },
+    "pl": {
+      "title": "Rzuć wyzwanie znajomym!",
+      "body": "Geografia jest ciekawsza razem! Dodaj znajomego za pomocą nazwy użytkownika lub kodu znajomego, otwórz jego profil i wyzwij go na pojedynek. Kto udzieli więcej poprawnych odpowiedzi?",
+      "button": "Znajdź znajomych",
+      "imageAlt": "Pojedynek ze znajomymi",
+      "imagePath": "/news/duel-setup-v3/pl.png"
+    },
+    "cs": {
+      "title": "Vyzvi své přátele!",
+      "body": "Zeměpis je zábavnější společně! Přidej si přítele pomocí uživatelského jména nebo kódu přítele, otevři jeho profil a vyzvi ho na duel. Kdo odpoví správně na více otázek?",
+      "button": "Najít přátele",
+      "imageAlt": "Duel s přáteli",
+      "imagePath": "/news/duel-setup-v3/cs.png"
+    },
+    "ro": {
+      "title": "Provoacă-ți prietenii!",
+      "body": "Geografia e mai distractivă împreună! Adaugă un prieten folosind numele de utilizator sau codul de prieten, deschide-i profilul și provoacă-l la duel. Cine va da mai multe răspunsuri corecte?",
+      "button": "Găsește prieteni",
+      "imageAlt": "Duel cu prietenii",
+      "imagePath": "/news/duel-setup-v3/ro.png"
+    },
+    "hu": {
+      "title": "Hívd ki a barátaidat!",
+      "body": "Együtt szórakoztatóbb a földrajz! Adj hozzá egy barátot felhasználónévvel vagy barátkóddal, nyisd meg a profilját, és hívd ki párbajra. Ki ad több helyes választ?",
+      "button": "Barátok keresése",
+      "imageAlt": "Párbaj a barátokkal",
+      "imagePath": "/news/duel-setup-v3/hu.png"
+    },
+    "el": {
+      "title": "Προκάλεσε τους φίλους σου!",
+      "body": "Η γεωγραφία είναι πιο διασκεδαστική μαζί! Πρόσθεσε έναν φίλο με το όνομα χρήστη ή τον κωδικό φίλου, άνοιξε το προφίλ του και προκάλεσέ τον σε μονομαχία. Ποιος θα δώσει περισσότερες σωστές απαντήσεις;",
+      "button": "Βρες φίλους",
+      "imageAlt": "Μονομαχία με φίλους",
+      "imagePath": "/news/duel-setup-v3/el.png"
+    },
+    "tr": {
+      "title": "Arkadaşlarına meydan oku!",
+      "body": "Coğrafya birlikte daha eğlenceli! Kullanıcı adı veya arkadaş koduyla bir arkadaş ekle, profilini aç ve onu düelloya davet et. Kim daha çok doğru cevap verecek?",
+      "button": "Arkadaş bul",
+      "imageAlt": "Arkadaşlarla düello",
+      "imagePath": "/news/duel-setup-v3/tr.png"
+    },
+    "ar": {
+      "title": "تحدَّ أصدقاءك!",
+      "body": "الجغرافيا أكثر متعة مع الأصدقاء! أضف صديقًا باسم المستخدم أو رمز الصديق، ثم افتح ملفه الشخصي وتحدَّه في مبارزة. من سيجيب عن أسئلة أكثر بشكل صحيح؟",
+      "button": "ابحث عن أصدقاء",
+      "imageAlt": "مبارزة مع الأصدقاء",
+      "imagePath": "/news/duel-setup-v3/ar.png"
+    },
+    "hi": {
+      "title": "अपने दोस्तों को चुनौती दें!",
+      "body": "साथ में भूगोल सीखना और भी मज़ेदार है! उपयोगकर्ता नाम या मित्र कोड से दोस्त जोड़ें, उनकी प्रोफ़ाइल खोलें और उन्हें द्वंद्व के लिए चुनौती दें। कौन ज़्यादा सही जवाब देगा?",
+      "button": "दोस्त खोजें",
+      "imageAlt": "दोस्तों के साथ द्वंद्व",
+      "imagePath": "/news/duel-setup-v3/hi.png"
+    },
+    "bn": {
+      "title": "বন্ধুদের চ্যালেঞ্জ করুন!",
+      "body": "একসঙ্গে ভূগোল শেখা আরও মজার! ব্যবহারকারীর নাম বা বন্ধু কোড দিয়ে বন্ধু যোগ করুন, তার প্রোফাইল খুলুন এবং দ্বৈরথের চ্যালেঞ্জ জানান। কে বেশি সঠিক উত্তর দেবে?",
+      "button": "বন্ধু খুঁজুন",
+      "imageAlt": "বন্ধুদের সঙ্গে দ্বৈরথ",
+      "imagePath": "/news/duel-setup-v3/bn.png"
+    },
+    "ta": {
+      "title": "உங்கள் நண்பர்களுக்குச் சவால் விடுங்கள்!",
+      "body": "சேர்ந்து விளையாடும்போது புவியியல் இன்னும் சுவாரசியமாக இருக்கும்! பயனர்பெயர் அல்லது நண்பர் குறியீட்டைப் பயன்படுத்தி நண்பரைச் சேர்த்து, அவரது சுயவிவரத்தைத் திறந்து நேருக்கு நேர் போட்டிக்கு அழைக்கவும். யார் அதிக சரியான பதில்களைத் தருவார்?",
+      "button": "நண்பர்களைக் கண்டறியுங்கள்",
+      "imageAlt": "நண்பர்களுடன் நேருக்கு நேர் போட்டி",
+      "imagePath": "/news/duel-setup-v3/ta.png"
+    },
+    "te": {
+      "title": "మీ స్నేహితులకు సవాలు విసరండి!",
+      "body": "కలిసి ఆడితే భూగోళశాస్త్రం మరింత సరదాగా ఉంటుంది! వినియోగదారు పేరు లేదా స్నేహితుని కోడ్‌తో స్నేహితుడిని జోడించి, వారి ప్రొఫైల్ తెరిచి ద్వంద్వ పోటీకి ఆహ్వానించండి. ఎవరు ఎక్కువ సరైన సమాధానాలు ఇస్తారు?",
+      "button": "స్నేహితులను కనుగొనండి",
+      "imageAlt": "స్నేహితులతో ద్వంద్వ పోటీ",
+      "imagePath": "/news/duel-setup-v3/te.png"
+    },
+    "th": {
+      "title": "ท้าเพื่อนมาแข่งกัน!",
+      "body": "ภูมิศาสตร์สนุกกว่าเมื่อเล่นด้วยกัน! เพิ่มเพื่อนด้วยชื่อผู้ใช้หรือรหัสเพื่อน แล้วเปิดโปรไฟล์เพื่อท้าดวล ใครจะตอบถูกมากกว่ากัน?",
+      "button": "ค้นหาเพื่อน",
+      "imageAlt": "ดวลกับเพื่อน",
+      "imagePath": "/news/duel-setup-v3/th.png"
+    },
+    "vi": {
+      "title": "Thách đấu bạn bè!",
+      "body": "Địa lý thú vị hơn khi chơi cùng nhau! Thêm bạn bằng tên người dùng hoặc mã bạn bè, mở hồ sơ của họ rồi mời đấu tay đôi. Ai sẽ trả lời đúng nhiều hơn?",
+      "button": "Tìm bạn bè",
+      "imageAlt": "Đấu tay đôi với bạn bè",
+      "imagePath": "/news/duel-setup-v3/vi.png"
+    },
+    "id": {
+      "title": "Tantang temanmu!",
+      "body": "Geografi lebih seru bersama! Tambahkan teman lewat nama pengguna atau kode teman, buka profilnya, lalu tantang berduel. Siapa yang bisa menjawab lebih banyak dengan benar?",
+      "button": "Cari teman",
+      "imageAlt": "Duel dengan teman",
+      "imagePath": "/news/duel-setup-v3/id.png"
+    },
+    "fil": {
+      "title": "Hamunin ang iyong mga kaibigan!",
+      "body": "Mas masaya ang heograpiya kapag magkakasama! Magdagdag ng kaibigan gamit ang username o friend code, buksan ang kanyang profile at hamunin siya sa isang duwelo. Sino ang makakakuha ng mas maraming tamang sagot?",
+      "button": "Maghanap ng mga kaibigan",
+      "imageAlt": "Duwelo kasama ang mga kaibigan",
+      "imagePath": "/news/duel-setup-v3/fil.png"
+    },
+    "ja": {
+      "title": "友達に挑戦しよう！",
+      "body": "地理は一緒に遊ぶともっと楽しい！ユーザー名またはフレンドコードで友達を追加し、プロフィールを開いて対戦を申し込みましょう。より多く正解できるのはどちらでしょう？",
+      "button": "友達を探す",
+      "imageAlt": "友達と対戦",
+      "imagePath": "/news/duel-setup-v3/ja.png"
+    },
+    "ko": {
+      "title": "친구에게 도전하세요!",
+      "body": "함께하면 지리가 더 재미있어요! 사용자 이름이나 친구 코드로 친구를 추가하고, 프로필을 열어 대결을 신청하세요. 누가 더 많이 맞힐까요?",
+      "button": "친구 찾기",
+      "imageAlt": "친구와 대결",
+      "imagePath": "/news/duel-setup-v3/ko.png"
+    },
+    "zh-Hans": {
+      "title": "向好友发起挑战！",
+      "body": "一起玩，地理更有趣！通过用户名或好友代码添加好友，打开对方的个人资料并发起对战。谁能答对更多题目？",
+      "button": "查找好友",
+      "imageAlt": "与好友对战",
+      "imagePath": "/news/duel-setup-v3/zh-Hans.png"
+    },
+    "zh-Hant": {
+      "title": "向好友發起挑戰！",
+      "body": "一起玩，地理更有趣！透過使用者名稱或好友代碼加入好友，開啟對方的個人檔案並發起對戰。誰能答對更多題目？",
+      "button": "尋找好友",
+      "imageAlt": "與好友對戰",
+      "imagePath": "/news/duel-setup-v3/zh-Hant.png"
+    }
+  },
+  "destination": {
+    "screen": "friends"
+  }
+}

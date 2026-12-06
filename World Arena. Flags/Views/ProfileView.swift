@@ -1,4 +1,5 @@
 import SwiftUI
+import Combine
 import CoreImage.CIFilterBuiltins
 #if os(iOS)
 import UIKit
@@ -1129,6 +1130,7 @@ private enum DuelSummaryRow: Identifiable {
 }
 
 struct DuelSummaryView: View {
+    var focusedChallengeID: String? = nil
     @ObservedObject private var notificationInbox = NotificationService.shared
     @EnvironmentObject var gameState: GameState
     @EnvironmentObject var userProfile: UserProfile
@@ -1167,8 +1169,8 @@ struct DuelSummaryView: View {
         case .wins: base = dedupedCompletedHistory(gameState.duelHistory.filter(\.iWon))
         case .losses: base = dedupedCompletedHistory(gameState.duelHistory.filter { !$0.iWon })
         }
-        guard let selected = selectedOpponent, !selected.isEmpty else { return base }
-        return base.filter { resolvedOpponentName(for: $0) == selected }
+        guard let selected = selectedOpponent, !selected.isEmpty else { return base.filter { focusedChallengeID == nil || $0.duelChallengeId == focusedChallengeID } }
+        return base.filter { (focusedChallengeID == nil || $0.duelChallengeId == focusedChallengeID) && resolvedOpponentName(for: $0) == selected }
     }
 
     private var opponentFilterOptions: [String] {
@@ -1217,7 +1219,14 @@ struct DuelSummaryView: View {
             }
         }
 
-        let sorted = deduped.sorted { $0.sortDate > $1.sortDate }
+        let scoped = deduped.filter { row in
+            guard let focusedChallengeID else { return true }
+            switch row {
+            case .completed(let entry): return entry.duelChallengeId == focusedChallengeID
+            case .pending(let challenge): return challenge.id == focusedChallengeID
+            }
+        }
+        let sorted = scoped.sorted { $0.sortDate > $1.sortDate }
         guard let selected = selectedOpponent, !selected.isEmpty else { return sorted }
         return sorted.filter { row in
             switch row {
@@ -1400,7 +1409,7 @@ struct DuelSummaryView: View {
         ScrollView {
             LazyVStack(spacing: 12) {
                 if allRows.isEmpty {
-                    Text(localizationManager.localizedString("No duel history yet"))
+                    Text(localizationManager.localizedString(focusedChallengeID == nil ? "No duel history yet" : "duel.reminder.missing"))
                         .foregroundColor(.secondary)
                         .padding(.top, 40)
                 } else {
@@ -1425,7 +1434,7 @@ struct DuelSummaryView: View {
         ScrollView {
             LazyVStack(spacing: 12) {
                 if filteredHistory.isEmpty {
-                    Text(localizationManager.localizedString("No duel history yet"))
+                    Text(localizationManager.localizedString(focusedChallengeID == nil ? "No duel history yet" : "duel.reminder.missing"))
                         .foregroundColor(.secondary)
                         .padding(.top, 40)
                 } else {
@@ -1443,6 +1452,9 @@ struct DuelSummaryView: View {
 
     @MainActor
     private func refreshDuelContent() async {
+        #if DEBUG
+        if CommandLine.arguments.contains("DuelNewsScreenshotQA") { return }
+        #endif
         guard !isRefreshingDuels else { return }
         isRefreshingDuels = true
         defer { isRefreshingDuels = false }

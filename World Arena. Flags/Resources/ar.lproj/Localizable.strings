@@ -1986,3 +1986,21 @@
 "duel.picker.friends" = "الأصدقاء";
 "duel.picker.search" = "البحث عن أصدقاء";
 "duel.picker.empty" = "لم يتم العثور على أصدقاء.";
+
+"auth.identity.link" = "ربط طريقة تسجيل الدخول";
+"auth.identity.linkHelp" = "سجّل الدخول عبر Apple أو Google لربطها بهذا الملف الشخصي. سيبقى تقدمك في هذا الحساب.";
+"auth.identity.lastLogin" = "تسجيل الدخول السابق: %@ · %@";
+"auth.identity.notFound" = "لا يوجد حساب مرتبط بطريقة الدخول هذه. استخدم طريقتك السابقة أو اختر التسجيل لإنشاء ملف شخصي منفصل.";
+"auth.identity.conflict" = "طريقة الدخول هذه مرتبطة بحساب آخر. استخدم طريقة الدخول الأصلية. لم يتم دمج الحسابات.";
+
+"Clear Statistics" = "مسح الإحصاءات";
+
+"Факт" = "معلومة";
+
+// Retrospective freeze repair
+"streak.freeze.repair_day" = "تجميد هذا اليوم";
+"streak.freeze.select_day" = "اختر يومًا فائتًا من التقويم. يحتاج كل يوم إلى تجميد واحد. يمكنك شراء التجميد بعد تفويت اليوم.";
+
+// Retrospective full streak repair
+"streak.freeze.restore_all" = "استعادة السلسلة كاملة";
+"streak.freeze.restore_all_help" = "غطِّ جميع الأيام الفائتة من أول لعبة مسجلة حتى أمس مقابل 3 تجميدات. أو اختر يومًا فائتًا واستخدم تجميدًا واحدًا. الأيام المجمدة لا تضيف ألعابًا أو XP.";

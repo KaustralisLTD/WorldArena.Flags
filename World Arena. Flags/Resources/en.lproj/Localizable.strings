@@ -2042,3 +2042,21 @@
 "duel.picker.friends" = "Friends";
 "duel.picker.search" = "Search friends";
 "duel.picker.empty" = "No friends found.";
+
+"auth.identity.link" = "Link a sign-in method";
+"auth.identity.linkHelp" = "Sign in with Apple or Google to link it to this profile. Your progress stays in this account.";
+"auth.identity.lastLogin" = "Previous sign-in: %@ · %@";
+"auth.identity.notFound" = "No account is linked to this sign-in. Use your previous method, or choose Register to create a separate profile.";
+"auth.identity.conflict" = "This sign-in belongs to another account. Use the original sign-in method. Accounts have not been merged.";
+
+"Clear Statistics" = "Clear Statistics";
+
+"Факт" = "Fact";
+
+// Retrospective freeze repair
+"streak.freeze.repair_day" = "Freeze this day";
+"streak.freeze.select_day" = "Select a missed day in the calendar. Each day costs one freeze. You can buy freezes after missing a day.";
+
+// Retrospective full streak repair
+"streak.freeze.restore_all" = "Restore the whole streak";
+"streak.freeze.restore_all_help" = "Cover all missed days from your first recorded game through yesterday for 3 freezes. Or select a missed day and use 1 freeze. Frozen days do not add games or XP.";

@@ -1,0 +1,4 @@
+const {test}=require('node:test'),assert=require('node:assert/strict');
+const {screens,validateDestination}=require('../news-routes');
+test('all supported screens validate, parameter routes require correct values',()=>{for(const screen of screens){const value={friend:'sspilberg',country:'UA',continent:'europe',duel:'challenge_123'}[screen];assert.equal(validateDestination({screen,...(value?{value}:{})}).screen,screen)}});
+test('reject arbitrary URLs, unknown screens and malformed destinations',()=>{for(const d of [null,[],{screen:'https://example.com'},{screen:'settings',url:'https://example.com'},{screen:'country',value:'ZZ'},{screen:'country',value:'../../file'},{screen:'friend'},{screen:'duel',value:'x/y'},{screen:'continent',value:'unknown'},{screen:'home',value:'extra'},{screen:'friend',value:'x\nspoof'}])assert.throws(()=>validateDestination(d))});

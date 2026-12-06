@@ -1,0 +1,53 @@
+{
+  "downloaded": "2026-12-02",
+  "attribution": "\u00a9 OpenStreetMap contributors",
+  "license": "ODbL 1.0",
+  "countries": [
+    "CXR",
+    "MAC",
+    "NRU",
+    "NFK",
+    "NIU"
+  ],
+  "simplificationMetres": 5,
+  "sources": [
+    {
+      "code": "NRU",
+      "file": "NRU-0.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=166.881993,-0.5768530000000001,166.983263,-0.46541099999999996",
+      "sha256": "f925962a7b7f9ed63d4b425d50e0fb636e6c13dd4f2e6ecb33f64b2c2a3662f4"
+    },
+    {
+      "code": "NFK",
+      "file": "NFK-0.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=167.88711999999998,-29.105010999999998,168.02134900000001,-28.972491",
+      "sha256": "7eab135a1daddb525387fee28cd83430a36aa3cf77d990ba080af973345e944a"
+    },
+    {
+      "code": "NIU",
+      "file": "NIU-0.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-169.97542900000002,-19.167755,-169.757908,-18.939044000000003",
+      "sha256": "13d66b273675e6d6347492fed42a992519ecd0b09c00f717df6086eb23fea741"
+    },
+    {
+      "file": "CXR.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=105.48,-10.60,105.78,-10.36",
+      "sha256": "7788439b8657efbaed21c5476150f455f53915db855bdcadb2ccf5f8b95fbfeb"
+    },
+    {
+      "file": "macau.osm.pbf",
+      "url": "https://download.geofabrik.de/asia/china/macau-latest.osm.pbf",
+      "sha256": "05585f1cb395a28c273e0184f23f3420872fb93a9de71c9bf2b5619ae20b74ed"
+    },
+    {
+      "file": "MAC.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/relation/1867188/full",
+      "sha256": "cfde76d6a3b2f9dc4c188de3d054339998507701f02feb53b968448ba236c0fd"
+    },
+    {
+      "file": "NFK-south.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=167.93,-29.14,168.00,-29.08",
+      "sha256": "99d1e927e33da102e3bd7cc65c142b1d2bcbd898e3c5010917ca1137a3a959df"
+    }
+  ]
+}

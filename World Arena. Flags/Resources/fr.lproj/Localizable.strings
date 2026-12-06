@@ -1981,3 +1981,21 @@
 "duel.picker.friends" = "Amis";
 "duel.picker.search" = "Rechercher des amis";
 "duel.picker.empty" = "Aucun ami trouvé.";
+
+"auth.identity.link" = "Associer un mode de connexion";
+"auth.identity.linkHelp" = "Connectez-vous avec Apple ou Google pour l’associer à ce profil. Votre progression restera sur ce compte.";
+"auth.identity.lastLogin" = "Connexion précédente : %@ · %@";
+"auth.identity.notFound" = "Aucun compte n’est associé à cette connexion. Utilisez votre ancien mode de connexion ou inscrivez-vous pour créer un profil distinct.";
+"auth.identity.conflict" = "Cette connexion appartient à un autre compte. Utilisez le mode de connexion initial. Les comptes n’ont pas été fusionnés.";
+
+"Clear Statistics" = "Effacer les statistiques";
+
+"Факт" = "Fait";
+
+// Retrospective freeze repair
+"streak.freeze.repair_day" = "Geler ce jour";
+"streak.freeze.select_day" = "Sélectionnez un jour manqué dans le calendrier. Chaque jour coûte un gel. Vous pouvez en acheter après une absence.";
+
+// Retrospective full streak repair
+"streak.freeze.restore_all" = "Restaurer toute la série";
+"streak.freeze.restore_all_help" = "Couvrez tous les jours manqués depuis votre première partie enregistrée jusqu’à hier pour 3 gels. Ou choisissez un jour manqué et utilisez 1 gel. Les jours gelés n’ajoutent ni parties ni XP.";

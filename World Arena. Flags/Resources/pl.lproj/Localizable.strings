@@ -1981,3 +1981,21 @@
 "duel.picker.friends" = "Znajomi";
 "duel.picker.search" = "Szukaj znajomych";
 "duel.picker.empty" = "Nie znaleziono znajomych.";
+
+"auth.identity.link" = "Połącz metodę logowania";
+"auth.identity.linkHelp" = "Zaloguj się przez Apple lub Google, aby połączyć tę metodę z profilem. Postępy pozostaną na tym koncie.";
+"auth.identity.lastLogin" = "Poprzednie logowanie: %@ · %@";
+"auth.identity.notFound" = "Z tą metodą logowania nie połączono konta. Użyj poprzedniej metody lub zarejestruj oddzielny profil.";
+"auth.identity.conflict" = "Ta metoda logowania należy do innego konta. Użyj pierwotnej metody. Konta nie zostały połączone.";
+
+"Clear Statistics" = "Wyczyść statystyki";
+
+"Факт" = "Ciekawostka";
+
+// Retrospective freeze repair
+"streak.freeze.repair_day" = "Zamroź ten dzień";
+"streak.freeze.select_day" = "Wybierz pominięty dzień w kalendarzu. Każdy dzień kosztuje jedno zamrożenie. Możesz kupić je po pominięciu dnia.";
+
+// Retrospective full streak repair
+"streak.freeze.restore_all" = "Przywróć całą serię";
+"streak.freeze.restore_all_help" = "Uzupełnij wszystkie pominięte dni od pierwszej zapisanej gry do wczoraj za 3 zamrożenia. Możesz też wybrać jeden pominięty dzień i użyć 1 zamrożenia. Zamrożone dni nie dodają gier ani XP.";

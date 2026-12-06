@@ -124,6 +124,10 @@ final class Flags_WorldUITests: XCTestCase {
         app.launch()
         let difficulty = app.buttons["duel.setup.difficulty"]
         XCTAssertTrue(difficulty.waitForExistence(timeout: 20))
+        XCTAssertTrue(difficulty.isHittable)
+        XCTAssertTrue(app.buttons["duel.setup.region"].isHittable)
+        XCTAssertTrue(app.buttons["duel.setup.start"].isHittable)
+        XCTAssertTrue(app.staticTexts["duel.metric.1"].isHittable)
         XCTAssertTrue(app.staticTexts["duel.metric.0"].waitForExistence(timeout: 10))
         difficulty.tap()
         app.buttons.containing(NSPredicate(format: "label CONTAINS %@", "Складний")).firstMatch.tap()

@@ -1,0 +1,61 @@
+{
+  "version": "8.0.8",
+  "build": "117",
+  "status": "IN_BETA_TESTING",
+  "sourceSHA256": "188ed4fd11a755ff2960ce44d9da960eb9839f09d9f942fb29578dae5a9fa6cf",
+  "verification": {
+    "swiftSyntax": "passed",
+    "diffWhitespace": "passed",
+    "standaloneNativePreview": "rendered with sample data",
+    "fullAppBuild": "release archive passed",
+    "uiTests": "not run in this release; native layout preview inspected; device testing requested",
+    "releaseArchive": "passed"
+  },
+  "upload": "succeeded",
+  "testflightNotes": {
+    "en": "Updated duel setup with region and difficulty selection for the challenger. Check the question count, time limit and the news button that opens Friends.",
+    "ru": "Обновлён экран дуэли с выбором региона и сложности для создателя. Проверьте число вопросов, время ответа и кнопку новости, открывающую друзей.",
+    "uk": "Оновлено екран дуелі з вибором регіону й складності для автора виклику. Перевірте кількість запитань, час відповіді та кнопку новини, що відкриває друзів.",
+    "es": "Pantalla de duelo renovada con selección de región y dificultad para quien crea el reto. Comprueba el número de preguntas, el tiempo y el botón de noticias que abre Amigos.",
+    "ca": "Pantalla de duel renovada amb selecció de regió i dificultat per a qui crea el repte. Comprova les preguntes, el temps i el botó de notícies que obre Amics.",
+    "fr": "Écran de duel revu avec choix de la région et de la difficulté pour le créateur du défi. Vérifiez le nombre de questions, le temps et le bouton des actualités qui ouvre les amis.",
+    "de": "Überarbeiteter Duellbildschirm mit Regions- und Schwierigkeitsauswahl für den Herausforderer. Bitte Fragenzahl, Zeitlimit und die Schaltfläche in den Neuigkeiten zum Öffnen der Freunde prüfen.",
+    "it": "Schermata duello aggiornata con scelta di regione e difficoltà per chi crea la sfida. Verifica numero di domande, tempo e pulsante delle novità che apre gli amici.",
+    "pt-BR": "Tela de duelo atualizada com seleção de região e dificuldade para quem cria o desafio. Confira o número de perguntas, o tempo e o botão da notícia que abre Amigos.",
+    "nl": "Vernieuwd duelscherm met regio- en moeilijkheidskeuze voor de uitdager. Controleer het aantal vragen, de tijd en de nieuwsknop die Vrienden opent.",
+    "pl": "Odświeżony ekran pojedynku z wyborem regionu i trudności dla twórcy wyzwania. Sprawdź liczbę pytań, czas oraz przycisk aktualności otwierający znajomych.",
+    "cs": "Upravená obrazovka duelu s výběrem regionu a obtížnosti pro autora výzvy. Ověřte počet otázek, čas a tlačítko novinky, které otevírá přátele.",
+    "sv": "Uppdaterad duellskärm med val av region och svårighetsgrad för utmanaren. Kontrollera antal frågor, tidsgräns och nyhetsknappen som öppnar Vänner.",
+    "tr": "Düello ekranı, meydan okumayı oluşturan kişi için bölge ve zorluk seçimiyle yenilendi. Soru sayısını, süreyi ve Arkadaşlar bölümünü açan haber düğmesini kontrol edin.",
+    "el": "Ανανεωμένη οθόνη μονομαχίας με επιλογή περιοχής και δυσκολίας για τον δημιουργό της πρόκλησης. Ελέγξτε τις ερωτήσεις, τον χρόνο και το κουμπί ειδήσεων που ανοίγει τους φίλους.",
+    "hu": "Megújult párbajképernyő régió- és nehézségválasztással a kihívó számára. Ellenőrizd a kérdések számát, az időt és a barátokat megnyitó hírgombot.",
+    "ro": "Ecran de duel actualizat, cu alegerea regiunii și dificultății pentru creatorul provocării. Verifică numărul de întrebări, timpul și butonul știrii care deschide prietenii.",
+    "ar": "تم تحديث شاشة المبارزة مع اختيار المنطقة والصعوبة لمن ينشئ التحدي. تحقق من عدد الأسئلة والوقت وزر الخبر الذي يفتح قسم الأصدقاء.",
+    "hi": "चुनौती बनाने वाले के लिए क्षेत्र और कठिनाई चुनने के विकल्पों के साथ द्वंद्व स्क्रीन अपडेट की गई है। प्रश्नों की संख्या, समय और दोस्तों का पेज खोलने वाला समाचार बटन जाँचें।",
+    "ja": "対戦画面を更新し、挑戦者が地域と難易度を選べるようにしました。問題数、制限時間、お知らせから友達を開くボタンをご確認ください。",
+    "ko": "대결 화면을 개선하고 도전 생성자가 지역과 난이도를 선택할 수 있도록 했습니다. 문제 수, 제한 시간, 친구 화면을 여는 소식 버튼을 확인해 주세요.",
+    "zh": "更新了对战准备页面，发起者可以选择地区和难度。请检查题目数量、答题时间以及打开好友页面的消息按钮。",
+    "zh-Hant": "更新了對戰準備頁面，發起者可以選擇地區和難度。請檢查題目數量、答題時間，以及開啟好友頁面的消息按鈕。",
+    "id": "Layar duel diperbarui dengan pilihan wilayah dan kesulitan untuk pembuat tantangan. Periksa jumlah soal, batas waktu, dan tombol berita yang membuka Teman.",
+    "vi": "Đã cập nhật màn hình đấu với lựa chọn khu vực và độ khó cho người tạo thử thách. Hãy kiểm tra số câu hỏi, thời gian và nút tin tức mở mục Bạn bè.",
+    "bn": "চ্যালেঞ্জ তৈরি করা খেলোয়াড়ের জন্য অঞ্চল ও কঠিনতার স্তর বাছাইয়ের সুবিধাসহ দ্বৈরথের পর্দা আপডেট করা হয়েছে। প্রশ্নের সংখ্যা, সময় এবং বন্ধুদের পৃষ্ঠা খোলার সংবাদ বোতাম পরীক্ষা করুন।",
+    "ta": "சவாலை உருவாக்குபவர் பகுதியையும் சிரம நிலையையும் தேர்ந்தெடுக்கும் வகையில் போட்டித் திரை புதுப்பிக்கப்பட்டுள்ளது. கேள்விகளின் எண்ணிக்கை, நேரம் மற்றும் நண்பர்கள் பக்கத்தைத் திறக்கும் செய்திப் பொத்தானைச் சரிபார்க்கவும்.",
+    "fil": "Na-update ang duel screen na may pagpili ng rehiyon at hirap para sa gumagawa ng hamon. Suriin ang bilang ng tanong, oras, at pindutan sa balita na nagbubukas ng Mga Kaibigan.",
+    "te": "సవాలును సృష్టించే వ్యక్తి ప్రాంతం, కష్టతర స్థాయిని ఎంచుకునేలా డ్యూయల్ స్క్రీన్ నవీకరించబడింది. ప్రశ్నల సంఖ్య, సమయం, స్నేహితుల పేజీని తెరిచే వార్త బటన్‌ను తనిఖీ చేయండి.",
+    "th": "ปรับปรุงหน้าดวล โดยผู้สร้างคำท้าสามารถเลือกภูมิภาคและความยากได้ โปรดตรวจสอบจำนวนคำถาม เวลา และปุ่มข่าวที่เปิดหน้าเพื่อน"
+  },
+  "archive": {
+    "path": "artifacts/release-8.0.8-117/Flags-8.0.8-117.xcarchive.zip",
+    "sha256": "e5e0abc30d8d6ec574cf36733903e54be90ca8a663c0c6f48fd9adbf2c9232fa"
+  },
+  "scope": [
+    "Preserves changes from previous TestFlight build",
+    "Balanced compact duel setup",
+    "Creator region and difficulty menus",
+    "Recipient setup remains locked",
+    "Live question count and time",
+    "Await challenge creation before start",
+    "Duel news screenshot and Friends action already deployed"
+  ],
+  "testflight": "docs/QA/testflight-8.0.8-117.json"
+}

@@ -168,16 +168,21 @@ class FriendsService: ObservableObject {
         await syncServerFriendCode(for: userProfile)
         let searchDelaysNs: [UInt64] = [0, 500_000_000, 1_500_000_000]
         var found: FriendFromAPI?
+        var lookupFailed = false
         for (i, pause) in searchDelaysNs.enumerated() {
             if i > 0 { try? await Task.sleep(nanoseconds: pause) }
             do {
                 found = try await DuelAPIService.shared.fetchUserByUsername(normalized)
+                lookupFailed = false
             } catch {
                 found = nil
+                lookupFailed = true
             }
             if found != nil { break }
         }
         guard let found else {
+            // A failed request does not establish that the user does not exist.
+            guard !lookupFailed else { return .addFailed }
             let fallback = await addFriend(by: normalized, to: userProfile)
             return fallback == .addFailed ? .userNotFound : fallback
         }

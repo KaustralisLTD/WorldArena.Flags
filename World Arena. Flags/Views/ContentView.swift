@@ -1837,11 +1837,12 @@ struct DuelAnnouncementView: View {
                 endPoint: .bottomTrailing
             )
             .ignoresSafeArea()
+            GeometryReader { geometry in
             ScrollView {
-                VStack(spacing: 22) {
+                VStack(spacing: geometry.size.height > 650 ? 24 : 14) {
                     VStack(spacing: 8) {
                         Text(localizationManager.localizedString("Duel announcement title").uppercased())
-                            .font(.system(size: 34, weight: .heavy, design: .rounded))
+                            .font(.system(size: 32, weight: .heavy, design: .rounded))
                             .foregroundStyle(
                                 LinearGradient(
                                     colors: [Color.orange, Color.red],
@@ -1857,54 +1858,23 @@ struct DuelAnnouncementView: View {
                                 y: isDark ? 6 : 3
                             )
                         Text(localizationManager.localizedString("Duel announcement subtitle"))
-                            .font(.system(size: 17, weight: .medium, design: .rounded))
+                            .font(.subheadline)
                             .foregroundColor(.secondary)
                             .multilineTextAlignment(.center)
-                            .lineSpacing(3)
+                            .lineSpacing(1)
                             .fixedSize(horizontal: false, vertical: true)
-                        if canEditSetup {
-                            VStack(spacing: 12) {
-                                Menu {
-                                    ForEach(GameState.Region.allCases.filter { $0 != .myMistakes }, id: \.self) { region in
-                                        Button(region.displayName) {
-                                            guard gameState.selectedRegions != [region] else { return }
-                                            availableQuestions = nil
-                                            gameState.selectedRegions = [region]
-                                            gameState.duelServerQuestionsCount = nil
-                                            gameState.duelQuestionsPayload = nil
-                                        }
-                                    }
-                                } label: {
-                                    Label("\(localizationManager.localizedString("Select Region")): \(duelRegionDisplay)", systemImage: "globe")
-                                }.accessibilityIdentifier("duel.setup.region")
-                                Menu {
-                                    ForEach(GameState.Difficulty.allCases, id: \.self) { difficulty in
-                                        Button(difficulty.displayName) {
-                                            gameState.selectedDifficulty = difficulty
-                                            gameState.duelServerQuestionsCount = nil
-                                            gameState.duelQuestionsPayload = nil
-                                        }.disabled(difficulty == .erudite && !gameState.isPremium)
-                                    }
-                                } label: {
-                                    Label(gameState.selectedDifficulty.displayName, systemImage: "slider.horizontal.3")
-                                }.accessibilityIdentifier("duel.setup.difficulty")
-                            }
-                            .buttonStyle(.bordered)
-                            .disabled(isStarting)
-                        } else {
-                            Text("\(duelRegionDisplay) · \(gameState.selectedDifficulty.displayName)")
-                                .font(.subheadline.weight(.semibold))
-                                .foregroundColor(.secondary)
-                                .multilineTextAlignment(.center)
-                        }
+
                     }
-                    .padding(.top, 36)
-                    .padding(.horizontal, 24)
+                    .padding(.top, 16)
+                    .padding(.horizontal, 20)
                     .opacity(headerAppeared ? 1 : 0)
                     .offset(y: headerAppeared ? 0 : 12)
                     .animation(.spring(response: 0.55, dampingFraction: 0.86), value: headerAppeared)
 
-                    duelPlayersCard
+                    duelPlayersCard(minHeight: geometry.size.height > 650 ? 180 : 140)
+                        .padding(.horizontal, 20)
+
+                    duelSetupControls
                         .padding(.horizontal, 20)
 
                     LazyVGrid(
@@ -1928,26 +1898,13 @@ struct DuelAnnouncementView: View {
                             symbol: "hourglass",
                             index: 1
                         )
-                        duelIntroMetricCard(
-                            title: user1Title,
-                            value: "\(user1Wins)",
-                            accent: Color(red: 0.35, green: 0.55, blue: 1.0),
-                            symbol: "trophy.fill",
-                            index: 2
-                        )
-                        duelIntroMetricCard(
-                            title: user2Title,
-                            value: "\(user2Wins)",
-                            accent: Color(red: 1.0, green: 0.35, blue: 0.38),
-                            symbol: "trophy.fill",
-                            index: 3
-                        )
                     }
                     .padding(.horizontal, 20)
 
-                    Color.clear.frame(height: 12)
                 }
-                .padding(.bottom, 8)
+                .padding(.bottom, 16)
+                .frame(minHeight: geometry.size.height, alignment: .center)
+            }
             }
             .safeAreaInset(edge: .bottom, spacing: 0) {
                 duelIntroBottomBar
@@ -1968,70 +1925,111 @@ struct DuelAnnouncementView: View {
         }
     }
 
-    private var duelPlayersCard: some View {
-        VStack(spacing: 12) {
-            VStack(spacing: 6) {
-                Text(localizationManager.localizedString("User 1"))
-                    .font(.system(size: 12, weight: .medium, design: .rounded))
-                    .foregroundColor(.secondary)
-                HStack(spacing: 12) {
-                    Text(challengerName)
-                        .font(.system(size: 24, weight: .heavy, design: .rounded))
-                        .foregroundColor(.primary)
-                        .lineLimit(1)
-                        .truncationMode(.tail)
-                    Spacer()
-                    HStack(spacing: 6) {
-                        Image(systemName: "trophy.fill")
-                            .font(.system(size: 16, weight: .bold))
-                            .foregroundColor(.orange)
-                        Text("\(user1Wins)")
-                            .font(.system(size: 18, weight: .heavy, design: .rounded))
-                            .foregroundColor(.orange)
+    @ViewBuilder
+    private var duelSetupControls: some View {
+        if canEditSetup {
+            VStack(spacing: 10) {
+                Menu {
+                    ForEach(GameState.Region.allCases.filter { $0 != .myMistakes }, id: \.self) { region in
+                        Button(region.displayName) {
+                            guard gameState.selectedRegions != [region] else { return }
+                            availableQuestions = nil
+                            gameState.selectedRegions = [region]
+                            gameState.duelServerQuestionsCount = nil
+                            gameState.duelQuestionsPayload = nil
+                        }
                     }
-                }
+                } label: {
+                    setupRow(title: "Region", value: duelRegionDisplay, symbol: "globe", editable: true)
+                }.accessibilityIdentifier("duel.setup.region")
+                Menu {
+                    ForEach(GameState.Difficulty.allCases, id: \.self) { difficulty in
+                        Button(difficulty.displayName) {
+                            gameState.selectedDifficulty = difficulty
+                            gameState.duelServerQuestionsCount = nil
+                            gameState.duelQuestionsPayload = nil
+                        }.disabled(difficulty == .erudite && !gameState.isPremium)
+                    }
+                } label: {
+                    setupRow(title: "Difficulty", value: gameState.selectedDifficulty.displayName, symbol: "slider.horizontal.3", editable: true)
+                }.accessibilityIdentifier("duel.setup.difficulty")
             }
-
-            Text("⚔︎")
-                .font(.system(size: 34, weight: .black))
-                .foregroundColor(.orange)
-
-            VStack(spacing: 6) {
-                Text(localizationManager.localizedString("User 2"))
-                    .font(.system(size: 12, weight: .medium, design: .rounded))
-                    .foregroundColor(.secondary)
-                HStack(spacing: 12) {
-                    Text(opponentName)
-                        .font(.system(size: 24, weight: .heavy, design: .rounded))
-                        .foregroundColor(.primary)
-                        .lineLimit(1)
-                        .truncationMode(.tail)
-                    Spacer()
-                    HStack(spacing: 6) {
-                        Image(systemName: "trophy.fill")
-                            .font(.system(size: 16, weight: .bold))
-                            .foregroundColor(.orange)
-                        Text("\(user2Wins)")
-                            .font(.system(size: 18, weight: .heavy, design: .rounded))
-                            .foregroundColor(.orange)
-                    }
-                }
+            .buttonStyle(.plain)
+            .disabled(isStarting)
+        } else {
+            VStack(spacing: 10) {
+                setupRow(title: "Region", value: duelRegionDisplay, symbol: "globe", editable: false)
+                setupRow(title: "Difficulty", value: gameState.selectedDifficulty.displayName, symbol: "slider.horizontal.3", editable: false)
             }
         }
-        .padding(22)
+    }
+
+    private func setupRow(title: String, value: String, symbol: String, editable: Bool) -> some View {
+        HStack(spacing: 12) {
+            Image(systemName: symbol)
+                .font(.title3.weight(.semibold))
+                .foregroundStyle(editable ? Color.blue : Color.secondary)
+                .frame(width: 32)
+            VStack(alignment: .leading, spacing: 3) {
+                Text(localizationManager.localizedString(title))
+                    .font(.caption).foregroundStyle(.secondary)
+                Text(value)
+                    .font(.headline).foregroundStyle(.primary)
+                    .multilineTextAlignment(.leading)
+            }
+            Spacer(minLength: 4)
+            Image(systemName: editable ? "chevron.up.chevron.down" : "lock.fill")
+                .font(.caption.weight(.bold))
+                .foregroundStyle(editable ? Color.blue : Color.secondary)
+        }
+        .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
+        .padding(.horizontal, 16)
+        .padding(.vertical, 8)
+        .background(Color.primary.opacity(0.055), in: RoundedRectangle(cornerRadius: 16))
+        .overlay(RoundedRectangle(cornerRadius: 16).strokeBorder(Color.primary.opacity(0.08), lineWidth: 1))
+        .contentShape(RoundedRectangle(cornerRadius: 16))
+    }
+
+    private func duelPlayersCard(minHeight: CGFloat) -> some View {
+        HStack(spacing: 8) {
+            duelPlayer(name: user1Title, wins: user1Wins, accent: .blue)
+            Image(systemName: "bolt.fill")
+                .font(.title3.weight(.bold))
+                .foregroundStyle(.orange)
+                .padding(10)
+                .background(.orange.opacity(0.12), in: Circle())
+                .accessibilityHidden(true)
+            duelPlayer(name: user2Title, wins: user2Wins, accent: .purple)
+        }
+        .padding(.vertical, 18)
+        .padding(.horizontal, 12)
+        .frame(minHeight: minHeight)
+        .background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 24, style: .continuous))
+        .overlay(RoundedRectangle(cornerRadius: 24).strokeBorder(Color.primary.opacity(0.1), lineWidth: 1))
+        .accessibilityIdentifier("duel.setup.players")
+    }
+
+    private func duelPlayer(name: String, wins: Int, accent: Color) -> some View {
+        VStack(spacing: 8) {
+            Text(String(name.prefix(1)).uppercased())
+                .font(.title3.weight(.bold))
+                .foregroundStyle(accent)
+                .frame(width: 54, height: 54)
+                .background(accent.opacity(0.14), in: RoundedRectangle(cornerRadius: 14))
+                .accessibilityHidden(true)
+            Text(name)
+                .font(.title3.weight(.semibold))
+                .foregroundStyle(.primary)
+                .lineLimit(2)
+                .multilineTextAlignment(.center)
+            Label("\(wins) · \(localizationManager.localizedString("Wins"))", systemImage: "trophy.fill")
+                .font(.subheadline.weight(.bold))
+                .monospacedDigit()
+                .foregroundStyle(.orange)
+                .accessibilityLabel("\(localizationManager.localizedString("Wins")): \(wins)")
+        }
         .frame(maxWidth: .infinity)
-        .background(
-            RoundedRectangle(cornerRadius: 20, style: .continuous)
-                .fill(.ultraThinMaterial)
-                .overlay(
-                    RoundedRectangle(cornerRadius: 20, style: .continuous)
-                        .stroke(Color.orange.opacity(isDark ? 0.35 : 0.25), lineWidth: 1)
-                )
-        )
-        .scaleEffect(cardsAppeared ? 1 : 0.94)
-        .opacity(cardsAppeared ? 1 : 0)
-        .offset(y: cardsAppeared ? 0 : 18)
-        .animation(.spring(response: 0.52, dampingFraction: 0.84).delay(0.05), value: cardsAppeared)
+        .accessibilityElement(children: .combine)
     }
 
     private var duelIntroBottomBar: some View {
@@ -2094,80 +2092,27 @@ struct DuelAnnouncementView: View {
         .animation(.spring(response: 0.5, dampingFraction: 0.88).delay(0.28), value: cardsAppeared)
     }
 
-    @ViewBuilder
     private func duelIntroMetricCard(title: String, value: String, accent: Color, symbol: String, index: Int) -> some View {
-        VStack(spacing: 16) {
-            ZStack {
-                Circle()
-                    .fill(
-                        RadialGradient(
-                            colors: [accent.opacity(isDark ? 0.42 : 0.28), accent.opacity(isDark ? 0.08 : 0.05)],
-                            center: .center,
-                            startRadius: 2,
-                            endRadius: 36
-                        )
-                    )
-                    .frame(width: 56, height: 56)
-                    .overlay(
-                        Circle()
-                            .strokeBorder(accent.opacity(isDark ? 0.35 : 0.45), lineWidth: 1)
-                    )
-                Image(systemName: symbol)
-                    .font(.system(size: 24, weight: .semibold))
-                    .foregroundStyle(
-                        LinearGradient(
-                            colors: [accent, accent.opacity(0.75)],
-                            startPoint: .top,
-                            endPoint: .bottom
-                        )
-                    )
-                    .symbolRenderingMode(.hierarchical)
+        VStack(alignment: .leading, spacing: 8) {
+            HStack(spacing: 8) {
+                Image(systemName: symbol).foregroundStyle(accent)
+                Text(value)
+                    .font(.title2.bold())
+                    .monospacedDigit()
+                    .accessibilityIdentifier("duel.metric.\(index)")
             }
             Text(title)
-                .font(.system(size: 16, weight: .semibold, design: .rounded))
-                .foregroundColor(.primary)
-                .multilineTextAlignment(.center)
-                .fixedSize(horizontal: false, vertical: true)
-            Text(value)
-                .accessibilityIdentifier("duel.metric.\(index)")
-                .font(.system(size: 26, weight: .heavy, design: .rounded))
-                .foregroundColor(.primary)
-                .multilineTextAlignment(.center)
-                .minimumScaleFactor(0.85)
+                .font(.caption.weight(.medium))
+                .foregroundStyle(.secondary)
                 .fixedSize(horizontal: false, vertical: true)
         }
-        .frame(maxWidth: .infinity, minHeight: 148)
-        .padding(.vertical, 22)
-        .padding(.horizontal, 12)
-        .background(
-            ZStack {
-                RoundedRectangle(cornerRadius: 24, style: .continuous)
-                    .fill(.ultraThinMaterial)
-                RoundedRectangle(cornerRadius: 24, style: .continuous)
-                    .strokeBorder(
-                        LinearGradient(
-                            colors: [
-                                accent.opacity(isDark ? 0.5 : 0.4),
-                                isDark ? Color.white.opacity(0.12) : Color.black.opacity(0.08)
-                            ],
-                            startPoint: .topLeading,
-                            endPoint: .bottomTrailing
-                        ),
-                        lineWidth: 1
-                    )
-            }
-        )
-        .shadow(color: Color.black.opacity(isDark ? 0.4 : 0.12), radius: isDark ? 18 : 10, x: 0, y: isDark ? 12 : 6)
-        .shadow(color: accent.opacity(isDark ? 0.18 : 0.12), radius: isDark ? 28 : 14, x: 0, y: isDark ? 16 : 8)
-        .scaleEffect(cardsAppeared ? 1 : 0.93)
-        .opacity(cardsAppeared ? 1 : 0)
-        .offset(y: cardsAppeared ? 0 : 20)
-        .animation(
-            .spring(response: 0.52, dampingFraction: 0.82)
-                .delay(Double(index) * 0.068),
-            value: cardsAppeared
-        )
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .padding(18)
+        .frame(minHeight: 100)
+        .background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 20))
+        .overlay(RoundedRectangle(cornerRadius: 20).strokeBorder(accent.opacity(0.22), lineWidth: 1))
     }
+
 }
 
 // MARK: - Баннер итога дуэли на главной (всплывающий блок, не за шторкой)

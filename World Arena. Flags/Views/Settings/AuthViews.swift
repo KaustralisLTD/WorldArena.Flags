@@ -18,6 +18,8 @@ private struct AuthScrollDismissKeyboardModifier: ViewModifier {
 }
 
 struct AuthGatewayView: View {
+    var linking = false
+    private var socialIntent: String { linking ? "link" : (mode == .register ? "create" : "login") }
     enum Mode: String, CaseIterable {
         case login = "Login"
         case register = "Register"
@@ -110,16 +112,24 @@ struct AuthGatewayView: View {
                         VStack(spacing: 8) {
                             Image(systemName: "bolt.fill")
                                 .font(.system(size: 48))
-                            Text(localizationManager.localizedString("Account login title"))
+                            Text(localizationManager.localizedString(linking ? "auth.identity.link" : "Account login title"))
                                 .font(.system(size: 28, weight: .bold, design: .rounded))
                                 .foregroundColor(.primary)
-                            Text(localizationManager.localizedString("Account login subtitle"))
+                            Text(localizationManager.localizedString(linking ? "auth.identity.linkHelp" : "Account login subtitle"))
                                 .font(.system(size: 14, weight: .medium))
                                 .foregroundColor(.secondary)
                                 .multilineTextAlignment(.center)
                         }
                         .padding(.top, 12)
 
+                        if !linking, let provider = auth.rememberedProvider, let name = auth.rememberedUsername {
+                            Text(String(format: localizationManager.localizedString("auth.identity.lastLogin"), name, provider == "apple" ? "Apple" : provider == "google" ? "Google" : "Email"))
+                                .font(.subheadline).multilineTextAlignment(.center)
+                                .padding().frame(maxWidth: .infinity)
+                                .background(Color.blue.opacity(0.1), in: RoundedRectangle(cornerRadius: 14))
+                                .accessibilityIdentifier("auth.lastLogin")
+                        }
+                        if !linking {
                         HStack(spacing: 10) {
                             modeChoiceButton(.login)
                             modeChoiceButton(.register)
@@ -230,6 +240,7 @@ struct AuthGatewayView: View {
                             .foregroundColor(.secondary)
                         }
 
+                        }
                         Divider().padding(.vertical, 6)
 
                         SignInWithAppleButton(.continue) { request in
@@ -352,14 +363,14 @@ struct AuthGatewayView: View {
                 errorText = "Apple sign in failed. Try again."
                 return
             }
-            let appleId = credential.user
-            let email = credential.email
+            guard let data = credential.identityToken, let identityToken = String(data: data, encoding: .utf8) else {
+                errorText = localizationManager.localizedString("friends.requests.error"); return
+            }
             let displayName = [credential.fullName?.givenName, credential.fullName?.familyName]
                 .compactMap { $0 }
                 .joined(separator: " ")
-            print("[Auth] Apple credential received, userId: \(appleId.prefix(8))..., email: \(email ?? "nil")")
             do {
-                try await auth.loginWithSocial(provider: "apple", providerUserId: appleId, email: email, displayName: displayName.isEmpty ? nil : displayName)
+                try await auth.loginWithSocial(provider: "apple", identityToken: identityToken, displayName: displayName.isEmpty ? nil : displayName, intent: socialIntent)
                 dismiss()
             } catch {
                 print("[Auth] Apple social-login API error: \(error.localizedDescription)")
@@ -372,14 +383,8 @@ struct AuthGatewayView: View {
     }
 
     private func loginWithGoogleEmail() async {
-        let normalized = googleEmail.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
-        guard normalized.contains("@") else { return }
-        do {
-            try await auth.loginWithSocial(provider: "google", providerUserId: normalized, email: normalized, displayName: nil)
-            dismiss()
-        } catch {
-            errorText = error.localizedDescription
-        }
+        // Never authenticate by an unverified email typed into a fallback prompt.
+        errorText = localizationManager.localizedString("friends.requests.error")
     }
 
     @MainActor
@@ -422,17 +427,18 @@ struct AuthGatewayView: View {
         do {
             let result = try await GIDSignIn.sharedInstance.signIn(withPresenting: presentingVC)
             let user = result.user
-            let providerUserId = user.userID ?? user.profile?.email.lowercased() ?? UUID().uuidString
-            let email = user.profile?.email
+            guard let identityToken = user.idToken?.tokenString else {
+                errorText = localizationManager.localizedString("friends.requests.error"); return
+            }
             let name = user.profile?.name
-            try await auth.loginWithSocial(provider: "google", providerUserId: providerUserId, email: email, displayName: name)
+            try await auth.loginWithSocial(provider: "google", identityToken: identityToken, displayName: name, intent: socialIntent)
             dismiss()
         } catch {
             errorText = error.localizedDescription
         }
         #else
         // fallback, если SDK GoogleSignIn не подключён в проекте
-        showGooglePrompt = true
+        errorText = localizationManager.localizedString("friends.requests.error")
         #endif
     }
 }

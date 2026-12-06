@@ -130,6 +130,21 @@ struct FlagsWorldApp: App {
         } else if CommandLine.arguments.contains("CountryAtlasQA") {
             CountryFactMap(coordinates: [49, 32], countryCode: "UKR", countryName: LocalizationManager.shared.localizedCountryDisplayName(iso2Code: "UA", englishFallback: "Ukraine"))
                 .padding(24)
+        } else if CommandLine.arguments.contains("FreezeCalendarQA") {
+            StreakCalendarView().environmentObject(UserProfile.shared)
+                .onAppear {
+                    let p = UserProfile.shared
+                    let cal = Calendar.current
+                    let today = cal.startOfDay(for: Date())
+                    let formatter = DateFormatter(); formatter.dateFormat = "yyyy-MM-dd"
+                    p.joinDate = cal.date(byAdding: .day, value: -100, to: today)!
+                    let playedRange = CommandLine.arguments.contains("FreezeLongGapQA") ? (-70 ... -31) : (-42 ... -3)
+                    p.playedDates = Set(playedRange.map { formatter.string(from: cal.date(byAdding: .day, value: $0, to: today)!) })
+                    p.playedDates.insert(formatter.string(from: today))
+                    p.frozenDates = []; p.streakFreezes = 3; p.streak = 1
+                    p.lastGameDate = today; p.freezeCheckedThrough = cal.date(byAdding: .day, value: -1, to: today)
+                    p.streakRecoveryLostChain = 40; p.pendingFreezeGiftID = nil
+                }
         } else if CommandLine.arguments.contains("GoogleSignInQA") {
             AuthGatewayView()
         } else if CommandLine.arguments.contains("FriendRemindersQA") {
@@ -155,14 +170,32 @@ struct FlagsWorldApp: App {
                         Friend(id: UUID(), username: name, avatar: "person.fill", level: 5, xp: xp, streak: 7, isOnline: false, joinDate: Date())
                     }
                 }
+        } else if CommandLine.arguments.contains("DuelNewsScreenshotQA") {
+            NavigationView { DuelSummaryView() }
+                .navigationViewStyle(.stack)
+                .frame(height: 600)
+                .overlay(alignment: .bottomTrailing) { Text("DEMO").font(.caption2.weight(.semibold)).foregroundStyle(.secondary).padding(10) }
+                .environmentObject(gameState)
+                .environmentObject(UserProfile.shared)
+                .onAppear {
+                    UserProfile.shared.username = "Alex"
+                    UserProfile.shared.outgoingDuelChallenges = []
+                    UserProfile.shared.incomingDuelChallenges = []
+                    gameState.duelHistory = [
+                        DuelHistoryEntry(id: "demo-1", opponentName: "Sofia", myScore: 20, opponentScore: 18, iWon: true, playedAt: Date(timeIntervalSince1970: 1796254200), duelChallengeId: "demo-1", myTimeMs: 68000, rivalTimeMs: 81000),
+                        DuelHistoryEntry(id: "demo-2", opponentName: "Leo", myScore: 15, opponentScore: 15, iWon: true, playedAt: Date(timeIntervalSince1970: 1796250600), duelChallengeId: "demo-2", myTimeMs: 54000, rivalTimeMs: 62000),
+                        DuelHistoryEntry(id: "demo-3", opponentName: "Sofia", myScore: 16, opponentScore: 19, iWon: false, playedAt: Date(timeIntervalSince1970: 1796247000), duelChallengeId: "demo-3", myTimeMs: 79000, rivalTimeMs: 71000)
+                    ]
+                }
         } else if CommandLine.arguments.contains("DuelSetupQA") {
             DuelAnnouncementView(gameState: gameState, onDismiss: {}, onStart: {})
+                .dynamicTypeSize(CommandLine.arguments.contains("DuelSetupLargeTextQA") ? .accessibility2 : .large)
                 .task {
                     gameState.selectedPlayMode = .duel
                     gameState.selectedRegions = [.europe]
                     gameState.selectedDifficulty = .easy
-                    gameState.duelChallengerName = "Preview"
-                    gameState.duelOpponentName = "Opponent"
+                    gameState.duelChallengerName = CommandLine.arguments.contains("StoreMediaCapture") ? "Alex" : "Preview"
+                    gameState.duelOpponentName = CommandLine.arguments.contains("StoreMediaCapture") ? "Sofia" : "Opponent"
                     gameState.duelRoleIsChallenger = !CommandLine.arguments.contains("DuelRecipientQA")
                     gameState.duelChallengeId = gameState.duelRoleIsChallenger ? nil : "preview-locked"
                     gameState.duelServerQuestionsCount = gameState.duelRoleIsChallenger ? nil : 12
@@ -699,12 +732,24 @@ private struct LearningCountryNavigationQA: View {
 #if DEBUG && targetEnvironment(simulator)
 private struct StoreCaptureGallery: View {
     @ObservedObject var gameState: GameState
-    @State private var page = 0
+    @State private var page = Int(UserDefaults.standard.string(forKey: "StoreCapturePage") ?? "0") ?? 0
     var body: some View {
         Group {
             switch page {
             case 0: LargeQuizPreview(gameState: gameState)
-            case 1: DuelResultsPreview()
+            case 1: DuelAnnouncementView(gameState: gameState, onDismiss: {}, onStart: {})
+                .task {
+                    gameState.selectedPlayMode = .duel
+                    gameState.selectedRegions = [.all]
+                    gameState.selectedDifficulty = .hard
+                    gameState.duelChallengerName = "Alex"
+                    gameState.duelOpponentName = "Sofia"
+                    gameState.duelRoleIsChallenger = true
+                    gameState.duelChallengeId = nil
+                    gameState.duelHistory = (0..<11).map { i in
+                        DuelHistoryEntry(id: "media-\(i)", opponentName: "Sofia", myScore: i < 10 ? 20 : 16, opponentScore: 18, iWon: i < 10, playedAt: Date(), duelChallengeId: "media-\(i)", myTimeMs: 68000, rivalTimeMs: 81000)
+                    }
+                }
             case 2: NavigationView { WorldProgressMapView() }.navigationViewStyle(.stack)
             case 3: NavigationView { AchievementsView() }.navigationViewStyle(.stack)
             case 4: NavigationView { MonthlyQuestsView() }.navigationViewStyle(.stack)
@@ -720,6 +765,26 @@ private struct StoreCaptureGallery: View {
             default: AvatarShopView()
             }
         }.environmentObject(UserProfile.shared).environmentObject(gameState)
+        .environment(\.layoutDirection, LocalizationManager.shared.currentBundleLanguageCode == "ar" ? .rightToLeft : .leftToRight)
+        .task {
+            guard CommandLine.arguments.contains("StoreCaptureBatch") else { return }
+            let directory = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0]
+            let ready = directory.appendingPathComponent("store-capture-ready.txt")
+            let ack = directory.appendingPathComponent("store-capture-ack.txt")
+            try? FileManager.default.removeItem(at: ready)
+            try? FileManager.default.removeItem(at: ack)
+            let language = LocalizationManager.shared.currentBundleLanguageCode
+            for index in 0..<10 {
+                guard !Task.isCancelled else { return }
+                page = index
+                try? await Task.sleep(nanoseconds: index == 0 ? 8_000_000_000 : 4_000_000_000)
+                let marker = "\(language):\(index)"
+                try? marker.write(to: ready, atomically: true, encoding: .utf8)
+                while !Task.isCancelled && (try? String(contentsOf: ack, encoding: .utf8)) != marker {
+                    try? await Task.sleep(nanoseconds: 200_000_000)
+                }
+            }
+        }
         .overlay(alignment: .topTrailing) {
             Button { page = (page + 1) % 10 } label: { Color.clear.frame(width: 44, height: 44).contentShape(Rectangle()) }
                 .accessibilityIdentifier("capture.next").accessibilityLabel("Next capture")

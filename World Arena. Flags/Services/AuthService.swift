@@ -38,10 +38,27 @@ final class AuthService: ObservableObject {
     private static let biometricEnabledKey = "auth.biometric.enabled.v1"
     private static let biometricRestoreKey = "auth.biometric.restore.v1"
 
+    private struct RememberedLogin: Codable { let provider: String; let username: String }
+    private static let rememberedLoginKey = "auth.remembered-login.v1"
+    @Published private(set) var rememberedProvider: String?
+    @Published private(set) var rememberedUsername: String?
+
+    private func rememberLogin(provider: String) {
+        guard let username = authUsername else { return }
+        rememberedProvider = provider; rememberedUsername = username
+        if let data = try? JSONEncoder().encode(RememberedLogin(provider: provider, username: username)) {
+            _ = KeychainStorage.save(data: data, forKey: Self.rememberedLoginKey)
+        }
+    }
+
     private let defaults: UserDefaults
 
     init(defaults: UserDefaults = .standard) {
         self.defaults = defaults
+        if let data = KeychainStorage.load(forKey: Self.rememberedLoginKey),
+           let saved = try? JSONDecoder().decode(RememberedLogin.self, from: data) {
+            rememberedProvider = saved.provider; rememberedUsername = saved.username
+        }
         requiresReauthentication = defaults.bool(forKey: "auth.requiresReauthentication")
         authToken = defaults.string(forKey: Self.tokenKey)
         authEmail = defaults.string(forKey: Self.emailKey)
@@ -49,7 +66,7 @@ final class AuthService: ObservableObject {
         lastLoginAt = defaults.object(forKey: Self.lastLoginAtKey) as? Date
         biometricEnabled = defaults.bool(forKey: Self.biometricEnabledKey)
         isAuthenticated = (authToken?.isEmpty == false)
-        isGuestMode = !isAuthenticated
+        isGuestMode = !isAuthenticated || UserDefaults.standard.bool(forKey: "auth.networkGuest.v1")
     }
 
     /// Есть ли сохранённые данные для входа по биометрии (после выхода).
@@ -69,10 +86,38 @@ final class AuthService: ObservableObject {
         return decoded
     }
 
+    private var guestSessionTask: Task<Void, Error>?
+
+    /// A guest has a server session, but no Apple/Google/email account is required.
+    func ensureGuestSession() async throws {
+        if isAuthenticated && !isGuestMode { return }
+        if let task = guestSessionTask { return try await task.value }
+        let task = Task { @MainActor in
+            let key = "guest.network.credential.v1"
+            let credential: String
+            if let data = KeychainStorage.load(forKey: key), let stored = String(data: data, encoding: .utf8) {
+                credential = stored
+            } else {
+                credential = (UUID().uuidString + UUID().uuidString).replacingOccurrences(of: "-", with: "").lowercased()
+                guard KeychainStorage.save(data: Data(credential.utf8), forKey: key) else {
+                    throw DuelAPIError.invalidResponse
+                }
+            }
+            let response = try await DuelAPIService.shared.openGuestSession(credential: credential)
+            // Do not overwrite an account if sign-in completed while the guest request was in flight.
+            guard !self.isAuthenticated || self.isGuestMode else { return }
+            self.applyAuth(response: response, guest: true)
+        }
+        guestSessionTask = task
+        defer { guestSessionTask = nil }
+        try await task.value
+    }
+
     func register(email: String, password: String, username: String?) async throws {
         let locale = LocalizationManager.shared.apiLanguageCode
         let result = try await DuelAPIService.shared.authRegister(email: email, password: password, username: username, localeCode: locale)
         applyAuth(response: result)
+        rememberLogin(provider: "email")
         if result.awardedRegistrationBonus {
             UserProfile.shared.addFBucks(3, reason: .registrationBonus)
         }
@@ -81,19 +126,17 @@ final class AuthService: ObservableObject {
     func login(email: String, password: String) async throws {
         let result = try await DuelAPIService.shared.authLogin(email: email, password: password)
         applyAuth(response: result)
+        rememberLogin(provider: "email")
     }
 
-    func loginWithSocial(provider: String, providerUserId: String, email: String?, displayName: String?) async throws {
-        let locale = LocalizationManager.shared.apiLanguageCode
+    func loginWithSocial(provider: String, identityToken: String, displayName: String?, intent: String = "login") async throws {
         let result = try await DuelAPIService.shared.authSocialLogin(
-            provider: provider,
-            providerUserId: providerUserId,
-            email: email,
-            displayName: displayName,
-            localeCode: locale
-        )
+            provider: provider, identityToken: identityToken, displayName: displayName,
+            intent: intent, token: intent == "link" ? authToken : nil,
+            localeCode: LocalizationManager.shared.apiLanguageCode)
         applyAuth(response: result)
-        if result.awardedRegistrationBonus {
+        rememberLogin(provider: provider)
+        if result.awardedRegistrationBonus == true {
             UserProfile.shared.addFBucks(3, reason: .registrationBonus)
         }
     }
@@ -172,7 +215,8 @@ final class AuthService: ObservableObject {
         defaults.set(true, forKey: "auth.requiresReauthentication")
     }
 
-    private func applyAuth(response: AuthResponse) {
+    private func applyAuth(response: AuthResponse, guest: Bool = false) {
+        UserDefaults.standard.set(guest, forKey: "auth.networkGuest.v1")
         requiresReauthentication = false
         defaults.set(false, forKey: "auth.requiresReauthentication")
         authToken = response.token
@@ -181,7 +225,7 @@ final class AuthService: ObservableObject {
         let now = Date()
         lastLoginAt = now
         isAuthenticated = true
-        isGuestMode = false
+        isGuestMode = guest
 
         defaults.set(response.token, forKey: Self.tokenKey)
         defaults.set(response.user.email, forKey: Self.emailKey)
@@ -190,7 +234,7 @@ final class AuthService: ObservableObject {
         if let friendCode = response.user.friendCode {
             defaults.set(friendCode, forKey: "user.serverFriendCode")
         }
-        if biometricEnabled {
+        if biometricEnabled && !guest {
             saveBiometricRestore(token: response.token, email: response.user.email ?? "", username: response.user.username)
         }
 

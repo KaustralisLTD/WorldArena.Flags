@@ -1986,3 +1986,21 @@
 "duel.picker.friends" = "友達";
 "duel.picker.search" = "友達を検索";
 "duel.picker.empty" = "友達が見つかりません。";
+
+"auth.identity.link" = "ログイン方法を連携";
+"auth.identity.linkHelp" = "AppleまたはGoogleでログインして、このプロフィールに連携します。進行状況は現在のアカウントに保持されます。";
+"auth.identity.lastLogin" = "前回のログイン：%@ · %@";
+"auth.identity.notFound" = "このログイン方法に連携されたアカウントはありません。以前の方法を使うか、登録を選んで別のプロフィールを作成してください。";
+"auth.identity.conflict" = "このログイン方法は別のアカウントに連携されています。元のログイン方法を使ってください。アカウントは統合されていません。";
+
+"Clear Statistics" = "統計を消去";
+
+"Факт" = "豆知識";
+
+// Retrospective freeze repair
+"streak.freeze.repair_day" = "この日をフリーズ";
+"streak.freeze.select_day" = "カレンダーでプレイしなかった日を選んでください。1日につきフリーズを1個使います。休んだ後でも購入できます。";
+
+// Retrospective full streak repair
+"streak.freeze.restore_all" = "連続記録をすべて復元";
+"streak.freeze.restore_all_help" = "最初に記録されたプレイ日から昨日までの未プレイ日を、フリーズ3個ですべて補えます。または、未プレイ日を選んでフリーズ1個を使えます。凍結した日はプレイ回数やXPに加算されません。";

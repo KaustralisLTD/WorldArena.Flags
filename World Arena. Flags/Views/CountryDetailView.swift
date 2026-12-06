@@ -290,7 +290,7 @@ struct CountryDetailView: View {
 
     private var editorialIntroduction: some View {
         Group {
-            if let story = CountryEditorialContent.story(code: countryCode, language: localizationManager.currentLocale.languageCode ?? "en") {
+            if let story = CountryEditorialContent.story(code: countryCode, language: localizationManager.currentBundleLanguageCode) {
                 VStack(alignment: .leading, spacing: 12) {
                     Text(localizationManager.localizedString("learning.country.discover"))
                         .font(.title3.weight(.bold))
@@ -480,7 +480,7 @@ struct CountryDetailView: View {
 
     private var interestingFactsSection: some View {
         VStack(alignment: .leading, spacing: 16) {
-            if let facts = CountryReadingLibrary.facts(code: countryCode, language: localizationManager.currentLocale.languageCode ?? "en"), !facts.items.isEmpty {
+            if let facts = CountryReadingLibrary.facts(code: countryCode, language: localizationManager.currentBundleLanguageCode), !facts.items.isEmpty {
                 Text(localizationManager.localizedString("Интересные факты"))
                     .font(.title3.bold())
                 ForEach(Array(facts.items.enumerated()), id: \.offset) { index, fact in
@@ -495,7 +495,7 @@ struct CountryDetailView: View {
     }
 
     private var anthemStory: CountryAnthemStory? {
-        CountryReadingLibrary.anthem(code: countryCode, language: localizationManager.currentLocale.languageCode ?? "en")
+        CountryReadingLibrary.anthem(code: countryCode, language: localizationManager.currentBundleLanguageCode)
     }
 
     private func getFactIcon(for index: Int) -> String {
