@@ -77,11 +77,11 @@ const nextConfig = {
   
   // Static export configuration
   output: 'export',
-  distDir: 'out',
+  distDir: '.next',
   
   // Disable type checking during build to speed up
   typescript: {
-    ignoreBuildErrors: true,
+    ignoreBuildErrors: false,
   },
   
   // Disable ESLint during build to speed up

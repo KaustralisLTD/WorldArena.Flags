@@ -71,3 +71,18 @@ Server/flags-server-diagnostics.txt
 reports/
 __pycache__/
 *.pyc
+
+# Additional website exclusions
+# Local dependencies, outputs and private release diagnostics
+**/node_modules/
+**/.next/
+**/out/
+*.tsbuildinfo
+.remotion/
+.worktrees/
+Capitals.Repository/
+Server/data/
+Server/*diagnostics.txt
+worldarena/deployment/*.tar.gz
+web/public/sw.js
+web/public/workbox-*.js

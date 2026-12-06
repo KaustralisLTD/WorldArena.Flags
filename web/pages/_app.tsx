@@ -1,10 +1,27 @@
+import {normalizeLanguage} from '../src/lib/siteLocales';
 import type { AppProps } from 'next/app';
 import Head from 'next/head';
+import { useGameStore } from '../src/lib/gameStore';
 import { useEffect } from 'react';
 import { Toaster } from 'react-hot-toast';
 import '../styles/globals.css';
 
 export default function App({ Component, pageProps }: AppProps) {
+  const language = useGameStore(state => state.language);
+  const theme = useGameStore(state => state.theme);
+  useEffect(()=>{const cookie=document.cookie.split('; ').find(x=>x.startsWith('wa_language='))?.split('=')[1];if(cookie)useGameStore.getState().setLanguage(normalizeLanguage(decodeURIComponent(cookie)))},[]);
+  useEffect(()=>{const value=normalizeLanguage(language);document.documentElement.lang=value;document.documentElement.dir=value==='ar'?'rtl':'ltr';document.cookie='wa_language='+encodeURIComponent(value)+';path=/;max-age=31536000;SameSite=Lax'},[language]);
+  useEffect(() => {
+    const media = window.matchMedia('(prefers-color-scheme: dark)');
+    const apply = () => {
+      const dark = theme === 'dark' || (theme === 'system' && media.matches);
+      document.documentElement.classList.toggle('dark', dark);
+      document.documentElement.style.colorScheme = dark ? 'dark' : 'light';
+    };
+    apply();
+    media.addEventListener('change', apply);
+    return () => media.removeEventListener('change', apply);
+  }, [theme]);
   useEffect(() => {
     // Register service worker
     if ('serviceWorker' in navigator && process.env.NODE_ENV === 'production') {
@@ -89,13 +106,6 @@ export default function App({ Component, pageProps }: AppProps) {
         <meta name="format-detection" content="telephone=no" />
         <meta name="mobile-web-app-capable" content="yes" />
 
-        {/* Fonts */}
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
-          rel="stylesheet"
-        />
       </Head>
 
       <div className="min-h-screen bg-gray-50 dark:bg-gray-900">

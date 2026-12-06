@@ -1,3 +1,4 @@
+import {getSiteCopy} from './siteLocales';
 export interface Translations {
   // App
   appTitle: string;
@@ -1065,6 +1066,6 @@ export const translations: Record<string, Translations> = {
 };
 
 export function useTranslation(language: string = 'ru') {
-  const t = translations[language] || translations.ru;
+  const t = getSiteCopy(language).ui;
   return { t };
 } 

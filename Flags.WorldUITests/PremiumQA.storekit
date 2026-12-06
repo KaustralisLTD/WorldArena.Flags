@@ -1,0 +1,78 @@
+{
+  "identifier": "PremiumQA",
+  "nonRenewingSubscriptions": [],
+  "products": [],
+  "settings": {
+    "_applicationInternalID": "6744296834",
+    "_developerTeamID": "",
+    "_failTransactionsEnabled": false,
+    "_locale": "en_US",
+    "_storefront": "USA",
+    "_storeKitErrors": []
+  },
+  "subscriptionGroups": [
+    {
+      "id": "21772046",
+      "localizations": [],
+      "name": "Premium",
+      "subscriptions": [
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "4.00",
+          "familyShareable": false,
+          "groupNumber": 1,
+          "internalID": "Monthly",
+          "introductoryOffer": {
+            "internalID": "MonthlyTrial",
+            "numberOfPeriods": 1,
+            "paymentMode": "free",
+            "subscriptionPeriod": "P1W"
+          },
+          "localizations": [
+            {
+              "description": "Unlimited hearts and premium learning tools",
+              "displayName": "Monthly Premium",
+              "locale": "en_US"
+            }
+          ],
+          "productID": "WorldArena.Flags.MonthPremium2025",
+          "recurringSubscriptionPeriod": "P1M",
+          "referenceName": "Monthly Premium",
+          "subscriptionGroupID": "21772046",
+          "type": "RecurringSubscription"
+        },
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "19.99",
+          "familyShareable": false,
+          "groupNumber": 1,
+          "internalID": "Yearly",
+          "introductoryOffer": {
+            "internalID": "YearlyTrial",
+            "numberOfPeriods": 1,
+            "paymentMode": "free",
+            "subscriptionPeriod": "P1W"
+          },
+          "localizations": [
+            {
+              "description": "Unlimited hearts and premium learning tools",
+              "displayName": "Yearly Premium",
+              "locale": "en_US"
+            }
+          ],
+          "productID": "WorldArena.Flags.YearlyPremium2025",
+          "recurringSubscriptionPeriod": "P1Y",
+          "referenceName": "Yearly Premium",
+          "subscriptionGroupID": "21772046",
+          "type": "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}
