@@ -1,0 +1,617 @@
+{
+  "id": "WeeklyNeighboursUK",
+  "source_text": "Вони справді сусіди. Чи має Норвегія сухопутний кордон із Росією? Так. Дивитися треба далеко на північний схід. Там країни межують приблизно на ста дев’яноста восьми кілометрах. Фінляндія не розділяє їх повністю. Карта центральної Європи приховує цей зв’язок: потрібна ділянка розташована набагато північніше. Надішли карту любителю географічних суперечок.",
+  "transcript": "Вони справді сусіди. Чи має Норвегія сухопутний кордон із Росією? Так. Дивитися треба далеко на Північний Схід. Там країни межують приблизно на 198 кілометрах. Фінляндія не розділяє їх повністю. Карта Центральної Європи приховує цей зв 'язок. Потрібна ділянка розташована набагато північніше. Надійшли карту любителю географічних суперечок.",
+  "word_similarity": 0.903,
+  "recognized_words": [
+    {
+      "text": "Вони",
+      "start": 0.0,
+      "end": 0.3,
+      "probability": 0.7191346734762192
+    },
+    {
+      "text": "справді",
+      "start": 0.56,
+      "end": 1.18,
+      "probability": 0.8731396595637003
+    },
+    {
+      "text": "сусіди.",
+      "start": 1.18,
+      "end": 1.74,
+      "probability": 0.9373494982719421
+    },
+    {
+      "text": "Чи",
+      "start": 2.46,
+      "end": 2.74,
+      "probability": 0.7069083452224731
+    },
+    {
+      "text": "має",
+      "start": 2.74,
+      "end": 3.0,
+      "probability": 0.986463338136673
+    },
+    {
+      "text": "Норвегія",
+      "start": 3.0,
+      "end": 3.64,
+      "probability": 0.9717419028282166
+    },
+    {
+      "text": "сухопутний",
+      "start": 3.64,
+      "end": 4.3,
+      "probability": 0.8090033769607544
+    },
+    {
+      "text": "кордон",
+      "start": 4.3,
+      "end": 4.72,
+      "probability": 0.8256428837776184
+    },
+    {
+      "text": "із",
+      "start": 4.72,
+      "end": 4.86,
+      "probability": 0.7631288170814514
+    },
+    {
+      "text": "Росією?",
+      "start": 4.86,
+      "end": 5.46,
+      "probability": 0.8621325641870499
+    },
+    {
+      "text": "Так.",
+      "start": 6.0,
+      "end": 6.32,
+      "probability": 0.9314917922019958
+    },
+    {
+      "text": "Дивитися",
+      "start": 7.16,
+      "end": 7.82,
+      "probability": 0.9541371613740921
+    },
+    {
+      "text": "треба",
+      "start": 7.82,
+      "end": 8.16,
+      "probability": 0.9672022759914398
+    },
+    {
+      "text": "далеко",
+      "start": 8.16,
+      "end": 8.54,
+      "probability": 0.9796757698059082
+    },
+    {
+      "text": "на",
+      "start": 8.54,
+      "end": 8.68,
+      "probability": 0.993606686592102
+    },
+    {
+      "text": "Північний",
+      "start": 8.68,
+      "end": 9.18,
+      "probability": 0.881681501865387
+    },
+    {
+      "text": "Схід.",
+      "start": 9.18,
+      "end": 9.52,
+      "probability": 0.8358759085337321
+    },
+    {
+      "text": "Там",
+      "start": 10.18,
+      "end": 10.42,
+      "probability": 0.98322993516922
+    },
+    {
+      "text": "країни",
+      "start": 10.42,
+      "end": 10.9,
+      "probability": 0.9977415402730306
+    },
+    {
+      "text": "межують",
+      "start": 10.9,
+      "end": 11.48,
+      "probability": 0.9751371592283249
+    },
+    {
+      "text": "приблизно",
+      "start": 11.48,
+      "end": 11.98,
+      "probability": 0.9980955918629965
+    },
+    {
+      "text": "на",
+      "start": 11.98,
+      "end": 12.12,
+      "probability": 0.9920849204063416
+    },
+    {
+      "text": "198",
+      "start": 12.12,
+      "end": 12.88,
+      "probability": 0.9434841275215149
+    },
+    {
+      "text": "кілометрах.",
+      "start": 12.88,
+      "end": 14.22,
+      "probability": 0.8354045152664185
+    },
+    {
+      "text": "Фінляндія",
+      "start": 15.12,
+      "end": 15.82,
+      "probability": 0.9735754728317261
+    },
+    {
+      "text": "не",
+      "start": 15.82,
+      "end": 16.0,
+      "probability": 0.9967555403709412
+    },
+    {
+      "text": "розділяє",
+      "start": 16.0,
+      "end": 16.54,
+      "probability": 0.9938586235046387
+    },
+    {
+      "text": "їх",
+      "start": 16.54,
+      "end": 16.78,
+      "probability": 0.994581401348114
+    },
+    {
+      "text": "повністю.",
+      "start": 16.78,
+      "end": 17.36,
+      "probability": 0.9938960671424866
+    },
+    {
+      "text": "Карта",
+      "start": 17.96,
+      "end": 18.34,
+      "probability": 0.952608197927475
+    },
+    {
+      "text": "Центральної",
+      "start": 18.34,
+      "end": 18.98,
+      "probability": 0.8916278719902039
+    },
+    {
+      "text": "Європи",
+      "start": 18.98,
+      "end": 19.48,
+      "probability": 0.9832504391670227
+    },
+    {
+      "text": "приховує",
+      "start": 19.48,
+      "end": 20.18,
+      "probability": 0.9839818030595779
+    },
+    {
+      "text": "цей",
+      "start": 20.18,
+      "end": 20.42,
+      "probability": 0.9979930818080902
+    },
+    {
+      "text": "зв",
+      "start": 20.42,
+      "end": 20.58,
+      "probability": 0.9540202021598816
+    },
+    {
+      "text": "'язок.",
+      "start": 20.58,
+      "end": 20.86,
+      "probability": 0.9938833316167196
+    },
+    {
+      "text": "Потрібна",
+      "start": 21.36,
+      "end": 21.86,
+      "probability": 0.9691023081541061
+    },
+    {
+      "text": "ділянка",
+      "start": 21.86,
+      "end": 22.36,
+      "probability": 0.9766353011131287
+    },
+    {
+      "text": "розташована",
+      "start": 22.36,
+      "end": 23.36,
+      "probability": 0.862992662191391
+    },
+    {
+      "text": "набагато",
+      "start": 23.36,
+      "end": 24.14,
+      "probability": 0.8990408976872762
+    },
+    {
+      "text": "північніше.",
+      "start": 24.14,
+      "end": 24.9,
+      "probability": 0.861460288365682
+    },
+    {
+      "text": "Надійшли",
+      "start": 26.08,
+      "end": 26.64,
+      "probability": 0.9302971661090851
+    },
+    {
+      "text": "карту",
+      "start": 26.64,
+      "end": 27.04,
+      "probability": 0.976874589920044
+    },
+    {
+      "text": "любителю",
+      "start": 27.04,
+      "end": 27.52,
+      "probability": 0.7560641864935557
+    },
+    {
+      "text": "географічних",
+      "start": 27.52,
+      "end": 28.26,
+      "probability": 0.9770671725273132
+    },
+    {
+      "text": "суперечок.",
+      "start": 28.26,
+      "end": 28.86,
+      "probability": 0.9878305643796921
+    }
+  ],
+  "captions": [
+    {
+      "text": "Вони",
+      "startMs": 0.0,
+      "endMs": 560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " справді",
+      "startMs": 560.0,
+      "endMs": 1180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сусіди.",
+      "startMs": 1180.0,
+      "endMs": 2460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Чи",
+      "startMs": 2460.0,
+      "endMs": 2740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " має",
+      "startMs": 2740.0,
+      "endMs": 3000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Норвегія",
+      "startMs": 3000.0,
+      "endMs": 3640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сухопутний",
+      "startMs": 3640.0,
+      "endMs": 4300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " кордон",
+      "startMs": 4300.0,
+      "endMs": 4720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " із",
+      "startMs": 4720.0,
+      "endMs": 4860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Росією?",
+      "startMs": 4860.0,
+      "endMs": 6000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Так.",
+      "startMs": 6000.0,
+      "endMs": 7160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Дивитися",
+      "startMs": 7160.0,
+      "endMs": 7820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " треба",
+      "startMs": 7820.0,
+      "endMs": 8160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " далеко",
+      "startMs": 8160.0,
+      "endMs": 8540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 8540.0,
+      "endMs": 8680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " північний",
+      "startMs": 8680.0,
+      "endMs": 9180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " схід.",
+      "startMs": 9180.0,
+      "endMs": 10180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Там",
+      "startMs": 10180.0,
+      "endMs": 10420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " країни",
+      "startMs": 10420.0,
+      "endMs": 10900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " межують",
+      "startMs": 10900.0,
+      "endMs": 11480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " приблизно",
+      "startMs": 11480.0,
+      "endMs": 11980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 11980.0,
+      "endMs": 12120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ста",
+      "startMs": 12120.0,
+      "endMs": 12373.333333333334,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " дев’яноста",
+      "startMs": 12373.333333333334,
+      "endMs": 12626.666666666666,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " восьми",
+      "startMs": 12626.666666666666,
+      "endMs": 12880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " кілометрах.",
+      "startMs": 12880.0,
+      "endMs": 15120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Фінляндія",
+      "startMs": 15120.0,
+      "endMs": 15820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 15820.0,
+      "endMs": 16000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " розділяє",
+      "startMs": 16000.0,
+      "endMs": 16540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " їх",
+      "startMs": 16540.0,
+      "endMs": 16780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " повністю.",
+      "startMs": 16780.0,
+      "endMs": 17960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Карта",
+      "startMs": 17960.0,
+      "endMs": 18340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " центральної",
+      "startMs": 18340.0,
+      "endMs": 18980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Європи",
+      "startMs": 18980.0,
+      "endMs": 19480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " приховує",
+      "startMs": 19480.0,
+      "endMs": 20180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " цей",
+      "startMs": 20180.0,
+      "endMs": 20420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " зв’язок:",
+      "startMs": 20420.0,
+      "endMs": 21360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " потрібна",
+      "startMs": 21360.0,
+      "endMs": 21860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ділянка",
+      "startMs": 21860.0,
+      "endMs": 22360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " розташована",
+      "startMs": 22360.0,
+      "endMs": 23360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " набагато",
+      "startMs": 23360.0,
+      "endMs": 24140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " північніше.",
+      "startMs": 24140.0,
+      "endMs": 26080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Надішли",
+      "startMs": 26080.0,
+      "endMs": 26640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " карту",
+      "startMs": 26640.0,
+      "endMs": 27040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " любителю",
+      "startMs": 27040.0,
+      "endMs": 27520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " географічних",
+      "startMs": 27520.0,
+      "endMs": 28260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " суперечок.",
+      "startMs": 28260.0,
+      "endMs": 29200.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 29.2,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

@@ -1,0 +1,550 @@
+{
+  "id": "WeeklyElementsUK",
+  "source_text": "Лід і вогонь. Прапор. Яка країна пов’язала синій, білий і червоний зі своєю природою? Ісландія. Червоний хрест розташований усередині білого. Автор прапора пов’язував кольори із синявою гір, льодом і вогнем. Знайома палітра набула місцевого сенсу на острові льодовиків і вулканів.",
+  "transcript": "Лід і вогонь, прапор, яка країна пов 'язала синій, білий і червоний зі своєю природою. Ісландія, червоний хрест розташований у середині білого. Автор прапора пов 'язував кольори із синявою гір, льодом і вогнем. Знайома палітра набула низцевого сенсу на острові льодовиків і вулканів.",
+  "word_similarity": 0.867,
+  "recognized_words": [
+    {
+      "text": "Лід",
+      "start": 0.0,
+      "end": 0.38,
+      "probability": 0.7750838994979858
+    },
+    {
+      "text": "і",
+      "start": 0.38,
+      "end": 0.84,
+      "probability": 0.771885335445404
+    },
+    {
+      "text": "вогонь,",
+      "start": 0.84,
+      "end": 1.32,
+      "probability": 0.9301520784695944
+    },
+    {
+      "text": "прапор,",
+      "start": 1.78,
+      "end": 2.3,
+      "probability": 0.8663447499275208
+    },
+    {
+      "text": "яка",
+      "start": 2.8,
+      "end": 3.22,
+      "probability": 0.9795399606227875
+    },
+    {
+      "text": "країна",
+      "start": 3.22,
+      "end": 3.72,
+      "probability": 0.9969743887583414
+    },
+    {
+      "text": "пов",
+      "start": 3.72,
+      "end": 3.94,
+      "probability": 0.9956076741218567
+    },
+    {
+      "text": "'язала",
+      "start": 3.94,
+      "end": 4.38,
+      "probability": 0.9961439768473307
+    },
+    {
+      "text": "синій,",
+      "start": 4.38,
+      "end": 4.96,
+      "probability": 0.7570632696151733
+    },
+    {
+      "text": "білий",
+      "start": 5.18,
+      "end": 5.58,
+      "probability": 0.803641751408577
+    },
+    {
+      "text": "і",
+      "start": 5.58,
+      "end": 5.78,
+      "probability": 0.8882874250411987
+    },
+    {
+      "text": "червоний",
+      "start": 5.78,
+      "end": 6.42,
+      "probability": 0.9586909214655558
+    },
+    {
+      "text": "зі",
+      "start": 6.42,
+      "end": 6.9,
+      "probability": 0.7856239676475525
+    },
+    {
+      "text": "своєю",
+      "start": 6.9,
+      "end": 7.34,
+      "probability": 0.9664721091588339
+    },
+    {
+      "text": "природою.",
+      "start": 7.34,
+      "end": 7.92,
+      "probability": 0.9222101370493571
+    },
+    {
+      "text": "Ісландія,",
+      "start": 8.64,
+      "end": 9.32,
+      "probability": 0.888081967830658
+    },
+    {
+      "text": "червоний",
+      "start": 9.96,
+      "end": 10.52,
+      "probability": 0.9766189654668173
+    },
+    {
+      "text": "хрест",
+      "start": 10.52,
+      "end": 10.96,
+      "probability": 0.9400543371836344
+    },
+    {
+      "text": "розташований",
+      "start": 10.96,
+      "end": 11.94,
+      "probability": 0.9030775427818298
+    },
+    {
+      "text": "у",
+      "start": 11.94,
+      "end": 12.18,
+      "probability": 0.5872411131858826
+    },
+    {
+      "text": "середині",
+      "start": 12.18,
+      "end": 12.74,
+      "probability": 0.8926303386688232
+    },
+    {
+      "text": "білого.",
+      "start": 12.74,
+      "end": 13.18,
+      "probability": 0.7494026819864908
+    },
+    {
+      "text": "Автор",
+      "start": 13.96,
+      "end": 14.36,
+      "probability": 0.993532657623291
+    },
+    {
+      "text": "прапора",
+      "start": 14.36,
+      "end": 14.86,
+      "probability": 0.9341731667518616
+    },
+    {
+      "text": "пов",
+      "start": 14.86,
+      "end": 15.34,
+      "probability": 0.9845308065414429
+    },
+    {
+      "text": "'язував",
+      "start": 15.34,
+      "end": 15.84,
+      "probability": 0.9984452873468399
+    },
+    {
+      "text": "кольори",
+      "start": 15.84,
+      "end": 16.4,
+      "probability": 0.9237903207540512
+    },
+    {
+      "text": "із",
+      "start": 16.4,
+      "end": 16.76,
+      "probability": 0.9347264170646667
+    },
+    {
+      "text": "синявою",
+      "start": 16.76,
+      "end": 17.34,
+      "probability": 0.8674816886583964
+    },
+    {
+      "text": "гір,",
+      "start": 17.34,
+      "end": 17.7,
+      "probability": 0.9918470978736877
+    },
+    {
+      "text": "льодом",
+      "start": 18.08,
+      "end": 18.54,
+      "probability": 0.9720386862754822
+    },
+    {
+      "text": "і",
+      "start": 18.54,
+      "end": 18.92,
+      "probability": 0.8511255383491516
+    },
+    {
+      "text": "вогнем.",
+      "start": 18.92,
+      "end": 19.28,
+      "probability": 0.9911331534385681
+    },
+    {
+      "text": "Знайома",
+      "start": 19.92,
+      "end": 20.64,
+      "probability": 0.9760023832321167
+    },
+    {
+      "text": "палітра",
+      "start": 20.64,
+      "end": 21.14,
+      "probability": 0.9078252116839091
+    },
+    {
+      "text": "набула",
+      "start": 21.14,
+      "end": 21.9,
+      "probability": 0.9773647785186768
+    },
+    {
+      "text": "низцевого",
+      "start": 21.9,
+      "end": 22.52,
+      "probability": 0.7186080614725748
+    },
+    {
+      "text": "сенсу",
+      "start": 22.52,
+      "end": 23.06,
+      "probability": 0.9765619238217672
+    },
+    {
+      "text": "на",
+      "start": 23.06,
+      "end": 23.44,
+      "probability": 0.9944556355476379
+    },
+    {
+      "text": "острові",
+      "start": 23.44,
+      "end": 24.0,
+      "probability": 0.9511326750119528
+    },
+    {
+      "text": "льодовиків",
+      "start": 24.0,
+      "end": 24.7,
+      "probability": 0.9732062617937723
+    },
+    {
+      "text": "і",
+      "start": 24.7,
+      "end": 25.02,
+      "probability": 0.9254833459854126
+    },
+    {
+      "text": "вулканів.",
+      "start": 25.02,
+      "end": 25.6,
+      "probability": 0.9909077525138855
+    }
+  ],
+  "captions": [
+    {
+      "text": "Лід",
+      "startMs": 0.0,
+      "endMs": 380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " і",
+      "startMs": 380.0,
+      "endMs": 840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вогонь.",
+      "startMs": 840.0,
+      "endMs": 1780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Прапор.",
+      "startMs": 1780.0,
+      "endMs": 2800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Яка",
+      "startMs": 2800.0,
+      "endMs": 3220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " країна",
+      "startMs": 3220.0,
+      "endMs": 3720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " пов’язала",
+      "startMs": 3720.0,
+      "endMs": 4380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " синій,",
+      "startMs": 4380.0,
+      "endMs": 5180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " білий",
+      "startMs": 5180.0,
+      "endMs": 5580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " і",
+      "startMs": 5580.0,
+      "endMs": 5780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " червоний",
+      "startMs": 5780.0,
+      "endMs": 6420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " зі",
+      "startMs": 6420.0,
+      "endMs": 6900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " своєю",
+      "startMs": 6900.0,
+      "endMs": 7340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " природою?",
+      "startMs": 7340.0,
+      "endMs": 8640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ісландія.",
+      "startMs": 8640.0,
+      "endMs": 9960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Червоний",
+      "startMs": 9960.0,
+      "endMs": 10520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " хрест",
+      "startMs": 10520.0,
+      "endMs": 10960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " розташований",
+      "startMs": 10960.0,
+      "endMs": 11940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " усередині",
+      "startMs": 11940.0,
+      "endMs": 12740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " білого.",
+      "startMs": 12740.0,
+      "endMs": 13960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Автор",
+      "startMs": 13960.0,
+      "endMs": 14360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " прапора",
+      "startMs": 14360.0,
+      "endMs": 14860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " пов’язував",
+      "startMs": 14860.0,
+      "endMs": 15840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " кольори",
+      "startMs": 15840.0,
+      "endMs": 16400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " із",
+      "startMs": 16400.0,
+      "endMs": 16760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " синявою",
+      "startMs": 16760.0,
+      "endMs": 17340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " гір,",
+      "startMs": 17340.0,
+      "endMs": 18080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " льодом",
+      "startMs": 18080.0,
+      "endMs": 18540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " і",
+      "startMs": 18540.0,
+      "endMs": 18920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вогнем.",
+      "startMs": 18920.0,
+      "endMs": 19920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Знайома",
+      "startMs": 19920.0,
+      "endMs": 20640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " палітра",
+      "startMs": 20640.0,
+      "endMs": 21140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " набула",
+      "startMs": 21140.0,
+      "endMs": 21900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " місцевого",
+      "startMs": 21900.0,
+      "endMs": 22520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сенсу",
+      "startMs": 22520.0,
+      "endMs": 23060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 23060.0,
+      "endMs": 23440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " острові",
+      "startMs": 23440.0,
+      "endMs": 24000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " льодовиків",
+      "startMs": 24000.0,
+      "endMs": 24700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " і",
+      "startMs": 24700.0,
+      "endMs": 25020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вулканів.",
+      "startMs": 25020.0,
+      "endMs": 25850.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 25.85,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

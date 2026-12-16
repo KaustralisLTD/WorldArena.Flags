@@ -1,0 +1,694 @@
+{
+  "id": "DecemberEuropeStarsRU",
+  "source_text": "Эти звёзды не считают страны. Если в Евросоюз вступит ещё одна страна, на флаге появится новая звезда? Нет, их останется двенадцать. Круг выражает единство, а число двенадцать имеет символическое значение. Это не счётчик участников союза. Знакомый символ оказался маленькой ловушкой. Ты тоже связывал звёзды со странами?",
+  "transcript": "Эти звёзды не считают страны. Если в Евросоюз вступит ещё одна страна, на флаге появится новая звезда? Нет, их останется двенадцать. Круг выражает единство, а число двенадцать имеет символическое значение. Это не счётчик участников Союза. Знакомый символ оказался маленькой ловушкой. Ты тоже связывал звёзды со странами.",
+  "word_similarity": 0.982,
+  "recognized_words": [
+    {
+      "text": "Эти",
+      "start": 0.0,
+      "end": 0.28,
+      "probability": 0.6293160766363144
+    },
+    {
+      "text": "звёзды",
+      "start": 0.28,
+      "end": 0.9,
+      "probability": 0.7512244284152985
+    },
+    {
+      "text": "не",
+      "start": 0.9,
+      "end": 1.56,
+      "probability": 0.9682661890983582
+    },
+    {
+      "text": "считают",
+      "start": 1.56,
+      "end": 2.12,
+      "probability": 0.9973375201225281
+    },
+    {
+      "text": "страны.",
+      "start": 2.12,
+      "end": 2.72,
+      "probability": 0.9931420981884003
+    },
+    {
+      "text": "Если",
+      "start": 3.4,
+      "end": 3.66,
+      "probability": 0.9262087941169739
+    },
+    {
+      "text": "в",
+      "start": 3.66,
+      "end": 3.82,
+      "probability": 0.9934021830558777
+    },
+    {
+      "text": "Евросоюз",
+      "start": 3.82,
+      "end": 4.48,
+      "probability": 0.9738027006387711
+    },
+    {
+      "text": "вступит",
+      "start": 4.48,
+      "end": 4.94,
+      "probability": 0.9881283640861511
+    },
+    {
+      "text": "ещё",
+      "start": 4.94,
+      "end": 5.24,
+      "probability": 0.8453539609909058
+    },
+    {
+      "text": "одна",
+      "start": 5.24,
+      "end": 5.56,
+      "probability": 0.9987534284591675
+    },
+    {
+      "text": "страна,",
+      "start": 5.56,
+      "end": 6.04,
+      "probability": 0.9950159192085266
+    },
+    {
+      "text": "на",
+      "start": 6.58,
+      "end": 6.78,
+      "probability": 0.9624771475791931
+    },
+    {
+      "text": "флаге",
+      "start": 6.78,
+      "end": 7.18,
+      "probability": 0.9820990363756815
+    },
+    {
+      "text": "появится",
+      "start": 7.18,
+      "end": 7.72,
+      "probability": 0.9289227724075317
+    },
+    {
+      "text": "новая",
+      "start": 7.72,
+      "end": 8.06,
+      "probability": 0.9967118501663208
+    },
+    {
+      "text": "звезда?",
+      "start": 8.06,
+      "end": 8.52,
+      "probability": 0.9912923375765482
+    },
+    {
+      "text": "Нет,",
+      "start": 9.34,
+      "end": 9.6,
+      "probability": 0.9738953709602356
+    },
+    {
+      "text": "их",
+      "start": 10.2,
+      "end": 10.32,
+      "probability": 0.9842903017997742
+    },
+    {
+      "text": "останется",
+      "start": 10.32,
+      "end": 10.82,
+      "probability": 0.9954859614372253
+    },
+    {
+      "text": "двенадцать.",
+      "start": 10.82,
+      "end": 11.5,
+      "probability": 0.8643739297986031
+    },
+    {
+      "text": "Круг",
+      "start": 12.2,
+      "end": 12.48,
+      "probability": 0.9079198837280273
+    },
+    {
+      "text": "выражает",
+      "start": 12.48,
+      "end": 13.1,
+      "probability": 0.9966388940811157
+    },
+    {
+      "text": "единство,",
+      "start": 13.1,
+      "end": 13.78,
+      "probability": 0.9346667528152466
+    },
+    {
+      "text": "а",
+      "start": 14.38,
+      "end": 14.44,
+      "probability": 0.993529736995697
+    },
+    {
+      "text": "число",
+      "start": 14.44,
+      "end": 14.82,
+      "probability": 0.9981014430522919
+    },
+    {
+      "text": "двенадцать",
+      "start": 14.82,
+      "end": 15.46,
+      "probability": 0.9947258830070496
+    },
+    {
+      "text": "имеет",
+      "start": 15.46,
+      "end": 16.24,
+      "probability": 0.9873074293136597
+    },
+    {
+      "text": "символическое",
+      "start": 16.24,
+      "end": 17.04,
+      "probability": 0.9978969246149063
+    },
+    {
+      "text": "значение.",
+      "start": 17.04,
+      "end": 17.58,
+      "probability": 0.9973849654197693
+    },
+    {
+      "text": "Это",
+      "start": 18.34,
+      "end": 18.6,
+      "probability": 0.984833300113678
+    },
+    {
+      "text": "не",
+      "start": 18.6,
+      "end": 18.74,
+      "probability": 0.9177743196487427
+    },
+    {
+      "text": "счётчик",
+      "start": 18.74,
+      "end": 19.24,
+      "probability": 0.9570924043655396
+    },
+    {
+      "text": "участников",
+      "start": 19.24,
+      "end": 19.86,
+      "probability": 0.995473712682724
+    },
+    {
+      "text": "Союза.",
+      "start": 19.86,
+      "end": 20.32,
+      "probability": 0.9411360621452332
+    },
+    {
+      "text": "Знакомый",
+      "start": 21.0,
+      "end": 22.38,
+      "probability": 0.7945754130681356
+    },
+    {
+      "text": "символ",
+      "start": 22.38,
+      "end": 22.82,
+      "probability": 0.971143901348114
+    },
+    {
+      "text": "оказался",
+      "start": 22.82,
+      "end": 23.62,
+      "probability": 0.9743128716945648
+    },
+    {
+      "text": "маленькой",
+      "start": 23.62,
+      "end": 24.14,
+      "probability": 0.9910824298858643
+    },
+    {
+      "text": "ловушкой.",
+      "start": 24.14,
+      "end": 24.64,
+      "probability": 0.9470901191234589
+    },
+    {
+      "text": "Ты",
+      "start": 25.16,
+      "end": 25.38,
+      "probability": 0.9498848915100098
+    },
+    {
+      "text": "тоже",
+      "start": 25.38,
+      "end": 25.64,
+      "probability": 0.987533450126648
+    },
+    {
+      "text": "связывал",
+      "start": 25.64,
+      "end": 26.2,
+      "probability": 0.9739137093226115
+    },
+    {
+      "text": "звёзды",
+      "start": 26.2,
+      "end": 26.639999999999997,
+      "probability": 0.8644707600275675
+    },
+    {
+      "text": "со",
+      "start": 26.639999999999997,
+      "end": 26.76,
+      "probability": 0.9905009269714355
+    },
+    {
+      "text": "странами.",
+      "start": 26.76,
+      "end": 27.220000000000002,
+      "probability": 0.97521111369133
+    }
+  ],
+  "captions": [
+    {
+      "text": "Эти",
+      "startMs": 0.0,
+      "endMs": 280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " звёзды",
+      "startMs": 280.0,
+      "endMs": 900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 900.0,
+      "endMs": 1560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " считают",
+      "startMs": 1560.0,
+      "endMs": 2120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " страны.",
+      "startMs": 2120.0,
+      "endMs": 3400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Если",
+      "startMs": 3400.0,
+      "endMs": 3660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 3660.0,
+      "endMs": 3820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Евросоюз",
+      "startMs": 3820.0,
+      "endMs": 4480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вступит",
+      "startMs": 4480.0,
+      "endMs": 4940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ещё",
+      "startMs": 4940.0,
+      "endMs": 5240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " одна",
+      "startMs": 5240.0,
+      "endMs": 5560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " страна,",
+      "startMs": 5560.0,
+      "endMs": 6580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 6580.0,
+      "endMs": 6780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " флаге",
+      "startMs": 6780.0,
+      "endMs": 7180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " появится",
+      "startMs": 7180.0,
+      "endMs": 7720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " новая",
+      "startMs": 7720.0,
+      "endMs": 8060.000000000001,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " звезда?",
+      "startMs": 8060.000000000001,
+      "endMs": 9340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Нет,",
+      "startMs": 9340.0,
+      "endMs": 10200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " их",
+      "startMs": 10200.0,
+      "endMs": 10320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " останется",
+      "startMs": 10320.0,
+      "endMs": 10820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " двенадцать.",
+      "startMs": 10820.0,
+      "endMs": 12200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Круг",
+      "startMs": 12200.0,
+      "endMs": 12480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " выражает",
+      "startMs": 12480.0,
+      "endMs": 13100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " единство,",
+      "startMs": 13100.0,
+      "endMs": 14380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " а",
+      "startMs": 14380.0,
+      "endMs": 14440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " число",
+      "startMs": 14440.0,
+      "endMs": 14820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " двенадцать",
+      "startMs": 14820.0,
+      "endMs": 15460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " имеет",
+      "startMs": 15460.0,
+      "endMs": 16239.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " символическое",
+      "startMs": 16239.999999999998,
+      "endMs": 17040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " значение.",
+      "startMs": 17040.0,
+      "endMs": 18340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Это",
+      "startMs": 18340.0,
+      "endMs": 18600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 18600.0,
+      "endMs": 18740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " счётчик",
+      "startMs": 18740.0,
+      "endMs": 19240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " участников",
+      "startMs": 19240.0,
+      "endMs": 19860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " союза.",
+      "startMs": 19860.0,
+      "endMs": 21100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Поэтому",
+      "startMs": 21100.0,
+      "endMs": 21520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " по",
+      "startMs": 21520.0,
+      "endMs": 21820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " количеству",
+      "startMs": 21820.0,
+      "endMs": 22320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " звёзд",
+      "startMs": 22320.0,
+      "endMs": 22760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " невозможно",
+      "startMs": 22760.0,
+      "endMs": 23780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " определить,",
+      "startMs": 23780.0,
+      "endMs": 24480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сколько",
+      "startMs": 24480.0,
+      "endMs": 25080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " государств",
+      "startMs": 25080.0,
+      "endMs": 25740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 25740.0,
+      "endMs": 25880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " него",
+      "startMs": 25880.0,
+      "endMs": 26000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " входит.",
+      "startMs": 26000.0,
+      "endMs": 26380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Знакомый",
+      "startMs": 26380.0,
+      "endMs": 27860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " символ",
+      "startMs": 27860.0,
+      "endMs": 28300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " оказался",
+      "startMs": 28300.0,
+      "endMs": 29100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " маленькой",
+      "startMs": 29100.0,
+      "endMs": 29620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ловушкой.",
+      "startMs": 29620.0,
+      "endMs": 30640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ты",
+      "startMs": 30640.0,
+      "endMs": 30860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " тоже",
+      "startMs": 30860.0,
+      "endMs": 31120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " связывал",
+      "startMs": 31120.0,
+      "endMs": 31680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " звёзды",
+      "startMs": 31680.0,
+      "endMs": 32119.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " со",
+      "startMs": 32119.999999999996,
+      "endMs": 32240.000000000004,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " странами?",
+      "startMs": 32240.000000000004,
+      "endMs": 32850.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 27.47,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening.",
+  "edit": {
+    "removed_sentence": "Поэтому по количеству звёзд невозможно определить, сколько государств в него входит.",
+    "cut_start": 21.0,
+    "cut_end": 26.48,
+    "match": 0.9090909090909091,
+    "tempo": 1
+  }
+}

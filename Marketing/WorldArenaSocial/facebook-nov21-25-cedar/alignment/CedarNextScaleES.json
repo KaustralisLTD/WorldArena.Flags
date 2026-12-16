@@ -1,0 +1,838 @@
+{
+  "id": "CedarNextScaleES",
+  "source_text": "El mapa engaña a tus ojos. África y Groenlandia parecen casi iguales en un mapa de Mercator. ¿Lo son? No. África es unas catorce veces más grande. Esta proyección estira las zonas cercanas a los polos. Groenlandia parece enorme por estar tan al norte. Comparar siluetas aquí lleva a engaño. ¿Cambiaste de respuesta? Enséñaselo a quien más sabe de mapas y prueba otro reto.",
+  "transcript": "El mapa engaña a tus ojos. África y Groenlandia parecen casi iguales en un mapa de Mercator. ¿Lo son? No. África es unas 14 veces más grande. Esta proyección estira las zonas cercanas a los polos. Groenlandia parece enorme por estar tan al norte. Comparar siluetas aquí lleva engaño. ¿Cambiaste de respuesta? Enseñaselo aquí en más tarde de mapas y prueba otro reto.",
+  "word_similarity": 0.913,
+  "recognized_words": [
+    {
+      "text": "El",
+      "start": 0.0,
+      "end": 0.18,
+      "probability": 0.7093837857246399
+    },
+    {
+      "text": "mapa",
+      "start": 0.18,
+      "end": 0.5,
+      "probability": 0.996056079864502
+    },
+    {
+      "text": "engaña",
+      "start": 0.5,
+      "end": 1.34,
+      "probability": 0.9677692651748657
+    },
+    {
+      "text": "a",
+      "start": 1.34,
+      "end": 1.5,
+      "probability": 0.8589876294136047
+    },
+    {
+      "text": "tus",
+      "start": 1.5,
+      "end": 1.6,
+      "probability": 0.9915556311607361
+    },
+    {
+      "text": "ojos.",
+      "start": 1.6,
+      "end": 1.9,
+      "probability": 0.9990259408950806
+    },
+    {
+      "text": "África",
+      "start": 2.46,
+      "end": 3.02,
+      "probability": 0.9769652883211771
+    },
+    {
+      "text": "y",
+      "start": 3.02,
+      "end": 3.2,
+      "probability": 0.9976771473884583
+    },
+    {
+      "text": "Groenlandia",
+      "start": 3.2,
+      "end": 3.8,
+      "probability": 0.9215957522392273
+    },
+    {
+      "text": "parecen",
+      "start": 3.8,
+      "end": 4.44,
+      "probability": 0.9537521302700043
+    },
+    {
+      "text": "casi",
+      "start": 4.44,
+      "end": 4.72,
+      "probability": 0.9974755644798279
+    },
+    {
+      "text": "iguales",
+      "start": 4.72,
+      "end": 5.3,
+      "probability": 0.994361937046051
+    },
+    {
+      "text": "en",
+      "start": 5.3,
+      "end": 5.56,
+      "probability": 0.9934141039848328
+    },
+    {
+      "text": "un",
+      "start": 5.56,
+      "end": 5.68,
+      "probability": 0.9857611060142517
+    },
+    {
+      "text": "mapa",
+      "start": 5.68,
+      "end": 5.9,
+      "probability": 0.9978635907173157
+    },
+    {
+      "text": "de",
+      "start": 5.9,
+      "end": 6.08,
+      "probability": 0.9978858828544617
+    },
+    {
+      "text": "Mercator.",
+      "start": 6.08,
+      "end": 6.48,
+      "probability": 0.674771249294281
+    },
+    {
+      "text": "¿Lo",
+      "start": 7.1,
+      "end": 7.2,
+      "probability": 0.9227048754692078
+    },
+    {
+      "text": "son?",
+      "start": 7.2,
+      "end": 7.38,
+      "probability": 0.9983052015304565
+    },
+    {
+      "text": "No.",
+      "start": 7.96,
+      "end": 8.24,
+      "probability": 0.909360408782959
+    },
+    {
+      "text": "África",
+      "start": 8.7,
+      "end": 9.2,
+      "probability": 0.9974785645802816
+    },
+    {
+      "text": "es",
+      "start": 9.2,
+      "end": 9.4,
+      "probability": 0.9965426325798035
+    },
+    {
+      "text": "unas",
+      "start": 9.4,
+      "end": 9.56,
+      "probability": 0.9971924424171448
+    },
+    {
+      "text": "14",
+      "start": 9.56,
+      "end": 9.98,
+      "probability": 0.8894726634025574
+    },
+    {
+      "text": "veces",
+      "start": 9.98,
+      "end": 10.36,
+      "probability": 0.9988524913787842
+    },
+    {
+      "text": "más",
+      "start": 10.36,
+      "end": 10.7,
+      "probability": 0.9942019581794739
+    },
+    {
+      "text": "grande.",
+      "start": 10.7,
+      "end": 11.04,
+      "probability": 0.9963158965110779
+    },
+    {
+      "text": "Esta",
+      "start": 11.9,
+      "end": 12.18,
+      "probability": 0.9792177677154541
+    },
+    {
+      "text": "proyección",
+      "start": 12.18,
+      "end": 12.72,
+      "probability": 0.9903596838315328
+    },
+    {
+      "text": "estira",
+      "start": 12.72,
+      "end": 13.48,
+      "probability": 0.9542085826396942
+    },
+    {
+      "text": "las",
+      "start": 13.48,
+      "end": 13.64,
+      "probability": 0.9920365214347839
+    },
+    {
+      "text": "zonas",
+      "start": 13.64,
+      "end": 13.88,
+      "probability": 0.9887920618057251
+    },
+    {
+      "text": "cercanas",
+      "start": 13.88,
+      "end": 14.38,
+      "probability": 0.9966808557510376
+    },
+    {
+      "text": "a",
+      "start": 14.38,
+      "end": 14.58,
+      "probability": 0.9974923133850098
+    },
+    {
+      "text": "los",
+      "start": 14.58,
+      "end": 14.7,
+      "probability": 0.9964205026626587
+    },
+    {
+      "text": "polos.",
+      "start": 14.7,
+      "end": 15.06,
+      "probability": 0.9496146738529205
+    },
+    {
+      "text": "Groenlandia",
+      "start": 15.8,
+      "end": 16.46,
+      "probability": 0.9977568238973618
+    },
+    {
+      "text": "parece",
+      "start": 16.46,
+      "end": 16.68,
+      "probability": 0.9872960448265076
+    },
+    {
+      "text": "enorme",
+      "start": 16.68,
+      "end": 17.16,
+      "probability": 0.9985467791557312
+    },
+    {
+      "text": "por",
+      "start": 17.16,
+      "end": 17.66,
+      "probability": 0.9749261736869812
+    },
+    {
+      "text": "estar",
+      "start": 17.66,
+      "end": 17.96,
+      "probability": 0.992644190788269
+    },
+    {
+      "text": "tan",
+      "start": 17.96,
+      "end": 18.18,
+      "probability": 0.9933951497077942
+    },
+    {
+      "text": "al",
+      "start": 18.18,
+      "end": 18.34,
+      "probability": 0.994899570941925
+    },
+    {
+      "text": "norte.",
+      "start": 18.34,
+      "end": 18.6,
+      "probability": 0.9780880212783813
+    },
+    {
+      "text": "Comparar",
+      "start": 19.34,
+      "end": 19.86,
+      "probability": 0.9840865731239319
+    },
+    {
+      "text": "siluetas",
+      "start": 19.86,
+      "end": 20.32,
+      "probability": 0.9049032926559448
+    },
+    {
+      "text": "aquí",
+      "start": 20.32,
+      "end": 20.6,
+      "probability": 0.9913568496704102
+    },
+    {
+      "text": "lleva",
+      "start": 20.6,
+      "end": 21.16,
+      "probability": 0.9451870918273926
+    },
+    {
+      "text": "engaño.",
+      "start": 21.16,
+      "end": 21.7,
+      "probability": 0.9632094899813334
+    },
+    {
+      "text": "¿Cambiaste",
+      "start": 22.2,
+      "end": 22.64,
+      "probability": 0.9426350593566895
+    },
+    {
+      "text": "de",
+      "start": 22.64,
+      "end": 22.8,
+      "probability": 0.9707520008087158
+    },
+    {
+      "text": "respuesta?",
+      "start": 22.8,
+      "end": 23.1,
+      "probability": 0.9988998174667358
+    },
+    {
+      "text": "Enseñaselo",
+      "start": 23.96,
+      "end": 24.62,
+      "probability": 0.8484807252883911
+    },
+    {
+      "text": "aquí",
+      "start": 24.62,
+      "end": 24.84,
+      "probability": 0.9641792178153992
+    },
+    {
+      "text": "en",
+      "start": 24.84,
+      "end": 25.02,
+      "probability": 0.9219924211502075
+    },
+    {
+      "text": "más",
+      "start": 25.02,
+      "end": 25.2,
+      "probability": 0.21314966678619385
+    },
+    {
+      "text": "tarde",
+      "start": 25.2,
+      "end": 25.46,
+      "probability": 0.1595001220703125
+    },
+    {
+      "text": "de",
+      "start": 25.46,
+      "end": 25.62,
+      "probability": 0.9962078332901001
+    },
+    {
+      "text": "mapas",
+      "start": 25.62,
+      "end": 26.0,
+      "probability": 0.9213882684707642
+    },
+    {
+      "text": "y",
+      "start": 26.0,
+      "end": 26.38,
+      "probability": 0.765110194683075
+    },
+    {
+      "text": "prueba",
+      "start": 26.38,
+      "end": 26.68,
+      "probability": 0.9474706053733826
+    },
+    {
+      "text": "otro",
+      "start": 26.68,
+      "end": 26.94,
+      "probability": 0.9929903745651245
+    },
+    {
+      "text": "reto.",
+      "start": 26.94,
+      "end": 27.3,
+      "probability": 0.9967692196369171
+    }
+  ],
+  "captions": [
+    {
+      "text": "El",
+      "startMs": 0.0,
+      "endMs": 180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " mapa",
+      "startMs": 180.0,
+      "endMs": 500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " engaña",
+      "startMs": 500.0,
+      "endMs": 1340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 1340.0,
+      "endMs": 1500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tus",
+      "startMs": 1500.0,
+      "endMs": 1600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ojos.",
+      "startMs": 1600.0,
+      "endMs": 2460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " África",
+      "startMs": 2460.0,
+      "endMs": 3020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 3020.0,
+      "endMs": 3200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Groenlandia",
+      "startMs": 3200.0,
+      "endMs": 3800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " parecen",
+      "startMs": 3800.0,
+      "endMs": 4440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " casi",
+      "startMs": 4440.0,
+      "endMs": 4720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " iguales",
+      "startMs": 4720.0,
+      "endMs": 5300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 5300.0,
+      "endMs": 5560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " un",
+      "startMs": 5560.0,
+      "endMs": 5680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " mapa",
+      "startMs": 5680.0,
+      "endMs": 5900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 5900.0,
+      "endMs": 6080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Mercator.",
+      "startMs": 6080.0,
+      "endMs": 7100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Lo",
+      "startMs": 7100.0,
+      "endMs": 7200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " son?",
+      "startMs": 7200.0,
+      "endMs": 7960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " No.",
+      "startMs": 7960.0,
+      "endMs": 8700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " África",
+      "startMs": 8700.0,
+      "endMs": 9200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " es",
+      "startMs": 9200.0,
+      "endMs": 9400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " unas",
+      "startMs": 9400.0,
+      "endMs": 9560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " catorce",
+      "startMs": 9560.0,
+      "endMs": 9980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " veces",
+      "startMs": 9980.0,
+      "endMs": 10360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " más",
+      "startMs": 10360.0,
+      "endMs": 10700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " grande.",
+      "startMs": 10700.0,
+      "endMs": 11900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Esta",
+      "startMs": 11900.0,
+      "endMs": 12180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " proyección",
+      "startMs": 12180.0,
+      "endMs": 12720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " estira",
+      "startMs": 12720.0,
+      "endMs": 13480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " las",
+      "startMs": 13480.0,
+      "endMs": 13640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " zonas",
+      "startMs": 13640.0,
+      "endMs": 13880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cercanas",
+      "startMs": 13880.0,
+      "endMs": 14380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 14380.0,
+      "endMs": 14580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " los",
+      "startMs": 14580.0,
+      "endMs": 14700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " polos.",
+      "startMs": 14700.0,
+      "endMs": 15800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Groenlandia",
+      "startMs": 15800.0,
+      "endMs": 16460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " parece",
+      "startMs": 16460.0,
+      "endMs": 16680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " enorme",
+      "startMs": 16680.0,
+      "endMs": 17160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " por",
+      "startMs": 17160.0,
+      "endMs": 17660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " estar",
+      "startMs": 17660.0,
+      "endMs": 17960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tan",
+      "startMs": 17960.0,
+      "endMs": 18180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " al",
+      "startMs": 18180.0,
+      "endMs": 18340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " norte.",
+      "startMs": 18340.0,
+      "endMs": 19340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Comparar",
+      "startMs": 19340.0,
+      "endMs": 19860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " siluetas",
+      "startMs": 19860.0,
+      "endMs": 20320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " aquí",
+      "startMs": 20320.0,
+      "endMs": 20600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " lleva",
+      "startMs": 20600.0,
+      "endMs": 20880.000000000004,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 20880.000000000004,
+      "endMs": 21160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " engaño.",
+      "startMs": 21160.0,
+      "endMs": 22200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Cambiaste",
+      "startMs": 22200.0,
+      "endMs": 22640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 22640.0,
+      "endMs": 22800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " respuesta?",
+      "startMs": 22800.0,
+      "endMs": 23960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Enséñaselo",
+      "startMs": 23960.0,
+      "endMs": 24313.333333333332,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 24313.333333333332,
+      "endMs": 24666.666666666668,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " quien",
+      "startMs": 24666.666666666668,
+      "endMs": 25020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " más",
+      "startMs": 25020.0,
+      "endMs": 25200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sabe",
+      "startMs": 25200.0,
+      "endMs": 25460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 25460.0,
+      "endMs": 25620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " mapas",
+      "startMs": 25620.0,
+      "endMs": 26000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 26000.0,
+      "endMs": 26380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " prueba",
+      "startMs": 26380.0,
+      "endMs": 26680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " otro",
+      "startMs": 26680.0,
+      "endMs": 26940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " reto.",
+      "startMs": 26940.0,
+      "endMs": 27450.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 27.45,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

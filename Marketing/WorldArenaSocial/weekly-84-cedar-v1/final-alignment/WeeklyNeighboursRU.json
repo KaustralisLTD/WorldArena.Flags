@@ -1,0 +1,641 @@
+{
+  "id": "WeeklyNeighboursRU",
+  "source_text": "Они действительно соседи. У Норвегии есть сухопутная граница с Россией? Да. Смотреть нужно далеко на северо-восток. Там страны соприкасаются на протяжении примерно ста девяноста восьми километров. Финляндия не разделяет их полностью. Карта центральной Европы скрывает эту связь: нужный участок находится гораздо севернее. Отправь карту любителю географических споров.",
+  "transcript": "Они действительно соседи. У Норвегии есть сухопутная граница с Россией? Да. Смотреть нужно далеко на Северо -Восток. Там страны соприкасаются на протяжении примерно 198 километров. Финландия не разделяет их полностью. Карта Центральной Европы скрывает эту связь. Нужный участок находится гораздо севернее. Отправь карту любителю географических споров. Субтитры субтитров И .Бойкова",
+  "word_similarity": 0.866,
+  "recognized_words": [
+    {
+      "text": "Они",
+      "start": 0.0,
+      "end": 0.3,
+      "probability": 0.6107419729232788
+    },
+    {
+      "text": "действительно",
+      "start": 0.3,
+      "end": 0.5,
+      "probability": 0.7005436420440674
+    },
+    {
+      "text": "соседи.",
+      "start": 0.5,
+      "end": 1.52,
+      "probability": 0.703925371170044
+    },
+    {
+      "text": "У",
+      "start": 2.16,
+      "end": 2.34,
+      "probability": 0.9659770131111145
+    },
+    {
+      "text": "Норвегии",
+      "start": 2.34,
+      "end": 2.88,
+      "probability": 0.9800722002983093
+    },
+    {
+      "text": "есть",
+      "start": 2.88,
+      "end": 3.26,
+      "probability": 0.9927043914794922
+    },
+    {
+      "text": "сухопутная",
+      "start": 3.26,
+      "end": 3.96,
+      "probability": 0.9878257989883423
+    },
+    {
+      "text": "граница",
+      "start": 3.96,
+      "end": 4.42,
+      "probability": 0.99041215578715
+    },
+    {
+      "text": "с",
+      "start": 4.42,
+      "end": 4.54,
+      "probability": 0.9920646548271179
+    },
+    {
+      "text": "Россией?",
+      "start": 4.54,
+      "end": 4.9,
+      "probability": 0.7563446462154388
+    },
+    {
+      "text": "Да.",
+      "start": 5.56,
+      "end": 5.84,
+      "probability": 0.8952139616012573
+    },
+    {
+      "text": "Смотреть",
+      "start": 6.42,
+      "end": 6.96,
+      "probability": 0.9941214919090271
+    },
+    {
+      "text": "нужно",
+      "start": 6.96,
+      "end": 7.16,
+      "probability": 0.9857268929481506
+    },
+    {
+      "text": "далеко",
+      "start": 7.16,
+      "end": 7.74,
+      "probability": 0.9930532872676849
+    },
+    {
+      "text": "на",
+      "start": 7.74,
+      "end": 7.92,
+      "probability": 0.9785135984420776
+    },
+    {
+      "text": "Северо",
+      "start": 7.92,
+      "end": 8.22,
+      "probability": 0.7509428461392721
+    },
+    {
+      "text": "-Восток.",
+      "start": 8.22,
+      "end": 8.64,
+      "probability": 0.9494722038507462
+    },
+    {
+      "text": "Там",
+      "start": 9.34,
+      "end": 9.54,
+      "probability": 0.9951960444450378
+    },
+    {
+      "text": "страны",
+      "start": 9.54,
+      "end": 10.0,
+      "probability": 0.9890911877155304
+    },
+    {
+      "text": "соприкасаются",
+      "start": 10.0,
+      "end": 10.7,
+      "probability": 0.9916258215904236
+    },
+    {
+      "text": "на",
+      "start": 10.7,
+      "end": 11.22,
+      "probability": 0.9624901413917542
+    },
+    {
+      "text": "протяжении",
+      "start": 11.22,
+      "end": 11.76,
+      "probability": 0.9957701563835144
+    },
+    {
+      "text": "примерно",
+      "start": 11.76,
+      "end": 12.2,
+      "probability": 0.9776711463928223
+    },
+    {
+      "text": "198",
+      "start": 12.2,
+      "end": 13.12,
+      "probability": 0.9189290404319763
+    },
+    {
+      "text": "километров.",
+      "start": 13.659999999999998,
+      "end": 14.18,
+      "probability": 0.894689659277598
+    },
+    {
+      "text": "Финландия",
+      "start": 15.12,
+      "end": 16.14,
+      "probability": 0.8944655299186707
+    },
+    {
+      "text": "не",
+      "start": 16.14,
+      "end": 16.64,
+      "probability": 0.991945207118988
+    },
+    {
+      "text": "разделяет",
+      "start": 16.64,
+      "end": 17.22,
+      "probability": 0.9959015250205994
+    },
+    {
+      "text": "их",
+      "start": 17.22,
+      "end": 17.36,
+      "probability": 0.999414324760437
+    },
+    {
+      "text": "полностью.",
+      "start": 17.36,
+      "end": 17.72,
+      "probability": 0.9991784691810608
+    },
+    {
+      "text": "Карта",
+      "start": 18.64,
+      "end": 19.08,
+      "probability": 0.9352278113365173
+    },
+    {
+      "text": "Центральной",
+      "start": 19.08,
+      "end": 19.64,
+      "probability": 0.8400913923978806
+    },
+    {
+      "text": "Европы",
+      "start": 19.64,
+      "end": 20.2,
+      "probability": 0.9985135992368063
+    },
+    {
+      "text": "скрывает",
+      "start": 20.2,
+      "end": 21.04,
+      "probability": 0.9966513514518738
+    },
+    {
+      "text": "эту",
+      "start": 21.04,
+      "end": 21.22,
+      "probability": 0.998479425907135
+    },
+    {
+      "text": "связь.",
+      "start": 21.22,
+      "end": 21.64,
+      "probability": 0.9992299973964691
+    },
+    {
+      "text": "Нужный",
+      "start": 22.18,
+      "end": 22.52,
+      "probability": 0.9815314610799154
+    },
+    {
+      "text": "участок",
+      "start": 22.52,
+      "end": 23.08,
+      "probability": 0.999384731054306
+    },
+    {
+      "text": "находится",
+      "start": 23.08,
+      "end": 23.82,
+      "probability": 0.9886075854301453
+    },
+    {
+      "text": "гораздо",
+      "start": 23.82,
+      "end": 24.2,
+      "probability": 0.9728355407714844
+    },
+    {
+      "text": "севернее.",
+      "start": 24.2,
+      "end": 24.88,
+      "probability": 0.959084540605545
+    },
+    {
+      "text": "Отправь",
+      "start": 25.62,
+      "end": 26.14,
+      "probability": 0.9909937828779221
+    },
+    {
+      "text": "карту",
+      "start": 26.14,
+      "end": 26.54,
+      "probability": 0.9809402227401733
+    },
+    {
+      "text": "любителю",
+      "start": 26.54,
+      "end": 27.42,
+      "probability": 0.8184583783149719
+    },
+    {
+      "text": "географических",
+      "start": 27.42,
+      "end": 28.16,
+      "probability": 0.9956151694059372
+    },
+    {
+      "text": "споров.",
+      "start": 28.16,
+      "end": 28.54,
+      "probability": 0.9628993570804596
+    },
+    {
+      "text": "Субтитры",
+      "start": 28.54,
+      "end": 28.88,
+      "probability": 0.6143509164452553
+    },
+    {
+      "text": "субтитров",
+      "start": 28.88,
+      "end": 28.88,
+      "probability": 0.7533997006714344
+    },
+    {
+      "text": "И",
+      "start": 28.88,
+      "end": 28.88,
+      "probability": 0.08845199644565582
+    },
+    {
+      "text": ".Бойкова",
+      "start": 28.88,
+      "end": 28.88,
+      "probability": 0.7043563246726989
+    }
+  ],
+  "captions": [
+    {
+      "text": "Они",
+      "startMs": 0.0,
+      "endMs": 300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " действительно",
+      "startMs": 300.0,
+      "endMs": 500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " соседи.",
+      "startMs": 500.0,
+      "endMs": 2160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " У",
+      "startMs": 2160.0,
+      "endMs": 2340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Норвегии",
+      "startMs": 2340.0,
+      "endMs": 2880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " есть",
+      "startMs": 2880.0,
+      "endMs": 3260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сухопутная",
+      "startMs": 3260.0,
+      "endMs": 3960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " граница",
+      "startMs": 3960.0,
+      "endMs": 4420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " с",
+      "startMs": 4420.0,
+      "endMs": 4540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Россией?",
+      "startMs": 4540.0,
+      "endMs": 5560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Да.",
+      "startMs": 5560.0,
+      "endMs": 6420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Смотреть",
+      "startMs": 6420.0,
+      "endMs": 6960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " нужно",
+      "startMs": 6960.0,
+      "endMs": 7160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " далеко",
+      "startMs": 7160.0,
+      "endMs": 7740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 7740.0,
+      "endMs": 7920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " северо-восток.",
+      "startMs": 7920.0,
+      "endMs": 9340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Там",
+      "startMs": 9340.0,
+      "endMs": 9540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " страны",
+      "startMs": 9540.0,
+      "endMs": 10000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " соприкасаются",
+      "startMs": 10000.0,
+      "endMs": 10700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 10700.0,
+      "endMs": 11220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " протяжении",
+      "startMs": 11220.0,
+      "endMs": 11760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " примерно",
+      "startMs": 11760.0,
+      "endMs": 12200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ста",
+      "startMs": 12200.0,
+      "endMs": 12506.666666666666,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " девяноста",
+      "startMs": 12506.666666666666,
+      "endMs": 12813.333333333332,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " восьми",
+      "startMs": 12813.333333333332,
+      "endMs": 13659.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " километров.",
+      "startMs": 13659.999999999998,
+      "endMs": 15120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Финляндия",
+      "startMs": 15120.0,
+      "endMs": 16140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 16140.0,
+      "endMs": 16640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " разделяет",
+      "startMs": 16640.0,
+      "endMs": 17220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " их",
+      "startMs": 17220.0,
+      "endMs": 17360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " полностью.",
+      "startMs": 17360.0,
+      "endMs": 18640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Карта",
+      "startMs": 18640.0,
+      "endMs": 19080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " центральной",
+      "startMs": 19080.0,
+      "endMs": 19640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Европы",
+      "startMs": 19640.0,
+      "endMs": 20200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " скрывает",
+      "startMs": 20200.0,
+      "endMs": 21040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " эту",
+      "startMs": 21040.0,
+      "endMs": 21220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " связь:",
+      "startMs": 21220.0,
+      "endMs": 22180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " нужный",
+      "startMs": 22180.0,
+      "endMs": 22520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " участок",
+      "startMs": 22520.0,
+      "endMs": 23080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " находится",
+      "startMs": 23080.0,
+      "endMs": 23820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " гораздо",
+      "startMs": 23820.0,
+      "endMs": 24200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " севернее.",
+      "startMs": 24200.0,
+      "endMs": 25620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Отправь",
+      "startMs": 25620.0,
+      "endMs": 26140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " карту",
+      "startMs": 26140.0,
+      "endMs": 26540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " любителю",
+      "startMs": 26540.0,
+      "endMs": 27420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " географических",
+      "startMs": 27420.0,
+      "endMs": 28160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " споров.",
+      "startMs": 28160.0,
+      "endMs": 28900.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 28.9,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

@@ -1,0 +1,56 @@
+{
+  "en": {
+    "pick": "CHOOSE ONE",
+    "answer": "THE ANSWER",
+    "cta": "Play more — links on the channel",
+    "pair": {
+      "title": "Four capitals.\nOne river.",
+      "hint": "Which river passes all four cities?",
+      "choices": [
+        "Rhine",
+        "Seine",
+        "Danube"
+      ],
+      "correct": 2,
+      "answer": "C · DANUBE",
+      "explain": "Vienna, Bratislava and Budapest.\nThe Danube also passes Belgrade.",
+      "label": "VIENNA · BRATISLAVA · BUDAPEST · BELGRADE"
+    }
+  },
+  "ru": {
+    "pick": "ВЫБЕРИ ОТВЕТ",
+    "answer": "ПРАВИЛЬНЫЙ ОТВЕТ",
+    "cta": "Играть дальше — ссылки на канале",
+    "pair": {
+      "title": "Четыре столицы.\nОдна река.",
+      "hint": "Какая река проходит через все четыре?",
+      "choices": [
+        "Рейн",
+        "Сена",
+        "Дунай"
+      ],
+      "correct": 2,
+      "answer": "В · ДУНАЙ",
+      "explain": "Вена, Братислава и Будапешт.\nДунай проходит и через Белград.",
+      "label": "ВЕНА · БРАТИСЛАВА · БУДАПЕШТ · БЕЛГРАД"
+    }
+  },
+  "uk": {
+    "pick": "ОБЕРИ ВІДПОВІДЬ",
+    "answer": "ПРАВИЛЬНА ВІДПОВІДЬ",
+    "cta": "Грати далі — посилання на каналі",
+    "pair": {
+      "title": "Чотири столиці.\nОдна річка.",
+      "hint": "Яка річка проходить через усі чотири?",
+      "choices": [
+        "Рейн",
+        "Сена",
+        "Дунай"
+      ],
+      "correct": 2,
+      "answer": "В · ДУНАЙ",
+      "explain": "Відень, Братислава та Будапешт.\nДунай проходить і через Белград.",
+      "label": "ВІДЕНЬ · БРАТИСЛАВА · БУДАПЕШТ · БЕЛГРАД"
+    }
+  }
+}

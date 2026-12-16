@@ -1,0 +1,832 @@
+{
+  "id": "WeeklyWellingtonES",
+  "source_text": "¿Qué capital gana al sur? ¿Canberra, Wellington o Buenos Aires? Elige la más alejada del ecuador hacia el polo sur. Wellington, en Nueva Zelanda. Está aproximadamente a cuarenta y un grados sur y es la capital más austral de un país soberano. La sensación de frío o la posición en un mapa pueden engañar. La latitud resuelve la comparación. ¿Quién habría apostado por Canberra?",
+  "transcript": "¿Qué capital gana al sur? Canberra, Wellington o Buenos Aires. Elige la más alejada del Ecuador hacia el polo sur. Wellington, en Nueva Zelanda. Está aproximadamente a 41 grados sur y es la capital más austral de un país soberano. La sensación de frío o la posición en un mapa pueden engañar. La latitud resuelve la comparación. ¿Quién habría apostado por Canberra?",
+  "word_similarity": 0.968,
+  "recognized_words": [
+    {
+      "text": "¿Qué",
+      "start": 0.0,
+      "end": 0.16,
+      "probability": 0.7790925204753876
+    },
+    {
+      "text": "capital",
+      "start": 0.16,
+      "end": 0.8,
+      "probability": 0.9843392372131348
+    },
+    {
+      "text": "gana",
+      "start": 0.8,
+      "end": 1.16,
+      "probability": 0.9908714294433594
+    },
+    {
+      "text": "al",
+      "start": 1.16,
+      "end": 1.4,
+      "probability": 0.9489947557449341
+    },
+    {
+      "text": "sur?",
+      "start": 1.4,
+      "end": 1.58,
+      "probability": 0.886388897895813
+    },
+    {
+      "text": "Canberra,",
+      "start": 2.3200000000000003,
+      "end": 3.0,
+      "probability": 0.8805801073710123
+    },
+    {
+      "text": "Wellington",
+      "start": 3.48,
+      "end": 3.74,
+      "probability": 0.9958815574645996
+    },
+    {
+      "text": "o",
+      "start": 3.74,
+      "end": 4.34,
+      "probability": 0.916606068611145
+    },
+    {
+      "text": "Buenos",
+      "start": 4.34,
+      "end": 4.54,
+      "probability": 0.9997270703315735
+    },
+    {
+      "text": "Aires.",
+      "start": 4.54,
+      "end": 4.88,
+      "probability": 0.9974184036254883
+    },
+    {
+      "text": "Elige",
+      "start": 5.36,
+      "end": 6.04,
+      "probability": 0.9432829916477203
+    },
+    {
+      "text": "la",
+      "start": 6.04,
+      "end": 6.2,
+      "probability": 0.9953587651252747
+    },
+    {
+      "text": "más",
+      "start": 6.2,
+      "end": 6.36,
+      "probability": 0.9770793318748474
+    },
+    {
+      "text": "alejada",
+      "start": 6.36,
+      "end": 6.78,
+      "probability": 0.9536536733309428
+    },
+    {
+      "text": "del",
+      "start": 6.78,
+      "end": 6.98,
+      "probability": 0.9913325905799866
+    },
+    {
+      "text": "Ecuador",
+      "start": 6.98,
+      "end": 7.32,
+      "probability": 0.6095516085624695
+    },
+    {
+      "text": "hacia",
+      "start": 7.32,
+      "end": 7.92,
+      "probability": 0.9077132940292358
+    },
+    {
+      "text": "el",
+      "start": 7.92,
+      "end": 8.12,
+      "probability": 0.9771495461463928
+    },
+    {
+      "text": "polo",
+      "start": 8.12,
+      "end": 8.38,
+      "probability": 0.807175487279892
+    },
+    {
+      "text": "sur.",
+      "start": 8.38,
+      "end": 8.58,
+      "probability": 0.9571766257286072
+    },
+    {
+      "text": "Wellington,",
+      "start": 9.22,
+      "end": 9.76,
+      "probability": 0.996569037437439
+    },
+    {
+      "text": "en",
+      "start": 10.32,
+      "end": 10.36,
+      "probability": 0.9592423439025879
+    },
+    {
+      "text": "Nueva",
+      "start": 10.36,
+      "end": 10.6,
+      "probability": 0.997228741645813
+    },
+    {
+      "text": "Zelanda.",
+      "start": 10.6,
+      "end": 11.04,
+      "probability": 0.9489080309867859
+    },
+    {
+      "text": "Está",
+      "start": 11.72,
+      "end": 12.0,
+      "probability": 0.9667856693267822
+    },
+    {
+      "text": "aproximadamente",
+      "start": 12.0,
+      "end": 12.8,
+      "probability": 0.9722354412078857
+    },
+    {
+      "text": "a",
+      "start": 12.8,
+      "end": 13.12,
+      "probability": 0.9930384755134583
+    },
+    {
+      "text": "41",
+      "start": 13.12,
+      "end": 13.56,
+      "probability": 0.9817121028900146
+    },
+    {
+      "text": "grados",
+      "start": 13.56,
+      "end": 14.08,
+      "probability": 0.6239381954073906
+    },
+    {
+      "text": "sur",
+      "start": 14.08,
+      "end": 14.34,
+      "probability": 0.9169307351112366
+    },
+    {
+      "text": "y",
+      "start": 14.34,
+      "end": 15.06,
+      "probability": 0.5911740064620972
+    },
+    {
+      "text": "es",
+      "start": 15.06,
+      "end": 15.2,
+      "probability": 0.9987751841545105
+    },
+    {
+      "text": "la",
+      "start": 15.2,
+      "end": 15.32,
+      "probability": 0.9981617331504822
+    },
+    {
+      "text": "capital",
+      "start": 15.32,
+      "end": 15.62,
+      "probability": 0.9989047050476074
+    },
+    {
+      "text": "más",
+      "start": 15.62,
+      "end": 15.96,
+      "probability": 0.9948294758796692
+    },
+    {
+      "text": "austral",
+      "start": 15.96,
+      "end": 16.46,
+      "probability": 0.9937825202941895
+    },
+    {
+      "text": "de",
+      "start": 16.46,
+      "end": 16.66,
+      "probability": 0.997788667678833
+    },
+    {
+      "text": "un",
+      "start": 16.66,
+      "end": 16.78,
+      "probability": 0.9988956451416016
+    },
+    {
+      "text": "país",
+      "start": 16.78,
+      "end": 17.04,
+      "probability": 0.9975385665893555
+    },
+    {
+      "text": "soberano.",
+      "start": 17.04,
+      "end": 17.56,
+      "probability": 0.9817415177822113
+    },
+    {
+      "text": "La",
+      "start": 18.36,
+      "end": 18.62,
+      "probability": 0.9679772257804871
+    },
+    {
+      "text": "sensación",
+      "start": 18.62,
+      "end": 19.1,
+      "probability": 0.9988150894641876
+    },
+    {
+      "text": "de",
+      "start": 19.1,
+      "end": 19.24,
+      "probability": 0.9975062012672424
+    },
+    {
+      "text": "frío",
+      "start": 19.24,
+      "end": 19.58,
+      "probability": 0.9768829643726349
+    },
+    {
+      "text": "o",
+      "start": 19.58,
+      "end": 20.04,
+      "probability": 0.934438943862915
+    },
+    {
+      "text": "la",
+      "start": 20.04,
+      "end": 20.14,
+      "probability": 0.9954361319541931
+    },
+    {
+      "text": "posición",
+      "start": 20.14,
+      "end": 20.46,
+      "probability": 0.9644388556480408
+    },
+    {
+      "text": "en",
+      "start": 20.46,
+      "end": 20.72,
+      "probability": 0.9987030029296875
+    },
+    {
+      "text": "un",
+      "start": 20.72,
+      "end": 20.82,
+      "probability": 0.995154857635498
+    },
+    {
+      "text": "mapa",
+      "start": 20.82,
+      "end": 21.06,
+      "probability": 0.9993160963058472
+    },
+    {
+      "text": "pueden",
+      "start": 21.06,
+      "end": 21.72,
+      "probability": 0.9520872235298157
+    },
+    {
+      "text": "engañar.",
+      "start": 21.72,
+      "end": 22.24,
+      "probability": 0.9979371825853983
+    },
+    {
+      "text": "La",
+      "start": 22.88,
+      "end": 23.06,
+      "probability": 0.9810218811035156
+    },
+    {
+      "text": "latitud",
+      "start": 23.06,
+      "end": 23.52,
+      "probability": 0.9831972122192383
+    },
+    {
+      "text": "resuelve",
+      "start": 23.52,
+      "end": 24.32,
+      "probability": 0.9642513990402222
+    },
+    {
+      "text": "la",
+      "start": 24.32,
+      "end": 24.44,
+      "probability": 0.9981589913368225
+    },
+    {
+      "text": "comparación.",
+      "start": 24.44,
+      "end": 25.0,
+      "probability": 0.9991947412490845
+    },
+    {
+      "text": "¿Quién",
+      "start": 25.88,
+      "end": 26.12,
+      "probability": 0.9779861718416214
+    },
+    {
+      "text": "habría",
+      "start": 26.12,
+      "end": 26.4,
+      "probability": 0.9973040223121643
+    },
+    {
+      "text": "apostado",
+      "start": 26.4,
+      "end": 26.92,
+      "probability": 0.9984520673751831
+    },
+    {
+      "text": "por",
+      "start": 26.92,
+      "end": 27.12,
+      "probability": 0.9971961975097656
+    },
+    {
+      "text": "Canberra?",
+      "start": 27.12,
+      "end": 27.6,
+      "probability": 0.9931013782819113
+    }
+  ],
+  "captions": [
+    {
+      "text": "¿Qué",
+      "startMs": 0.0,
+      "endMs": 160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital",
+      "startMs": 160.0,
+      "endMs": 800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " gana",
+      "startMs": 800.0,
+      "endMs": 1160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " al",
+      "startMs": 1160.0,
+      "endMs": 1400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sur?",
+      "startMs": 1400.0,
+      "endMs": 2320.0000000000005,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Canberra,",
+      "startMs": 2320.0000000000005,
+      "endMs": 3480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Wellington",
+      "startMs": 3480.0,
+      "endMs": 3740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " o",
+      "startMs": 3740.0,
+      "endMs": 4340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Buenos",
+      "startMs": 4340.0,
+      "endMs": 4540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Aires?",
+      "startMs": 4540.0,
+      "endMs": 5360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Elige",
+      "startMs": 5360.0,
+      "endMs": 6040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 6040.0,
+      "endMs": 6200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " más",
+      "startMs": 6200.0,
+      "endMs": 6360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " alejada",
+      "startMs": 6360.0,
+      "endMs": 6780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " del",
+      "startMs": 6780.0,
+      "endMs": 6980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ecuador",
+      "startMs": 6980.0,
+      "endMs": 7320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " hacia",
+      "startMs": 7320.0,
+      "endMs": 7920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 7920.0,
+      "endMs": 8119.999999999999,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " polo",
+      "startMs": 8119.999999999999,
+      "endMs": 8380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sur.",
+      "startMs": 8380.0,
+      "endMs": 9220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Wellington,",
+      "startMs": 9220.0,
+      "endMs": 10320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 10320.0,
+      "endMs": 10360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Nueva",
+      "startMs": 10360.0,
+      "endMs": 10600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Zelanda.",
+      "startMs": 10600.0,
+      "endMs": 11720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Está",
+      "startMs": 11720.0,
+      "endMs": 12000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " aproximadamente",
+      "startMs": 12000.0,
+      "endMs": 12800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 12800.0,
+      "endMs": 13120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cuarenta",
+      "startMs": 13120.0,
+      "endMs": 13266.666666666666,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 13266.666666666666,
+      "endMs": 13413.333333333334,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " un",
+      "startMs": 13413.333333333334,
+      "endMs": 13560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " grados",
+      "startMs": 13560.0,
+      "endMs": 14080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sur",
+      "startMs": 14080.0,
+      "endMs": 14340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 14340.0,
+      "endMs": 15060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " es",
+      "startMs": 15060.0,
+      "endMs": 15200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 15200.0,
+      "endMs": 15320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital",
+      "startMs": 15320.0,
+      "endMs": 15620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " más",
+      "startMs": 15620.0,
+      "endMs": 15960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " austral",
+      "startMs": 15960.0,
+      "endMs": 16460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 16460.0,
+      "endMs": 16660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " un",
+      "startMs": 16660.0,
+      "endMs": 16780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " país",
+      "startMs": 16780.0,
+      "endMs": 17040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " soberano.",
+      "startMs": 17040.0,
+      "endMs": 18360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " La",
+      "startMs": 18360.0,
+      "endMs": 18620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sensación",
+      "startMs": 18620.0,
+      "endMs": 19100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 19100.0,
+      "endMs": 19240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " frío",
+      "startMs": 19240.0,
+      "endMs": 19580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " o",
+      "startMs": 19580.0,
+      "endMs": 20040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 20040.0,
+      "endMs": 20140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " posición",
+      "startMs": 20140.0,
+      "endMs": 20460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 20460.0,
+      "endMs": 20720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " un",
+      "startMs": 20720.0,
+      "endMs": 20820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " mapa",
+      "startMs": 20820.0,
+      "endMs": 21060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pueden",
+      "startMs": 21060.0,
+      "endMs": 21720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " engañar.",
+      "startMs": 21720.0,
+      "endMs": 22880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " La",
+      "startMs": 22880.0,
+      "endMs": 23060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " latitud",
+      "startMs": 23060.0,
+      "endMs": 23520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " resuelve",
+      "startMs": 23520.0,
+      "endMs": 24320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 24320.0,
+      "endMs": 24440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " comparación.",
+      "startMs": 24440.0,
+      "endMs": 25880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Quién",
+      "startMs": 25880.0,
+      "endMs": 26120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " habría",
+      "startMs": 26120.0,
+      "endMs": 26400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " apostado",
+      "startMs": 26400.0,
+      "endMs": 26920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " por",
+      "startMs": 26920.0,
+      "endMs": 27120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Canberra?",
+      "startMs": 27120.0,
+      "endMs": 27750.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 27.8,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

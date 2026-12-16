@@ -1,0 +1,853 @@
+{
+  "id": "WeeklyNullEN",
+  "source_text": "This island is fake. Type zero latitude and zero longitude. What should be at that spot: land or water? Water. The nickname is Null Island, but there is no island there. It is where the equator meets the prime meridian, in the Atlantic. Badly coded location data can accidentally send addresses to this point. The name sounds real; the island is not. Did the name fool you?",
+  "transcript": "This island is fake. Type zero latitude and zero longitude. What should be at that spot? Land or water? Water. The nickname is Null Island, but there is no island there. It is where the equator meets the prime meridian in the Atlantic. Badly coded location data can accidentally send addresses to this point. The name sounds real, the island is not.",
+  "word_similarity": 0.961,
+  "recognized_words": [
+    {
+      "text": "This",
+      "start": 0.0,
+      "end": 0.2,
+      "probability": 0.8988149762153625
+    },
+    {
+      "text": "island",
+      "start": 0.2,
+      "end": 0.56,
+      "probability": 0.9398739337921143
+    },
+    {
+      "text": "is",
+      "start": 0.56,
+      "end": 0.88,
+      "probability": 0.9932634234428406
+    },
+    {
+      "text": "fake.",
+      "start": 0.88,
+      "end": 1.1,
+      "probability": 0.9670325517654419
+    },
+    {
+      "text": "Type",
+      "start": 1.76,
+      "end": 2.1,
+      "probability": 0.9830424785614014
+    },
+    {
+      "text": "zero",
+      "start": 2.1,
+      "end": 2.54,
+      "probability": 0.17932045459747314
+    },
+    {
+      "text": "latitude",
+      "start": 2.54,
+      "end": 2.92,
+      "probability": 0.8566287159919739
+    },
+    {
+      "text": "and",
+      "start": 2.92,
+      "end": 3.28,
+      "probability": 0.9828064441680908
+    },
+    {
+      "text": "zero",
+      "start": 3.28,
+      "end": 3.54,
+      "probability": 0.9972953200340271
+    },
+    {
+      "text": "longitude.",
+      "start": 3.54,
+      "end": 4.02,
+      "probability": 0.994339644908905
+    },
+    {
+      "text": "What",
+      "start": 4.68,
+      "end": 4.84,
+      "probability": 0.9899904727935791
+    },
+    {
+      "text": "should",
+      "start": 4.84,
+      "end": 4.96,
+      "probability": 0.9985998272895813
+    },
+    {
+      "text": "be",
+      "start": 4.96,
+      "end": 5.1,
+      "probability": 0.9945576190948486
+    },
+    {
+      "text": "at",
+      "start": 5.1,
+      "end": 5.18,
+      "probability": 0.9951134324073792
+    },
+    {
+      "text": "that",
+      "start": 5.18,
+      "end": 5.3,
+      "probability": 0.9906054139137268
+    },
+    {
+      "text": "spot?",
+      "start": 5.3,
+      "end": 5.52,
+      "probability": 0.9979923963546753
+    },
+    {
+      "text": "Land",
+      "start": 6.02,
+      "end": 6.3,
+      "probability": 0.9569826126098633
+    },
+    {
+      "text": "or",
+      "start": 6.3,
+      "end": 6.46,
+      "probability": 0.9834507703781128
+    },
+    {
+      "text": "water?",
+      "start": 6.46,
+      "end": 6.7,
+      "probability": 0.9833938479423523
+    },
+    {
+      "text": "Water.",
+      "start": 7.32,
+      "end": 7.66,
+      "probability": 0.9761610627174377
+    },
+    {
+      "text": "The",
+      "start": 8.44,
+      "end": 8.52,
+      "probability": 0.9929959177970886
+    },
+    {
+      "text": "nickname",
+      "start": 8.52,
+      "end": 8.86,
+      "probability": 0.9865568280220032
+    },
+    {
+      "text": "is",
+      "start": 8.86,
+      "end": 9.06,
+      "probability": 0.9956600069999695
+    },
+    {
+      "text": "Null",
+      "start": 9.06,
+      "end": 9.42,
+      "probability": 0.6905357986688614
+    },
+    {
+      "text": "Island,",
+      "start": 9.42,
+      "end": 9.78,
+      "probability": 0.955410897731781
+    },
+    {
+      "text": "but",
+      "start": 10.2,
+      "end": 10.36,
+      "probability": 0.9954701662063599
+    },
+    {
+      "text": "there",
+      "start": 10.36,
+      "end": 10.5,
+      "probability": 0.9983744621276855
+    },
+    {
+      "text": "is",
+      "start": 10.5,
+      "end": 10.62,
+      "probability": 0.9631615281105042
+    },
+    {
+      "text": "no",
+      "start": 10.62,
+      "end": 10.9,
+      "probability": 0.9799180626869202
+    },
+    {
+      "text": "island",
+      "start": 10.9,
+      "end": 11.32,
+      "probability": 0.9675770998001099
+    },
+    {
+      "text": "there.",
+      "start": 11.32,
+      "end": 11.56,
+      "probability": 0.997376561164856
+    },
+    {
+      "text": "It",
+      "start": 12.26,
+      "end": 12.38,
+      "probability": 0.9944291114807129
+    },
+    {
+      "text": "is",
+      "start": 12.38,
+      "end": 12.48,
+      "probability": 0.9932234287261963
+    },
+    {
+      "text": "where",
+      "start": 12.48,
+      "end": 12.62,
+      "probability": 0.9983635544776917
+    },
+    {
+      "text": "the",
+      "start": 12.62,
+      "end": 12.76,
+      "probability": 0.997825026512146
+    },
+    {
+      "text": "equator",
+      "start": 12.76,
+      "end": 13.04,
+      "probability": 0.8333359360694885
+    },
+    {
+      "text": "meets",
+      "start": 13.04,
+      "end": 13.34,
+      "probability": 0.99901282787323
+    },
+    {
+      "text": "the",
+      "start": 13.34,
+      "end": 13.5,
+      "probability": 0.9980475902557373
+    },
+    {
+      "text": "prime",
+      "start": 13.5,
+      "end": 13.72,
+      "probability": 0.5093315839767456
+    },
+    {
+      "text": "meridian",
+      "start": 13.72,
+      "end": 14.08,
+      "probability": 0.9914102256298065
+    },
+    {
+      "text": "in",
+      "start": 14.08,
+      "end": 14.64,
+      "probability": 0.8028808236122131
+    },
+    {
+      "text": "the",
+      "start": 14.64,
+      "end": 14.74,
+      "probability": 0.9569412469863892
+    },
+    {
+      "text": "Atlantic.",
+      "start": 14.74,
+      "end": 15.02,
+      "probability": 0.9798070192337036
+    },
+    {
+      "text": "Badly",
+      "start": 15.86,
+      "end": 16.3,
+      "probability": 0.9786323606967926
+    },
+    {
+      "text": "coded",
+      "start": 16.3,
+      "end": 16.5,
+      "probability": 0.7668505907058716
+    },
+    {
+      "text": "location",
+      "start": 16.5,
+      "end": 16.86,
+      "probability": 0.9931954145431519
+    },
+    {
+      "text": "data",
+      "start": 16.86,
+      "end": 17.2,
+      "probability": 0.9990394711494446
+    },
+    {
+      "text": "can",
+      "start": 17.2,
+      "end": 17.38,
+      "probability": 0.9984775185585022
+    },
+    {
+      "text": "accidentally",
+      "start": 17.38,
+      "end": 17.84,
+      "probability": 0.9915165901184082
+    },
+    {
+      "text": "send",
+      "start": 17.84,
+      "end": 18.18,
+      "probability": 0.9955461025238037
+    },
+    {
+      "text": "addresses",
+      "start": 18.18,
+      "end": 18.66,
+      "probability": 0.9894441962242126
+    },
+    {
+      "text": "to",
+      "start": 18.66,
+      "end": 18.86,
+      "probability": 0.997266411781311
+    },
+    {
+      "text": "this",
+      "start": 18.86,
+      "end": 18.98,
+      "probability": 0.9989519119262695
+    },
+    {
+      "text": "point.",
+      "start": 18.98,
+      "end": 19.24,
+      "probability": 0.9977165460586548
+    },
+    {
+      "text": "The",
+      "start": 19.88,
+      "end": 20.0,
+      "probability": 0.9947137236595154
+    },
+    {
+      "text": "name",
+      "start": 20.0,
+      "end": 20.22,
+      "probability": 0.9987345337867737
+    },
+    {
+      "text": "sounds",
+      "start": 20.22,
+      "end": 20.48,
+      "probability": 0.9943808913230896
+    },
+    {
+      "text": "real,",
+      "start": 20.48,
+      "end": 20.78,
+      "probability": 0.9974919557571411
+    },
+    {
+      "text": "the",
+      "start": 21.26,
+      "end": 21.38,
+      "probability": 0.9550758600234985
+    },
+    {
+      "text": "island",
+      "start": 21.38,
+      "end": 21.68,
+      "probability": 0.9953169822692871
+    },
+    {
+      "text": "is",
+      "start": 21.68,
+      "end": 21.86,
+      "probability": 0.9897719025611877
+    },
+    {
+      "text": "not.",
+      "start": 21.86,
+      "end": 22.02,
+      "probability": 0.9966704249382019
+    }
+  ],
+  "captions": [
+    {
+      "text": "This",
+      "startMs": 0.0,
+      "endMs": 200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " island",
+      "startMs": 200.0,
+      "endMs": 560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 560.0,
+      "endMs": 880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " fake.",
+      "startMs": 880.0,
+      "endMs": 1760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Type",
+      "startMs": 1760.0,
+      "endMs": 2100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " zero",
+      "startMs": 2100.0,
+      "endMs": 2540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " latitude",
+      "startMs": 2540.0,
+      "endMs": 2920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 2920.0,
+      "endMs": 3280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " zero",
+      "startMs": 3280.0,
+      "endMs": 3540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " longitude.",
+      "startMs": 3540.0,
+      "endMs": 4680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " What",
+      "startMs": 4680.0,
+      "endMs": 4840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " should",
+      "startMs": 4840.0,
+      "endMs": 4960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " be",
+      "startMs": 4960.0,
+      "endMs": 5100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " at",
+      "startMs": 5100.0,
+      "endMs": 5180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " that",
+      "startMs": 5180.0,
+      "endMs": 5300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " spot:",
+      "startMs": 5300.0,
+      "endMs": 6020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " land",
+      "startMs": 6020.0,
+      "endMs": 6300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " or",
+      "startMs": 6300.0,
+      "endMs": 6460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " water?",
+      "startMs": 6460.0,
+      "endMs": 7320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Water.",
+      "startMs": 7320.0,
+      "endMs": 8440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 8440.0,
+      "endMs": 8520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " nickname",
+      "startMs": 8520.0,
+      "endMs": 8860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 8860.0,
+      "endMs": 9060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Null",
+      "startMs": 9060.0,
+      "endMs": 9420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Island,",
+      "startMs": 9420.0,
+      "endMs": 10200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " but",
+      "startMs": 10200.0,
+      "endMs": 10360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " there",
+      "startMs": 10360.0,
+      "endMs": 10500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 10500.0,
+      "endMs": 10620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " no",
+      "startMs": 10620.0,
+      "endMs": 10900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " island",
+      "startMs": 10900.0,
+      "endMs": 11320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " there.",
+      "startMs": 11320.0,
+      "endMs": 12260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " It",
+      "startMs": 12260.0,
+      "endMs": 12380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 12380.0,
+      "endMs": 12480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " where",
+      "startMs": 12480.0,
+      "endMs": 12620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 12620.0,
+      "endMs": 12760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " equator",
+      "startMs": 12760.0,
+      "endMs": 13040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " meets",
+      "startMs": 13040.0,
+      "endMs": 13340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 13340.0,
+      "endMs": 13500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " prime",
+      "startMs": 13500.0,
+      "endMs": 13720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " meridian,",
+      "startMs": 13720.0,
+      "endMs": 14080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 14080.0,
+      "endMs": 14640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 14640.0,
+      "endMs": 14740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Atlantic.",
+      "startMs": 14740.0,
+      "endMs": 15860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Badly",
+      "startMs": 15860.0,
+      "endMs": 16300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " coded",
+      "startMs": 16300.0,
+      "endMs": 16500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " location",
+      "startMs": 16500.0,
+      "endMs": 16860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " data",
+      "startMs": 16860.0,
+      "endMs": 17200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " can",
+      "startMs": 17200.0,
+      "endMs": 17380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " accidentally",
+      "startMs": 17380.0,
+      "endMs": 17840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " send",
+      "startMs": 17840.0,
+      "endMs": 18180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " addresses",
+      "startMs": 18180.0,
+      "endMs": 18660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 18660.0,
+      "endMs": 18860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " this",
+      "startMs": 18860.0,
+      "endMs": 18980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " point.",
+      "startMs": 18980.0,
+      "endMs": 19880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 19880.0,
+      "endMs": 20000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " name",
+      "startMs": 20000.0,
+      "endMs": 20220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sounds",
+      "startMs": 20220.0,
+      "endMs": 20480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " real;",
+      "startMs": 20480.0,
+      "endMs": 21260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 21260.0,
+      "endMs": 21380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " island",
+      "startMs": 21380.0,
+      "endMs": 21680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 21680.0,
+      "endMs": 21860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " not.",
+      "startMs": 21860.0,
+      "endMs": 21950.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Did",
+      "startMs": 21950.0,
+      "endMs": 22040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 22040.0,
+      "endMs": 22130.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " name",
+      "startMs": 22130.0,
+      "endMs": 22220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " fool",
+      "startMs": 22220.0,
+      "endMs": 22310.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you?",
+      "startMs": 22310.0,
+      "endMs": 22169.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 22.4,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

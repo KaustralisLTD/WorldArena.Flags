@@ -1,0 +1,788 @@
+{
+  "id": "WeeklyIdealsES",
+  "source_text": "Estas estrellas son valores. En la bandera de Singapur, ¿las cinco estrellas representan islas, distritos o ideales? Ideales: democracia, paz, progreso, justicia e igualdad. La luna creciente representa una nación joven en ascenso. Por eso el diseño no es un pequeño mapa de territorios. Reúne una aspiración nacional y cinco valores dentro de una sola esquina. ¿Cuál de los cinco habrías adivinado?",
+  "transcript": "Estas estrellas son valores. En la bandera de Singapur, las cinco estrellas representan islas, distritos, o ideales, ideales, democracia, paz, progreso, justicia e igualdad. La luna creciente representa una nación joven en ascenso. Por eso el diseño no es un pequeño mapa de territorios. Reune una aspiración nacional y cinco valores dentro de una sola la esquina.",
+  "word_similarity": 0.924,
+  "recognized_words": [
+    {
+      "text": "Estas",
+      "start": 0.0,
+      "end": 0.38,
+      "probability": 0.9245933890342712
+    },
+    {
+      "text": "estrellas",
+      "start": 0.38,
+      "end": 0.98,
+      "probability": 0.9832367698351542
+    },
+    {
+      "text": "son",
+      "start": 0.98,
+      "end": 1.22,
+      "probability": 0.9937132000923157
+    },
+    {
+      "text": "valores.",
+      "start": 1.22,
+      "end": 1.62,
+      "probability": 0.996720016002655
+    },
+    {
+      "text": "En",
+      "start": 2.4,
+      "end": 2.58,
+      "probability": 0.9932597279548645
+    },
+    {
+      "text": "la",
+      "start": 2.58,
+      "end": 2.7,
+      "probability": 0.9851418733596802
+    },
+    {
+      "text": "bandera",
+      "start": 2.7,
+      "end": 3.02,
+      "probability": 0.933300107717514
+    },
+    {
+      "text": "de",
+      "start": 3.02,
+      "end": 3.18,
+      "probability": 0.9961262345314026
+    },
+    {
+      "text": "Singapur,",
+      "start": 3.18,
+      "end": 3.68,
+      "probability": 0.9485689600308737
+    },
+    {
+      "text": "las",
+      "start": 4.16,
+      "end": 4.3,
+      "probability": 0.9669688940048218
+    },
+    {
+      "text": "cinco",
+      "start": 4.3,
+      "end": 4.56,
+      "probability": 0.9408978819847107
+    },
+    {
+      "text": "estrellas",
+      "start": 4.56,
+      "end": 5.08,
+      "probability": 0.9975794951121012
+    },
+    {
+      "text": "representan",
+      "start": 5.08,
+      "end": 5.72,
+      "probability": 0.9952215254306793
+    },
+    {
+      "text": "islas,",
+      "start": 5.72,
+      "end": 6.16,
+      "probability": 0.9866913557052612
+    },
+    {
+      "text": "distritos,",
+      "start": 6.56,
+      "end": 7.08,
+      "probability": 0.9917479455471039
+    },
+    {
+      "text": "o",
+      "start": 7.5,
+      "end": 7.58,
+      "probability": 0.9495465159416199
+    },
+    {
+      "text": "ideales,",
+      "start": 7.58,
+      "end": 8.0,
+      "probability": 0.9674797356128693
+    },
+    {
+      "text": "ideales,",
+      "start": 8.52,
+      "end": 9.1,
+      "probability": 0.9686280488967896
+    },
+    {
+      "text": "democracia,",
+      "start": 9.52,
+      "end": 10.1,
+      "probability": 0.9847453832626343
+    },
+    {
+      "text": "paz,",
+      "start": 10.38,
+      "end": 10.54,
+      "probability": 0.9986128807067871
+    },
+    {
+      "text": "progreso,",
+      "start": 10.98,
+      "end": 11.34,
+      "probability": 0.9939215977986654
+    },
+    {
+      "text": "justicia",
+      "start": 11.7,
+      "end": 12.24,
+      "probability": 0.9878537356853485
+    },
+    {
+      "text": "e",
+      "start": 12.24,
+      "end": 12.52,
+      "probability": 0.6922765374183655
+    },
+    {
+      "text": "igualdad.",
+      "start": 12.52,
+      "end": 12.98,
+      "probability": 0.9954374134540558
+    },
+    {
+      "text": "La",
+      "start": 13.7,
+      "end": 13.9,
+      "probability": 0.9832446575164795
+    },
+    {
+      "text": "luna",
+      "start": 13.9,
+      "end": 14.1,
+      "probability": 0.6802440881729126
+    },
+    {
+      "text": "creciente",
+      "start": 14.1,
+      "end": 14.64,
+      "probability": 0.9867395957310995
+    },
+    {
+      "text": "representa",
+      "start": 14.64,
+      "end": 15.24,
+      "probability": 0.914874792098999
+    },
+    {
+      "text": "una",
+      "start": 15.24,
+      "end": 15.74,
+      "probability": 0.8084931373596191
+    },
+    {
+      "text": "nación",
+      "start": 15.74,
+      "end": 16.02,
+      "probability": 0.9891303479671478
+    },
+    {
+      "text": "joven",
+      "start": 16.02,
+      "end": 16.48,
+      "probability": 0.9947566986083984
+    },
+    {
+      "text": "en",
+      "start": 16.48,
+      "end": 16.7,
+      "probability": 0.9939800500869751
+    },
+    {
+      "text": "ascenso.",
+      "start": 16.7,
+      "end": 17.12,
+      "probability": 0.9649582107861837
+    },
+    {
+      "text": "Por",
+      "start": 17.86,
+      "end": 18.1,
+      "probability": 0.9953740239143372
+    },
+    {
+      "text": "eso",
+      "start": 18.1,
+      "end": 18.3,
+      "probability": 0.9973986148834229
+    },
+    {
+      "text": "el",
+      "start": 18.3,
+      "end": 18.44,
+      "probability": 0.9587785005569458
+    },
+    {
+      "text": "diseño",
+      "start": 18.44,
+      "end": 18.84,
+      "probability": 0.997845858335495
+    },
+    {
+      "text": "no",
+      "start": 18.84,
+      "end": 19.32,
+      "probability": 0.933516263961792
+    },
+    {
+      "text": "es",
+      "start": 19.32,
+      "end": 19.48,
+      "probability": 0.9994651675224304
+    },
+    {
+      "text": "un",
+      "start": 19.48,
+      "end": 19.58,
+      "probability": 0.9935670495033264
+    },
+    {
+      "text": "pequeño",
+      "start": 19.58,
+      "end": 19.86,
+      "probability": 0.9987510442733765
+    },
+    {
+      "text": "mapa",
+      "start": 19.86,
+      "end": 20.24,
+      "probability": 0.9991878867149353
+    },
+    {
+      "text": "de",
+      "start": 20.24,
+      "end": 20.4,
+      "probability": 0.9992850422859192
+    },
+    {
+      "text": "territorios.",
+      "start": 20.4,
+      "end": 21.0,
+      "probability": 0.9877236187458038
+    },
+    {
+      "text": "Reune",
+      "start": 21.52,
+      "end": 22.02,
+      "probability": 0.7084423154592514
+    },
+    {
+      "text": "una",
+      "start": 22.02,
+      "end": 22.36,
+      "probability": 0.9962587356567383
+    },
+    {
+      "text": "aspiración",
+      "start": 22.36,
+      "end": 22.94,
+      "probability": 0.9935379326343536
+    },
+    {
+      "text": "nacional",
+      "start": 22.94,
+      "end": 23.4,
+      "probability": 0.9968146681785583
+    },
+    {
+      "text": "y",
+      "start": 23.4,
+      "end": 23.88,
+      "probability": 0.8895884156227112
+    },
+    {
+      "text": "cinco",
+      "start": 23.88,
+      "end": 24.2,
+      "probability": 0.9207715392112732
+    },
+    {
+      "text": "valores",
+      "start": 24.2,
+      "end": 24.6,
+      "probability": 0.9985937476158142
+    },
+    {
+      "text": "dentro",
+      "start": 24.6,
+      "end": 25.2,
+      "probability": 0.9703665375709534
+    },
+    {
+      "text": "de",
+      "start": 25.2,
+      "end": 25.46,
+      "probability": 0.9996405839920044
+    },
+    {
+      "text": "una",
+      "start": 25.46,
+      "end": 25.6,
+      "probability": 0.9992425441741943
+    },
+    {
+      "text": "sola",
+      "start": 25.6,
+      "end": 25.86,
+      "probability": 0.9994390606880188
+    },
+    {
+      "text": "la",
+      "start": 25.86,
+      "end": 25.94,
+      "probability": 0.6597709059715271
+    },
+    {
+      "text": "esquina.",
+      "start": 25.94,
+      "end": 26.28,
+      "probability": 0.9891782104969025
+    }
+  ],
+  "captions": [
+    {
+      "text": "Estas",
+      "startMs": 0.0,
+      "endMs": 380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " estrellas",
+      "startMs": 380.0,
+      "endMs": 980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " son",
+      "startMs": 980.0,
+      "endMs": 1220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " valores.",
+      "startMs": 1220.0,
+      "endMs": 2400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " En",
+      "startMs": 2400.0,
+      "endMs": 2580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 2580.0,
+      "endMs": 2700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " bandera",
+      "startMs": 2700.0,
+      "endMs": 3020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 3020.0,
+      "endMs": 3180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Singapur,",
+      "startMs": 3180.0,
+      "endMs": 4160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿las",
+      "startMs": 4160.0,
+      "endMs": 4300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cinco",
+      "startMs": 4300.0,
+      "endMs": 4560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " estrellas",
+      "startMs": 4560.0,
+      "endMs": 5080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " representan",
+      "startMs": 5080.0,
+      "endMs": 5720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " islas,",
+      "startMs": 5720.0,
+      "endMs": 6560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " distritos",
+      "startMs": 6560.0,
+      "endMs": 7500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " o",
+      "startMs": 7500.0,
+      "endMs": 7580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ideales?",
+      "startMs": 7580.0,
+      "endMs": 8520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ideales:",
+      "startMs": 8520.0,
+      "endMs": 9520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " democracia,",
+      "startMs": 9520.0,
+      "endMs": 10380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " paz,",
+      "startMs": 10380.0,
+      "endMs": 10980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " progreso,",
+      "startMs": 10980.0,
+      "endMs": 11700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " justicia",
+      "startMs": 11700.0,
+      "endMs": 12240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " e",
+      "startMs": 12240.0,
+      "endMs": 12520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " igualdad.",
+      "startMs": 12520.0,
+      "endMs": 13700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " La",
+      "startMs": 13700.0,
+      "endMs": 13900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " luna",
+      "startMs": 13900.0,
+      "endMs": 14100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " creciente",
+      "startMs": 14100.0,
+      "endMs": 14640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " representa",
+      "startMs": 14640.0,
+      "endMs": 15240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " una",
+      "startMs": 15240.0,
+      "endMs": 15740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " nación",
+      "startMs": 15740.0,
+      "endMs": 16020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " joven",
+      "startMs": 16020.0,
+      "endMs": 16480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 16480.0,
+      "endMs": 16700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ascenso.",
+      "startMs": 16700.0,
+      "endMs": 17860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Por",
+      "startMs": 17860.0,
+      "endMs": 18100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " eso",
+      "startMs": 18100.0,
+      "endMs": 18300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 18300.0,
+      "endMs": 18440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " diseño",
+      "startMs": 18440.0,
+      "endMs": 18840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " no",
+      "startMs": 18840.0,
+      "endMs": 19320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " es",
+      "startMs": 19320.0,
+      "endMs": 19480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " un",
+      "startMs": 19480.0,
+      "endMs": 19580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pequeño",
+      "startMs": 19580.0,
+      "endMs": 19860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " mapa",
+      "startMs": 19860.0,
+      "endMs": 20240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 20240.0,
+      "endMs": 20400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " territorios.",
+      "startMs": 20400.0,
+      "endMs": 21520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Reúne",
+      "startMs": 21520.0,
+      "endMs": 22020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " una",
+      "startMs": 22020.0,
+      "endMs": 22360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " aspiración",
+      "startMs": 22360.0,
+      "endMs": 22940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " nacional",
+      "startMs": 22940.0,
+      "endMs": 23400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 23400.0,
+      "endMs": 23880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cinco",
+      "startMs": 23880.0,
+      "endMs": 24200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " valores",
+      "startMs": 24200.0,
+      "endMs": 24600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " dentro",
+      "startMs": 24600.0,
+      "endMs": 25200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 25200.0,
+      "endMs": 25460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " una",
+      "startMs": 25460.0,
+      "endMs": 25600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sola",
+      "startMs": 25600.0,
+      "endMs": 25940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " esquina.",
+      "startMs": 25940.0,
+      "endMs": 26055.714285714286,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Cuál",
+      "startMs": 26055.714285714286,
+      "endMs": 26171.428571428572,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 26171.428571428572,
+      "endMs": 26287.14285714286,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " los",
+      "startMs": 26287.14285714286,
+      "endMs": 26402.857142857145,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cinco",
+      "startMs": 26402.857142857145,
+      "endMs": 26518.57142857143,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " habrías",
+      "startMs": 26518.57142857143,
+      "endMs": 26634.285714285714,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " adivinado?",
+      "startMs": 26634.285714285714,
+      "endMs": 26430.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 26.75,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

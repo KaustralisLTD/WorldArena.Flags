@@ -1,0 +1,38 @@
+{
+  "authorized": true,
+  "date": "2026-11-20",
+  "scope": 20,
+  "platform": "facebook",
+  "languages": [
+    "en",
+    "ru",
+    "uk",
+    "es"
+  ],
+  "daily_new_per_page": 1,
+  "dates": [
+    "2026-11-21",
+    "2026-11-22",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25"
+  ],
+  "old_posts_preserved": true,
+  "stories": false,
+  "status": "scheduled_verified_complete",
+  "published_count": 0,
+  "proposed_slots_require_native_audit": false,
+  "voice": "cedar",
+  "hook_visible_from_frame": 0,
+  "reveal_target_seconds": [
+    5,
+    8
+  ],
+  "duration_seconds": [
+    20,
+    30
+  ],
+  "scheduled_count": 20,
+  "remaining": 0,
+  "completed_at": "2026-11-20T16:00:36.521638+00:00"
+}

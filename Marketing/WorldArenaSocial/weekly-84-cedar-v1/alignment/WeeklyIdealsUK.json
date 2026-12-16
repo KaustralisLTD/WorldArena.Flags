@@ -1,0 +1,655 @@
+{
+  "id": "WeeklyIdealsUK",
+  "source_text": "Зірки означають цінності. П’ять зірок Сінгапуру — це острови, райони чи ідеали? Ідеали: демократія, мир, прогрес, справедливість і рівність. Півмісяць символізує молоду націю, що розвивається. Тож перед нами не карта територій. В одному куті прапора зібрані прагнення країни до розвитку та її п’ять важливих принципів. Який принцип ти б угадав?",
+  "transcript": "Зірки означають цінності. 5 зірок Сінгапуру це острови, райони чи ідеали. Ідеали демократія, мир, прогрес, справедливість і рівність. Тів місяць символізує молоду націю, що розвивається. Тож перед нами не карта території. В одному куті прапора зібрані прагнення країни до розвитку та її п 'ять важливих принципів. Який принцип тим угадав?",
+  "word_similarity": 0.869,
+  "recognized_words": [
+    {
+      "text": "Зірки",
+      "start": 0.0,
+      "end": 0.48,
+      "probability": 0.912838856379191
+    },
+    {
+      "text": "означають",
+      "start": 0.48,
+      "end": 1.2,
+      "probability": 0.9788383543491364
+    },
+    {
+      "text": "цінності.",
+      "start": 1.2,
+      "end": 1.98,
+      "probability": 0.9830307066440582
+    },
+    {
+      "text": "5",
+      "start": 2.4,
+      "end": 2.62,
+      "probability": 0.3868916928768158
+    },
+    {
+      "text": "зірок",
+      "start": 2.62,
+      "end": 3.02,
+      "probability": 0.8787884910901388
+    },
+    {
+      "text": "Сінгапуру",
+      "start": 3.02,
+      "end": 3.62,
+      "probability": 0.8992370764414469
+    },
+    {
+      "text": "це",
+      "start": 3.86,
+      "end": 4.08,
+      "probability": 0.9944703578948975
+    },
+    {
+      "text": "острови,",
+      "start": 4.08,
+      "end": 4.72,
+      "probability": 0.9827620983123779
+    },
+    {
+      "text": "райони",
+      "start": 5.06,
+      "end": 5.52,
+      "probability": 0.9667437672615051
+    },
+    {
+      "text": "чи",
+      "start": 5.52,
+      "end": 5.86,
+      "probability": 0.8621353507041931
+    },
+    {
+      "text": "ідеали.",
+      "start": 5.86,
+      "end": 6.34,
+      "probability": 0.9753265579541525
+    },
+    {
+      "text": "Ідеали",
+      "start": 6.88,
+      "end": 7.36,
+      "probability": 0.9357337752978007
+    },
+    {
+      "text": "демократія,",
+      "start": 7.82,
+      "end": 8.48,
+      "probability": 0.979323935508728
+    },
+    {
+      "text": "мир,",
+      "start": 8.8,
+      "end": 8.98,
+      "probability": 0.9772331118583679
+    },
+    {
+      "text": "прогрес,",
+      "start": 9.4,
+      "end": 9.78,
+      "probability": 0.9637233217557272
+    },
+    {
+      "text": "справедливість",
+      "start": 10.02,
+      "end": 10.78,
+      "probability": 0.9805784702301026
+    },
+    {
+      "text": "і",
+      "start": 10.78,
+      "end": 11.04,
+      "probability": 0.8823541402816772
+    },
+    {
+      "text": "рівність.",
+      "start": 11.04,
+      "end": 11.5,
+      "probability": 0.9831132888793945
+    },
+    {
+      "text": "Тів",
+      "start": 12.12,
+      "end": 12.28,
+      "probability": 0.7214624285697937
+    },
+    {
+      "text": "місяць",
+      "start": 12.28,
+      "end": 13.02,
+      "probability": 0.9398604184389114
+    },
+    {
+      "text": "символізує",
+      "start": 13.02,
+      "end": 13.58,
+      "probability": 0.9917024821043015
+    },
+    {
+      "text": "молоду",
+      "start": 13.58,
+      "end": 14.06,
+      "probability": 0.9843582212924957
+    },
+    {
+      "text": "націю,",
+      "start": 14.06,
+      "end": 14.54,
+      "probability": 0.9700909455617269
+    },
+    {
+      "text": "що",
+      "start": 14.6,
+      "end": 14.88,
+      "probability": 0.9935715198516846
+    },
+    {
+      "text": "розвивається.",
+      "start": 14.88,
+      "end": 15.64,
+      "probability": 0.9904673337936402
+    },
+    {
+      "text": "Тож",
+      "start": 16.26,
+      "end": 16.42,
+      "probability": 0.9219265878200531
+    },
+    {
+      "text": "перед",
+      "start": 16.42,
+      "end": 16.6,
+      "probability": 0.8918620944023132
+    },
+    {
+      "text": "нами",
+      "start": 16.6,
+      "end": 16.94,
+      "probability": 0.9966957569122314
+    },
+    {
+      "text": "не",
+      "start": 16.94,
+      "end": 17.32,
+      "probability": 0.578545093536377
+    },
+    {
+      "text": "карта",
+      "start": 17.32,
+      "end": 17.66,
+      "probability": 0.9316782355308533
+    },
+    {
+      "text": "території.",
+      "start": 17.66,
+      "end": 18.2,
+      "probability": 0.902926579117775
+    },
+    {
+      "text": "В",
+      "start": 18.82,
+      "end": 18.92,
+      "probability": 0.9884052276611328
+    },
+    {
+      "text": "одному",
+      "start": 18.92,
+      "end": 19.2,
+      "probability": 0.96291384100914
+    },
+    {
+      "text": "куті",
+      "start": 19.2,
+      "end": 19.5,
+      "probability": 0.7785011529922485
+    },
+    {
+      "text": "прапора",
+      "start": 19.5,
+      "end": 19.94,
+      "probability": 0.9731044769287109
+    },
+    {
+      "text": "зібрані",
+      "start": 19.94,
+      "end": 20.76,
+      "probability": 0.8896690011024475
+    },
+    {
+      "text": "прагнення",
+      "start": 20.76,
+      "end": 21.24,
+      "probability": 0.944185197353363
+    },
+    {
+      "text": "країни",
+      "start": 21.24,
+      "end": 21.76,
+      "probability": 0.9822990496953329
+    },
+    {
+      "text": "до",
+      "start": 21.76,
+      "end": 22.16,
+      "probability": 0.983036458492279
+    },
+    {
+      "text": "розвитку",
+      "start": 22.16,
+      "end": 22.72,
+      "probability": 0.9869388490915298
+    },
+    {
+      "text": "та",
+      "start": 22.72,
+      "end": 23.16,
+      "probability": 0.9923104047775269
+    },
+    {
+      "text": "її",
+      "start": 23.16,
+      "end": 23.46,
+      "probability": 0.9639216959476471
+    },
+    {
+      "text": "п",
+      "start": 23.46,
+      "end": 23.66,
+      "probability": 0.45447978377342224
+    },
+    {
+      "text": "'ять",
+      "start": 23.66,
+      "end": 23.82,
+      "probability": 0.9884772896766663
+    },
+    {
+      "text": "важливих",
+      "start": 23.82,
+      "end": 24.58,
+      "probability": 0.9882558981577555
+    },
+    {
+      "text": "принципів.",
+      "start": 24.58,
+      "end": 25.18,
+      "probability": 0.9606770873069763
+    },
+    {
+      "text": "Який",
+      "start": 25.7,
+      "end": 26.02,
+      "probability": 0.964136391878128
+    },
+    {
+      "text": "принцип",
+      "start": 26.02,
+      "end": 26.46,
+      "probability": 0.9986949563026428
+    },
+    {
+      "text": "тим",
+      "start": 26.46,
+      "end": 26.92,
+      "probability": 0.8490141332149506
+    },
+    {
+      "text": "угадав?",
+      "start": 26.92,
+      "end": 27.44,
+      "probability": 0.9769226908683777
+    }
+  ],
+  "captions": [
+    {
+      "text": "Зірки",
+      "startMs": 0.0,
+      "endMs": 480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " означають",
+      "startMs": 480.0,
+      "endMs": 1200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " цінності.",
+      "startMs": 1200.0,
+      "endMs": 2400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " П’ять",
+      "startMs": 2400.0,
+      "endMs": 2620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " зірок",
+      "startMs": 2620.0,
+      "endMs": 3020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Сінгапуру",
+      "startMs": 3020.0,
+      "endMs": 3860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " це",
+      "startMs": 3860.0,
+      "endMs": 4080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " острови,",
+      "startMs": 4080.0,
+      "endMs": 5060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " райони",
+      "startMs": 5060.0,
+      "endMs": 5520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " чи",
+      "startMs": 5520.0,
+      "endMs": 5860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ідеали?",
+      "startMs": 5860.0,
+      "endMs": 6880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ідеали:",
+      "startMs": 6880.0,
+      "endMs": 7820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " демократія,",
+      "startMs": 7820.0,
+      "endMs": 8800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " мир,",
+      "startMs": 8800.0,
+      "endMs": 9400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " прогрес,",
+      "startMs": 9400.0,
+      "endMs": 10020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " справедливість",
+      "startMs": 10020.0,
+      "endMs": 10780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " і",
+      "startMs": 10780.0,
+      "endMs": 11040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " рівність.",
+      "startMs": 11040.0,
+      "endMs": 12120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Півмісяць",
+      "startMs": 12120.0,
+      "endMs": 13020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " символізує",
+      "startMs": 13020.0,
+      "endMs": 13580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " молоду",
+      "startMs": 13580.0,
+      "endMs": 14060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " націю,",
+      "startMs": 14060.0,
+      "endMs": 14600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " що",
+      "startMs": 14600.0,
+      "endMs": 14880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " розвивається.",
+      "startMs": 14880.0,
+      "endMs": 16260.000000000002,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Тож",
+      "startMs": 16260.000000000002,
+      "endMs": 16420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " перед",
+      "startMs": 16420.0,
+      "endMs": 16600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " нами",
+      "startMs": 16600.0,
+      "endMs": 16940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 16940.0,
+      "endMs": 17320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " карта",
+      "startMs": 17320.0,
+      "endMs": 17660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " територій.",
+      "startMs": 17660.0,
+      "endMs": 18820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " В",
+      "startMs": 18820.0,
+      "endMs": 18920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " одному",
+      "startMs": 18920.0,
+      "endMs": 19200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " куті",
+      "startMs": 19200.0,
+      "endMs": 19500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " прапора",
+      "startMs": 19500.0,
+      "endMs": 19940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " зібрані",
+      "startMs": 19940.0,
+      "endMs": 20760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " прагнення",
+      "startMs": 20760.0,
+      "endMs": 21240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " країни",
+      "startMs": 21240.0,
+      "endMs": 21760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " до",
+      "startMs": 21760.0,
+      "endMs": 22160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " розвитку",
+      "startMs": 22160.0,
+      "endMs": 22720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " та",
+      "startMs": 22720.0,
+      "endMs": 23160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " її",
+      "startMs": 23160.0,
+      "endMs": 23460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " п’ять",
+      "startMs": 23460.0,
+      "endMs": 23820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " важливих",
+      "startMs": 23820.0,
+      "endMs": 24580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " принципів.",
+      "startMs": 24580.0,
+      "endMs": 25700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Який",
+      "startMs": 25700.0,
+      "endMs": 26020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " принцип",
+      "startMs": 26020.0,
+      "endMs": 26460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ти",
+      "startMs": 26460.0,
+      "endMs": 26690.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " б",
+      "startMs": 26690.0,
+      "endMs": 26920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " угадав?",
+      "startMs": 26920.0,
+      "endMs": 27590.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 27.6,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

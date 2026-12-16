@@ -1,0 +1,56 @@
+{
+  "en": {
+    "pick": "CHOOSE ONE",
+    "answer": "THE ANSWER",
+    "cta": "Play more — links on the channel",
+    "pair": {
+      "title": "Galápagos.\nWhose islands?",
+      "hint": "Giant tortoises. A Pacific archipelago.",
+      "choices": [
+        "Ecuador",
+        "Peru",
+        "Costa Rica"
+      ],
+      "correct": 0,
+      "answer": "A · ECUADOR",
+      "explain": "The Galápagos belong to Ecuador.\nAbout 1,000 km from the mainland.",
+      "label": "GALÁPAGOS"
+    }
+  },
+  "ru": {
+    "pick": "ВЫБЕРИ ОТВЕТ",
+    "answer": "ПРАВИЛЬНЫЙ ОТВЕТ",
+    "cta": "Играть дальше — ссылки на канале",
+    "pair": {
+      "title": "Галапагосы.\nЧьи острова?",
+      "hint": "Гигантские черепахи. Тихий океан.",
+      "choices": [
+        "Эквадор",
+        "Перу",
+        "Коста-Рика"
+      ],
+      "correct": 0,
+      "answer": "А · ЭКВАДОР",
+      "explain": "Галапагосы принадлежат Эквадору.\nОколо 1000 км от материка.",
+      "label": "ГАЛАПАГОСЫ"
+    }
+  },
+  "uk": {
+    "pick": "ОБЕРИ ВІДПОВІДЬ",
+    "answer": "ПРАВИЛЬНА ВІДПОВІДЬ",
+    "cta": "Грати далі — посилання на каналі",
+    "pair": {
+      "title": "Галапагоси.\nЧиї острови?",
+      "hint": "Гігантські черепахи. Тихий океан.",
+      "choices": [
+        "Еквадор",
+        "Перу",
+        "Коста-Рика"
+      ],
+      "correct": 0,
+      "answer": "А · ЕКВАДОР",
+      "explain": "Галапагоси належать Еквадору.\nБлизько 1000 км від материка.",
+      "label": "ГАЛАПАГОСИ"
+    }
+  }
+}

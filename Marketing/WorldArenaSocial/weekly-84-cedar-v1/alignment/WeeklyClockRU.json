@@ -1,0 +1,623 @@
+{
+  "id": "WeeklyClockRU",
+  "source_text": "Огромная страна. Одно время. Сколько официальных часовых поясов использует Китай? Один. Всемирное время плюс восемь часов. Но солнце этому правилу не подчиняется. На западе солнечный полдень наступает позже, чем на востоке. Официальные часы при этом показывают одинаковое время: государство выбрало единый стандарт. Чему доверишься: часам или солнцу?",
+  "transcript": "Огромная страна. Одно время. Сколько официальных часовых поясов использует Китай? Один. Всемирное время плюс 8 часов. Но солнце этому правилу не подчиняется. На Западе солнечный полдень наступает позже, чем на Востоке. Официальные часы при этом показывают одинаковое время. Государство выбрало единый стандарт. Чему доверишься? Часан или солнцу?",
+  "word_similarity": 0.957,
+  "recognized_words": [
+    {
+      "text": "Огромная",
+      "start": 0.0,
+      "end": 1.42,
+      "probability": 0.9658963233232498
+    },
+    {
+      "text": "страна.",
+      "start": 1.42,
+      "end": 1.98,
+      "probability": 0.9902297556400299
+    },
+    {
+      "text": "Одно",
+      "start": 2.3,
+      "end": 2.72,
+      "probability": 0.950828492641449
+    },
+    {
+      "text": "время.",
+      "start": 2.72,
+      "end": 2.98,
+      "probability": 0.9888034462928772
+    },
+    {
+      "text": "Сколько",
+      "start": 3.56,
+      "end": 4.04,
+      "probability": 0.9879984855651855
+    },
+    {
+      "text": "официальных",
+      "start": 4.04,
+      "end": 4.7,
+      "probability": 0.9973677396774292
+    },
+    {
+      "text": "часовых",
+      "start": 4.7,
+      "end": 5.16,
+      "probability": 0.7462168335914612
+    },
+    {
+      "text": "поясов",
+      "start": 5.16,
+      "end": 5.62,
+      "probability": 0.910328189531962
+    },
+    {
+      "text": "использует",
+      "start": 5.62,
+      "end": 6.3,
+      "probability": 0.7947224080562592
+    },
+    {
+      "text": "Китай?",
+      "start": 6.3,
+      "end": 6.62,
+      "probability": 0.9464731812477112
+    },
+    {
+      "text": "Один.",
+      "start": 7.04,
+      "end": 7.52,
+      "probability": 0.949286162853241
+    },
+    {
+      "text": "Всемирное",
+      "start": 8.02,
+      "end": 8.52,
+      "probability": 0.8975171446800232
+    },
+    {
+      "text": "время",
+      "start": 8.52,
+      "end": 8.82,
+      "probability": 0.9963793158531189
+    },
+    {
+      "text": "плюс",
+      "start": 8.82,
+      "end": 9.34,
+      "probability": 0.42779624462127686
+    },
+    {
+      "text": "8",
+      "start": 9.34,
+      "end": 9.74,
+      "probability": 0.5650594234466553
+    },
+    {
+      "text": "часов.",
+      "start": 9.74,
+      "end": 10.06,
+      "probability": 0.9950011372566223
+    },
+    {
+      "text": "Но",
+      "start": 10.7,
+      "end": 10.94,
+      "probability": 0.9878906011581421
+    },
+    {
+      "text": "солнце",
+      "start": 10.94,
+      "end": 11.4,
+      "probability": 0.9661328196525574
+    },
+    {
+      "text": "этому",
+      "start": 11.4,
+      "end": 11.94,
+      "probability": 0.9904975295066833
+    },
+    {
+      "text": "правилу",
+      "start": 11.94,
+      "end": 12.42,
+      "probability": 0.9435410499572754
+    },
+    {
+      "text": "не",
+      "start": 12.42,
+      "end": 12.52,
+      "probability": 0.9960225820541382
+    },
+    {
+      "text": "подчиняется.",
+      "start": 12.52,
+      "end": 13.12,
+      "probability": 0.9831088900566101
+    },
+    {
+      "text": "На",
+      "start": 13.56,
+      "end": 13.76,
+      "probability": 0.9870606660842896
+    },
+    {
+      "text": "Западе",
+      "start": 13.76,
+      "end": 14.3,
+      "probability": 0.8638132214546204
+    },
+    {
+      "text": "солнечный",
+      "start": 14.3,
+      "end": 14.98,
+      "probability": 0.9599576791127523
+    },
+    {
+      "text": "полдень",
+      "start": 14.98,
+      "end": 15.38,
+      "probability": 0.8444870511690775
+    },
+    {
+      "text": "наступает",
+      "start": 15.38,
+      "end": 16.14,
+      "probability": 0.9946391185124716
+    },
+    {
+      "text": "позже,",
+      "start": 16.14,
+      "end": 16.56,
+      "probability": 0.7915527820587158
+    },
+    {
+      "text": "чем",
+      "start": 16.58,
+      "end": 16.72,
+      "probability": 0.9991651773452759
+    },
+    {
+      "text": "на",
+      "start": 16.72,
+      "end": 16.88,
+      "probability": 0.9883294105529785
+    },
+    {
+      "text": "Востоке.",
+      "start": 16.88,
+      "end": 17.36,
+      "probability": 0.9540260881185532
+    },
+    {
+      "text": "Официальные",
+      "start": 17.86,
+      "end": 18.46,
+      "probability": 0.9848362058401108
+    },
+    {
+      "text": "часы",
+      "start": 18.46,
+      "end": 18.88,
+      "probability": 0.9963815808296204
+    },
+    {
+      "text": "при",
+      "start": 18.88,
+      "end": 19.26,
+      "probability": 0.9768133163452148
+    },
+    {
+      "text": "этом",
+      "start": 19.26,
+      "end": 19.48,
+      "probability": 0.9983373880386353
+    },
+    {
+      "text": "показывают",
+      "start": 19.48,
+      "end": 20.08,
+      "probability": 0.9963487386703491
+    },
+    {
+      "text": "одинаковое",
+      "start": 20.08,
+      "end": 20.74,
+      "probability": 0.9810079137484232
+    },
+    {
+      "text": "время.",
+      "start": 20.74,
+      "end": 21.0,
+      "probability": 0.9989043474197388
+    },
+    {
+      "text": "Государство",
+      "start": 21.5,
+      "end": 22.26,
+      "probability": 0.9599563926458359
+    },
+    {
+      "text": "выбрало",
+      "start": 22.26,
+      "end": 22.92,
+      "probability": 0.981347401936849
+    },
+    {
+      "text": "единый",
+      "start": 22.92,
+      "end": 23.32,
+      "probability": 0.9126484990119934
+    },
+    {
+      "text": "стандарт.",
+      "start": 23.32,
+      "end": 23.78,
+      "probability": 0.9946283499399821
+    },
+    {
+      "text": "Чему",
+      "start": 24.2,
+      "end": 24.5,
+      "probability": 0.9800537824630737
+    },
+    {
+      "text": "доверишься?",
+      "start": 24.5,
+      "end": 25.04,
+      "probability": 0.895928755402565
+    },
+    {
+      "text": "Часан",
+      "start": 25.38,
+      "end": 25.8,
+      "probability": 0.8246450026830038
+    },
+    {
+      "text": "или",
+      "start": 25.8,
+      "end": 26.26,
+      "probability": 0.9488442540168762
+    },
+    {
+      "text": "солнцу?",
+      "start": 26.26,
+      "end": 26.68,
+      "probability": 0.8165736794471741
+    }
+  ],
+  "captions": [
+    {
+      "text": "Огромная",
+      "startMs": 0.0,
+      "endMs": 1420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " страна.",
+      "startMs": 1420.0,
+      "endMs": 2300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Одно",
+      "startMs": 2300.0,
+      "endMs": 2720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " время.",
+      "startMs": 2720.0,
+      "endMs": 3560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Сколько",
+      "startMs": 3560.0,
+      "endMs": 4040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " официальных",
+      "startMs": 4040.0,
+      "endMs": 4700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " часовых",
+      "startMs": 4700.0,
+      "endMs": 5160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " поясов",
+      "startMs": 5160.0,
+      "endMs": 5620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " использует",
+      "startMs": 5620.0,
+      "endMs": 6300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Китай?",
+      "startMs": 6300.0,
+      "endMs": 7040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Один.",
+      "startMs": 7040.0,
+      "endMs": 8020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Всемирное",
+      "startMs": 8020.0,
+      "endMs": 8520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " время",
+      "startMs": 8520.0,
+      "endMs": 8820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " плюс",
+      "startMs": 8820.0,
+      "endMs": 9340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " восемь",
+      "startMs": 9340.0,
+      "endMs": 9740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " часов.",
+      "startMs": 9740.0,
+      "endMs": 10700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Но",
+      "startMs": 10700.0,
+      "endMs": 10940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " солнце",
+      "startMs": 10940.0,
+      "endMs": 11400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " этому",
+      "startMs": 11400.0,
+      "endMs": 11940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " правилу",
+      "startMs": 11940.0,
+      "endMs": 12420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 12420.0,
+      "endMs": 12520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " подчиняется.",
+      "startMs": 12520.0,
+      "endMs": 13560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " На",
+      "startMs": 13560.0,
+      "endMs": 13760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " западе",
+      "startMs": 13760.0,
+      "endMs": 14300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " солнечный",
+      "startMs": 14300.0,
+      "endMs": 14980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " полдень",
+      "startMs": 14980.0,
+      "endMs": 15380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " наступает",
+      "startMs": 15380.0,
+      "endMs": 16140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " позже,",
+      "startMs": 16140.0,
+      "endMs": 16580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " чем",
+      "startMs": 16580.0,
+      "endMs": 16720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 16720.0,
+      "endMs": 16880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " востоке.",
+      "startMs": 16880.0,
+      "endMs": 17860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Официальные",
+      "startMs": 17860.0,
+      "endMs": 18460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " часы",
+      "startMs": 18460.0,
+      "endMs": 18880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " при",
+      "startMs": 18880.0,
+      "endMs": 19260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " этом",
+      "startMs": 19260.0,
+      "endMs": 19480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " показывают",
+      "startMs": 19480.0,
+      "endMs": 20080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " одинаковое",
+      "startMs": 20080.0,
+      "endMs": 20740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " время:",
+      "startMs": 20740.0,
+      "endMs": 21500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " государство",
+      "startMs": 21500.0,
+      "endMs": 22260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " выбрало",
+      "startMs": 22260.0,
+      "endMs": 22920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " единый",
+      "startMs": 22920.0,
+      "endMs": 23320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " стандарт.",
+      "startMs": 23320.0,
+      "endMs": 24200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Чему",
+      "startMs": 24200.0,
+      "endMs": 24500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " доверишься:",
+      "startMs": 24500.0,
+      "endMs": 25380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " часам",
+      "startMs": 25380.0,
+      "endMs": 25800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " или",
+      "startMs": 25800.0,
+      "endMs": 26260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " солнцу?",
+      "startMs": 26260.0,
+      "endMs": 26830.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 27.1,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

@@ -1,0 +1,753 @@
+{
+  "id": "DecemberGreekStripesEN",
+  "source_text": "Count past the cross. Greece’s flag has blue and white stripes. Is the total eight, nine or ten? Nine. There are five blue stripes and four white ones. The cross occupies the upper corner, but it does not add another horizontal stripe. Start at the top and count each band once, even where the corner interrupts it.",
+  "transcript": "Count past the cross. Grease's flag has blue and white stripes. Is the total eight, nine or 10? Nine. There are five blue stripes and four white ones. The cross occupies the upper corner, but it does not add another horizontal stripe. Start at the top and count each band once, even where the corner interrupts it.",
+  "word_similarity": 0.965,
+  "recognized_words": [
+    {
+      "text": "Count",
+      "start": 0.0,
+      "end": 0.3,
+      "probability": 0.9332228899002075
+    },
+    {
+      "text": "past",
+      "start": 0.3,
+      "end": 0.74,
+      "probability": 0.8094568252563477
+    },
+    {
+      "text": "the",
+      "start": 0.74,
+      "end": 1.02,
+      "probability": 0.9952387809753418
+    },
+    {
+      "text": "cross.",
+      "start": 1.02,
+      "end": 1.24,
+      "probability": 0.9665958881378174
+    },
+    {
+      "text": "Grease's",
+      "start": 1.94,
+      "end": 2.32,
+      "probability": 0.7816357811292013
+    },
+    {
+      "text": "flag",
+      "start": 2.32,
+      "end": 2.58,
+      "probability": 0.9885559678077698
+    },
+    {
+      "text": "has",
+      "start": 2.58,
+      "end": 2.82,
+      "probability": 0.9960619807243347
+    },
+    {
+      "text": "blue",
+      "start": 2.82,
+      "end": 3.1,
+      "probability": 0.9530737400054932
+    },
+    {
+      "text": "and",
+      "start": 3.1,
+      "end": 3.32,
+      "probability": 0.993378221988678
+    },
+    {
+      "text": "white",
+      "start": 3.32,
+      "end": 3.52,
+      "probability": 0.9985587000846863
+    },
+    {
+      "text": "stripes.",
+      "start": 3.52,
+      "end": 3.84,
+      "probability": 0.9948651194572449
+    },
+    {
+      "text": "Is",
+      "start": 4.46,
+      "end": 4.56,
+      "probability": 0.9439598917961121
+    },
+    {
+      "text": "the",
+      "start": 4.56,
+      "end": 4.68,
+      "probability": 0.9945372939109802
+    },
+    {
+      "text": "total",
+      "start": 4.68,
+      "end": 4.86,
+      "probability": 0.9985780715942383
+    },
+    {
+      "text": "eight,",
+      "start": 4.86,
+      "end": 5.2,
+      "probability": 0.4573771059513092
+    },
+    {
+      "text": "nine",
+      "start": 5.44,
+      "end": 5.72,
+      "probability": 0.9749719500541687
+    },
+    {
+      "text": "or",
+      "start": 5.72,
+      "end": 6.0,
+      "probability": 0.48891720175743103
+    },
+    {
+      "text": "10?",
+      "start": 6.0,
+      "end": 6.24,
+      "probability": 0.634179413318634
+    },
+    {
+      "text": "Nine.",
+      "start": 6.88,
+      "end": 7.16,
+      "probability": 0.9419436454772949
+    },
+    {
+      "text": "There",
+      "start": 7.72,
+      "end": 7.86,
+      "probability": 0.9958816766738892
+    },
+    {
+      "text": "are",
+      "start": 7.86,
+      "end": 7.98,
+      "probability": 0.9978579878807068
+    },
+    {
+      "text": "five",
+      "start": 7.98,
+      "end": 8.24,
+      "probability": 0.9831046462059021
+    },
+    {
+      "text": "blue",
+      "start": 8.24,
+      "end": 8.46,
+      "probability": 0.9976995587348938
+    },
+    {
+      "text": "stripes",
+      "start": 8.46,
+      "end": 8.74,
+      "probability": 0.9953368306159973
+    },
+    {
+      "text": "and",
+      "start": 8.74,
+      "end": 9.08,
+      "probability": 0.9194933772087097
+    },
+    {
+      "text": "four",
+      "start": 9.08,
+      "end": 9.3,
+      "probability": 0.996826708316803
+    },
+    {
+      "text": "white",
+      "start": 9.3,
+      "end": 9.54,
+      "probability": 0.9989838004112244
+    },
+    {
+      "text": "ones.",
+      "start": 9.54,
+      "end": 9.78,
+      "probability": 0.9975407123565674
+    },
+    {
+      "text": "The",
+      "start": 10.36,
+      "end": 10.48,
+      "probability": 0.9976346492767334
+    },
+    {
+      "text": "cross",
+      "start": 10.48,
+      "end": 10.74,
+      "probability": 0.997994065284729
+    },
+    {
+      "text": "occupies",
+      "start": 10.74,
+      "end": 11.3,
+      "probability": 0.9990893304347992
+    },
+    {
+      "text": "the",
+      "start": 11.3,
+      "end": 11.42,
+      "probability": 0.9995347261428833
+    },
+    {
+      "text": "upper",
+      "start": 11.42,
+      "end": 11.56,
+      "probability": 0.9983221888542175
+    },
+    {
+      "text": "corner,",
+      "start": 11.56,
+      "end": 11.9,
+      "probability": 0.9966975450515747
+    },
+    {
+      "text": "but",
+      "start": 12.26,
+      "end": 12.36,
+      "probability": 0.9986681938171387
+    },
+    {
+      "text": "it",
+      "start": 12.36,
+      "end": 12.46,
+      "probability": 0.989062488079071
+    },
+    {
+      "text": "does",
+      "start": 12.46,
+      "end": 12.6,
+      "probability": 0.9958391189575195
+    },
+    {
+      "text": "not",
+      "start": 12.6,
+      "end": 12.82,
+      "probability": 0.9975535273551941
+    },
+    {
+      "text": "add",
+      "start": 12.82,
+      "end": 13.14,
+      "probability": 0.9981629252433777
+    },
+    {
+      "text": "another",
+      "start": 13.14,
+      "end": 13.3,
+      "probability": 0.9956967830657959
+    },
+    {
+      "text": "horizontal",
+      "start": 13.3,
+      "end": 13.74,
+      "probability": 0.9989380240440369
+    },
+    {
+      "text": "stripe.",
+      "start": 13.74,
+      "end": 14.12,
+      "probability": 0.9898294806480408
+    },
+    {
+      "text": "Start",
+      "start": 14.66,
+      "end": 14.92,
+      "probability": 0.9978809952735901
+    },
+    {
+      "text": "at",
+      "start": 14.92,
+      "end": 15.06,
+      "probability": 0.9985256791114807
+    },
+    {
+      "text": "the",
+      "start": 15.06,
+      "end": 15.14,
+      "probability": 0.9993342757225037
+    },
+    {
+      "text": "top",
+      "start": 15.14,
+      "end": 15.38,
+      "probability": 0.9996813535690308
+    },
+    {
+      "text": "and",
+      "start": 15.38,
+      "end": 15.54,
+      "probability": 0.9373852610588074
+    },
+    {
+      "text": "count",
+      "start": 15.54,
+      "end": 15.76,
+      "probability": 0.9989433884620667
+    },
+    {
+      "text": "each",
+      "start": 15.76,
+      "end": 16.0,
+      "probability": 0.9987209439277649
+    },
+    {
+      "text": "band",
+      "start": 16.0,
+      "end": 16.26,
+      "probability": 0.99339359998703
+    },
+    {
+      "text": "once,",
+      "start": 16.26,
+      "end": 16.58,
+      "probability": 0.9888436794281006
+    },
+    {
+      "text": "even",
+      "start": 17.08,
+      "end": 17.28,
+      "probability": 0.9980068802833557
+    },
+    {
+      "text": "where",
+      "start": 17.28,
+      "end": 17.46,
+      "probability": 0.9645150303840637
+    },
+    {
+      "text": "the",
+      "start": 17.46,
+      "end": 17.56,
+      "probability": 0.9985716342926025
+    },
+    {
+      "text": "corner",
+      "start": 17.56,
+      "end": 17.8,
+      "probability": 0.9976441264152527
+    },
+    {
+      "text": "interrupts",
+      "start": 17.8,
+      "end": 18.32,
+      "probability": 0.9843776226043701
+    },
+    {
+      "text": "it.",
+      "start": 18.32,
+      "end": 18.4,
+      "probability": 0.9986335635185242
+    }
+  ],
+  "captions": [
+    {
+      "text": "Count",
+      "startMs": 0.0,
+      "endMs": 300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " past",
+      "startMs": 300.0,
+      "endMs": 740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 740.0,
+      "endMs": 1020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cross.",
+      "startMs": 1020.0,
+      "endMs": 1940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Greece’s",
+      "startMs": 1940.0,
+      "endMs": 2320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " flag",
+      "startMs": 2320.0,
+      "endMs": 2580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " has",
+      "startMs": 2580.0,
+      "endMs": 2820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " blue",
+      "startMs": 2820.0,
+      "endMs": 3100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 3100.0,
+      "endMs": 3320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " white",
+      "startMs": 3320.0,
+      "endMs": 3520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " stripes.",
+      "startMs": 3520.0,
+      "endMs": 4460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Is",
+      "startMs": 4460.0,
+      "endMs": 4560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 4560.0,
+      "endMs": 4680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " total",
+      "startMs": 4680.0,
+      "endMs": 4860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " eight,",
+      "startMs": 4860.0,
+      "endMs": 5440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " nine",
+      "startMs": 5440.0,
+      "endMs": 5720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " or",
+      "startMs": 5720.0,
+      "endMs": 6000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ten?",
+      "startMs": 6000.0,
+      "endMs": 6880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Nine.",
+      "startMs": 6880.0,
+      "endMs": 7720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " There",
+      "startMs": 7720.0,
+      "endMs": 7860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " are",
+      "startMs": 7860.0,
+      "endMs": 7980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " five",
+      "startMs": 7980.0,
+      "endMs": 8240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " blue",
+      "startMs": 8240.0,
+      "endMs": 8460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " stripes",
+      "startMs": 8460.0,
+      "endMs": 8740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 8740.0,
+      "endMs": 9080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " four",
+      "startMs": 9080.0,
+      "endMs": 9300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " white",
+      "startMs": 9300.0,
+      "endMs": 9540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ones.",
+      "startMs": 9540.0,
+      "endMs": 10360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 10360.0,
+      "endMs": 10480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cross",
+      "startMs": 10480.0,
+      "endMs": 10740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " occupies",
+      "startMs": 10740.0,
+      "endMs": 11300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 11300.0,
+      "endMs": 11420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " upper",
+      "startMs": 11420.0,
+      "endMs": 11560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " corner,",
+      "startMs": 11560.0,
+      "endMs": 12260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " but",
+      "startMs": 12260.0,
+      "endMs": 12360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 12360.0,
+      "endMs": 12460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " does",
+      "startMs": 12460.0,
+      "endMs": 12600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " not",
+      "startMs": 12600.0,
+      "endMs": 12820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " add",
+      "startMs": 12820.0,
+      "endMs": 13140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " another",
+      "startMs": 13140.0,
+      "endMs": 13300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " horizontal",
+      "startMs": 13300.0,
+      "endMs": 13740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " stripe.",
+      "startMs": 13740.0,
+      "endMs": 14660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Start",
+      "startMs": 14660.0,
+      "endMs": 14920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " at",
+      "startMs": 14920.0,
+      "endMs": 15060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 15060.0,
+      "endMs": 15140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " top",
+      "startMs": 15140.0,
+      "endMs": 15380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 15380.0,
+      "endMs": 15540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " count",
+      "startMs": 15540.0,
+      "endMs": 15760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " each",
+      "startMs": 15760.0,
+      "endMs": 16000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " band",
+      "startMs": 16000.0,
+      "endMs": 16260.000000000002,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " once,",
+      "startMs": 16260.000000000002,
+      "endMs": 17080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " even",
+      "startMs": 17080.0,
+      "endMs": 17280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " where",
+      "startMs": 17280.0,
+      "endMs": 17460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 17460.0,
+      "endMs": 17560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " corner",
+      "startMs": 17560.0,
+      "endMs": 17800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " interrupts",
+      "startMs": 17800.0,
+      "endMs": 18320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " it.",
+      "startMs": 18320.0,
+      "endMs": 18600.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 18.6,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

@@ -1,0 +1,688 @@
+{
+  "id": "DiscoveryCedarBorderES",
+  "source_text": "¡¿Francia limita con Brasil?! Hay un océano entre ambos. ¿Dónde podrían tocarse? En la Guayana Francesa, en Sudamérica. Forma parte de Francia. Por eso Brasil es vecino terrestre de Francia. De hecho, es su frontera terrestre más larga. Un mapa de Europa esconde la respuesta. ¿Quién discutiría esta respuesta? Enséñale este mapa.",
+  "transcript": "¿Francia limita con Brasil? Hay un océano entre ambos. ¿Dónde podrían tocarse? En la Guayana Francesa, en Sudamérica. Forma parte de Francia. Por eso Brasil es vecino terrestre de Francia. De hecho, es su frontera terrestre más larga. Un mapa de Europa esconde la respuesta. ¿Quién discutiría esta respuesta? Enseñale este mapa.",
+  "word_similarity": 0.981,
+  "recognized_words": [
+    {
+      "text": "¿Francia",
+      "start": 0.0,
+      "end": 0.5,
+      "probability": 0.8850315064191818
+    },
+    {
+      "text": "limita",
+      "start": 0.5,
+      "end": 1.2,
+      "probability": 0.9786493480205536
+    },
+    {
+      "text": "con",
+      "start": 1.2,
+      "end": 1.4,
+      "probability": 0.9971852898597717
+    },
+    {
+      "text": "Brasil?",
+      "start": 1.4,
+      "end": 1.68,
+      "probability": 0.9925556778907776
+    },
+    {
+      "text": "Hay",
+      "start": 2.58,
+      "end": 2.98,
+      "probability": 0.8577221035957336
+    },
+    {
+      "text": "un",
+      "start": 2.98,
+      "end": 3.12,
+      "probability": 0.9805201888084412
+    },
+    {
+      "text": "océano",
+      "start": 3.12,
+      "end": 3.54,
+      "probability": 0.9721614321072897
+    },
+    {
+      "text": "entre",
+      "start": 3.54,
+      "end": 3.8,
+      "probability": 0.9954267144203186
+    },
+    {
+      "text": "ambos.",
+      "start": 3.8,
+      "end": 4.08,
+      "probability": 0.9980903267860413
+    },
+    {
+      "text": "¿Dónde",
+      "start": 4.88,
+      "end": 5.16,
+      "probability": 0.9596582800149918
+    },
+    {
+      "text": "podrían",
+      "start": 5.16,
+      "end": 5.52,
+      "probability": 0.9981395304203033
+    },
+    {
+      "text": "tocarse?",
+      "start": 5.52,
+      "end": 6.02,
+      "probability": 0.9903975129127502
+    },
+    {
+      "text": "En",
+      "start": 6.42,
+      "end": 6.56,
+      "probability": 0.8591424226760864
+    },
+    {
+      "text": "la",
+      "start": 6.56,
+      "end": 6.7,
+      "probability": 0.7816902995109558
+    },
+    {
+      "text": "Guayana",
+      "start": 6.7,
+      "end": 7.12,
+      "probability": 0.7698257565498352
+    },
+    {
+      "text": "Francesa,",
+      "start": 7.12,
+      "end": 7.8,
+      "probability": 0.7842828929424286
+    },
+    {
+      "text": "en",
+      "start": 8.14,
+      "end": 8.18,
+      "probability": 0.9892884492874146
+    },
+    {
+      "text": "Sudamérica.",
+      "start": 8.18,
+      "end": 8.72,
+      "probability": 0.9733602007230123
+    },
+    {
+      "text": "Forma",
+      "start": 9.46,
+      "end": 9.9,
+      "probability": 0.8668412268161774
+    },
+    {
+      "text": "parte",
+      "start": 9.9,
+      "end": 10.1,
+      "probability": 0.9992671608924866
+    },
+    {
+      "text": "de",
+      "start": 10.1,
+      "end": 10.28,
+      "probability": 0.9992021918296814
+    },
+    {
+      "text": "Francia.",
+      "start": 10.28,
+      "end": 10.68,
+      "probability": 0.9974717795848846
+    },
+    {
+      "text": "Por",
+      "start": 11.34,
+      "end": 11.46,
+      "probability": 0.9934219717979431
+    },
+    {
+      "text": "eso",
+      "start": 11.46,
+      "end": 11.64,
+      "probability": 0.9954355359077454
+    },
+    {
+      "text": "Brasil",
+      "start": 11.64,
+      "end": 12.06,
+      "probability": 0.8805500268936157
+    },
+    {
+      "text": "es",
+      "start": 12.06,
+      "end": 12.42,
+      "probability": 0.9941653609275818
+    },
+    {
+      "text": "vecino",
+      "start": 12.42,
+      "end": 12.76,
+      "probability": 0.993361234664917
+    },
+    {
+      "text": "terrestre",
+      "start": 12.76,
+      "end": 13.24,
+      "probability": 0.9949298898379008
+    },
+    {
+      "text": "de",
+      "start": 13.24,
+      "end": 13.36,
+      "probability": 0.9985176920890808
+    },
+    {
+      "text": "Francia.",
+      "start": 13.36,
+      "end": 13.78,
+      "probability": 0.9995550811290741
+    },
+    {
+      "text": "De",
+      "start": 14.36,
+      "end": 14.5,
+      "probability": 0.9921505451202393
+    },
+    {
+      "text": "hecho,",
+      "start": 14.5,
+      "end": 14.78,
+      "probability": 0.9988282322883606
+    },
+    {
+      "text": "es",
+      "start": 15.16,
+      "end": 15.36,
+      "probability": 0.9933903217315674
+    },
+    {
+      "text": "su",
+      "start": 15.36,
+      "end": 15.48,
+      "probability": 0.9936282634735107
+    },
+    {
+      "text": "frontera",
+      "start": 15.48,
+      "end": 15.86,
+      "probability": 0.9934224685033163
+    },
+    {
+      "text": "terrestre",
+      "start": 15.86,
+      "end": 16.4,
+      "probability": 0.9980993866920471
+    },
+    {
+      "text": "más",
+      "start": 16.4,
+      "end": 16.58,
+      "probability": 0.9904114603996277
+    },
+    {
+      "text": "larga.",
+      "start": 16.58,
+      "end": 16.98,
+      "probability": 0.9992611110210419
+    },
+    {
+      "text": "Un",
+      "start": 17.6,
+      "end": 17.8,
+      "probability": 0.931530773639679
+    },
+    {
+      "text": "mapa",
+      "start": 17.8,
+      "end": 18.02,
+      "probability": 0.9937292337417603
+    },
+    {
+      "text": "de",
+      "start": 18.02,
+      "end": 18.2,
+      "probability": 0.9975848197937012
+    },
+    {
+      "text": "Europa",
+      "start": 18.2,
+      "end": 18.5,
+      "probability": 0.9967647790908813
+    },
+    {
+      "text": "esconde",
+      "start": 18.5,
+      "end": 19.38,
+      "probability": 0.965851902961731
+    },
+    {
+      "text": "la",
+      "start": 19.38,
+      "end": 19.52,
+      "probability": 0.9982831478118896
+    },
+    {
+      "text": "respuesta.",
+      "start": 19.52,
+      "end": 19.82,
+      "probability": 0.998955249786377
+    },
+    {
+      "text": "¿Quién",
+      "start": 20.88,
+      "end": 21.12,
+      "probability": 0.9689115434885025
+    },
+    {
+      "text": "discutiría",
+      "start": 21.12,
+      "end": 21.68,
+      "probability": 0.9811793168385824
+    },
+    {
+      "text": "esta",
+      "start": 21.68,
+      "end": 21.84,
+      "probability": 0.9807177782058716
+    },
+    {
+      "text": "respuesta?",
+      "start": 21.84,
+      "end": 22.24,
+      "probability": 0.9989922642707825
+    },
+    {
+      "text": "Enseñale",
+      "start": 22.56,
+      "end": 23.26,
+      "probability": 0.8944015204906464
+    },
+    {
+      "text": "este",
+      "start": 23.26,
+      "end": 23.74,
+      "probability": 0.8983233571052551
+    },
+    {
+      "text": "mapa.",
+      "start": 23.74,
+      "end": 24.04,
+      "probability": 0.9935583472251892
+    }
+  ],
+  "captions": [
+    {
+      "text": "¡¿Francia",
+      "startMs": 0.0,
+      "endMs": 500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " limita",
+      "startMs": 500.0,
+      "endMs": 1200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " con",
+      "startMs": 1200.0,
+      "endMs": 1400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Brasil?!",
+      "startMs": 1400.0,
+      "endMs": 2580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Hay",
+      "startMs": 2580.0,
+      "endMs": 2980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " un",
+      "startMs": 2980.0,
+      "endMs": 3120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " océano",
+      "startMs": 3120.0,
+      "endMs": 3540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " entre",
+      "startMs": 3540.0,
+      "endMs": 3800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ambos.",
+      "startMs": 3800.0,
+      "endMs": 4880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Dónde",
+      "startMs": 4880.0,
+      "endMs": 5160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " podrían",
+      "startMs": 5160.0,
+      "endMs": 5520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tocarse?",
+      "startMs": 5520.0,
+      "endMs": 6420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " En",
+      "startMs": 6420.0,
+      "endMs": 6560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 6560.0,
+      "endMs": 6700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Guayana",
+      "startMs": 6700.0,
+      "endMs": 7120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Francesa,",
+      "startMs": 7120.0,
+      "endMs": 8140.000000000001,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 8140.000000000001,
+      "endMs": 8180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Sudamérica.",
+      "startMs": 8180.0,
+      "endMs": 9460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Forma",
+      "startMs": 9460.0,
+      "endMs": 9900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " parte",
+      "startMs": 9900.0,
+      "endMs": 10100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 10100.0,
+      "endMs": 10280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Francia.",
+      "startMs": 10280.0,
+      "endMs": 11340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Por",
+      "startMs": 11340.0,
+      "endMs": 11460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " eso",
+      "startMs": 11460.0,
+      "endMs": 11640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Brasil",
+      "startMs": 11640.0,
+      "endMs": 12060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " es",
+      "startMs": 12060.0,
+      "endMs": 12420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " vecino",
+      "startMs": 12420.0,
+      "endMs": 12760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " terrestre",
+      "startMs": 12760.0,
+      "endMs": 13240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 13240.0,
+      "endMs": 13360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Francia.",
+      "startMs": 13360.0,
+      "endMs": 14360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " De",
+      "startMs": 14360.0,
+      "endMs": 14500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " hecho,",
+      "startMs": 14500.0,
+      "endMs": 15160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " es",
+      "startMs": 15160.0,
+      "endMs": 15360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " su",
+      "startMs": 15360.0,
+      "endMs": 15480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " frontera",
+      "startMs": 15480.0,
+      "endMs": 15860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " terrestre",
+      "startMs": 15860.0,
+      "endMs": 16400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " más",
+      "startMs": 16400.0,
+      "endMs": 16580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " larga.",
+      "startMs": 16580.0,
+      "endMs": 17600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Un",
+      "startMs": 17600.0,
+      "endMs": 17800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " mapa",
+      "startMs": 17800.0,
+      "endMs": 18020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 18020.0,
+      "endMs": 18200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Europa",
+      "startMs": 18200.0,
+      "endMs": 18500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " esconde",
+      "startMs": 18500.0,
+      "endMs": 19380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 19380.0,
+      "endMs": 19520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " respuesta.",
+      "startMs": 19520.0,
+      "endMs": 20880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Quién",
+      "startMs": 20880.0,
+      "endMs": 21120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " discutiría",
+      "startMs": 21120.0,
+      "endMs": 21680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " esta",
+      "startMs": 21680.0,
+      "endMs": 21840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " respuesta?",
+      "startMs": 21840.0,
+      "endMs": 22560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Enséñale",
+      "startMs": 22560.0,
+      "endMs": 23260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " este",
+      "startMs": 23260.0,
+      "endMs": 23740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " mapa.",
+      "startMs": 23740.0,
+      "endMs": 24189.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 24.35,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

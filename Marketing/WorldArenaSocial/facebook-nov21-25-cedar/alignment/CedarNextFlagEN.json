@@ -1,0 +1,733 @@
+{
+  "id": "CedarNextFlagEN",
+  "source_text": "Upside down. Different message. Which country changes its flag’s meaning by turning it over? Watch the two colours. The Philippines. Blue above red means peace. Red above blue signals wartime. That rule applies when the flag flies horizontally from a pole. It is not just a printing mistake. Look again: which version did you recognise?",
+  "transcript": "Upside down. Different message. Which country change of its flags meaning by turning it over? Watch the two colors. The Philippines. Blue above red means peace. Red above blue signals wartime. That rule applies when the flag flies horizontally from a pole. It is not just a printing mistake. Look again. Which version did you recognize?",
+  "word_similarity": 0.889,
+  "recognized_words": [
+    {
+      "text": "Upside",
+      "start": 0.0,
+      "end": 0.42,
+      "probability": 0.720784455537796
+    },
+    {
+      "text": "down.",
+      "start": 0.42,
+      "end": 0.68,
+      "probability": 0.7268282175064087
+    },
+    {
+      "text": "Different",
+      "start": 1.14,
+      "end": 1.44,
+      "probability": 0.9820746779441833
+    },
+    {
+      "text": "message.",
+      "start": 1.44,
+      "end": 1.8,
+      "probability": 0.9385299682617188
+    },
+    {
+      "text": "Which",
+      "start": 2.58,
+      "end": 2.74,
+      "probability": 0.7833220958709717
+    },
+    {
+      "text": "country",
+      "start": 2.74,
+      "end": 3.1,
+      "probability": 0.9935421943664551
+    },
+    {
+      "text": "change",
+      "start": 3.1,
+      "end": 3.38,
+      "probability": 0.32580456137657166
+    },
+    {
+      "text": "of",
+      "start": 3.38,
+      "end": 3.52,
+      "probability": 0.8348632454872131
+    },
+    {
+      "text": "its",
+      "start": 3.52,
+      "end": 3.62,
+      "probability": 0.9784391522407532
+    },
+    {
+      "text": "flags",
+      "start": 3.62,
+      "end": 3.86,
+      "probability": 0.9759220480918884
+    },
+    {
+      "text": "meaning",
+      "start": 3.86,
+      "end": 4.16,
+      "probability": 0.9264264702796936
+    },
+    {
+      "text": "by",
+      "start": 4.16,
+      "end": 4.38,
+      "probability": 0.9962735176086426
+    },
+    {
+      "text": "turning",
+      "start": 4.38,
+      "end": 4.6,
+      "probability": 0.9925662279129028
+    },
+    {
+      "text": "it",
+      "start": 4.6,
+      "end": 4.76,
+      "probability": 0.9958480596542358
+    },
+    {
+      "text": "over?",
+      "start": 4.76,
+      "end": 4.94,
+      "probability": 0.9991647005081177
+    },
+    {
+      "text": "Watch",
+      "start": 5.56,
+      "end": 5.78,
+      "probability": 0.9684671759605408
+    },
+    {
+      "text": "the",
+      "start": 5.78,
+      "end": 5.96,
+      "probability": 0.992823600769043
+    },
+    {
+      "text": "two",
+      "start": 5.96,
+      "end": 6.1,
+      "probability": 0.9412572383880615
+    },
+    {
+      "text": "colors.",
+      "start": 6.1,
+      "end": 6.38,
+      "probability": 0.8774792551994324
+    },
+    {
+      "text": "The",
+      "start": 7.06,
+      "end": 7.16,
+      "probability": 0.9751659035682678
+    },
+    {
+      "text": "Philippines.",
+      "start": 7.16,
+      "end": 7.6,
+      "probability": 0.9180200099945068
+    },
+    {
+      "text": "Blue",
+      "start": 8.36,
+      "end": 8.52,
+      "probability": 0.8965201377868652
+    },
+    {
+      "text": "above",
+      "start": 8.52,
+      "end": 8.74,
+      "probability": 0.96273273229599
+    },
+    {
+      "text": "red",
+      "start": 8.74,
+      "end": 9.1,
+      "probability": 0.9455468654632568
+    },
+    {
+      "text": "means",
+      "start": 9.1,
+      "end": 9.42,
+      "probability": 0.9181171655654907
+    },
+    {
+      "text": "peace.",
+      "start": 9.42,
+      "end": 9.76,
+      "probability": 0.7723450660705566
+    },
+    {
+      "text": "Red",
+      "start": 10.34,
+      "end": 10.56,
+      "probability": 0.996362030506134
+    },
+    {
+      "text": "above",
+      "start": 10.56,
+      "end": 10.76,
+      "probability": 0.9969702959060669
+    },
+    {
+      "text": "blue",
+      "start": 10.76,
+      "end": 11.08,
+      "probability": 0.9958146214485168
+    },
+    {
+      "text": "signals",
+      "start": 11.08,
+      "end": 11.56,
+      "probability": 0.8531975150108337
+    },
+    {
+      "text": "wartime.",
+      "start": 11.56,
+      "end": 12.14,
+      "probability": 0.7759625911712646
+    },
+    {
+      "text": "That",
+      "start": 12.7,
+      "end": 12.86,
+      "probability": 0.9940226674079895
+    },
+    {
+      "text": "rule",
+      "start": 12.86,
+      "end": 13.06,
+      "probability": 0.9989752769470215
+    },
+    {
+      "text": "applies",
+      "start": 13.06,
+      "end": 13.42,
+      "probability": 0.9990777969360352
+    },
+    {
+      "text": "when",
+      "start": 13.42,
+      "end": 13.62,
+      "probability": 0.9982049465179443
+    },
+    {
+      "text": "the",
+      "start": 13.62,
+      "end": 13.7,
+      "probability": 0.9917904138565063
+    },
+    {
+      "text": "flag",
+      "start": 13.7,
+      "end": 13.98,
+      "probability": 0.9979015588760376
+    },
+    {
+      "text": "flies",
+      "start": 13.98,
+      "end": 14.28,
+      "probability": 0.994461178779602
+    },
+    {
+      "text": "horizontally",
+      "start": 14.28,
+      "end": 14.86,
+      "probability": 0.9979401230812073
+    },
+    {
+      "text": "from",
+      "start": 14.86,
+      "end": 15.12,
+      "probability": 0.9967233538627625
+    },
+    {
+      "text": "a",
+      "start": 15.12,
+      "end": 15.24,
+      "probability": 0.9974920749664307
+    },
+    {
+      "text": "pole.",
+      "start": 15.24,
+      "end": 15.46,
+      "probability": 0.985103189945221
+    },
+    {
+      "text": "It",
+      "start": 16.16,
+      "end": 16.3,
+      "probability": 0.9926872253417969
+    },
+    {
+      "text": "is",
+      "start": 16.3,
+      "end": 16.42,
+      "probability": 0.9882805347442627
+    },
+    {
+      "text": "not",
+      "start": 16.42,
+      "end": 16.58,
+      "probability": 0.9949592351913452
+    },
+    {
+      "text": "just",
+      "start": 16.58,
+      "end": 16.76,
+      "probability": 0.9985382556915283
+    },
+    {
+      "text": "a",
+      "start": 16.76,
+      "end": 16.88,
+      "probability": 0.9988032579421997
+    },
+    {
+      "text": "printing",
+      "start": 16.88,
+      "end": 17.06,
+      "probability": 0.9975357055664062
+    },
+    {
+      "text": "mistake.",
+      "start": 17.06,
+      "end": 17.36,
+      "probability": 0.9972003698348999
+    },
+    {
+      "text": "Look",
+      "start": 18.0,
+      "end": 18.2,
+      "probability": 0.9909810423851013
+    },
+    {
+      "text": "again.",
+      "start": 18.2,
+      "end": 18.44,
+      "probability": 0.9942377805709839
+    },
+    {
+      "text": "Which",
+      "start": 19.08,
+      "end": 19.32,
+      "probability": 0.993019163608551
+    },
+    {
+      "text": "version",
+      "start": 19.32,
+      "end": 19.66,
+      "probability": 0.9984105825424194
+    },
+    {
+      "text": "did",
+      "start": 19.66,
+      "end": 19.8,
+      "probability": 0.994929313659668
+    },
+    {
+      "text": "you",
+      "start": 19.8,
+      "end": 19.9,
+      "probability": 0.9982026815414429
+    },
+    {
+      "text": "recognize?",
+      "start": 19.9,
+      "end": 20.16,
+      "probability": 0.9767360687255859
+    }
+  ],
+  "captions": [
+    {
+      "text": "Upside",
+      "startMs": 0.0,
+      "endMs": 420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " down.",
+      "startMs": 420.0,
+      "endMs": 1140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Different",
+      "startMs": 1140.0,
+      "endMs": 1440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " message.",
+      "startMs": 1440.0,
+      "endMs": 2580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Which",
+      "startMs": 2580.0,
+      "endMs": 2740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " country",
+      "startMs": 2740.0,
+      "endMs": 3100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " changes",
+      "startMs": 3100.0,
+      "endMs": 3520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " its",
+      "startMs": 3520.0,
+      "endMs": 3620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " flag’s",
+      "startMs": 3620.0,
+      "endMs": 3860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " meaning",
+      "startMs": 3860.0,
+      "endMs": 4160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " by",
+      "startMs": 4160.0,
+      "endMs": 4380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " turning",
+      "startMs": 4380.0,
+      "endMs": 4600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 4600.0,
+      "endMs": 4760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " over?",
+      "startMs": 4760.0,
+      "endMs": 5560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Watch",
+      "startMs": 5560.0,
+      "endMs": 5780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 5780.0,
+      "endMs": 5960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " two",
+      "startMs": 5960.0,
+      "endMs": 6100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " colours.",
+      "startMs": 6100.0,
+      "endMs": 7060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 7060.0,
+      "endMs": 7160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Philippines.",
+      "startMs": 7160.0,
+      "endMs": 8360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Blue",
+      "startMs": 8360.0,
+      "endMs": 8520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " above",
+      "startMs": 8520.0,
+      "endMs": 8740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " red",
+      "startMs": 8740.0,
+      "endMs": 9100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " means",
+      "startMs": 9100.0,
+      "endMs": 9420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " peace.",
+      "startMs": 9420.0,
+      "endMs": 10340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Red",
+      "startMs": 10340.0,
+      "endMs": 10560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " above",
+      "startMs": 10560.0,
+      "endMs": 10760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " blue",
+      "startMs": 10760.0,
+      "endMs": 11080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " signals",
+      "startMs": 11080.0,
+      "endMs": 11560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " wartime.",
+      "startMs": 11560.0,
+      "endMs": 12700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " That",
+      "startMs": 12700.0,
+      "endMs": 12860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " rule",
+      "startMs": 12860.0,
+      "endMs": 13060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " applies",
+      "startMs": 13060.0,
+      "endMs": 13420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " when",
+      "startMs": 13420.0,
+      "endMs": 13620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 13620.0,
+      "endMs": 13700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " flag",
+      "startMs": 13700.0,
+      "endMs": 13980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " flies",
+      "startMs": 13980.0,
+      "endMs": 14280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " horizontally",
+      "startMs": 14280.0,
+      "endMs": 14860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " from",
+      "startMs": 14860.0,
+      "endMs": 15120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 15120.0,
+      "endMs": 15240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pole.",
+      "startMs": 15240.0,
+      "endMs": 16160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " It",
+      "startMs": 16160.0,
+      "endMs": 16300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 16300.0,
+      "endMs": 16420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " not",
+      "startMs": 16420.0,
+      "endMs": 16580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " just",
+      "startMs": 16580.0,
+      "endMs": 16760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 16760.0,
+      "endMs": 16880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " printing",
+      "startMs": 16880.0,
+      "endMs": 17060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " mistake.",
+      "startMs": 17060.0,
+      "endMs": 18000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Look",
+      "startMs": 18000.0,
+      "endMs": 18200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " again:",
+      "startMs": 18200.0,
+      "endMs": 19080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " which",
+      "startMs": 19080.0,
+      "endMs": 19320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " version",
+      "startMs": 19320.0,
+      "endMs": 19660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " did",
+      "startMs": 19660.0,
+      "endMs": 19800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 19800.0,
+      "endMs": 19900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " recognise?",
+      "startMs": 19900.0,
+      "endMs": 20700.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 20.7,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

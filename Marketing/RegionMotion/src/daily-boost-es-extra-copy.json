@@ -1,0 +1,46 @@
+{
+  "es": {
+    "pick": "ELIGE UNA",
+    "answer": "LA RESPUESTA",
+    "cta": "Juega más — enlaces en el canal",
+    "pair": {
+      "title": "Casi el mismo\nnombre.",
+      "hint": "Liubliana es la capital de…",
+      "choices": [
+        "Eslovaquia",
+        "Eslovenia",
+        "Austria"
+      ],
+      "correct": 1,
+      "answer": "B · ESLOVENIA",
+      "explain": "Eslovenia → Liubliana.\nEslovaquia → Bratislava.",
+      "label": "LIUBLIANA"
+    },
+    "error": {
+      "title": "Una etiqueta\nes incorrecta.",
+      "hint": "Encuentra la pareja incorrecta.",
+      "choices": [
+        "Japón → Asia",
+        "Brasil → Europa",
+        "Canadá → Norteamérica"
+      ],
+      "correct": 1,
+      "answer": "B · BRASIL",
+      "explain": "Brasil está en Sudamérica.\nLas otras dos parejas son correctas.",
+      "label": "?"
+    },
+    "form": {
+      "title": "Sin color.\nSolo la forma.",
+      "hint": "¿De qué país es esta silueta?",
+      "choices": [
+        "Nepal",
+        "Japón",
+        "Suiza"
+      ],
+      "correct": 0,
+      "answer": "A · NEPAL",
+      "explain": "Dos triángulos unidos.\nReconocible incluso sin color.",
+      "label": "?"
+    }
+  }
+}

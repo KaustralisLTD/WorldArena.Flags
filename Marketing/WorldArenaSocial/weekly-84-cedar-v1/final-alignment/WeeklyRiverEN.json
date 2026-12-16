@@ -1,0 +1,896 @@
+{
+  "id": "WeeklyRiverEN",
+  "source_text": "It crosses zero twice. Follow this African river. Does it cross the equator once, twice, or never? Twice. This is the Congo river system. Its great curve travels from the southern hemisphere into the northern hemisphere, then back south before reaching the Atlantic. The equator is a line of latitude, not a barrier that a river must stop at. Trace the curve again. Did you catch both crossings?",
+  "transcript": "It crosses zero twice. Follow this African river. Does it cross the equator once, twice, or never? Twice. This is the Kondo river system. Its great curve travels from the southern hemisphere into the northern hemisphere, then back south before reaching the Atlantic. The equator is a line of latitude, not a barrier that a river must stop at. Trace the curve again. Did you catch both crossings?",
+  "word_similarity": 0.985,
+  "recognized_words": [
+    {
+      "text": "It",
+      "start": 0.0,
+      "end": 0.68,
+      "probability": 0.788760244846344
+    },
+    {
+      "text": "crosses",
+      "start": 0.68,
+      "end": 1.18,
+      "probability": 0.9786792397499084
+    },
+    {
+      "text": "zero",
+      "start": 1.18,
+      "end": 1.6,
+      "probability": 0.7837586402893066
+    },
+    {
+      "text": "twice.",
+      "start": 1.6,
+      "end": 2.04,
+      "probability": 0.9744502902030945
+    },
+    {
+      "text": "Follow",
+      "start": 2.84,
+      "end": 3.2,
+      "probability": 0.9568790197372437
+    },
+    {
+      "text": "this",
+      "start": 3.2,
+      "end": 3.5,
+      "probability": 0.9976850748062134
+    },
+    {
+      "text": "African",
+      "start": 3.5,
+      "end": 3.82,
+      "probability": 0.9398602247238159
+    },
+    {
+      "text": "river.",
+      "start": 3.82,
+      "end": 4.14,
+      "probability": 0.6829845905303955
+    },
+    {
+      "text": "Does",
+      "start": 4.9,
+      "end": 5.06,
+      "probability": 0.9848218560218811
+    },
+    {
+      "text": "it",
+      "start": 5.06,
+      "end": 5.18,
+      "probability": 0.9975542426109314
+    },
+    {
+      "text": "cross",
+      "start": 5.18,
+      "end": 5.44,
+      "probability": 0.9983211159706116
+    },
+    {
+      "text": "the",
+      "start": 5.44,
+      "end": 5.64,
+      "probability": 0.9960988759994507
+    },
+    {
+      "text": "equator",
+      "start": 5.64,
+      "end": 5.9,
+      "probability": 0.9344191551208496
+    },
+    {
+      "text": "once,",
+      "start": 5.9,
+      "end": 6.3,
+      "probability": 0.9947870969772339
+    },
+    {
+      "text": "twice,",
+      "start": 6.86,
+      "end": 7.2,
+      "probability": 0.9978815913200378
+    },
+    {
+      "text": "or",
+      "start": 7.78,
+      "end": 7.88,
+      "probability": 0.9988601207733154
+    },
+    {
+      "text": "never?",
+      "start": 7.88,
+      "end": 8.1,
+      "probability": 0.9985792636871338
+    },
+    {
+      "text": "Twice.",
+      "start": 8.82,
+      "end": 9.14,
+      "probability": 0.8835114240646362
+    },
+    {
+      "text": "This",
+      "start": 9.98,
+      "end": 10.24,
+      "probability": 0.996155321598053
+    },
+    {
+      "text": "is",
+      "start": 10.24,
+      "end": 10.44,
+      "probability": 0.9989848732948303
+    },
+    {
+      "text": "the",
+      "start": 10.44,
+      "end": 10.56,
+      "probability": 0.9984031319618225
+    },
+    {
+      "text": "Kondo",
+      "start": 10.56,
+      "end": 10.88,
+      "probability": 0.672444075345993
+    },
+    {
+      "text": "river",
+      "start": 10.88,
+      "end": 11.1,
+      "probability": 0.39840638637542725
+    },
+    {
+      "text": "system.",
+      "start": 11.1,
+      "end": 11.52,
+      "probability": 0.9982258677482605
+    },
+    {
+      "text": "Its",
+      "start": 12.44,
+      "end": 12.58,
+      "probability": 0.6539112329483032
+    },
+    {
+      "text": "great",
+      "start": 12.58,
+      "end": 12.88,
+      "probability": 0.8734286427497864
+    },
+    {
+      "text": "curve",
+      "start": 12.88,
+      "end": 13.22,
+      "probability": 0.9971176385879517
+    },
+    {
+      "text": "travels",
+      "start": 13.22,
+      "end": 13.64,
+      "probability": 0.9978896975517273
+    },
+    {
+      "text": "from",
+      "start": 13.64,
+      "end": 13.92,
+      "probability": 0.9987599849700928
+    },
+    {
+      "text": "the",
+      "start": 13.92,
+      "end": 14.08,
+      "probability": 0.986451268196106
+    },
+    {
+      "text": "southern",
+      "start": 14.08,
+      "end": 14.3,
+      "probability": 0.7518340945243835
+    },
+    {
+      "text": "hemisphere",
+      "start": 14.3,
+      "end": 14.76,
+      "probability": 0.9975025057792664
+    },
+    {
+      "text": "into",
+      "start": 14.76,
+      "end": 15.38,
+      "probability": 0.950594961643219
+    },
+    {
+      "text": "the",
+      "start": 15.38,
+      "end": 15.56,
+      "probability": 0.9992241859436035
+    },
+    {
+      "text": "northern",
+      "start": 15.56,
+      "end": 15.78,
+      "probability": 0.9833479523658752
+    },
+    {
+      "text": "hemisphere,",
+      "start": 15.78,
+      "end": 16.32,
+      "probability": 0.9988501071929932
+    },
+    {
+      "text": "then",
+      "start": 16.98,
+      "end": 17.22,
+      "probability": 0.9892948269844055
+    },
+    {
+      "text": "back",
+      "start": 17.22,
+      "end": 17.44,
+      "probability": 0.9986756443977356
+    },
+    {
+      "text": "south",
+      "start": 17.44,
+      "end": 17.78,
+      "probability": 0.9836369156837463
+    },
+    {
+      "text": "before",
+      "start": 17.78,
+      "end": 18.36,
+      "probability": 0.6834139227867126
+    },
+    {
+      "text": "reaching",
+      "start": 18.36,
+      "end": 18.72,
+      "probability": 0.9986708164215088
+    },
+    {
+      "text": "the",
+      "start": 18.72,
+      "end": 18.88,
+      "probability": 0.9923409223556519
+    },
+    {
+      "text": "Atlantic.",
+      "start": 18.88,
+      "end": 19.16,
+      "probability": 0.9875561594963074
+    },
+    {
+      "text": "The",
+      "start": 20.02,
+      "end": 20.12,
+      "probability": 0.9941293001174927
+    },
+    {
+      "text": "equator",
+      "start": 20.12,
+      "end": 20.36,
+      "probability": 0.9815778136253357
+    },
+    {
+      "text": "is",
+      "start": 20.36,
+      "end": 20.62,
+      "probability": 0.9965330362319946
+    },
+    {
+      "text": "a",
+      "start": 20.62,
+      "end": 20.74,
+      "probability": 0.9983075857162476
+    },
+    {
+      "text": "line",
+      "start": 20.74,
+      "end": 20.84,
+      "probability": 0.9988699555397034
+    },
+    {
+      "text": "of",
+      "start": 20.84,
+      "end": 20.96,
+      "probability": 0.9995042085647583
+    },
+    {
+      "text": "latitude,",
+      "start": 20.96,
+      "end": 21.36,
+      "probability": 0.9958447813987732
+    },
+    {
+      "text": "not",
+      "start": 21.76,
+      "end": 22.02,
+      "probability": 0.9958676099777222
+    },
+    {
+      "text": "a",
+      "start": 22.02,
+      "end": 22.16,
+      "probability": 0.999148964881897
+    },
+    {
+      "text": "barrier",
+      "start": 22.16,
+      "end": 22.48,
+      "probability": 0.9993632435798645
+    },
+    {
+      "text": "that",
+      "start": 22.48,
+      "end": 22.74,
+      "probability": 0.9954066276550293
+    },
+    {
+      "text": "a",
+      "start": 22.74,
+      "end": 22.84,
+      "probability": 0.9965747594833374
+    },
+    {
+      "text": "river",
+      "start": 22.84,
+      "end": 23.02,
+      "probability": 0.9984577894210815
+    },
+    {
+      "text": "must",
+      "start": 23.02,
+      "end": 23.2,
+      "probability": 0.9970157146453857
+    },
+    {
+      "text": "stop",
+      "start": 23.2,
+      "end": 23.5,
+      "probability": 0.9993564486503601
+    },
+    {
+      "text": "at.",
+      "start": 23.5,
+      "end": 23.74,
+      "probability": 0.9984094500541687
+    },
+    {
+      "text": "Trace",
+      "start": 24.28,
+      "end": 24.8,
+      "probability": 0.9894960820674896
+    },
+    {
+      "text": "the",
+      "start": 24.8,
+      "end": 24.96,
+      "probability": 0.9994747042655945
+    },
+    {
+      "text": "curve",
+      "start": 24.96,
+      "end": 25.18,
+      "probability": 0.9975167512893677
+    },
+    {
+      "text": "again.",
+      "start": 25.18,
+      "end": 25.44,
+      "probability": 0.9979975819587708
+    },
+    {
+      "text": "Did",
+      "start": 26.0,
+      "end": 26.16,
+      "probability": 0.9956508278846741
+    },
+    {
+      "text": "you",
+      "start": 26.16,
+      "end": 26.28,
+      "probability": 0.9991532564163208
+    },
+    {
+      "text": "catch",
+      "start": 26.28,
+      "end": 26.52,
+      "probability": 0.9991212487220764
+    },
+    {
+      "text": "both",
+      "start": 26.52,
+      "end": 26.78,
+      "probability": 0.9992972612380981
+    },
+    {
+      "text": "crossings?",
+      "start": 26.78,
+      "end": 27.26,
+      "probability": 0.9968309998512268
+    }
+  ],
+  "captions": [
+    {
+      "text": "It",
+      "startMs": 0.0,
+      "endMs": 680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " crosses",
+      "startMs": 680.0,
+      "endMs": 1180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " zero",
+      "startMs": 1180.0,
+      "endMs": 1600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " twice.",
+      "startMs": 1600.0,
+      "endMs": 2840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Follow",
+      "startMs": 2840.0,
+      "endMs": 3200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " this",
+      "startMs": 3200.0,
+      "endMs": 3500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " African",
+      "startMs": 3500.0,
+      "endMs": 3820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " river.",
+      "startMs": 3820.0,
+      "endMs": 4900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Does",
+      "startMs": 4900.0,
+      "endMs": 5060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 5060.0,
+      "endMs": 5180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cross",
+      "startMs": 5180.0,
+      "endMs": 5440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 5440.0,
+      "endMs": 5640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " equator",
+      "startMs": 5640.0,
+      "endMs": 5900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " once,",
+      "startMs": 5900.0,
+      "endMs": 6860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " twice,",
+      "startMs": 6860.0,
+      "endMs": 7780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " or",
+      "startMs": 7780.0,
+      "endMs": 7880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " never?",
+      "startMs": 7880.0,
+      "endMs": 8820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Twice.",
+      "startMs": 8820.0,
+      "endMs": 9980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " This",
+      "startMs": 9980.0,
+      "endMs": 10240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 10240.0,
+      "endMs": 10440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 10440.0,
+      "endMs": 10560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Congo",
+      "startMs": 10560.0,
+      "endMs": 10880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " river",
+      "startMs": 10880.0,
+      "endMs": 11100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " system.",
+      "startMs": 11100.0,
+      "endMs": 12440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Its",
+      "startMs": 12440.0,
+      "endMs": 12580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " great",
+      "startMs": 12580.0,
+      "endMs": 12880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " curve",
+      "startMs": 12880.0,
+      "endMs": 13220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " travels",
+      "startMs": 13220.0,
+      "endMs": 13640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " from",
+      "startMs": 13640.0,
+      "endMs": 13920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 13920.0,
+      "endMs": 14080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " southern",
+      "startMs": 14080.0,
+      "endMs": 14300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " hemisphere",
+      "startMs": 14300.0,
+      "endMs": 14760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " into",
+      "startMs": 14760.0,
+      "endMs": 15380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 15380.0,
+      "endMs": 15560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " northern",
+      "startMs": 15560.0,
+      "endMs": 15780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " hemisphere,",
+      "startMs": 15780.0,
+      "endMs": 16980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " then",
+      "startMs": 16980.0,
+      "endMs": 17220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " back",
+      "startMs": 17220.0,
+      "endMs": 17440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " south",
+      "startMs": 17440.0,
+      "endMs": 17780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " before",
+      "startMs": 17780.0,
+      "endMs": 18360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " reaching",
+      "startMs": 18360.0,
+      "endMs": 18720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 18720.0,
+      "endMs": 18880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Atlantic.",
+      "startMs": 18880.0,
+      "endMs": 20020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 20020.0,
+      "endMs": 20120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " equator",
+      "startMs": 20120.0,
+      "endMs": 20360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 20360.0,
+      "endMs": 20620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 20620.0,
+      "endMs": 20740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " line",
+      "startMs": 20740.0,
+      "endMs": 20840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 20840.0,
+      "endMs": 20960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " latitude,",
+      "startMs": 20960.0,
+      "endMs": 21760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " not",
+      "startMs": 21760.0,
+      "endMs": 22020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 22020.0,
+      "endMs": 22160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " barrier",
+      "startMs": 22160.0,
+      "endMs": 22480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " that",
+      "startMs": 22480.0,
+      "endMs": 22740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 22740.0,
+      "endMs": 22840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " river",
+      "startMs": 22840.0,
+      "endMs": 23020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " must",
+      "startMs": 23020.0,
+      "endMs": 23200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " stop",
+      "startMs": 23200.0,
+      "endMs": 23500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " at.",
+      "startMs": 23500.0,
+      "endMs": 24280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Trace",
+      "startMs": 24280.0,
+      "endMs": 24800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 24800.0,
+      "endMs": 24960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " curve",
+      "startMs": 24960.0,
+      "endMs": 25180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " again.",
+      "startMs": 25180.0,
+      "endMs": 26000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Did",
+      "startMs": 26000.0,
+      "endMs": 26160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 26160.0,
+      "endMs": 26280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " catch",
+      "startMs": 26280.0,
+      "endMs": 26520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " both",
+      "startMs": 26520.0,
+      "endMs": 26780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " crossings?",
+      "startMs": 26780.0,
+      "endMs": 27750.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 27.75,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

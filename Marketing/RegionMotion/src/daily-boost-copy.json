@@ -1,0 +1,154 @@
+{
+  "en": {
+    "pick": "Choose before the reveal",
+    "answer": "THE ANSWER",
+    "cta": "Play more — links on our channel",
+    "red": {
+      "title": "No red.\nWhich flag?",
+      "hint": "Only ONE passes the test.",
+      "choices": [
+        "Norway",
+        "Sweden",
+        "France"
+      ],
+      "answer": "B · SWEDEN",
+      "explain": "Blue + yellow. No red.\nNorway and France both have red."
+    },
+    "capital": {
+      "title": "Australia.\nNot so fast.",
+      "hint": "Which city is the capital?",
+      "choices": [
+        "Sydney",
+        "Melbourne",
+        "Canberra"
+      ],
+      "answer": "C · CANBERRA",
+      "explain": "Sydney is famous.\nCanberra is the national capital."
+    },
+    "coast": {
+      "title": "Find the\nocean coast.",
+      "hint": "Two of these countries are landlocked.",
+      "choices": [
+        "Switzerland",
+        "Portugal",
+        "Austria"
+      ],
+      "answer": "B · PORTUGAL",
+      "explain": "Portugal faces the Atlantic.\nSwitzerland and Austria have no coast."
+    }
+  },
+  "ru": {
+    "pick": "Выбери до раскрытия",
+    "answer": "ПРАВИЛЬНЫЙ ОТВЕТ",
+    "cta": "Играть дальше — ссылки на канале",
+    "red": {
+      "title": "Без красного.\nКакой флаг?",
+      "hint": "Подходит только ОДИН.",
+      "choices": [
+        "Норвегия",
+        "Швеция",
+        "Франция"
+      ],
+      "answer": "Б · ШВЕЦИЯ",
+      "explain": "Синий + жёлтый. Красного нет.\nУ Норвегии и Франции он есть."
+    },
+    "capital": {
+      "title": "Австралия.\nНе спеши.",
+      "hint": "Какой город — столица?",
+      "choices": [
+        "Сидней",
+        "Мельбурн",
+        "Канберра"
+      ],
+      "answer": "В · КАНБЕРРА",
+      "explain": "Сидней знаменит.\nНо столица — Канберра."
+    },
+    "coast": {
+      "title": "Где есть\nберег океана?",
+      "hint": "У двух стран нет выхода к морю.",
+      "choices": [
+        "Швейцария",
+        "Португалия",
+        "Австрия"
+      ],
+      "answer": "Б · ПОРТУГАЛИЯ",
+      "explain": "Португалия выходит к Атлантике.\nУ Швейцарии и Австрии моря нет."
+    }
+  },
+  "uk": {
+    "pick": "Обери до розкриття",
+    "answer": "ПРАВИЛЬНА ВІДПОВІДЬ",
+    "cta": "Грати далі — посилання на каналі",
+    "red": {
+      "title": "Без червоного.\nЯкий прапор?",
+      "hint": "Підходить лише ОДИН.",
+      "choices": [
+        "Норвегія",
+        "Швеція",
+        "Франція"
+      ],
+      "answer": "Б · ШВЕЦІЯ",
+      "explain": "Синій + жовтий. Червоного немає.\nУ Норвегії та Франції він є."
+    },
+    "capital": {
+      "title": "Австралія.\nНе поспішай.",
+      "hint": "Яке місто — столиця?",
+      "choices": [
+        "Сідней",
+        "Мельбурн",
+        "Канберра"
+      ],
+      "answer": "В · КАНБЕРРА",
+      "explain": "Сідней відомий.\nАле столиця — Канберра."
+    },
+    "coast": {
+      "title": "Де є\nберег океану?",
+      "hint": "Дві країни не мають виходу до моря.",
+      "choices": [
+        "Швейцарія",
+        "Португалія",
+        "Австрія"
+      ],
+      "answer": "Б · ПОРТУГАЛІЯ",
+      "explain": "Португалія виходить до Атлантики.\nШвейцарія та Австрія не мають моря."
+    }
+  },
+  "es": {
+    "pick": "Elige antes de la respuesta",
+    "answer": "LA RESPUESTA",
+    "cta": "Juega más — enlaces en el canal",
+    "red": {
+      "title": "Sin rojo.\n¿Cuál bandera?",
+      "hint": "Solo UNA pasa la prueba.",
+      "choices": [
+        "Noruega",
+        "Suecia",
+        "Francia"
+      ],
+      "answer": "B · SUECIA",
+      "explain": "Azul + amarillo. Nada de rojo.\nNoruega y Francia sí tienen rojo."
+    },
+    "capital": {
+      "title": "Australia.\nNo te precipites.",
+      "hint": "¿Qué ciudad es la capital?",
+      "choices": [
+        "Sídney",
+        "Melbourne",
+        "Canberra"
+      ],
+      "answer": "C · CANBERRA",
+      "explain": "Sídney es famosa.\nLa capital nacional es Canberra."
+    },
+    "coast": {
+      "title": "Encuentra la\ncosta oceánica.",
+      "hint": "Dos países no tienen salida al mar.",
+      "choices": [
+        "Suiza",
+        "Portugal",
+        "Austria"
+      ],
+      "answer": "B · PORTUGAL",
+      "explain": "Portugal tiene costa atlántica.\nSuiza y Austria no tienen costa."
+    }
+  }
+}

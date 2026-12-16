@@ -1,0 +1,909 @@
+{
+  "id": "CedarNextCapitalsEN",
+  "source_text": "Two capitals. One river. These cities face each other across the Congo. Are they in the same country? No. Kinshasa and Brazzaville belong to two different countries. Kinshasa is the capital of the Democratic Republic of the Congo. Brazzaville is the capital of the Republic of the Congo. Similar country names, different capitals. Which one did you mix up? Save the pair, then test your capitals through the link.",
+  "transcript": "Two capitals. One river. These cities face each other across the Congo. Are they in the same country? No. Kinshasa and Brazzaville belong to two different countries. Kinshasa is the capital of the Democratic Republic of the Congo. Brazzaville is the capital of the Republic of the Congo. Similar country names, different capitals. Which one did you mix up? Save the pair, then test your capitals through the link.",
+  "word_similarity": 1.0,
+  "recognized_words": [
+    {
+      "text": "Two",
+      "start": 0.0,
+      "end": 0.18,
+      "probability": 0.6976245045661926
+    },
+    {
+      "text": "capitals.",
+      "start": 0.18,
+      "end": 0.66,
+      "probability": 0.8255818486213684
+    },
+    {
+      "text": "One",
+      "start": 1.18,
+      "end": 1.4,
+      "probability": 0.9848302602767944
+    },
+    {
+      "text": "river.",
+      "start": 1.4,
+      "end": 1.66,
+      "probability": 0.9874114394187927
+    },
+    {
+      "text": "These",
+      "start": 2.26,
+      "end": 2.38,
+      "probability": 0.995766282081604
+    },
+    {
+      "text": "cities",
+      "start": 2.38,
+      "end": 2.7,
+      "probability": 0.9980875849723816
+    },
+    {
+      "text": "face",
+      "start": 2.7,
+      "end": 3.0,
+      "probability": 0.9970911741256714
+    },
+    {
+      "text": "each",
+      "start": 3.0,
+      "end": 3.24,
+      "probability": 0.9993471503257751
+    },
+    {
+      "text": "other",
+      "start": 3.24,
+      "end": 3.46,
+      "probability": 0.9966306090354919
+    },
+    {
+      "text": "across",
+      "start": 3.46,
+      "end": 3.76,
+      "probability": 0.990844190120697
+    },
+    {
+      "text": "the",
+      "start": 3.76,
+      "end": 4.02,
+      "probability": 0.997787594795227
+    },
+    {
+      "text": "Congo.",
+      "start": 4.02,
+      "end": 4.26,
+      "probability": 0.983173668384552
+    },
+    {
+      "text": "Are",
+      "start": 4.98,
+      "end": 5.04,
+      "probability": 0.989553689956665
+    },
+    {
+      "text": "they",
+      "start": 5.04,
+      "end": 5.18,
+      "probability": 0.9972900152206421
+    },
+    {
+      "text": "in",
+      "start": 5.18,
+      "end": 5.28,
+      "probability": 0.9980323910713196
+    },
+    {
+      "text": "the",
+      "start": 5.28,
+      "end": 5.36,
+      "probability": 0.999530553817749
+    },
+    {
+      "text": "same",
+      "start": 5.36,
+      "end": 5.52,
+      "probability": 0.9997281432151794
+    },
+    {
+      "text": "country?",
+      "start": 5.52,
+      "end": 5.84,
+      "probability": 0.9956629872322083
+    },
+    {
+      "text": "No.",
+      "start": 6.46,
+      "end": 6.64,
+      "probability": 0.9730405807495117
+    },
+    {
+      "text": "Kinshasa",
+      "start": 7.2,
+      "end": 7.72,
+      "probability": 0.9049921184778214
+    },
+    {
+      "text": "and",
+      "start": 7.72,
+      "end": 7.98,
+      "probability": 0.9947865009307861
+    },
+    {
+      "text": "Brazzaville",
+      "start": 7.98,
+      "end": 8.46,
+      "probability": 0.9192097634077072
+    },
+    {
+      "text": "belong",
+      "start": 8.46,
+      "end": 8.7,
+      "probability": 0.9755415916442871
+    },
+    {
+      "text": "to",
+      "start": 8.7,
+      "end": 8.94,
+      "probability": 0.9950236082077026
+    },
+    {
+      "text": "two",
+      "start": 8.94,
+      "end": 9.16,
+      "probability": 0.9761902689933777
+    },
+    {
+      "text": "different",
+      "start": 9.16,
+      "end": 9.44,
+      "probability": 0.999504804611206
+    },
+    {
+      "text": "countries.",
+      "start": 9.44,
+      "end": 9.82,
+      "probability": 0.9970510005950928
+    },
+    {
+      "text": "Kinshasa",
+      "start": 10.4,
+      "end": 10.92,
+      "probability": 0.996353879570961
+    },
+    {
+      "text": "is",
+      "start": 10.92,
+      "end": 11.1,
+      "probability": 0.9988794922828674
+    },
+    {
+      "text": "the",
+      "start": 11.1,
+      "end": 11.22,
+      "probability": 0.9989070892333984
+    },
+    {
+      "text": "capital",
+      "start": 11.22,
+      "end": 11.48,
+      "probability": 0.9783210754394531
+    },
+    {
+      "text": "of",
+      "start": 11.48,
+      "end": 11.78,
+      "probability": 0.9992146492004395
+    },
+    {
+      "text": "the",
+      "start": 11.78,
+      "end": 11.86,
+      "probability": 0.9974465370178223
+    },
+    {
+      "text": "Democratic",
+      "start": 11.86,
+      "end": 12.22,
+      "probability": 0.919526219367981
+    },
+    {
+      "text": "Republic",
+      "start": 12.22,
+      "end": 12.66,
+      "probability": 0.9849254488945007
+    },
+    {
+      "text": "of",
+      "start": 12.66,
+      "end": 12.9,
+      "probability": 0.9992408752441406
+    },
+    {
+      "text": "the",
+      "start": 12.9,
+      "end": 12.98,
+      "probability": 0.9973168969154358
+    },
+    {
+      "text": "Congo.",
+      "start": 12.98,
+      "end": 13.24,
+      "probability": 0.9947498440742493
+    },
+    {
+      "text": "Brazzaville",
+      "start": 13.98,
+      "end": 14.5,
+      "probability": 0.9970159828662872
+    },
+    {
+      "text": "is",
+      "start": 14.5,
+      "end": 14.86,
+      "probability": 0.9959462285041809
+    },
+    {
+      "text": "the",
+      "start": 14.86,
+      "end": 14.98,
+      "probability": 0.999164342880249
+    },
+    {
+      "text": "capital",
+      "start": 14.98,
+      "end": 15.24,
+      "probability": 0.9809864163398743
+    },
+    {
+      "text": "of",
+      "start": 15.24,
+      "end": 15.54,
+      "probability": 0.9995114803314209
+    },
+    {
+      "text": "the",
+      "start": 15.54,
+      "end": 15.6,
+      "probability": 0.9948659539222717
+    },
+    {
+      "text": "Republic",
+      "start": 15.6,
+      "end": 15.9,
+      "probability": 0.9840729832649231
+    },
+    {
+      "text": "of",
+      "start": 15.9,
+      "end": 16.1,
+      "probability": 0.9993526339530945
+    },
+    {
+      "text": "the",
+      "start": 16.1,
+      "end": 16.2,
+      "probability": 0.9982424974441528
+    },
+    {
+      "text": "Congo.",
+      "start": 16.2,
+      "end": 16.46,
+      "probability": 0.9982557892799377
+    },
+    {
+      "text": "Similar",
+      "start": 17.12,
+      "end": 17.46,
+      "probability": 0.9928264617919922
+    },
+    {
+      "text": "country",
+      "start": 17.46,
+      "end": 17.76,
+      "probability": 0.9846599698066711
+    },
+    {
+      "text": "names,",
+      "start": 17.76,
+      "end": 18.14,
+      "probability": 0.9933087825775146
+    },
+    {
+      "text": "different",
+      "start": 18.46,
+      "end": 18.74,
+      "probability": 0.9965384006500244
+    },
+    {
+      "text": "capitals.",
+      "start": 18.74,
+      "end": 19.16,
+      "probability": 0.997565358877182
+    },
+    {
+      "text": "Which",
+      "start": 19.7,
+      "end": 19.86,
+      "probability": 0.9973722696304321
+    },
+    {
+      "text": "one",
+      "start": 19.86,
+      "end": 20.02,
+      "probability": 0.9959938526153564
+    },
+    {
+      "text": "did",
+      "start": 20.02,
+      "end": 20.12,
+      "probability": 0.9981435537338257
+    },
+    {
+      "text": "you",
+      "start": 20.12,
+      "end": 20.24,
+      "probability": 0.9995966553688049
+    },
+    {
+      "text": "mix",
+      "start": 20.24,
+      "end": 20.38,
+      "probability": 0.9973226189613342
+    },
+    {
+      "text": "up?",
+      "start": 20.38,
+      "end": 20.58,
+      "probability": 0.9970782995223999
+    },
+    {
+      "text": "Save",
+      "start": 21.18,
+      "end": 21.38,
+      "probability": 0.981962263584137
+    },
+    {
+      "text": "the",
+      "start": 21.38,
+      "end": 21.54,
+      "probability": 0.9963944554328918
+    },
+    {
+      "text": "pair,",
+      "start": 21.54,
+      "end": 21.78,
+      "probability": 0.976898193359375
+    },
+    {
+      "text": "then",
+      "start": 22.12,
+      "end": 22.3,
+      "probability": 0.9904348850250244
+    },
+    {
+      "text": "test",
+      "start": 22.3,
+      "end": 22.58,
+      "probability": 0.996190071105957
+    },
+    {
+      "text": "your",
+      "start": 22.58,
+      "end": 22.7,
+      "probability": 0.9981409311294556
+    },
+    {
+      "text": "capitals",
+      "start": 22.7,
+      "end": 23.12,
+      "probability": 0.993156224489212
+    },
+    {
+      "text": "through",
+      "start": 23.12,
+      "end": 23.34,
+      "probability": 0.9967483282089233
+    },
+    {
+      "text": "the",
+      "start": 23.34,
+      "end": 23.46,
+      "probability": 0.9976632595062256
+    },
+    {
+      "text": "link.",
+      "start": 23.46,
+      "end": 23.64,
+      "probability": 0.9961037635803223
+    }
+  ],
+  "captions": [
+    {
+      "text": "Two",
+      "startMs": 0.0,
+      "endMs": 180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capitals.",
+      "startMs": 180.0,
+      "endMs": 1180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " One",
+      "startMs": 1180.0,
+      "endMs": 1400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " river.",
+      "startMs": 1400.0,
+      "endMs": 2260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " These",
+      "startMs": 2260.0,
+      "endMs": 2380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cities",
+      "startMs": 2380.0,
+      "endMs": 2700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " face",
+      "startMs": 2700.0,
+      "endMs": 3000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " each",
+      "startMs": 3000.0,
+      "endMs": 3240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " other",
+      "startMs": 3240.0,
+      "endMs": 3460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " across",
+      "startMs": 3460.0,
+      "endMs": 3760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 3760.0,
+      "endMs": 4019.9999999999995,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Congo.",
+      "startMs": 4019.9999999999995,
+      "endMs": 4980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Are",
+      "startMs": 4980.0,
+      "endMs": 5040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " they",
+      "startMs": 5040.0,
+      "endMs": 5180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 5180.0,
+      "endMs": 5280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 5280.0,
+      "endMs": 5360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " same",
+      "startMs": 5360.0,
+      "endMs": 5520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " country?",
+      "startMs": 5520.0,
+      "endMs": 6460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " No.",
+      "startMs": 6460.0,
+      "endMs": 7200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Kinshasa",
+      "startMs": 7200.0,
+      "endMs": 7720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 7720.0,
+      "endMs": 7980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Brazzaville",
+      "startMs": 7980.0,
+      "endMs": 8460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " belong",
+      "startMs": 8460.0,
+      "endMs": 8700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 8700.0,
+      "endMs": 8940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " two",
+      "startMs": 8940.0,
+      "endMs": 9160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " different",
+      "startMs": 9160.0,
+      "endMs": 9440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " countries.",
+      "startMs": 9440.0,
+      "endMs": 10400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Kinshasa",
+      "startMs": 10400.0,
+      "endMs": 10920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 10920.0,
+      "endMs": 11100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 11100.0,
+      "endMs": 11220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital",
+      "startMs": 11220.0,
+      "endMs": 11480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 11480.0,
+      "endMs": 11780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 11780.0,
+      "endMs": 11860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Democratic",
+      "startMs": 11860.0,
+      "endMs": 12220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Republic",
+      "startMs": 12220.0,
+      "endMs": 12660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 12660.0,
+      "endMs": 12900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 12900.0,
+      "endMs": 12980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Congo.",
+      "startMs": 12980.0,
+      "endMs": 13980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Brazzaville",
+      "startMs": 13980.0,
+      "endMs": 14500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 14500.0,
+      "endMs": 14860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 14860.0,
+      "endMs": 14980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital",
+      "startMs": 14980.0,
+      "endMs": 15240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 15240.0,
+      "endMs": 15540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 15540.0,
+      "endMs": 15600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Republic",
+      "startMs": 15600.0,
+      "endMs": 15900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 15900.0,
+      "endMs": 16100.000000000002,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 16100.000000000002,
+      "endMs": 16200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Congo.",
+      "startMs": 16200.0,
+      "endMs": 17120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Similar",
+      "startMs": 17120.0,
+      "endMs": 17460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " country",
+      "startMs": 17460.0,
+      "endMs": 17760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " names,",
+      "startMs": 17760.0,
+      "endMs": 18460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " different",
+      "startMs": 18460.0,
+      "endMs": 18740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capitals.",
+      "startMs": 18740.0,
+      "endMs": 19700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Which",
+      "startMs": 19700.0,
+      "endMs": 19860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " one",
+      "startMs": 19860.0,
+      "endMs": 20020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " did",
+      "startMs": 20020.0,
+      "endMs": 20120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 20120.0,
+      "endMs": 20240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " mix",
+      "startMs": 20240.0,
+      "endMs": 20380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " up?",
+      "startMs": 20380.0,
+      "endMs": 21180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Save",
+      "startMs": 21180.0,
+      "endMs": 21380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 21380.0,
+      "endMs": 21540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pair,",
+      "startMs": 21540.0,
+      "endMs": 22120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " then",
+      "startMs": 22120.0,
+      "endMs": 22300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " test",
+      "startMs": 22300.0,
+      "endMs": 22580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " your",
+      "startMs": 22580.0,
+      "endMs": 22700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capitals",
+      "startMs": 22700.0,
+      "endMs": 23120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " through",
+      "startMs": 23120.0,
+      "endMs": 23340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 23340.0,
+      "endMs": 23460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " link.",
+      "startMs": 23460.0,
+      "endMs": 23790.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 23.95,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

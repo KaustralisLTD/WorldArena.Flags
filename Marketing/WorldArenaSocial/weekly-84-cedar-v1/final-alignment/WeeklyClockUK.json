@@ -1,0 +1,545 @@
+{
+  "id": "WeeklyClockUK",
+  "source_text": "Велика країна. Один час. Скільки офіційних часових поясів використовує Китай? Один. Всесвітній час плюс вісім годин. Сонце цьому правилу не підкоряється. На заході сонячний полудень настає пізніше, ніж на сході. Але офіційні годинники показують однаковий час. Чому довіришся: годиннику чи сонцю?",
+  "transcript": "Велика країна. Один час. Скільки офіційних часових поясів використовує Китай? Один. Всесвітній час. Плюс вісім годин. Сонце цьому правилу не підкоряється. На заході сонячний полудень настає пізніше, ніж на сході. Але офіційні годинники показують однаковий час. Чому довіришся годиннику чи сонцю?",
+  "word_similarity": 1.0,
+  "recognized_words": [
+    {
+      "text": "Велика",
+      "start": 0.0,
+      "end": 0.56,
+      "probability": 0.8720382253328959
+    },
+    {
+      "text": "країна.",
+      "start": 0.56,
+      "end": 1.1,
+      "probability": 0.9974401394526163
+    },
+    {
+      "text": "Один",
+      "start": 1.48,
+      "end": 1.9,
+      "probability": 0.9802027940750122
+    },
+    {
+      "text": "час.",
+      "start": 1.9,
+      "end": 2.16,
+      "probability": 0.9929956793785095
+    },
+    {
+      "text": "Скільки",
+      "start": 2.8,
+      "end": 3.28,
+      "probability": 0.818387508392334
+    },
+    {
+      "text": "офіційних",
+      "start": 3.28,
+      "end": 4.08,
+      "probability": 0.9872475862503052
+    },
+    {
+      "text": "часових",
+      "start": 4.08,
+      "end": 4.52,
+      "probability": 0.9227169156074524
+    },
+    {
+      "text": "поясів",
+      "start": 4.52,
+      "end": 5.16,
+      "probability": 0.9676741162935892
+    },
+    {
+      "text": "використовує",
+      "start": 5.16,
+      "end": 6.06,
+      "probability": 0.992951488494873
+    },
+    {
+      "text": "Китай?",
+      "start": 6.06,
+      "end": 6.48,
+      "probability": 0.7920757830142975
+    },
+    {
+      "text": "Один.",
+      "start": 7.2,
+      "end": 7.68,
+      "probability": 0.9894498586654663
+    },
+    {
+      "text": "Всесвітній",
+      "start": 8.12,
+      "end": 8.84,
+      "probability": 0.9820086658000946
+    },
+    {
+      "text": "час.",
+      "start": 8.84,
+      "end": 9.04,
+      "probability": 0.9983402490615845
+    },
+    {
+      "text": "Плюс",
+      "start": 9.44,
+      "end": 9.72,
+      "probability": 0.8872153162956238
+    },
+    {
+      "text": "вісім",
+      "start": 9.72,
+      "end": 10.14,
+      "probability": 0.8983649412790934
+    },
+    {
+      "text": "годин.",
+      "start": 10.14,
+      "end": 10.52,
+      "probability": 0.9948485493659973
+    },
+    {
+      "text": "Сонце",
+      "start": 11.26,
+      "end": 11.82,
+      "probability": 0.7835130989551544
+    },
+    {
+      "text": "цьому",
+      "start": 11.82,
+      "end": 12.1,
+      "probability": 0.9795064528783163
+    },
+    {
+      "text": "правилу",
+      "start": 12.1,
+      "end": 12.7,
+      "probability": 0.9717833598454794
+    },
+    {
+      "text": "не",
+      "start": 12.7,
+      "end": 13.06,
+      "probability": 0.9651917815208435
+    },
+    {
+      "text": "підкоряється.",
+      "start": 13.06,
+      "end": 13.86,
+      "probability": 0.973700096209844
+    },
+    {
+      "text": "На",
+      "start": 14.5,
+      "end": 14.78,
+      "probability": 0.9835036993026733
+    },
+    {
+      "text": "заході",
+      "start": 14.78,
+      "end": 15.4,
+      "probability": 0.7530921498934428
+    },
+    {
+      "text": "сонячний",
+      "start": 15.4,
+      "end": 16.18,
+      "probability": 0.835821807384491
+    },
+    {
+      "text": "полудень",
+      "start": 16.18,
+      "end": 16.72,
+      "probability": 0.9386745889981588
+    },
+    {
+      "text": "настає",
+      "start": 16.72,
+      "end": 17.36,
+      "probability": 0.8699144124984741
+    },
+    {
+      "text": "пізніше,",
+      "start": 17.36,
+      "end": 18.02,
+      "probability": 0.9838139116764069
+    },
+    {
+      "text": "ніж",
+      "start": 18.1,
+      "end": 18.42,
+      "probability": 0.9944956600666046
+    },
+    {
+      "text": "на",
+      "start": 18.42,
+      "end": 18.54,
+      "probability": 0.9976309537887573
+    },
+    {
+      "text": "сході.",
+      "start": 18.54,
+      "end": 19.04,
+      "probability": 0.9123019178708395
+    },
+    {
+      "text": "Але",
+      "start": 19.64,
+      "end": 19.92,
+      "probability": 0.9931105375289917
+    },
+    {
+      "text": "офіційні",
+      "start": 19.92,
+      "end": 20.58,
+      "probability": 0.996262526512146
+    },
+    {
+      "text": "годинники",
+      "start": 20.58,
+      "end": 21.18,
+      "probability": 0.8282009164492289
+    },
+    {
+      "text": "показують",
+      "start": 21.18,
+      "end": 22.3,
+      "probability": 0.9796692530314127
+    },
+    {
+      "text": "однаковий",
+      "start": 22.3,
+      "end": 22.92,
+      "probability": 0.9866672307252884
+    },
+    {
+      "text": "час.",
+      "start": 22.92,
+      "end": 23.22,
+      "probability": 0.9984808564186096
+    },
+    {
+      "text": "Чому",
+      "start": 23.94,
+      "end": 24.36,
+      "probability": 0.9857840240001678
+    },
+    {
+      "text": "довіришся",
+      "start": 24.36,
+      "end": 25.1,
+      "probability": 0.7907325387001037
+    },
+    {
+      "text": "годиннику",
+      "start": 25.1,
+      "end": 26.24,
+      "probability": 0.8385690450668335
+    },
+    {
+      "text": "чи",
+      "start": 26.24,
+      "end": 26.7,
+      "probability": 0.9517366886138916
+    },
+    {
+      "text": "сонцю?",
+      "start": 26.7,
+      "end": 27.2,
+      "probability": 0.9106146842241287
+    }
+  ],
+  "captions": [
+    {
+      "text": "Велика",
+      "startMs": 0.0,
+      "endMs": 560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " країна.",
+      "startMs": 560.0,
+      "endMs": 1480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Один",
+      "startMs": 1480.0,
+      "endMs": 1900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " час.",
+      "startMs": 1900.0,
+      "endMs": 2800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Скільки",
+      "startMs": 2800.0,
+      "endMs": 3280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " офіційних",
+      "startMs": 3280.0,
+      "endMs": 4080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " часових",
+      "startMs": 4080.0,
+      "endMs": 4520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " поясів",
+      "startMs": 4520.0,
+      "endMs": 5160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " використовує",
+      "startMs": 5160.0,
+      "endMs": 6060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Китай?",
+      "startMs": 6060.0,
+      "endMs": 7200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Один.",
+      "startMs": 7200.0,
+      "endMs": 8119.999999999999,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Всесвітній",
+      "startMs": 8119.999999999999,
+      "endMs": 8840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " час",
+      "startMs": 8840.0,
+      "endMs": 9440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " плюс",
+      "startMs": 9440.0,
+      "endMs": 9720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вісім",
+      "startMs": 9720.0,
+      "endMs": 10140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " годин.",
+      "startMs": 10140.0,
+      "endMs": 11260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Сонце",
+      "startMs": 11260.0,
+      "endMs": 11820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " цьому",
+      "startMs": 11820.0,
+      "endMs": 12100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " правилу",
+      "startMs": 12100.0,
+      "endMs": 12700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 12700.0,
+      "endMs": 13060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " підкоряється.",
+      "startMs": 13060.0,
+      "endMs": 14500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " На",
+      "startMs": 14500.0,
+      "endMs": 14780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " заході",
+      "startMs": 14780.0,
+      "endMs": 15400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сонячний",
+      "startMs": 15400.0,
+      "endMs": 16180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " полудень",
+      "startMs": 16180.0,
+      "endMs": 16720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " настає",
+      "startMs": 16720.0,
+      "endMs": 17360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " пізніше,",
+      "startMs": 17360.0,
+      "endMs": 18100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ніж",
+      "startMs": 18100.0,
+      "endMs": 18420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 18420.0,
+      "endMs": 18540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сході.",
+      "startMs": 18540.0,
+      "endMs": 19640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Але",
+      "startMs": 19640.0,
+      "endMs": 19920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " офіційні",
+      "startMs": 19920.0,
+      "endMs": 20580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " годинники",
+      "startMs": 20580.0,
+      "endMs": 21180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " показують",
+      "startMs": 21180.0,
+      "endMs": 22300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " однаковий",
+      "startMs": 22300.0,
+      "endMs": 22920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " час.",
+      "startMs": 22920.0,
+      "endMs": 23940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Чому",
+      "startMs": 23940.0,
+      "endMs": 24360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " довіришся:",
+      "startMs": 24360.0,
+      "endMs": 25100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " годиннику",
+      "startMs": 25100.0,
+      "endMs": 26240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " чи",
+      "startMs": 26240.0,
+      "endMs": 26700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сонцю?",
+      "startMs": 26700.0,
+      "endMs": 27450.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 27.45,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

@@ -1,0 +1,571 @@
+{
+  "id": "WeeklyDateLineUK",
+  "source_text": "Завтра зовсім поруч. Чому на сусідніх островах можуть бути різні календарні дати? Між островами Діоміда проходить лінія зміни дат. Малий острів належить США, великий — Росії. Води між ними небагато. Але межа календарних діб проходить саме тут, посеред протоки. Покажи тому, хто постійно запізнюється.",
+  "transcript": "Завтра зовсім поруч. Чому на сусідніх островах можуть бути різні календарні дати? Між островами Діоміда проходить лінія зміни дат. Малий острів належить США. Великий Росії. Води між ними небагато. Але межа календарних діб проходить саме тут, посеред протоки. Покажи тому, хто постійно запізнюється.",
+  "word_similarity": 1.0,
+  "recognized_words": [
+    {
+      "text": "Завтра",
+      "start": 0.0,
+      "end": 0.6,
+      "probability": 0.8636989593505859
+    },
+    {
+      "text": "зовсім",
+      "start": 0.6,
+      "end": 1.3,
+      "probability": 0.9465486804644266
+    },
+    {
+      "text": "поруч.",
+      "start": 1.3,
+      "end": 1.72,
+      "probability": 0.9877464175224304
+    },
+    {
+      "text": "Чому",
+      "start": 2.36,
+      "end": 2.76,
+      "probability": 0.9781232178211212
+    },
+    {
+      "text": "на",
+      "start": 2.76,
+      "end": 2.92,
+      "probability": 0.4759707748889923
+    },
+    {
+      "text": "сусідніх",
+      "start": 2.92,
+      "end": 3.4,
+      "probability": 0.8511267900466919
+    },
+    {
+      "text": "островах",
+      "start": 3.4,
+      "end": 3.86,
+      "probability": 0.9929508566856384
+    },
+    {
+      "text": "можуть",
+      "start": 3.86,
+      "end": 4.6,
+      "probability": 0.979265958070755
+    },
+    {
+      "text": "бути",
+      "start": 4.6,
+      "end": 4.84,
+      "probability": 0.997458815574646
+    },
+    {
+      "text": "різні",
+      "start": 4.84,
+      "end": 5.22,
+      "probability": 0.9962752461433411
+    },
+    {
+      "text": "календарні",
+      "start": 5.22,
+      "end": 5.8,
+      "probability": 0.9941916227340698
+    },
+    {
+      "text": "дати?",
+      "start": 5.8,
+      "end": 6.1,
+      "probability": 0.987120121717453
+    },
+    {
+      "text": "Між",
+      "start": 7.02,
+      "end": 7.3,
+      "probability": 0.9560128450393677
+    },
+    {
+      "text": "островами",
+      "start": 7.3,
+      "end": 7.84,
+      "probability": 0.9838484128316244
+    },
+    {
+      "text": "Діоміда",
+      "start": 7.84,
+      "end": 8.4,
+      "probability": 0.8927165269851685
+    },
+    {
+      "text": "проходить",
+      "start": 8.4,
+      "end": 9.22,
+      "probability": 0.9090135395526886
+    },
+    {
+      "text": "лінія",
+      "start": 9.22,
+      "end": 9.8,
+      "probability": 0.9428385347127914
+    },
+    {
+      "text": "зміни",
+      "start": 9.8,
+      "end": 10.12,
+      "probability": 0.9463552832603455
+    },
+    {
+      "text": "дат.",
+      "start": 10.12,
+      "end": 10.42,
+      "probability": 0.9226692318916321
+    },
+    {
+      "text": "Малий",
+      "start": 11.1,
+      "end": 11.54,
+      "probability": 0.9715723196665446
+    },
+    {
+      "text": "острів",
+      "start": 11.54,
+      "end": 12.12,
+      "probability": 0.9683503806591034
+    },
+    {
+      "text": "належить",
+      "start": 12.12,
+      "end": 12.74,
+      "probability": 0.9470904469490051
+    },
+    {
+      "text": "США.",
+      "start": 12.74,
+      "end": 13.08,
+      "probability": 0.9918766021728516
+    },
+    {
+      "text": "Великий",
+      "start": 13.78,
+      "end": 14.2,
+      "probability": 0.9248484373092651
+    },
+    {
+      "text": "Росії.",
+      "start": 14.2,
+      "end": 14.84,
+      "probability": 0.6581253483891487
+    },
+    {
+      "text": "Води",
+      "start": 15.62,
+      "end": 16.04,
+      "probability": 0.8113186160723368
+    },
+    {
+      "text": "між",
+      "start": 16.04,
+      "end": 16.18,
+      "probability": 0.9927396476268768
+    },
+    {
+      "text": "ними",
+      "start": 16.18,
+      "end": 16.34,
+      "probability": 0.9812595248222351
+    },
+    {
+      "text": "небагато.",
+      "start": 16.34,
+      "end": 16.88,
+      "probability": 0.8993252317110697
+    },
+    {
+      "text": "Але",
+      "start": 17.52,
+      "end": 17.78,
+      "probability": 0.9881268739700317
+    },
+    {
+      "text": "межа",
+      "start": 17.78,
+      "end": 18.18,
+      "probability": 0.949218213558197
+    },
+    {
+      "text": "календарних",
+      "start": 18.18,
+      "end": 18.72,
+      "probability": 0.9969423294067383
+    },
+    {
+      "text": "діб",
+      "start": 18.72,
+      "end": 18.98,
+      "probability": 0.9144225716590881
+    },
+    {
+      "text": "проходить",
+      "start": 18.98,
+      "end": 19.8,
+      "probability": 0.9604640305042267
+    },
+    {
+      "text": "саме",
+      "start": 19.8,
+      "end": 20.12,
+      "probability": 0.9815115034580231
+    },
+    {
+      "text": "тут,",
+      "start": 20.12,
+      "end": 20.32,
+      "probability": 0.9958451390266418
+    },
+    {
+      "text": "посеред",
+      "start": 20.82,
+      "end": 21.32,
+      "probability": 0.9851779540379842
+    },
+    {
+      "text": "протоки.",
+      "start": 21.32,
+      "end": 21.8,
+      "probability": 0.9531770348548889
+    },
+    {
+      "text": "Покажи",
+      "start": 22.64,
+      "end": 23.16,
+      "probability": 0.9875896573066711
+    },
+    {
+      "text": "тому,",
+      "start": 23.16,
+      "end": 23.4,
+      "probability": 0.9897350072860718
+    },
+    {
+      "text": "хто",
+      "start": 23.74,
+      "end": 24.0,
+      "probability": 0.984459400177002
+    },
+    {
+      "text": "постійно",
+      "start": 24.0,
+      "end": 24.52,
+      "probability": 0.9960131446520487
+    },
+    {
+      "text": "запізнюється.",
+      "start": 24.52,
+      "end": 25.2,
+      "probability": 0.8517105042934418
+    }
+  ],
+  "captions": [
+    {
+      "text": "Завтра",
+      "startMs": 0.0,
+      "endMs": 600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " зовсім",
+      "startMs": 600.0,
+      "endMs": 1300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " поруч.",
+      "startMs": 1300.0,
+      "endMs": 2360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Чому",
+      "startMs": 2360.0,
+      "endMs": 2760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 2760.0,
+      "endMs": 2920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сусідніх",
+      "startMs": 2920.0,
+      "endMs": 3400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " островах",
+      "startMs": 3400.0,
+      "endMs": 3860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " можуть",
+      "startMs": 3860.0,
+      "endMs": 4600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " бути",
+      "startMs": 4600.0,
+      "endMs": 4840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " різні",
+      "startMs": 4840.0,
+      "endMs": 5220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " календарні",
+      "startMs": 5220.0,
+      "endMs": 5800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " дати?",
+      "startMs": 5800.0,
+      "endMs": 7020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Між",
+      "startMs": 7020.0,
+      "endMs": 7300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " островами",
+      "startMs": 7300.0,
+      "endMs": 7840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Діоміда",
+      "startMs": 7840.0,
+      "endMs": 8400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " проходить",
+      "startMs": 8400.0,
+      "endMs": 9220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " лінія",
+      "startMs": 9220.0,
+      "endMs": 9800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " зміни",
+      "startMs": 9800.0,
+      "endMs": 10120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " дат.",
+      "startMs": 10120.0,
+      "endMs": 11100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Малий",
+      "startMs": 11100.0,
+      "endMs": 11540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " острів",
+      "startMs": 11540.0,
+      "endMs": 12120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " належить",
+      "startMs": 12120.0,
+      "endMs": 12740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " США,",
+      "startMs": 12740.0,
+      "endMs": 13780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " великий",
+      "startMs": 13780.0,
+      "endMs": 14200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Росії.",
+      "startMs": 14200.0,
+      "endMs": 15620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Води",
+      "startMs": 15620.0,
+      "endMs": 16040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " між",
+      "startMs": 16040.0,
+      "endMs": 16180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ними",
+      "startMs": 16180.0,
+      "endMs": 16340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " небагато.",
+      "startMs": 16340.0,
+      "endMs": 17520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Але",
+      "startMs": 17520.0,
+      "endMs": 17780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " межа",
+      "startMs": 17780.0,
+      "endMs": 18180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " календарних",
+      "startMs": 18180.0,
+      "endMs": 18720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " діб",
+      "startMs": 18720.0,
+      "endMs": 18980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " проходить",
+      "startMs": 18980.0,
+      "endMs": 19800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " саме",
+      "startMs": 19800.0,
+      "endMs": 20120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " тут,",
+      "startMs": 20120.0,
+      "endMs": 20820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " посеред",
+      "startMs": 20820.0,
+      "endMs": 21320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " протоки.",
+      "startMs": 21320.0,
+      "endMs": 22640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Покажи",
+      "startMs": 22640.0,
+      "endMs": 23160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " тому,",
+      "startMs": 23160.0,
+      "endMs": 23740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " хто",
+      "startMs": 23740.0,
+      "endMs": 24000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " постійно",
+      "startMs": 24000.0,
+      "endMs": 24520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " запізнюється.",
+      "startMs": 24520.0,
+      "endMs": 25349.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 25.6,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

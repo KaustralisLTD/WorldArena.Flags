@@ -1,0 +1,605 @@
+{
+  "id": "WeeklyAbujaRU",
+  "source_text": "Старый ответ устарел. Столица Нигерии: Лагос или Абуджа? Сегодня столица — Абуджа. Она сменила Лагос в тысяча девятьсот девяносто первом году. Лагос остаётся крупным известным городом, поэтому старый ответ звучит убедительно. География иногда проверяет изменение во времени, а не просто место на карте. Какую бывшую столицу ты помнишь?",
+  "transcript": "Старый ответ устарел. Столица Нигерии Лагас или Абуджа? Сегодня столица Абуджа. Она сменила Лагас в 1991 году. Лагас остается крупным известным городом. Поэтому старый ответ звучит убедительно. География иногда проверяет изменения во времени, а не просто место на карте. Какую бывшую столицу ты помнишь?",
+  "word_similarity": 0.857,
+  "recognized_words": [
+    {
+      "text": "Старый",
+      "start": 0.0,
+      "end": 0.52,
+      "probability": 0.8250139852364858
+    },
+    {
+      "text": "ответ",
+      "start": 0.52,
+      "end": 0.9,
+      "probability": 0.9934241771697998
+    },
+    {
+      "text": "устарел.",
+      "start": 0.9,
+      "end": 1.84,
+      "probability": 0.8799431522687277
+    },
+    {
+      "text": "Столица",
+      "start": 2.36,
+      "end": 2.82,
+      "probability": 0.8596576303243637
+    },
+    {
+      "text": "Нигерии",
+      "start": 2.82,
+      "end": 3.3,
+      "probability": 0.7041341364383698
+    },
+    {
+      "text": "Лагас",
+      "start": 3.74,
+      "end": 4.2,
+      "probability": 0.8403990070025126
+    },
+    {
+      "text": "или",
+      "start": 4.2,
+      "end": 4.7,
+      "probability": 0.8101201057434082
+    },
+    {
+      "text": "Абуджа?",
+      "start": 4.7,
+      "end": 5.16,
+      "probability": 0.8971577525138855
+    },
+    {
+      "text": "Сегодня",
+      "start": 5.66,
+      "end": 5.98,
+      "probability": 0.9370065331459045
+    },
+    {
+      "text": "столица",
+      "start": 5.98,
+      "end": 6.64,
+      "probability": 0.9273545543352762
+    },
+    {
+      "text": "Абуджа.",
+      "start": 6.64,
+      "end": 7.54,
+      "probability": 0.9273983716964722
+    },
+    {
+      "text": "Она",
+      "start": 7.98,
+      "end": 8.18,
+      "probability": 0.9930389523506165
+    },
+    {
+      "text": "сменила",
+      "start": 8.18,
+      "end": 8.66,
+      "probability": 0.9738146464029948
+    },
+    {
+      "text": "Лагас",
+      "start": 8.66,
+      "end": 9.12,
+      "probability": 0.9411835273106893
+    },
+    {
+      "text": "в",
+      "start": 9.12,
+      "end": 9.62,
+      "probability": 0.996698796749115
+    },
+    {
+      "text": "1991",
+      "start": 9.62,
+      "end": 11.02,
+      "probability": 0.9922274351119995
+    },
+    {
+      "text": "году.",
+      "start": 11.02,
+      "end": 12.02,
+      "probability": 0.9477310180664062
+    },
+    {
+      "text": "Лагас",
+      "start": 12.56,
+      "end": 13.1,
+      "probability": 0.9948255817095438
+    },
+    {
+      "text": "остается",
+      "start": 13.1,
+      "end": 13.88,
+      "probability": 0.8276110589504242
+    },
+    {
+      "text": "крупным",
+      "start": 13.88,
+      "end": 14.48,
+      "probability": 0.9968772828578949
+    },
+    {
+      "text": "известным",
+      "start": 14.48,
+      "end": 15.1,
+      "probability": 0.9173925817012787
+    },
+    {
+      "text": "городом.",
+      "start": 15.1,
+      "end": 15.58,
+      "probability": 0.9958200454711914
+    },
+    {
+      "text": "Поэтому",
+      "start": 16.0,
+      "end": 16.38,
+      "probability": 0.9829767942428589
+    },
+    {
+      "text": "старый",
+      "start": 16.38,
+      "end": 17.16,
+      "probability": 0.9526514112949371
+    },
+    {
+      "text": "ответ",
+      "start": 17.16,
+      "end": 17.58,
+      "probability": 0.9998230338096619
+    },
+    {
+      "text": "звучит",
+      "start": 17.58,
+      "end": 18.3,
+      "probability": 0.998975932598114
+    },
+    {
+      "text": "убедительно.",
+      "start": 18.3,
+      "end": 18.78,
+      "probability": 0.9933103521664938
+    },
+    {
+      "text": "География",
+      "start": 19.44,
+      "end": 20.16,
+      "probability": 0.890881672501564
+    },
+    {
+      "text": "иногда",
+      "start": 20.16,
+      "end": 20.64,
+      "probability": 0.9969688057899475
+    },
+    {
+      "text": "проверяет",
+      "start": 20.64,
+      "end": 21.36,
+      "probability": 0.9960427582263947
+    },
+    {
+      "text": "изменения",
+      "start": 21.36,
+      "end": 22.04,
+      "probability": 0.9683822095394135
+    },
+    {
+      "text": "во",
+      "start": 22.04,
+      "end": 22.22,
+      "probability": 0.9951213002204895
+    },
+    {
+      "text": "времени,",
+      "start": 22.22,
+      "end": 22.58,
+      "probability": 0.9881615042686462
+    },
+    {
+      "text": "а",
+      "start": 23.02,
+      "end": 23.16,
+      "probability": 0.9916433691978455
+    },
+    {
+      "text": "не",
+      "start": 23.16,
+      "end": 23.26,
+      "probability": 0.9968256950378418
+    },
+    {
+      "text": "просто",
+      "start": 23.26,
+      "end": 23.56,
+      "probability": 0.9949376583099365
+    },
+    {
+      "text": "место",
+      "start": 23.56,
+      "end": 23.86,
+      "probability": 0.5377306938171387
+    },
+    {
+      "text": "на",
+      "start": 23.86,
+      "end": 24.12,
+      "probability": 0.9986792206764221
+    },
+    {
+      "text": "карте.",
+      "start": 24.12,
+      "end": 24.5,
+      "probability": 0.9766688346862793
+    },
+    {
+      "text": "Какую",
+      "start": 25.0,
+      "end": 25.4,
+      "probability": 0.97726109623909
+    },
+    {
+      "text": "бывшую",
+      "start": 25.4,
+      "end": 25.9,
+      "probability": 0.9967654943466187
+    },
+    {
+      "text": "столицу",
+      "start": 25.9,
+      "end": 26.42,
+      "probability": 0.9954379796981812
+    },
+    {
+      "text": "ты",
+      "start": 26.42,
+      "end": 26.76,
+      "probability": 0.958685576915741
+    },
+    {
+      "text": "помнишь?",
+      "start": 26.76,
+      "end": 27.28,
+      "probability": 0.9884987870852152
+    }
+  ],
+  "captions": [
+    {
+      "text": "Старый",
+      "startMs": 0.0,
+      "endMs": 520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ответ",
+      "startMs": 520.0,
+      "endMs": 900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " устарел.",
+      "startMs": 900.0,
+      "endMs": 2360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Столица",
+      "startMs": 2360.0,
+      "endMs": 2820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Нигерии:",
+      "startMs": 2820.0,
+      "endMs": 3740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Лагос",
+      "startMs": 3740.0,
+      "endMs": 4200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " или",
+      "startMs": 4200.0,
+      "endMs": 4700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Абуджа?",
+      "startMs": 4700.0,
+      "endMs": 5660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Сегодня",
+      "startMs": 5660.0,
+      "endMs": 5980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столица",
+      "startMs": 5980.0,
+      "endMs": 6640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Абуджа.",
+      "startMs": 6640.0,
+      "endMs": 7980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Она",
+      "startMs": 7980.0,
+      "endMs": 8180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сменила",
+      "startMs": 8180.0,
+      "endMs": 8660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Лагос",
+      "startMs": 8660.0,
+      "endMs": 9120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 9120.0,
+      "endMs": 9620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " тысяча",
+      "startMs": 9620.0,
+      "endMs": 9969.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " девятьсот",
+      "startMs": 9969.999999999998,
+      "endMs": 10320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " девяносто",
+      "startMs": 10320.0,
+      "endMs": 10670.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " первом",
+      "startMs": 10670.0,
+      "endMs": 11020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " году.",
+      "startMs": 11020.0,
+      "endMs": 12560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Лагос",
+      "startMs": 12560.0,
+      "endMs": 13100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " остаётся",
+      "startMs": 13100.0,
+      "endMs": 13880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " крупным",
+      "startMs": 13880.0,
+      "endMs": 14480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " известным",
+      "startMs": 14480.0,
+      "endMs": 15100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " городом,",
+      "startMs": 15100.0,
+      "endMs": 16000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " поэтому",
+      "startMs": 16000.0,
+      "endMs": 16379.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " старый",
+      "startMs": 16379.999999999998,
+      "endMs": 17160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ответ",
+      "startMs": 17160.0,
+      "endMs": 17580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " звучит",
+      "startMs": 17580.0,
+      "endMs": 18300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " убедительно.",
+      "startMs": 18300.0,
+      "endMs": 19440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " География",
+      "startMs": 19440.0,
+      "endMs": 20160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " иногда",
+      "startMs": 20160.0,
+      "endMs": 20640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " проверяет",
+      "startMs": 20640.0,
+      "endMs": 21360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " изменение",
+      "startMs": 21360.0,
+      "endMs": 22040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " во",
+      "startMs": 22040.0,
+      "endMs": 22220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " времени,",
+      "startMs": 22220.0,
+      "endMs": 23020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " а",
+      "startMs": 23020.0,
+      "endMs": 23160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 23160.0,
+      "endMs": 23260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " просто",
+      "startMs": 23260.0,
+      "endMs": 23560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " место",
+      "startMs": 23560.0,
+      "endMs": 23860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 23860.0,
+      "endMs": 24120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " карте.",
+      "startMs": 24120.0,
+      "endMs": 25000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Какую",
+      "startMs": 25000.0,
+      "endMs": 25400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " бывшую",
+      "startMs": 25400.0,
+      "endMs": 25900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столицу",
+      "startMs": 25900.0,
+      "endMs": 26420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ты",
+      "startMs": 26420.0,
+      "endMs": 26760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " помнишь?",
+      "startMs": 26760.0,
+      "endMs": 27500.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 27.5,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

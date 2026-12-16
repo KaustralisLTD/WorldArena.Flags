@@ -1,0 +1,779 @@
+{
+  "id": "DecemberIndiaSeasEN",
+  "source_text": "Two labels are swapped. Which side of India faces the Arabian Sea: west or east? Check the coastline before deciding. West. The Bay of Bengal lies to the east, and the Indian Ocean opens to the south. Trace the peninsula down one side and back up the other. The three water labels form a simple route around the country.",
+  "transcript": "Two labels are swapped. Which side of India faces the Arabian Sea, west or east? Check the coastline before deciding. West, the Bay of Bengal lies to the east and the Indian Ocean opens to the south. Trace the peninsula down one side and back up the other. The three water labels form a simple route around the country.",
+  "word_similarity": 1.0,
+  "recognized_words": [
+    {
+      "text": "Two",
+      "start": 0.0,
+      "end": 0.54,
+      "probability": 0.8170247673988342
+    },
+    {
+      "text": "labels",
+      "start": 0.54,
+      "end": 0.92,
+      "probability": 0.9888495802879333
+    },
+    {
+      "text": "are",
+      "start": 0.92,
+      "end": 1.12,
+      "probability": 0.9986804127693176
+    },
+    {
+      "text": "swapped.",
+      "start": 1.12,
+      "end": 1.46,
+      "probability": 0.9935821890830994
+    },
+    {
+      "text": "Which",
+      "start": 2.22,
+      "end": 2.32,
+      "probability": 0.9838617444038391
+    },
+    {
+      "text": "side",
+      "start": 2.32,
+      "end": 2.58,
+      "probability": 0.9964627623558044
+    },
+    {
+      "text": "of",
+      "start": 2.58,
+      "end": 2.7,
+      "probability": 0.9975814819335938
+    },
+    {
+      "text": "India",
+      "start": 2.7,
+      "end": 2.9,
+      "probability": 0.994783341884613
+    },
+    {
+      "text": "faces",
+      "start": 2.9,
+      "end": 3.22,
+      "probability": 0.9978861212730408
+    },
+    {
+      "text": "the",
+      "start": 3.22,
+      "end": 3.44,
+      "probability": 0.9972219467163086
+    },
+    {
+      "text": "Arabian",
+      "start": 3.44,
+      "end": 3.8,
+      "probability": 0.9949518442153931
+    },
+    {
+      "text": "Sea,",
+      "start": 3.8,
+      "end": 4.04,
+      "probability": 0.875978946685791
+    },
+    {
+      "text": "west",
+      "start": 4.44,
+      "end": 4.56,
+      "probability": 0.600693941116333
+    },
+    {
+      "text": "or",
+      "start": 4.56,
+      "end": 4.74,
+      "probability": 0.9949262142181396
+    },
+    {
+      "text": "east?",
+      "start": 4.74,
+      "end": 5.0,
+      "probability": 0.9956923127174377
+    },
+    {
+      "text": "Check",
+      "start": 5.8,
+      "end": 5.94,
+      "probability": 0.986068844795227
+    },
+    {
+      "text": "the",
+      "start": 5.94,
+      "end": 6.1,
+      "probability": 0.9976366758346558
+    },
+    {
+      "text": "coastline",
+      "start": 6.1,
+      "end": 6.54,
+      "probability": 0.984035074710846
+    },
+    {
+      "text": "before",
+      "start": 6.54,
+      "end": 6.74,
+      "probability": 0.9976391792297363
+    },
+    {
+      "text": "deciding.",
+      "start": 6.74,
+      "end": 7.16,
+      "probability": 0.9996048808097839
+    },
+    {
+      "text": "West,",
+      "start": 7.8,
+      "end": 8.04,
+      "probability": 0.9645853638648987
+    },
+    {
+      "text": "the",
+      "start": 8.62,
+      "end": 8.72,
+      "probability": 0.9586886167526245
+    },
+    {
+      "text": "Bay",
+      "start": 8.72,
+      "end": 8.94,
+      "probability": 0.6418855786323547
+    },
+    {
+      "text": "of",
+      "start": 8.94,
+      "end": 9.04,
+      "probability": 0.728799045085907
+    },
+    {
+      "text": "Bengal",
+      "start": 9.04,
+      "end": 9.3,
+      "probability": 0.9692307710647583
+    },
+    {
+      "text": "lies",
+      "start": 9.3,
+      "end": 9.68,
+      "probability": 0.9794983267784119
+    },
+    {
+      "text": "to",
+      "start": 9.68,
+      "end": 9.88,
+      "probability": 0.9992344379425049
+    },
+    {
+      "text": "the",
+      "start": 9.88,
+      "end": 9.98,
+      "probability": 0.9963743090629578
+    },
+    {
+      "text": "east",
+      "start": 9.98,
+      "end": 10.26,
+      "probability": 0.9691183567047119
+    },
+    {
+      "text": "and",
+      "start": 10.26,
+      "end": 10.78,
+      "probability": 0.5707370638847351
+    },
+    {
+      "text": "the",
+      "start": 10.78,
+      "end": 10.88,
+      "probability": 0.9887558817863464
+    },
+    {
+      "text": "Indian",
+      "start": 10.88,
+      "end": 11.12,
+      "probability": 0.9969340562820435
+    },
+    {
+      "text": "Ocean",
+      "start": 11.12,
+      "end": 11.46,
+      "probability": 0.9017283916473389
+    },
+    {
+      "text": "opens",
+      "start": 11.46,
+      "end": 11.86,
+      "probability": 0.9897393584251404
+    },
+    {
+      "text": "to",
+      "start": 11.86,
+      "end": 12.1,
+      "probability": 0.9970073103904724
+    },
+    {
+      "text": "the",
+      "start": 12.1,
+      "end": 12.18,
+      "probability": 0.9979462027549744
+    },
+    {
+      "text": "south.",
+      "start": 12.18,
+      "end": 12.46,
+      "probability": 0.955367386341095
+    },
+    {
+      "text": "Trace",
+      "start": 13.02,
+      "end": 13.36,
+      "probability": 0.9897623956203461
+    },
+    {
+      "text": "the",
+      "start": 13.36,
+      "end": 13.46,
+      "probability": 0.9978985786437988
+    },
+    {
+      "text": "peninsula",
+      "start": 13.46,
+      "end": 13.78,
+      "probability": 0.961596667766571
+    },
+    {
+      "text": "down",
+      "start": 13.78,
+      "end": 14.12,
+      "probability": 0.9973815083503723
+    },
+    {
+      "text": "one",
+      "start": 14.12,
+      "end": 14.36,
+      "probability": 0.9826616644859314
+    },
+    {
+      "text": "side",
+      "start": 14.36,
+      "end": 14.66,
+      "probability": 0.9989498257637024
+    },
+    {
+      "text": "and",
+      "start": 14.66,
+      "end": 15.12,
+      "probability": 0.9326672554016113
+    },
+    {
+      "text": "back",
+      "start": 15.12,
+      "end": 15.36,
+      "probability": 0.9857645630836487
+    },
+    {
+      "text": "up",
+      "start": 15.36,
+      "end": 15.5,
+      "probability": 0.9978591799736023
+    },
+    {
+      "text": "the",
+      "start": 15.5,
+      "end": 15.66,
+      "probability": 0.9967564940452576
+    },
+    {
+      "text": "other.",
+      "start": 15.66,
+      "end": 15.82,
+      "probability": 0.9994157552719116
+    },
+    {
+      "text": "The",
+      "start": 16.4,
+      "end": 16.52,
+      "probability": 0.9948399662971497
+    },
+    {
+      "text": "three",
+      "start": 16.52,
+      "end": 16.74,
+      "probability": 0.936295211315155
+    },
+    {
+      "text": "water",
+      "start": 16.74,
+      "end": 17.0,
+      "probability": 0.9907253384590149
+    },
+    {
+      "text": "labels",
+      "start": 17.0,
+      "end": 17.38,
+      "probability": 0.9951924085617065
+    },
+    {
+      "text": "form",
+      "start": 17.38,
+      "end": 17.64,
+      "probability": 0.9982833862304688
+    },
+    {
+      "text": "a",
+      "start": 17.64,
+      "end": 17.8,
+      "probability": 0.9994729161262512
+    },
+    {
+      "text": "simple",
+      "start": 17.8,
+      "end": 18.04,
+      "probability": 0.9964334964752197
+    },
+    {
+      "text": "route",
+      "start": 18.04,
+      "end": 18.32,
+      "probability": 0.9407244920730591
+    },
+    {
+      "text": "around",
+      "start": 18.32,
+      "end": 18.52,
+      "probability": 0.9987931251525879
+    },
+    {
+      "text": "the",
+      "start": 18.52,
+      "end": 18.68,
+      "probability": 0.9981656670570374
+    },
+    {
+      "text": "country.",
+      "start": 18.68,
+      "end": 18.92,
+      "probability": 0.9975495934486389
+    }
+  ],
+  "captions": [
+    {
+      "text": "Two",
+      "startMs": 0.0,
+      "endMs": 540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " labels",
+      "startMs": 540.0,
+      "endMs": 920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " are",
+      "startMs": 920.0,
+      "endMs": 1120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " swapped.",
+      "startMs": 1120.0,
+      "endMs": 2220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Which",
+      "startMs": 2220.0,
+      "endMs": 2320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " side",
+      "startMs": 2320.0,
+      "endMs": 2580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 2580.0,
+      "endMs": 2700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " India",
+      "startMs": 2700.0,
+      "endMs": 2900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " faces",
+      "startMs": 2900.0,
+      "endMs": 3220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 3220.0,
+      "endMs": 3440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Arabian",
+      "startMs": 3440.0,
+      "endMs": 3800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Sea:",
+      "startMs": 3800.0,
+      "endMs": 4440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " west",
+      "startMs": 4440.0,
+      "endMs": 4560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " or",
+      "startMs": 4560.0,
+      "endMs": 4740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " east?",
+      "startMs": 4740.0,
+      "endMs": 5800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Check",
+      "startMs": 5800.0,
+      "endMs": 5940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 5940.0,
+      "endMs": 6100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " coastline",
+      "startMs": 6100.0,
+      "endMs": 6540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " before",
+      "startMs": 6540.0,
+      "endMs": 6740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " deciding.",
+      "startMs": 6740.0,
+      "endMs": 7800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " West.",
+      "startMs": 7800.0,
+      "endMs": 8620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 8620.0,
+      "endMs": 8720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Bay",
+      "startMs": 8720.0,
+      "endMs": 8940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 8940.0,
+      "endMs": 9040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Bengal",
+      "startMs": 9040.0,
+      "endMs": 9300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " lies",
+      "startMs": 9300.0,
+      "endMs": 9680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 9680.0,
+      "endMs": 9880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 9880.0,
+      "endMs": 9980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " east,",
+      "startMs": 9980.0,
+      "endMs": 10260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 10260.0,
+      "endMs": 10780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 10780.0,
+      "endMs": 10880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Indian",
+      "startMs": 10880.0,
+      "endMs": 11120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ocean",
+      "startMs": 11120.0,
+      "endMs": 11460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " opens",
+      "startMs": 11460.0,
+      "endMs": 11860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 11860.0,
+      "endMs": 12100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 12100.0,
+      "endMs": 12180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " south.",
+      "startMs": 12180.0,
+      "endMs": 13020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Trace",
+      "startMs": 13020.0,
+      "endMs": 13360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 13360.0,
+      "endMs": 13460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " peninsula",
+      "startMs": 13460.0,
+      "endMs": 13780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " down",
+      "startMs": 13780.0,
+      "endMs": 14120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " one",
+      "startMs": 14120.0,
+      "endMs": 14360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " side",
+      "startMs": 14360.0,
+      "endMs": 14660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 14660.0,
+      "endMs": 15120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " back",
+      "startMs": 15120.0,
+      "endMs": 15360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " up",
+      "startMs": 15360.0,
+      "endMs": 15500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 15500.0,
+      "endMs": 15660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " other.",
+      "startMs": 15660.0,
+      "endMs": 16400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 16400.0,
+      "endMs": 16520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " three",
+      "startMs": 16520.0,
+      "endMs": 16740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " water",
+      "startMs": 16740.0,
+      "endMs": 17000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " labels",
+      "startMs": 17000.0,
+      "endMs": 17380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " form",
+      "startMs": 17380.0,
+      "endMs": 17640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 17640.0,
+      "endMs": 17800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " simple",
+      "startMs": 17800.0,
+      "endMs": 18040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " route",
+      "startMs": 18040.0,
+      "endMs": 18320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " around",
+      "startMs": 18320.0,
+      "endMs": 18520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 18520.0,
+      "endMs": 18680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " country.",
+      "startMs": 18680.0,
+      "endMs": 19650.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 19.65,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

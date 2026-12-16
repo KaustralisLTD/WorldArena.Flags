@@ -1,0 +1,610 @@
+{
+  "id": "DecemberVictoriaRU",
+  "source_text": "У озера три соседа. Кения и Уганда выходят к озеру Виктория. Какая третья страна завершает его берег? Танзания. Берега есть у Кении, Танзании и Уганды. Руанда и Бурунди входят в более широкий водосборный бассейн. Бассейн озера и его побережье — разные вещи. Ты выбрал страну из бассейна?",
+  "transcript": "У озера три соседа. Кения и Уганда выходят к озеру Виктория. Какая третья страна завершает его берег? Танзания. Берега есть у Кении, Танзании и Уганды. Руанда и Брунди входят в более широкий водозборный бассейн. Бассейн озера и его побережье разные вещи. Ты выбрал страну из бассейна.",
+  "word_similarity": 0.957,
+  "recognized_words": [
+    {
+      "text": "У",
+      "start": 0.0,
+      "end": 0.16,
+      "probability": 0.45270705223083496
+    },
+    {
+      "text": "озера",
+      "start": 0.16,
+      "end": 0.62,
+      "probability": 0.9741835296154022
+    },
+    {
+      "text": "три",
+      "start": 0.62,
+      "end": 1.1,
+      "probability": 0.62434983253479
+    },
+    {
+      "text": "соседа.",
+      "start": 1.1,
+      "end": 2.02,
+      "probability": 0.982448160648346
+    },
+    {
+      "text": "Кения",
+      "start": 2.34,
+      "end": 2.72,
+      "probability": 0.6166819334030151
+    },
+    {
+      "text": "и",
+      "start": 2.72,
+      "end": 3.04,
+      "probability": 0.9753325581550598
+    },
+    {
+      "text": "Уганда",
+      "start": 3.04,
+      "end": 3.56,
+      "probability": 0.9243042916059494
+    },
+    {
+      "text": "выходят",
+      "start": 3.56,
+      "end": 4.34,
+      "probability": 0.969038337469101
+    },
+    {
+      "text": "к",
+      "start": 4.34,
+      "end": 4.46,
+      "probability": 0.9837878942489624
+    },
+    {
+      "text": "озеру",
+      "start": 4.46,
+      "end": 4.74,
+      "probability": 0.9917163252830505
+    },
+    {
+      "text": "Виктория.",
+      "start": 4.74,
+      "end": 5.24,
+      "probability": 0.9681537300348282
+    },
+    {
+      "text": "Какая",
+      "start": 5.78,
+      "end": 6.32,
+      "probability": 0.9931089282035828
+    },
+    {
+      "text": "третья",
+      "start": 6.32,
+      "end": 6.8,
+      "probability": 0.9525786340236664
+    },
+    {
+      "text": "страна",
+      "start": 6.8,
+      "end": 7.3,
+      "probability": 0.9957184791564941
+    },
+    {
+      "text": "завершает",
+      "start": 7.3,
+      "end": 8.08,
+      "probability": 0.996451218922933
+    },
+    {
+      "text": "его",
+      "start": 8.08,
+      "end": 8.26,
+      "probability": 0.9962869882583618
+    },
+    {
+      "text": "берег?",
+      "start": 8.26,
+      "end": 8.64,
+      "probability": 0.9980632066726685
+    },
+    {
+      "text": "Танзания.",
+      "start": 9.2,
+      "end": 9.84,
+      "probability": 0.8534005135297775
+    },
+    {
+      "text": "Берега",
+      "start": 10.5,
+      "end": 11.02,
+      "probability": 0.9963996857404709
+    },
+    {
+      "text": "есть",
+      "start": 11.02,
+      "end": 11.26,
+      "probability": 0.9393357038497925
+    },
+    {
+      "text": "у",
+      "start": 11.26,
+      "end": 11.5,
+      "probability": 0.9820553660392761
+    },
+    {
+      "text": "Кении,",
+      "start": 11.5,
+      "end": 11.86,
+      "probability": 0.6558207869529724
+    },
+    {
+      "text": "Танзании",
+      "start": 12.16,
+      "end": 12.8,
+      "probability": 0.9807143658399582
+    },
+    {
+      "text": "и",
+      "start": 12.8,
+      "end": 13.22,
+      "probability": 0.9794942140579224
+    },
+    {
+      "text": "Уганды.",
+      "start": 13.22,
+      "end": 13.74,
+      "probability": 0.944861963391304
+    },
+    {
+      "text": "Руанда",
+      "start": 14.3,
+      "end": 14.92,
+      "probability": 0.9492470622062683
+    },
+    {
+      "text": "и",
+      "start": 14.92,
+      "end": 15.1,
+      "probability": 0.9976381063461304
+    },
+    {
+      "text": "Брунди",
+      "start": 15.1,
+      "end": 15.56,
+      "probability": 0.7873458713293076
+    },
+    {
+      "text": "входят",
+      "start": 15.56,
+      "end": 16.26,
+      "probability": 0.988258570432663
+    },
+    {
+      "text": "в",
+      "start": 16.26,
+      "end": 16.38,
+      "probability": 0.99947589635849
+    },
+    {
+      "text": "более",
+      "start": 16.38,
+      "end": 16.62,
+      "probability": 0.9805117249488831
+    },
+    {
+      "text": "широкий",
+      "start": 16.62,
+      "end": 17.18,
+      "probability": 0.9890143871307373
+    },
+    {
+      "text": "водозборный",
+      "start": 17.18,
+      "end": 17.8,
+      "probability": 0.890287172794342
+    },
+    {
+      "text": "бассейн.",
+      "start": 17.8,
+      "end": 18.28,
+      "probability": 0.9907249808311462
+    },
+    {
+      "text": "Бассейн",
+      "start": 18.74,
+      "end": 19.48,
+      "probability": 0.9979170262813568
+    },
+    {
+      "text": "озера",
+      "start": 19.48,
+      "end": 19.96,
+      "probability": 0.894059956073761
+    },
+    {
+      "text": "и",
+      "start": 19.96,
+      "end": 20.14,
+      "probability": 0.9909796714782715
+    },
+    {
+      "text": "его",
+      "start": 20.14,
+      "end": 20.3,
+      "probability": 0.9992331266403198
+    },
+    {
+      "text": "побережье",
+      "start": 20.3,
+      "end": 20.96,
+      "probability": 0.9739720523357391
+    },
+    {
+      "text": "разные",
+      "start": 20.96,
+      "end": 21.54,
+      "probability": 0.3739689588546753
+    },
+    {
+      "text": "вещи.",
+      "start": 21.54,
+      "end": 22.02,
+      "probability": 0.9977132081985474
+    },
+    {
+      "text": "Ты",
+      "start": 22.64,
+      "end": 22.92,
+      "probability": 0.9837391972541809
+    },
+    {
+      "text": "выбрал",
+      "start": 22.92,
+      "end": 23.3,
+      "probability": 0.9843234717845917
+    },
+    {
+      "text": "страну",
+      "start": 23.3,
+      "end": 23.7,
+      "probability": 0.9961310029029846
+    },
+    {
+      "text": "из",
+      "start": 23.7,
+      "end": 23.82,
+      "probability": 0.998002827167511
+    },
+    {
+      "text": "бассейна.",
+      "start": 23.82,
+      "end": 24.3,
+      "probability": 0.993954673409462
+    }
+  ],
+  "captions": [
+    {
+      "text": "У",
+      "startMs": 0.0,
+      "endMs": 160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " озера",
+      "startMs": 160.0,
+      "endMs": 620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " три",
+      "startMs": 620.0,
+      "endMs": 1100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " соседа.",
+      "startMs": 1100.0,
+      "endMs": 2340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Кения",
+      "startMs": 2340.0,
+      "endMs": 2720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 2720.0,
+      "endMs": 3040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Уганда",
+      "startMs": 3040.0,
+      "endMs": 3560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " выходят",
+      "startMs": 3560.0,
+      "endMs": 4340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " к",
+      "startMs": 4340.0,
+      "endMs": 4460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " озеру",
+      "startMs": 4460.0,
+      "endMs": 4740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Виктория.",
+      "startMs": 4740.0,
+      "endMs": 5780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Какая",
+      "startMs": 5780.0,
+      "endMs": 6320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " третья",
+      "startMs": 6320.0,
+      "endMs": 6800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " страна",
+      "startMs": 6800.0,
+      "endMs": 7300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " завершает",
+      "startMs": 7300.0,
+      "endMs": 8080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " его",
+      "startMs": 8080.0,
+      "endMs": 8260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " берег?",
+      "startMs": 8260.0,
+      "endMs": 9200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Танзания.",
+      "startMs": 9200.0,
+      "endMs": 10500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Берега",
+      "startMs": 10500.0,
+      "endMs": 11020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " есть",
+      "startMs": 11020.0,
+      "endMs": 11260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " у",
+      "startMs": 11260.0,
+      "endMs": 11500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Кении,",
+      "startMs": 11500.0,
+      "endMs": 12160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Танзании",
+      "startMs": 12160.0,
+      "endMs": 12800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 12800.0,
+      "endMs": 13220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Уганды.",
+      "startMs": 13220.0,
+      "endMs": 14300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Руанда",
+      "startMs": 14300.0,
+      "endMs": 14920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 14920.0,
+      "endMs": 15100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Бурунди",
+      "startMs": 15100.0,
+      "endMs": 15560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " входят",
+      "startMs": 15560.0,
+      "endMs": 16260.000000000002,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 16260.000000000002,
+      "endMs": 16379.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " более",
+      "startMs": 16379.999999999998,
+      "endMs": 16620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " широкий",
+      "startMs": 16620.0,
+      "endMs": 17180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " водосборный",
+      "startMs": 17180.0,
+      "endMs": 17800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " бассейн.",
+      "startMs": 17800.0,
+      "endMs": 18740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Бассейн",
+      "startMs": 18740.0,
+      "endMs": 19480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " озера",
+      "startMs": 19480.0,
+      "endMs": 19960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 19960.0,
+      "endMs": 20140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " его",
+      "startMs": 20140.0,
+      "endMs": 20300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " побережье",
+      "startMs": 20300.0,
+      "endMs": 20960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " разные",
+      "startMs": 20960.0,
+      "endMs": 21540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вещи.",
+      "startMs": 21540.0,
+      "endMs": 22640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ты",
+      "startMs": 22640.0,
+      "endMs": 22920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " выбрал",
+      "startMs": 22920.0,
+      "endMs": 23300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " страну",
+      "startMs": 23300.0,
+      "endMs": 23700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " из",
+      "startMs": 23700.0,
+      "endMs": 23820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " бассейна?",
+      "startMs": 23820.0,
+      "endMs": 24450.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 24.5,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

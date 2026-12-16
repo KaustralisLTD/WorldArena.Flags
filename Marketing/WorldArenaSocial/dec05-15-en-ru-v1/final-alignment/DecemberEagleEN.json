@@ -1,0 +1,876 @@
+{
+  "id": "DecemberEagleEN",
+  "source_text": "One bird. Count again. On Albania’s flag, do you see two eagles or one? The heads make it a trap. One double-headed eagle. Both heads belong to a single black figure on a red field. Counting the heads as separate animals changes the answer. Follow the shared body and wings instead of stopping at the first two shapes you recognise. Did you say two too quickly?",
+  "transcript": "One bird. Count again. On Albania's flag, do you see two eagles or one? The heads make it a trap. One double -headed eagle. Both heads belong to a single black figure on a red field. Counting the heads as separate animals changes the answer. Follow the shared body and wings instead of stopping at the first two shapes you recognize. Did you say two too quickly?",
+  "word_similarity": 0.962,
+  "recognized_words": [
+    {
+      "text": "One",
+      "start": 0.0,
+      "end": 0.26,
+      "probability": 0.41036373376846313
+    },
+    {
+      "text": "bird.",
+      "start": 0.26,
+      "end": 0.56,
+      "probability": 0.8988096117973328
+    },
+    {
+      "text": "Count",
+      "start": 1.02,
+      "end": 1.26,
+      "probability": 0.978247344493866
+    },
+    {
+      "text": "again.",
+      "start": 1.26,
+      "end": 1.56,
+      "probability": 0.9776449203491211
+    },
+    {
+      "text": "On",
+      "start": 2.48,
+      "end": 2.6,
+      "probability": 0.9436460137367249
+    },
+    {
+      "text": "Albania's",
+      "start": 2.6,
+      "end": 3.1,
+      "probability": 0.9317842920621237
+    },
+    {
+      "text": "flag,",
+      "start": 3.1,
+      "end": 3.34,
+      "probability": 0.9795724749565125
+    },
+    {
+      "text": "do",
+      "start": 3.74,
+      "end": 3.82,
+      "probability": 0.976344883441925
+    },
+    {
+      "text": "you",
+      "start": 3.82,
+      "end": 3.94,
+      "probability": 0.9989437460899353
+    },
+    {
+      "text": "see",
+      "start": 3.94,
+      "end": 4.1,
+      "probability": 0.9986640214920044
+    },
+    {
+      "text": "two",
+      "start": 4.1,
+      "end": 4.36,
+      "probability": 0.9329127669334412
+    },
+    {
+      "text": "eagles",
+      "start": 4.36,
+      "end": 4.62,
+      "probability": 0.9833155572414398
+    },
+    {
+      "text": "or",
+      "start": 4.62,
+      "end": 4.92,
+      "probability": 0.9412084817886353
+    },
+    {
+      "text": "one?",
+      "start": 4.92,
+      "end": 5.18,
+      "probability": 0.9940989017486572
+    },
+    {
+      "text": "The",
+      "start": 5.78,
+      "end": 5.92,
+      "probability": 0.9886922836303711
+    },
+    {
+      "text": "heads",
+      "start": 5.92,
+      "end": 6.18,
+      "probability": 0.9817515015602112
+    },
+    {
+      "text": "make",
+      "start": 6.18,
+      "end": 6.54,
+      "probability": 0.9709392189979553
+    },
+    {
+      "text": "it",
+      "start": 6.54,
+      "end": 6.68,
+      "probability": 0.9967052340507507
+    },
+    {
+      "text": "a",
+      "start": 6.68,
+      "end": 6.78,
+      "probability": 0.9983281493186951
+    },
+    {
+      "text": "trap.",
+      "start": 6.78,
+      "end": 6.96,
+      "probability": 0.9939879179000854
+    },
+    {
+      "text": "One",
+      "start": 7.7,
+      "end": 7.92,
+      "probability": 0.9908347129821777
+    },
+    {
+      "text": "double",
+      "start": 7.92,
+      "end": 8.2,
+      "probability": 0.9835410714149475
+    },
+    {
+      "text": "-headed",
+      "start": 8.2,
+      "end": 8.44,
+      "probability": 0.8864730894565582
+    },
+    {
+      "text": "eagle.",
+      "start": 8.44,
+      "end": 8.74,
+      "probability": 0.9190497398376465
+    },
+    {
+      "text": "Both",
+      "start": 9.5,
+      "end": 9.68,
+      "probability": 0.9970587491989136
+    },
+    {
+      "text": "heads",
+      "start": 9.68,
+      "end": 10.02,
+      "probability": 0.9984850287437439
+    },
+    {
+      "text": "belong",
+      "start": 10.02,
+      "end": 10.3,
+      "probability": 0.987308919429779
+    },
+    {
+      "text": "to",
+      "start": 10.3,
+      "end": 10.54,
+      "probability": 0.9997244477272034
+    },
+    {
+      "text": "a",
+      "start": 10.54,
+      "end": 10.66,
+      "probability": 0.9989359974861145
+    },
+    {
+      "text": "single",
+      "start": 10.66,
+      "end": 10.94,
+      "probability": 0.9995490908622742
+    },
+    {
+      "text": "black",
+      "start": 10.94,
+      "end": 11.24,
+      "probability": 0.9721602201461792
+    },
+    {
+      "text": "figure",
+      "start": 11.24,
+      "end": 11.58,
+      "probability": 0.994496762752533
+    },
+    {
+      "text": "on",
+      "start": 11.58,
+      "end": 11.8,
+      "probability": 0.997225284576416
+    },
+    {
+      "text": "a",
+      "start": 11.8,
+      "end": 11.88,
+      "probability": 0.9985637068748474
+    },
+    {
+      "text": "red",
+      "start": 11.88,
+      "end": 12.06,
+      "probability": 0.9912077188491821
+    },
+    {
+      "text": "field.",
+      "start": 12.06,
+      "end": 12.3,
+      "probability": 0.9952511787414551
+    },
+    {
+      "text": "Counting",
+      "start": 13.04,
+      "end": 13.36,
+      "probability": 0.9971504807472229
+    },
+    {
+      "text": "the",
+      "start": 13.36,
+      "end": 13.48,
+      "probability": 0.9981815814971924
+    },
+    {
+      "text": "heads",
+      "start": 13.48,
+      "end": 13.66,
+      "probability": 0.9967703819274902
+    },
+    {
+      "text": "as",
+      "start": 13.66,
+      "end": 13.82,
+      "probability": 0.9897966980934143
+    },
+    {
+      "text": "separate",
+      "start": 13.82,
+      "end": 14.08,
+      "probability": 0.9901622533798218
+    },
+    {
+      "text": "animals",
+      "start": 14.08,
+      "end": 14.44,
+      "probability": 0.9985319375991821
+    },
+    {
+      "text": "changes",
+      "start": 14.44,
+      "end": 15.16,
+      "probability": 0.8778468370437622
+    },
+    {
+      "text": "the",
+      "start": 15.16,
+      "end": 15.38,
+      "probability": 0.9992026686668396
+    },
+    {
+      "text": "answer.",
+      "start": 15.38,
+      "end": 15.62,
+      "probability": 0.9993705153465271
+    },
+    {
+      "text": "Follow",
+      "start": 16.36,
+      "end": 16.72,
+      "probability": 0.9923147559165955
+    },
+    {
+      "text": "the",
+      "start": 16.72,
+      "end": 16.9,
+      "probability": 0.9960978031158447
+    },
+    {
+      "text": "shared",
+      "start": 16.9,
+      "end": 17.12,
+      "probability": 0.5050846338272095
+    },
+    {
+      "text": "body",
+      "start": 17.12,
+      "end": 17.46,
+      "probability": 0.9988594055175781
+    },
+    {
+      "text": "and",
+      "start": 17.46,
+      "end": 17.68,
+      "probability": 0.9979575872421265
+    },
+    {
+      "text": "wings",
+      "start": 17.68,
+      "end": 17.96,
+      "probability": 0.9963956475257874
+    },
+    {
+      "text": "instead",
+      "start": 17.96,
+      "end": 18.64,
+      "probability": 0.8658878207206726
+    },
+    {
+      "text": "of",
+      "start": 18.64,
+      "end": 18.8,
+      "probability": 0.9991703033447266
+    },
+    {
+      "text": "stopping",
+      "start": 18.8,
+      "end": 19.16,
+      "probability": 0.9987951517105103
+    },
+    {
+      "text": "at",
+      "start": 19.16,
+      "end": 19.36,
+      "probability": 0.9954042434692383
+    },
+    {
+      "text": "the",
+      "start": 19.36,
+      "end": 19.46,
+      "probability": 0.9990511536598206
+    },
+    {
+      "text": "first",
+      "start": 19.46,
+      "end": 19.68,
+      "probability": 0.9991282820701599
+    },
+    {
+      "text": "two",
+      "start": 19.68,
+      "end": 19.88,
+      "probability": 0.9946017265319824
+    },
+    {
+      "text": "shapes",
+      "start": 19.88,
+      "end": 20.1,
+      "probability": 0.9980929493904114
+    },
+    {
+      "text": "you",
+      "start": 20.1,
+      "end": 20.28,
+      "probability": 0.9981935620307922
+    },
+    {
+      "text": "recognize.",
+      "start": 20.28,
+      "end": 20.62,
+      "probability": 0.9893425703048706
+    },
+    {
+      "text": "Did",
+      "start": 21.28,
+      "end": 21.56,
+      "probability": 0.9935851693153381
+    },
+    {
+      "text": "you",
+      "start": 21.56,
+      "end": 21.7,
+      "probability": 0.9995682835578918
+    },
+    {
+      "text": "say",
+      "start": 21.7,
+      "end": 21.88,
+      "probability": 0.9992732405662537
+    },
+    {
+      "text": "two",
+      "start": 21.88,
+      "end": 22.16,
+      "probability": 0.602592945098877
+    },
+    {
+      "text": "too",
+      "start": 22.16,
+      "end": 22.4,
+      "probability": 0.8935132622718811
+    },
+    {
+      "text": "quickly?",
+      "start": 22.4,
+      "end": 22.68,
+      "probability": 0.9990088939666748
+    }
+  ],
+  "captions": [
+    {
+      "text": "One",
+      "startMs": 0.0,
+      "endMs": 260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " bird.",
+      "startMs": 260.0,
+      "endMs": 1020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Count",
+      "startMs": 1020.0,
+      "endMs": 1260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " again.",
+      "startMs": 1260.0,
+      "endMs": 2480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " On",
+      "startMs": 2480.0,
+      "endMs": 2600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Albania’s",
+      "startMs": 2600.0,
+      "endMs": 3100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " flag,",
+      "startMs": 3100.0,
+      "endMs": 3740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " do",
+      "startMs": 3740.0,
+      "endMs": 3820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 3820.0,
+      "endMs": 3940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " see",
+      "startMs": 3940.0,
+      "endMs": 4100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " two",
+      "startMs": 4100.0,
+      "endMs": 4360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " eagles",
+      "startMs": 4360.0,
+      "endMs": 4620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " or",
+      "startMs": 4620.0,
+      "endMs": 4920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " one?",
+      "startMs": 4920.0,
+      "endMs": 5780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 5780.0,
+      "endMs": 5920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " heads",
+      "startMs": 5920.0,
+      "endMs": 6180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " make",
+      "startMs": 6180.0,
+      "endMs": 6540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 6540.0,
+      "endMs": 6680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 6680.0,
+      "endMs": 6780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " trap.",
+      "startMs": 6780.0,
+      "endMs": 7700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " One",
+      "startMs": 7700.0,
+      "endMs": 7920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " double-headed",
+      "startMs": 7920.0,
+      "endMs": 8440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " eagle.",
+      "startMs": 8440.0,
+      "endMs": 9500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Both",
+      "startMs": 9500.0,
+      "endMs": 9680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " heads",
+      "startMs": 9680.0,
+      "endMs": 10020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " belong",
+      "startMs": 10020.0,
+      "endMs": 10300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 10300.0,
+      "endMs": 10540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 10540.0,
+      "endMs": 10660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " single",
+      "startMs": 10660.0,
+      "endMs": 10940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " black",
+      "startMs": 10940.0,
+      "endMs": 11240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " figure",
+      "startMs": 11240.0,
+      "endMs": 11580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 11580.0,
+      "endMs": 11800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 11800.0,
+      "endMs": 11880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " red",
+      "startMs": 11880.0,
+      "endMs": 12060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " field.",
+      "startMs": 12060.0,
+      "endMs": 13040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Counting",
+      "startMs": 13040.0,
+      "endMs": 13360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 13360.0,
+      "endMs": 13480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " heads",
+      "startMs": 13480.0,
+      "endMs": 13660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " as",
+      "startMs": 13660.0,
+      "endMs": 13820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " separate",
+      "startMs": 13820.0,
+      "endMs": 14080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " animals",
+      "startMs": 14080.0,
+      "endMs": 14440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " changes",
+      "startMs": 14440.0,
+      "endMs": 15160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 15160.0,
+      "endMs": 15380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " answer.",
+      "startMs": 15380.0,
+      "endMs": 16360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Follow",
+      "startMs": 16360.0,
+      "endMs": 16720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 16720.0,
+      "endMs": 16900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " shared",
+      "startMs": 16900.0,
+      "endMs": 17120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " body",
+      "startMs": 17120.0,
+      "endMs": 17460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 17460.0,
+      "endMs": 17680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " wings",
+      "startMs": 17680.0,
+      "endMs": 17960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " instead",
+      "startMs": 17960.0,
+      "endMs": 18640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 18640.0,
+      "endMs": 18800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " stopping",
+      "startMs": 18800.0,
+      "endMs": 19160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " at",
+      "startMs": 19160.0,
+      "endMs": 19360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 19360.0,
+      "endMs": 19460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " first",
+      "startMs": 19460.0,
+      "endMs": 19680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " two",
+      "startMs": 19680.0,
+      "endMs": 19880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " shapes",
+      "startMs": 19880.0,
+      "endMs": 20100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 20100.0,
+      "endMs": 20280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " recognise.",
+      "startMs": 20280.0,
+      "endMs": 21280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Did",
+      "startMs": 21280.0,
+      "endMs": 21560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 21560.0,
+      "endMs": 21700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " say",
+      "startMs": 21700.0,
+      "endMs": 21880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " two",
+      "startMs": 21880.0,
+      "endMs": 22160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " too",
+      "startMs": 22160.0,
+      "endMs": 22400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " quickly?",
+      "startMs": 22400.0,
+      "endMs": 23000.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 23.0,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

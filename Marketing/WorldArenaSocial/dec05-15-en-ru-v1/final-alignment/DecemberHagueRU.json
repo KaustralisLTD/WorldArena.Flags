@@ -1,0 +1,539 @@
+{
+  "id": "DecemberHagueRU",
+  "source_text": "Правительство в другом городе. Амстердам или Гаага: где столица Нидерландов? Не спеши ориентироваться на политиков. Столица — Амстердам. А правительство и парламент работают в Гааге. Столица государства и место работы правительства не всегда совпадают. В следующий раз проверь точную формулировку задания.",
+  "transcript": "Правительство в другом городе Амстердам или Гаага, где столица Нидерландов. Не спеши ориентироваться на политиков. Столица Амстердам, а правительство и парламент работают в Гааге. Столица государства и места работы правительства не всегда совпадают. В следующий раз проверь точную формулировку задания.",
+  "word_similarity": 0.975,
+  "recognized_words": [
+    {
+      "text": "Правительство",
+      "start": 0.0,
+      "end": 0.8,
+      "probability": 0.6471816450357437
+    },
+    {
+      "text": "в",
+      "start": 0.8,
+      "end": 1.24,
+      "probability": 0.9337565898895264
+    },
+    {
+      "text": "другом",
+      "start": 1.24,
+      "end": 1.68,
+      "probability": 0.9936963021755219
+    },
+    {
+      "text": "городе",
+      "start": 1.68,
+      "end": 2.24,
+      "probability": 0.9977355003356934
+    },
+    {
+      "text": "Амстердам",
+      "start": 2.62,
+      "end": 3.34,
+      "probability": 0.9502931833267212
+    },
+    {
+      "text": "или",
+      "start": 3.34,
+      "end": 3.9,
+      "probability": 0.9521566033363342
+    },
+    {
+      "text": "Гаага,",
+      "start": 3.9,
+      "end": 4.64,
+      "probability": 0.9270321428775787
+    },
+    {
+      "text": "где",
+      "start": 4.82,
+      "end": 5.12,
+      "probability": 0.9824126958847046
+    },
+    {
+      "text": "столица",
+      "start": 5.12,
+      "end": 5.66,
+      "probability": 0.968284010887146
+    },
+    {
+      "text": "Нидерландов.",
+      "start": 5.66,
+      "end": 6.4,
+      "probability": 0.9592187106609344
+    },
+    {
+      "text": "Не",
+      "start": 7.16,
+      "end": 7.4,
+      "probability": 0.9561020731925964
+    },
+    {
+      "text": "спеши",
+      "start": 7.4,
+      "end": 7.9,
+      "probability": 0.9927883744239807
+    },
+    {
+      "text": "ориентироваться",
+      "start": 7.9,
+      "end": 8.68,
+      "probability": 0.9874616980552673
+    },
+    {
+      "text": "на",
+      "start": 8.68,
+      "end": 8.86,
+      "probability": 0.9988610744476318
+    },
+    {
+      "text": "политиков.",
+      "start": 8.86,
+      "end": 9.36,
+      "probability": 0.9963735044002533
+    },
+    {
+      "text": "Столица",
+      "start": 9.84,
+      "end": 10.5,
+      "probability": 0.95762999355793
+    },
+    {
+      "text": "Амстердам,",
+      "start": 10.94,
+      "end": 11.56,
+      "probability": 0.991718053817749
+    },
+    {
+      "text": "а",
+      "start": 12.32,
+      "end": 12.46,
+      "probability": 0.9921099543571472
+    },
+    {
+      "text": "правительство",
+      "start": 12.46,
+      "end": 13.18,
+      "probability": 0.9347774585088094
+    },
+    {
+      "text": "и",
+      "start": 13.18,
+      "end": 13.36,
+      "probability": 0.9965046644210815
+    },
+    {
+      "text": "парламент",
+      "start": 13.36,
+      "end": 13.94,
+      "probability": 0.8625611662864685
+    },
+    {
+      "text": "работают",
+      "start": 13.94,
+      "end": 14.78,
+      "probability": 0.9982387721538544
+    },
+    {
+      "text": "в",
+      "start": 14.78,
+      "end": 14.94,
+      "probability": 0.9980379939079285
+    },
+    {
+      "text": "Гааге.",
+      "start": 14.94,
+      "end": 15.42,
+      "probability": 0.9933214634656906
+    },
+    {
+      "text": "Столица",
+      "start": 16.22,
+      "end": 16.82,
+      "probability": 0.9889151453971863
+    },
+    {
+      "text": "государства",
+      "start": 16.82,
+      "end": 17.66,
+      "probability": 0.9663543701171875
+    },
+    {
+      "text": "и",
+      "start": 17.66,
+      "end": 18.08,
+      "probability": 0.9658229351043701
+    },
+    {
+      "text": "места",
+      "start": 18.08,
+      "end": 18.32,
+      "probability": 0.5457890629768372
+    },
+    {
+      "text": "работы",
+      "start": 18.32,
+      "end": 18.78,
+      "probability": 0.9648767113685608
+    },
+    {
+      "text": "правительства",
+      "start": 18.78,
+      "end": 19.54,
+      "probability": 0.9014002283414205
+    },
+    {
+      "text": "не",
+      "start": 19.54,
+      "end": 20.06,
+      "probability": 0.9933829307556152
+    },
+    {
+      "text": "всегда",
+      "start": 20.06,
+      "end": 20.46,
+      "probability": 0.9992992877960205
+    },
+    {
+      "text": "совпадают.",
+      "start": 20.46,
+      "end": 21.1,
+      "probability": 0.9987488240003586
+    },
+    {
+      "text": "В",
+      "start": 21.9,
+      "end": 22.759999999999998,
+      "probability": 0.8355989456176758
+    },
+    {
+      "text": "следующий",
+      "start": 22.759999999999998,
+      "end": 23.299999999999997,
+      "probability": 0.9970913231372833
+    },
+    {
+      "text": "раз",
+      "start": 23.299999999999997,
+      "end": 23.499999999999996,
+      "probability": 0.9990298748016357
+    },
+    {
+      "text": "проверь",
+      "start": 23.499999999999996,
+      "end": 24.199999999999996,
+      "probability": 0.7965307831764221
+    },
+    {
+      "text": "точную",
+      "start": 24.199999999999996,
+      "end": 24.659999999999997,
+      "probability": 0.8704271912574768
+    },
+    {
+      "text": "формулировку",
+      "start": 24.659999999999997,
+      "end": 25.359999999999996,
+      "probability": 0.9899892359972
+    },
+    {
+      "text": "задания.",
+      "start": 25.359999999999996,
+      "end": 25.819999999999997,
+      "probability": 0.9676710665225983
+    }
+  ],
+  "captions": [
+    {
+      "text": "Правительство",
+      "startMs": 0.0,
+      "endMs": 800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 800.0,
+      "endMs": 1240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " другом",
+      "startMs": 1240.0,
+      "endMs": 1680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " городе.",
+      "startMs": 1680.0,
+      "endMs": 2620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Амстердам",
+      "startMs": 2620.0,
+      "endMs": 3340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " или",
+      "startMs": 3340.0,
+      "endMs": 3900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Гаага:",
+      "startMs": 3900.0,
+      "endMs": 4820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " где",
+      "startMs": 4820.0,
+      "endMs": 5120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столица",
+      "startMs": 5120.0,
+      "endMs": 5660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Нидерландов?",
+      "startMs": 5660.0,
+      "endMs": 7160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Не",
+      "startMs": 7160.0,
+      "endMs": 7400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " спеши",
+      "startMs": 7400.0,
+      "endMs": 7900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ориентироваться",
+      "startMs": 7900.0,
+      "endMs": 8680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 8680.0,
+      "endMs": 8860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " политиков.",
+      "startMs": 8860.0,
+      "endMs": 9840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Столица",
+      "startMs": 9840.0,
+      "endMs": 10940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Амстердам.",
+      "startMs": 10940.0,
+      "endMs": 12320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " А",
+      "startMs": 12320.0,
+      "endMs": 12460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " правительство",
+      "startMs": 12460.0,
+      "endMs": 13180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 13180.0,
+      "endMs": 13360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " парламент",
+      "startMs": 13360.0,
+      "endMs": 13940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " работают",
+      "startMs": 13940.0,
+      "endMs": 14780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 14780.0,
+      "endMs": 14940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Гааге.",
+      "startMs": 14940.0,
+      "endMs": 16219.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Столица",
+      "startMs": 16219.999999999998,
+      "endMs": 16820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " государства",
+      "startMs": 16820.0,
+      "endMs": 17660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 17660.0,
+      "endMs": 18080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " место",
+      "startMs": 18080.0,
+      "endMs": 18320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " работы",
+      "startMs": 18320.0,
+      "endMs": 18780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " правительства",
+      "startMs": 18780.0,
+      "endMs": 19540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 19540.0,
+      "endMs": 20060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " всегда",
+      "startMs": 20060.0,
+      "endMs": 20460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " совпадают.",
+      "startMs": 20460.0,
+      "endMs": 21900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " В",
+      "startMs": 21900.0,
+      "endMs": 22759.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " следующий",
+      "startMs": 22759.999999999996,
+      "endMs": 23299.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " раз",
+      "startMs": 23299.999999999996,
+      "endMs": 23499.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " проверь",
+      "startMs": 23499.999999999996,
+      "endMs": 24199.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " точную",
+      "startMs": 24199.999999999996,
+      "endMs": 24659.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " формулировку",
+      "startMs": 24659.999999999996,
+      "endMs": 25359.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " задания.",
+      "startMs": 25359.999999999996,
+      "endMs": 26770.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 26.77,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening.",
+  "edit": {
+    "removed_sentence": "Поэтому оба города важны, но отвечают на разные вопросы.",
+    "cut_start": 21.9,
+    "cut_end": 26.28,
+    "match": 1.0,
+    "tempo": 1
+  }
+}

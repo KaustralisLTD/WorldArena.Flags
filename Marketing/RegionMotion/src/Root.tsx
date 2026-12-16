@@ -1,0 +1,16 @@
+import {ViralSixCompositions} from './ViralSix';
+import {ViralFiveCompositions} from './ViralFive';
+import {ViralFourCompositions} from './ViralFour';
+import {ViralLabCompositions} from './ViralLab';
+import {ViralNextCompositions} from './ViralNext';
+import {ViralPilotCompositions} from './ViralPilots';
+import {ApprovedCapitalV3Compositions} from './ApprovedCapitalV3';
+import {CapitalCorrectionCompositions} from './CapitalCorrections';
+import {ExtendedCompositions} from './ExtendedShort';
+import {EnglishSocialCompositions} from './EnglishSocialShort';
+import {SocialCompositions} from './SocialShort';
+import React from 'react';
+import {Composition,staticFile} from 'remotion';
+import {RegionSelectionDemo} from './Composition';
+import {RegionGlobe} from './RegionGlobe';
+export const RemotionRoot:React.FC=()=> <><ViralSixCompositions/><ViralFiveCompositions/><ViralFourCompositions/><ViralLabCompositions/><ViralNextCompositions/><ViralPilotCompositions/><ApprovedCapitalV3Compositions/><CapitalCorrectionCompositions/><ExtendedCompositions/><SocialCompositions/><EnglishSocialCompositions/><Composition id="RegionSelection" component={RegionSelectionDemo} durationInFrames={480} fps={60} width={960} height={720}/><Composition id="RegionGlobe" component={RegionGlobe} durationInFrames={60} fps={60} width={120} height={120} defaultProps={{index:1,atlas:staticFile('earth-atlas.png')}}/></>;

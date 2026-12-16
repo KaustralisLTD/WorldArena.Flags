@@ -1,0 +1,519 @@
+{
+  "id": "CedarNextFlagUK",
+  "source_text": "Перевернули — зміст змінився. Для якої країни це не помилка? Для Філіппін. Синя смуга зверху — мирний час. Червона зверху — воєнний. Це правило для горизонтального прапора на флагштоку. Порядок двох кольорів змінює повідомлення. Який варіант ти впізнав? Покажи другу обидва прапори.",
+  "transcript": "Перевернули, зміст змінився. Для якої країни це не помилка, для філіпин. Синя смуга зверху, мирний час, чербона зверху, воємний. Це правило для горизонтального прапора на флаштоку. Порядок двох кольорів змінює повідомлення. Який варіант ти впізнав? Покажи другу обидва прапори.",
+  "word_similarity": 0.897,
+  "recognized_words": [
+    {
+      "text": "Перевернули,",
+      "start": 0.0,
+      "end": 0.8,
+      "probability": 0.9586901664733887
+    },
+    {
+      "text": "зміст",
+      "start": 1.18,
+      "end": 1.82,
+      "probability": 0.8454559048016866
+    },
+    {
+      "text": "змінився.",
+      "start": 1.82,
+      "end": 2.62,
+      "probability": 0.9874677419662475
+    },
+    {
+      "text": "Для",
+      "start": 3.34,
+      "end": 3.6,
+      "probability": 0.9452974200248718
+    },
+    {
+      "text": "якої",
+      "start": 3.6,
+      "end": 3.94,
+      "probability": 0.9432218670845032
+    },
+    {
+      "text": "країни",
+      "start": 3.94,
+      "end": 4.5,
+      "probability": 0.9909486571947733
+    },
+    {
+      "text": "це",
+      "start": 4.5,
+      "end": 4.72,
+      "probability": 0.8392462730407715
+    },
+    {
+      "text": "не",
+      "start": 4.72,
+      "end": 4.9,
+      "probability": 0.6376430988311768
+    },
+    {
+      "text": "помилка,",
+      "start": 4.9,
+      "end": 5.44,
+      "probability": 0.9871802926063538
+    },
+    {
+      "text": "для",
+      "start": 5.82,
+      "end": 6.28,
+      "probability": 0.9255252480506897
+    },
+    {
+      "text": "філіпин.",
+      "start": 6.28,
+      "end": 6.84,
+      "probability": 0.8071459293365478
+    },
+    {
+      "text": "Синя",
+      "start": 7.54,
+      "end": 8.14,
+      "probability": 0.881307323773702
+    },
+    {
+      "text": "смуга",
+      "start": 8.14,
+      "end": 8.52,
+      "probability": 0.8555014928181967
+    },
+    {
+      "text": "зверху,",
+      "start": 8.52,
+      "end": 9.06,
+      "probability": 0.9790896326303482
+    },
+    {
+      "text": "мирний",
+      "start": 9.4,
+      "end": 9.8,
+      "probability": 0.9845333695411682
+    },
+    {
+      "text": "час,",
+      "start": 9.8,
+      "end": 10.08,
+      "probability": 0.9962396621704102
+    },
+    {
+      "text": "чербона",
+      "start": 10.88,
+      "end": 11.32,
+      "probability": 0.8269852598508199
+    },
+    {
+      "text": "зверху,",
+      "start": 11.32,
+      "end": 11.88,
+      "probability": 0.9932288378477097
+    },
+    {
+      "text": "воємний.",
+      "start": 12.16,
+      "end": 12.72,
+      "probability": 0.9077185243368149
+    },
+    {
+      "text": "Це",
+      "start": 13.36,
+      "end": 13.64,
+      "probability": 0.9846996665000916
+    },
+    {
+      "text": "правило",
+      "start": 13.64,
+      "end": 14.16,
+      "probability": 0.9900926947593689
+    },
+    {
+      "text": "для",
+      "start": 14.16,
+      "end": 14.54,
+      "probability": 0.8279415965080261
+    },
+    {
+      "text": "горизонтального",
+      "start": 14.54,
+      "end": 15.28,
+      "probability": 0.9926388978958129
+    },
+    {
+      "text": "прапора",
+      "start": 15.28,
+      "end": 15.8,
+      "probability": 0.9769489566485087
+    },
+    {
+      "text": "на",
+      "start": 15.8,
+      "end": 16.08,
+      "probability": 0.9896055459976196
+    },
+    {
+      "text": "флаштоку.",
+      "start": 16.08,
+      "end": 16.72,
+      "probability": 0.8469687898953756
+    },
+    {
+      "text": "Порядок",
+      "start": 17.38,
+      "end": 17.9,
+      "probability": 0.9613904654979706
+    },
+    {
+      "text": "двох",
+      "start": 17.9,
+      "end": 18.16,
+      "probability": 0.9902865290641785
+    },
+    {
+      "text": "кольорів",
+      "start": 18.16,
+      "end": 18.64,
+      "probability": 0.9114683419466019
+    },
+    {
+      "text": "змінює",
+      "start": 18.64,
+      "end": 19.44,
+      "probability": 0.9468999207019806
+    },
+    {
+      "text": "повідомлення.",
+      "start": 19.44,
+      "end": 20.18,
+      "probability": 0.9945949077606201
+    },
+    {
+      "text": "Який",
+      "start": 20.98,
+      "end": 21.4,
+      "probability": 0.9523108005523682
+    },
+    {
+      "text": "варіант",
+      "start": 21.4,
+      "end": 21.86,
+      "probability": 0.9308221638202667
+    },
+    {
+      "text": "ти",
+      "start": 21.86,
+      "end": 22.04,
+      "probability": 0.9376078844070435
+    },
+    {
+      "text": "впізнав?",
+      "start": 22.04,
+      "end": 22.56,
+      "probability": 0.9766699969768524
+    },
+    {
+      "text": "Покажи",
+      "start": 23.26,
+      "end": 23.66,
+      "probability": 0.9164015054702759
+    },
+    {
+      "text": "другу",
+      "start": 23.66,
+      "end": 24.24,
+      "probability": 0.9515295624732971
+    },
+    {
+      "text": "обидва",
+      "start": 24.24,
+      "end": 24.94,
+      "probability": 0.9346856872240702
+    },
+    {
+      "text": "прапори.",
+      "start": 24.94,
+      "end": 25.44,
+      "probability": 0.9821469485759735
+    }
+  ],
+  "captions": [
+    {
+      "text": "Перевернули",
+      "startMs": 0.0,
+      "endMs": 1180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " зміст",
+      "startMs": 1180.0,
+      "endMs": 1820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " змінився.",
+      "startMs": 1820.0,
+      "endMs": 3340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Для",
+      "startMs": 3340.0,
+      "endMs": 3600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " якої",
+      "startMs": 3600.0,
+      "endMs": 3940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " країни",
+      "startMs": 3940.0,
+      "endMs": 4500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " це",
+      "startMs": 4500.0,
+      "endMs": 4720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 4720.0,
+      "endMs": 4900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " помилка?",
+      "startMs": 4900.0,
+      "endMs": 5820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Для",
+      "startMs": 5820.0,
+      "endMs": 6280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Філіппін.",
+      "startMs": 6280.0,
+      "endMs": 7540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Синя",
+      "startMs": 7540.0,
+      "endMs": 8140.000000000001,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " смуга",
+      "startMs": 8140.000000000001,
+      "endMs": 8520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " зверху",
+      "startMs": 8520.0,
+      "endMs": 9400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " мирний",
+      "startMs": 9400.0,
+      "endMs": 9800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " час.",
+      "startMs": 9800.0,
+      "endMs": 10880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Червона",
+      "startMs": 10880.0,
+      "endMs": 11320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " зверху",
+      "startMs": 11320.0,
+      "endMs": 12160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " воєнний.",
+      "startMs": 12160.0,
+      "endMs": 13360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Це",
+      "startMs": 13360.0,
+      "endMs": 13640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " правило",
+      "startMs": 13640.0,
+      "endMs": 14160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " для",
+      "startMs": 14160.0,
+      "endMs": 14540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " горизонтального",
+      "startMs": 14540.0,
+      "endMs": 15280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " прапора",
+      "startMs": 15280.0,
+      "endMs": 15800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 15800.0,
+      "endMs": 16079.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " флагштоку.",
+      "startMs": 16079.999999999998,
+      "endMs": 17380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Порядок",
+      "startMs": 17380.0,
+      "endMs": 17900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " двох",
+      "startMs": 17900.0,
+      "endMs": 18160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " кольорів",
+      "startMs": 18160.0,
+      "endMs": 18640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " змінює",
+      "startMs": 18640.0,
+      "endMs": 19440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " повідомлення.",
+      "startMs": 19440.0,
+      "endMs": 20980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Який",
+      "startMs": 20980.0,
+      "endMs": 21400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " варіант",
+      "startMs": 21400.0,
+      "endMs": 21860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ти",
+      "startMs": 21860.0,
+      "endMs": 22040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " впізнав?",
+      "startMs": 22040.0,
+      "endMs": 23260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Покажи",
+      "startMs": 23260.0,
+      "endMs": 23660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " другу",
+      "startMs": 23660.0,
+      "endMs": 24240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " обидва",
+      "startMs": 24240.0,
+      "endMs": 24940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " прапори.",
+      "startMs": 24940.0,
+      "endMs": 25590.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 25.65,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

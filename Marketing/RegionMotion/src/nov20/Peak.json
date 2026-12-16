@@ -1,0 +1,56 @@
+{
+  "en": {
+    "pick": "CHOOSE ONE",
+    "answer": "THE ANSWER",
+    "cta": "Play more — links on the channel",
+    "pair": {
+      "title": "Africa's roof.\nWhich country?",
+      "hint": "Where is Mount Kilimanjaro?",
+      "choices": [
+        "Kenya",
+        "Tanzania",
+        "Uganda"
+      ],
+      "correct": 1,
+      "answer": "B · TANZANIA",
+      "explain": "Kilimanjaro rises to 5,895 metres.\nAfrica's highest peak is in Tanzania.",
+      "label": "5895 m"
+    }
+  },
+  "ru": {
+    "pick": "ВЫБЕРИ ОТВЕТ",
+    "answer": "ПРАВИЛЬНЫЙ ОТВЕТ",
+    "cta": "Играть дальше — ссылки на канале",
+    "pair": {
+      "title": "Крыша Африки.\nВ какой стране?",
+      "hint": "Где находится Килиманджаро?",
+      "choices": [
+        "Кения",
+        "Танзания",
+        "Уганда"
+      ],
+      "correct": 1,
+      "answer": "Б · ТАНЗАНИЯ",
+      "explain": "Килиманджаро: 5895 метров.\nВысшая точка Африки — в Танзании.",
+      "label": "5895 м"
+    }
+  },
+  "uk": {
+    "pick": "ОБЕРИ ВІДПОВІДЬ",
+    "answer": "ПРАВИЛЬНА ВІДПОВІДЬ",
+    "cta": "Грати далі — посилання на каналі",
+    "pair": {
+      "title": "Дах Африки.\nУ якій країні?",
+      "hint": "Де розташована Кіліманджаро?",
+      "choices": [
+        "Кенія",
+        "Танзанія",
+        "Уганда"
+      ],
+      "correct": 1,
+      "answer": "Б · ТАНЗАНІЯ",
+      "explain": "Кіліманджаро: 5895 метрів.\nНайвища точка Африки — у Танзанії.",
+      "label": "5895 м"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "en": {
+    "pick": "CHOOSE ONE",
+    "answer": "THE ANSWER",
+    "cta": "Play more — links on the channel",
+    "pair": {
+      "title": "Bolivia.\nBe precise.",
+      "hint": "Which is its constitutional capital?",
+      "choices": [
+        "La Paz",
+        "Santa Cruz",
+        "Sucre"
+      ],
+      "correct": 2,
+      "answer": "C · SUCRE",
+      "explain": "Sucre is the constitutional capital.\nLa Paz is the seat of government.",
+      "label": "BOLIVIA"
+    }
+  },
+  "ru": {
+    "pick": "ВЫБЕРИ ОТВЕТ",
+    "answer": "ПРАВИЛЬНЫЙ ОТВЕТ",
+    "cta": "Играть дальше — ссылки на канале",
+    "pair": {
+      "title": "Боливия.\nНужна точность.",
+      "hint": "Назови конституционную столицу.",
+      "choices": [
+        "Ла-Пас",
+        "Санта-Крус",
+        "Сукре"
+      ],
+      "correct": 2,
+      "answer": "В · СУКРЕ",
+      "explain": "Конституционная столица — Сукре.\nПравительство находится в Ла-Пасе.",
+      "label": "БОЛИВИЯ"
+    }
+  },
+  "uk": {
+    "pick": "ОБЕРИ ВІДПОВІДЬ",
+    "answer": "ПРАВИЛЬНА ВІДПОВІДЬ",
+    "cta": "Грати далі — посилання на каналі",
+    "pair": {
+      "title": "Болівія.\nПотрібна точність.",
+      "hint": "Назви конституційну столицю.",
+      "choices": [
+        "Ла-Пас",
+        "Санта-Крус",
+        "Сукре"
+      ],
+      "correct": 2,
+      "answer": "В · СУКРЕ",
+      "explain": "Конституційна столиця — Сукре.\nУряд розташований у Ла-Пасі.",
+      "label": "БОЛІВІЯ"
+    }
+  }
+}

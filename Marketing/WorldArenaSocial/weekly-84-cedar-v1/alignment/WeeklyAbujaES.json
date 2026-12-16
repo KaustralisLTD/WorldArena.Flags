@@ -1,0 +1,790 @@
+{
+  "id": "WeeklyAbujaES",
+  "source_text": "Tu respuesta ha caducado. ¿La capital de Nigeria es Lagos o Abuya? Una de las dos fue correcta en el pasado. Hoy la capital es Abuya. La capital federal se trasladó desde Lagos en mil novecientos noventa y uno. Lagos sigue siendo una gran ciudad, por eso la respuesta antigua resulta creíble. La geografía también cambia con el tiempo. ¿Qué otra antigua capital recuerdas?",
+  "transcript": "Tu respuesta ha caducado. La capital de Nigeria es Lagos o Abuya. Una de las dos fue correcta en el pasado. Hoy la capital es Abuya. La capital federal se trasladó desde Lagos en 1991. Lagos sigue siendo una gran ciudad. Por eso la respuesta antigua resulta creíble. La geografía también cambia con el tiempo.",
+  "word_similarity": 0.908,
+  "recognized_words": [
+    {
+      "text": "Tu",
+      "start": 0.0,
+      "end": 0.1,
+      "probability": 0.6800835132598877
+    },
+    {
+      "text": "respuesta",
+      "start": 0.1,
+      "end": 0.58,
+      "probability": 0.9959366321563721
+    },
+    {
+      "text": "ha",
+      "start": 0.58,
+      "end": 0.8,
+      "probability": 0.9608474969863892
+    },
+    {
+      "text": "caducado.",
+      "start": 0.8,
+      "end": 1.22,
+      "probability": 0.9179778099060059
+    },
+    {
+      "text": "La",
+      "start": 1.88,
+      "end": 2.12,
+      "probability": 0.9552114009857178
+    },
+    {
+      "text": "capital",
+      "start": 2.12,
+      "end": 2.44,
+      "probability": 0.971396267414093
+    },
+    {
+      "text": "de",
+      "start": 2.44,
+      "end": 2.66,
+      "probability": 0.9977073669433594
+    },
+    {
+      "text": "Nigeria",
+      "start": 2.66,
+      "end": 2.96,
+      "probability": 0.8635544180870056
+    },
+    {
+      "text": "es",
+      "start": 2.96,
+      "end": 3.42,
+      "probability": 0.9929290413856506
+    },
+    {
+      "text": "Lagos",
+      "start": 3.42,
+      "end": 4.2,
+      "probability": 0.7907273769378662
+    },
+    {
+      "text": "o",
+      "start": 4.2,
+      "end": 4.54,
+      "probability": 0.9370213747024536
+    },
+    {
+      "text": "Abuya.",
+      "start": 4.54,
+      "end": 4.9,
+      "probability": 0.6853163838386536
+    },
+    {
+      "text": "Una",
+      "start": 5.68,
+      "end": 5.88,
+      "probability": 0.9625206589698792
+    },
+    {
+      "text": "de",
+      "start": 5.88,
+      "end": 6.02,
+      "probability": 0.9989101886749268
+    },
+    {
+      "text": "las",
+      "start": 6.02,
+      "end": 6.16,
+      "probability": 0.9953924417495728
+    },
+    {
+      "text": "dos",
+      "start": 6.16,
+      "end": 6.32,
+      "probability": 0.9886808395385742
+    },
+    {
+      "text": "fue",
+      "start": 6.32,
+      "end": 6.58,
+      "probability": 0.9937019348144531
+    },
+    {
+      "text": "correcta",
+      "start": 6.58,
+      "end": 7.02,
+      "probability": 0.9976886510848999
+    },
+    {
+      "text": "en",
+      "start": 7.02,
+      "end": 7.12,
+      "probability": 0.9965395927429199
+    },
+    {
+      "text": "el",
+      "start": 7.12,
+      "end": 7.22,
+      "probability": 0.9986679553985596
+    },
+    {
+      "text": "pasado.",
+      "start": 7.22,
+      "end": 7.42,
+      "probability": 0.9983397722244263
+    },
+    {
+      "text": "Hoy",
+      "start": 8.44,
+      "end": 8.64,
+      "probability": 0.9940935969352722
+    },
+    {
+      "text": "la",
+      "start": 8.64,
+      "end": 8.8,
+      "probability": 0.855690598487854
+    },
+    {
+      "text": "capital",
+      "start": 8.8,
+      "end": 9.16,
+      "probability": 0.986769437789917
+    },
+    {
+      "text": "es",
+      "start": 9.16,
+      "end": 9.6,
+      "probability": 0.9947546720504761
+    },
+    {
+      "text": "Abuya.",
+      "start": 9.6,
+      "end": 9.94,
+      "probability": 0.9596152901649475
+    },
+    {
+      "text": "La",
+      "start": 10.58,
+      "end": 10.7,
+      "probability": 0.9928688406944275
+    },
+    {
+      "text": "capital",
+      "start": 10.7,
+      "end": 11.04,
+      "probability": 0.8830727934837341
+    },
+    {
+      "text": "federal",
+      "start": 11.04,
+      "end": 11.48,
+      "probability": 0.9243637919425964
+    },
+    {
+      "text": "se",
+      "start": 11.48,
+      "end": 11.7,
+      "probability": 0.9986283779144287
+    },
+    {
+      "text": "trasladó",
+      "start": 11.7,
+      "end": 12.2,
+      "probability": 0.9903254906336466
+    },
+    {
+      "text": "desde",
+      "start": 12.2,
+      "end": 12.38,
+      "probability": 0.9878029227256775
+    },
+    {
+      "text": "Lagos",
+      "start": 12.38,
+      "end": 12.92,
+      "probability": 0.9780487716197968
+    },
+    {
+      "text": "en",
+      "start": 12.92,
+      "end": 13.38,
+      "probability": 0.8896366357803345
+    },
+    {
+      "text": "1991.",
+      "start": 13.38,
+      "end": 14.22,
+      "probability": 0.9963902831077576
+    },
+    {
+      "text": "Lagos",
+      "start": 15.580000000000002,
+      "end": 16.26,
+      "probability": 0.9970532357692719
+    },
+    {
+      "text": "sigue",
+      "start": 16.26,
+      "end": 16.72,
+      "probability": 0.9861143827438354
+    },
+    {
+      "text": "siendo",
+      "start": 16.72,
+      "end": 17.02,
+      "probability": 0.9997186064720154
+    },
+    {
+      "text": "una",
+      "start": 17.02,
+      "end": 17.2,
+      "probability": 0.9931206107139587
+    },
+    {
+      "text": "gran",
+      "start": 17.2,
+      "end": 17.42,
+      "probability": 0.9975318908691406
+    },
+    {
+      "text": "ciudad.",
+      "start": 17.42,
+      "end": 17.7,
+      "probability": 0.9990848302841187
+    },
+    {
+      "text": "Por",
+      "start": 18.4,
+      "end": 18.56,
+      "probability": 0.9928927421569824
+    },
+    {
+      "text": "eso",
+      "start": 18.56,
+      "end": 18.72,
+      "probability": 0.99710613489151
+    },
+    {
+      "text": "la",
+      "start": 18.72,
+      "end": 18.86,
+      "probability": 0.9633610844612122
+    },
+    {
+      "text": "respuesta",
+      "start": 18.86,
+      "end": 19.2,
+      "probability": 0.9979950189590454
+    },
+    {
+      "text": "antigua",
+      "start": 19.2,
+      "end": 19.74,
+      "probability": 0.9762906730175018
+    },
+    {
+      "text": "resulta",
+      "start": 19.74,
+      "end": 20.2,
+      "probability": 0.976912796497345
+    },
+    {
+      "text": "creíble.",
+      "start": 20.2,
+      "end": 20.6,
+      "probability": 0.9477050503094991
+    },
+    {
+      "text": "La",
+      "start": 21.4,
+      "end": 21.64,
+      "probability": 0.9921230673789978
+    },
+    {
+      "text": "geografía",
+      "start": 21.64,
+      "end": 22.22,
+      "probability": 0.9945757985115051
+    },
+    {
+      "text": "también",
+      "start": 22.22,
+      "end": 22.56,
+      "probability": 0.9959906935691833
+    },
+    {
+      "text": "cambia",
+      "start": 22.56,
+      "end": 23.08,
+      "probability": 0.999374508857727
+    },
+    {
+      "text": "con",
+      "start": 23.08,
+      "end": 23.24,
+      "probability": 0.9982209801673889
+    },
+    {
+      "text": "el",
+      "start": 23.24,
+      "end": 23.36,
+      "probability": 0.9988443851470947
+    },
+    {
+      "text": "tiempo.",
+      "start": 23.36,
+      "end": 23.62,
+      "probability": 0.997962474822998
+    }
+  ],
+  "captions": [
+    {
+      "text": "Tu",
+      "startMs": 0.0,
+      "endMs": 100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " respuesta",
+      "startMs": 100.0,
+      "endMs": 580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ha",
+      "startMs": 580.0,
+      "endMs": 800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " caducado.",
+      "startMs": 800.0,
+      "endMs": 1880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿La",
+      "startMs": 1880.0,
+      "endMs": 2120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital",
+      "startMs": 2120.0,
+      "endMs": 2440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 2440.0,
+      "endMs": 2660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Nigeria",
+      "startMs": 2660.0,
+      "endMs": 2960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " es",
+      "startMs": 2960.0,
+      "endMs": 3420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Lagos",
+      "startMs": 3420.0,
+      "endMs": 4200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " o",
+      "startMs": 4200.0,
+      "endMs": 4540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Abuya?",
+      "startMs": 4540.0,
+      "endMs": 5680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Una",
+      "startMs": 5680.0,
+      "endMs": 5880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 5880.0,
+      "endMs": 6020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " las",
+      "startMs": 6020.0,
+      "endMs": 6160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " dos",
+      "startMs": 6160.0,
+      "endMs": 6320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " fue",
+      "startMs": 6320.0,
+      "endMs": 6580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " correcta",
+      "startMs": 6580.0,
+      "endMs": 7020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 7020.0,
+      "endMs": 7120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 7120.0,
+      "endMs": 7220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pasado.",
+      "startMs": 7220.0,
+      "endMs": 8440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Hoy",
+      "startMs": 8440.0,
+      "endMs": 8640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 8640.0,
+      "endMs": 8800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital",
+      "startMs": 8800.0,
+      "endMs": 9160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " es",
+      "startMs": 9160.0,
+      "endMs": 9600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Abuya.",
+      "startMs": 9600.0,
+      "endMs": 10580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " La",
+      "startMs": 10580.0,
+      "endMs": 10700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital",
+      "startMs": 10700.0,
+      "endMs": 11040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " federal",
+      "startMs": 11040.0,
+      "endMs": 11480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " se",
+      "startMs": 11480.0,
+      "endMs": 11700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " trasladó",
+      "startMs": 11700.0,
+      "endMs": 12200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " desde",
+      "startMs": 12200.0,
+      "endMs": 12380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Lagos",
+      "startMs": 12380.0,
+      "endMs": 12920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 12920.0,
+      "endMs": 13380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " mil",
+      "startMs": 13380.0,
+      "endMs": 13548.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " novecientos",
+      "startMs": 13548.0,
+      "endMs": 13716.000000000002,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " noventa",
+      "startMs": 13716.000000000002,
+      "endMs": 13884.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 13884.0,
+      "endMs": 14052.000000000002,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " uno.",
+      "startMs": 14052.000000000002,
+      "endMs": 15580.000000000002,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Lagos",
+      "startMs": 15580.000000000002,
+      "endMs": 16260.000000000002,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sigue",
+      "startMs": 16260.000000000002,
+      "endMs": 16720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " siendo",
+      "startMs": 16720.0,
+      "endMs": 17020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " una",
+      "startMs": 17020.0,
+      "endMs": 17200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " gran",
+      "startMs": 17200.0,
+      "endMs": 17420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ciudad,",
+      "startMs": 17420.0,
+      "endMs": 18400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " por",
+      "startMs": 18400.0,
+      "endMs": 18560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " eso",
+      "startMs": 18560.0,
+      "endMs": 18720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 18720.0,
+      "endMs": 18860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " respuesta",
+      "startMs": 18860.0,
+      "endMs": 19200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " antigua",
+      "startMs": 19200.0,
+      "endMs": 19740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " resulta",
+      "startMs": 19740.0,
+      "endMs": 20200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " creíble.",
+      "startMs": 20200.0,
+      "endMs": 21400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " La",
+      "startMs": 21400.0,
+      "endMs": 21640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " geografía",
+      "startMs": 21640.0,
+      "endMs": 22220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " también",
+      "startMs": 22220.0,
+      "endMs": 22560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cambia",
+      "startMs": 22560.0,
+      "endMs": 23080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " con",
+      "startMs": 23080.0,
+      "endMs": 23240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 23240.0,
+      "endMs": 23360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tiempo.",
+      "startMs": 23360.0,
+      "endMs": 23475.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Qué",
+      "startMs": 23475.0,
+      "endMs": 23590.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " otra",
+      "startMs": 23590.0,
+      "endMs": 23705.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " antigua",
+      "startMs": 23705.0,
+      "endMs": 23820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital",
+      "startMs": 23820.0,
+      "endMs": 23935.000000000004,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " recuerdas?",
+      "startMs": 23935.000000000004,
+      "endMs": 23770.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 24.05,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

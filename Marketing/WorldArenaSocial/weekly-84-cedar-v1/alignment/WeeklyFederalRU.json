@@ -1,0 +1,595 @@
+{
+  "id": "WeeklyFederalRU",
+  "source_text": "У Швейцарии есть подвох. Цюрих, Женева или Берн: где находится федеральное правительство? Берн. Точное название — федеральный город. Он выполняет роль столицы. Известность Цюриха и международные организации Женевы легко сбивают с толку. Но правительство и парламент работают в Берне. Какой ответ тебя почти поймал?",
+  "transcript": "У Швейцарии есть подвох Цюрех, Женева или Берн. Где находится Федеральное правительство? Берн. Точное название Федеральный город. Он выполняет роль столицы. Известность Цюреха и международные организации Женевы легко сбивают с толку. Но правительство и парламент работают в Берне. Какой ответ тебя почти поймал? Субтитры субтитров Н .Новикова",
+  "word_similarity": 0.911,
+  "recognized_words": [
+    {
+      "text": "У",
+      "start": 0.0,
+      "end": 0.14,
+      "probability": 0.64284747838974
+    },
+    {
+      "text": "Швейцарии",
+      "start": 0.14,
+      "end": 0.84,
+      "probability": 0.9472032388051351
+    },
+    {
+      "text": "есть",
+      "start": 0.84,
+      "end": 1.42,
+      "probability": 0.9844111204147339
+    },
+    {
+      "text": "подвох",
+      "start": 1.42,
+      "end": 2.1,
+      "probability": 0.9646298487981161
+    },
+    {
+      "text": "Цюрех,",
+      "start": 2.1,
+      "end": 3.02,
+      "probability": 0.6259860880672932
+    },
+    {
+      "text": "Женева",
+      "start": 3.3,
+      "end": 3.78,
+      "probability": 0.8733734687169393
+    },
+    {
+      "text": "или",
+      "start": 3.78,
+      "end": 4.22,
+      "probability": 0.921950101852417
+    },
+    {
+      "text": "Берн.",
+      "start": 4.22,
+      "end": 4.66,
+      "probability": 0.9840142528216044
+    },
+    {
+      "text": "Где",
+      "start": 5.18,
+      "end": 5.52,
+      "probability": 0.9560868144035339
+    },
+    {
+      "text": "находится",
+      "start": 5.52,
+      "end": 6.04,
+      "probability": 0.968275785446167
+    },
+    {
+      "text": "Федеральное",
+      "start": 6.04,
+      "end": 6.62,
+      "probability": 0.891155868768692
+    },
+    {
+      "text": "правительство?",
+      "start": 6.62,
+      "end": 7.3,
+      "probability": 0.985463539759318
+    },
+    {
+      "text": "Берн.",
+      "start": 7.9,
+      "end": 8.3,
+      "probability": 0.9782820343971252
+    },
+    {
+      "text": "Точное",
+      "start": 8.82,
+      "end": 9.32,
+      "probability": 0.9916017651557922
+    },
+    {
+      "text": "название",
+      "start": 9.32,
+      "end": 9.84,
+      "probability": 0.9991112053394318
+    },
+    {
+      "text": "Федеральный",
+      "start": 9.84,
+      "end": 10.72,
+      "probability": 0.8534360751509666
+    },
+    {
+      "text": "город.",
+      "start": 10.72,
+      "end": 11.02,
+      "probability": 0.9500895142555237
+    },
+    {
+      "text": "Он",
+      "start": 11.86,
+      "end": 12.14,
+      "probability": 0.986546516418457
+    },
+    {
+      "text": "выполняет",
+      "start": 12.14,
+      "end": 13.0,
+      "probability": 0.9958653251330057
+    },
+    {
+      "text": "роль",
+      "start": 13.0,
+      "end": 13.18,
+      "probability": 0.9966802597045898
+    },
+    {
+      "text": "столицы.",
+      "start": 13.18,
+      "end": 13.76,
+      "probability": 0.9951316714286804
+    },
+    {
+      "text": "Известность",
+      "start": 14.48,
+      "end": 15.1,
+      "probability": 0.9734569936990738
+    },
+    {
+      "text": "Цюреха",
+      "start": 15.1,
+      "end": 15.94,
+      "probability": 0.950430941581726
+    },
+    {
+      "text": "и",
+      "start": 15.94,
+      "end": 16.08,
+      "probability": 0.9844608902931213
+    },
+    {
+      "text": "международные",
+      "start": 16.08,
+      "end": 16.76,
+      "probability": 0.8286299556493759
+    },
+    {
+      "text": "организации",
+      "start": 16.76,
+      "end": 17.4,
+      "probability": 0.9943262040615082
+    },
+    {
+      "text": "Женевы",
+      "start": 17.4,
+      "end": 18.02,
+      "probability": 0.9812576472759247
+    },
+    {
+      "text": "легко",
+      "start": 18.02,
+      "end": 18.58,
+      "probability": 0.9861554503440857
+    },
+    {
+      "text": "сбивают",
+      "start": 18.58,
+      "end": 19.1,
+      "probability": 0.9875876009464264
+    },
+    {
+      "text": "с",
+      "start": 19.1,
+      "end": 19.34,
+      "probability": 0.8028723001480103
+    },
+    {
+      "text": "толку.",
+      "start": 19.34,
+      "end": 19.64,
+      "probability": 0.9906876087188721
+    },
+    {
+      "text": "Но",
+      "start": 20.66,
+      "end": 21.64,
+      "probability": 0.9898985028266907
+    },
+    {
+      "text": "правительство",
+      "start": 21.64,
+      "end": 22.32,
+      "probability": 0.9277031222979227
+    },
+    {
+      "text": "и",
+      "start": 22.32,
+      "end": 22.54,
+      "probability": 0.9928914308547974
+    },
+    {
+      "text": "парламент",
+      "start": 22.54,
+      "end": 23.1,
+      "probability": 0.9151102105776469
+    },
+    {
+      "text": "работают",
+      "start": 23.1,
+      "end": 23.88,
+      "probability": 0.9973656535148621
+    },
+    {
+      "text": "в",
+      "start": 23.88,
+      "end": 24.02,
+      "probability": 0.9985085129737854
+    },
+    {
+      "text": "Берне.",
+      "start": 24.02,
+      "end": 24.38,
+      "probability": 0.9887445171674093
+    },
+    {
+      "text": "Какой",
+      "start": 25.02,
+      "end": 25.52,
+      "probability": 0.9893732964992523
+    },
+    {
+      "text": "ответ",
+      "start": 25.52,
+      "end": 25.86,
+      "probability": 0.9972811937332153
+    },
+    {
+      "text": "тебя",
+      "start": 25.86,
+      "end": 26.1,
+      "probability": 0.9842287302017212
+    },
+    {
+      "text": "почти",
+      "start": 26.1,
+      "end": 26.56,
+      "probability": 0.9924701452255249
+    },
+    {
+      "text": "поймал?",
+      "start": 26.56,
+      "end": 27.06,
+      "probability": 0.9951473275820414
+    },
+    {
+      "text": "Субтитры",
+      "start": 27.06,
+      "end": 27.48,
+      "probability": 0.6238302983343601
+    },
+    {
+      "text": "субтитров",
+      "start": 27.48,
+      "end": 27.48,
+      "probability": 0.7386494398117065
+    },
+    {
+      "text": "Н",
+      "start": 27.48,
+      "end": 27.48,
+      "probability": 0.09563330560922623
+    },
+    {
+      "text": ".Новикова",
+      "start": 27.48,
+      "end": 27.48,
+      "probability": 0.5015091836452484
+    }
+  ],
+  "captions": [
+    {
+      "text": "У",
+      "startMs": 0.0,
+      "endMs": 140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Швейцарии",
+      "startMs": 140.0,
+      "endMs": 840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " есть",
+      "startMs": 840.0,
+      "endMs": 1420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " подвох.",
+      "startMs": 1420.0,
+      "endMs": 2100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Цюрих,",
+      "startMs": 2100.0,
+      "endMs": 3300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Женева",
+      "startMs": 3300.0,
+      "endMs": 3780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " или",
+      "startMs": 3780.0,
+      "endMs": 4220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Берн:",
+      "startMs": 4220.0,
+      "endMs": 5180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " где",
+      "startMs": 5180.0,
+      "endMs": 5520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " находится",
+      "startMs": 5520.0,
+      "endMs": 6040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " федеральное",
+      "startMs": 6040.0,
+      "endMs": 6620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " правительство?",
+      "startMs": 6620.0,
+      "endMs": 7900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Берн.",
+      "startMs": 7900.0,
+      "endMs": 8820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Точное",
+      "startMs": 8820.0,
+      "endMs": 9320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " название",
+      "startMs": 9320.0,
+      "endMs": 9840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " федеральный",
+      "startMs": 9840.0,
+      "endMs": 10720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " город.",
+      "startMs": 10720.0,
+      "endMs": 11860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Он",
+      "startMs": 11860.0,
+      "endMs": 12140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " выполняет",
+      "startMs": 12140.0,
+      "endMs": 13000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " роль",
+      "startMs": 13000.0,
+      "endMs": 13180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столицы.",
+      "startMs": 13180.0,
+      "endMs": 14480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Известность",
+      "startMs": 14480.0,
+      "endMs": 15100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Цюриха",
+      "startMs": 15100.0,
+      "endMs": 15940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 15940.0,
+      "endMs": 16079.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " международные",
+      "startMs": 16079.999999999998,
+      "endMs": 16760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " организации",
+      "startMs": 16760.0,
+      "endMs": 17400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Женевы",
+      "startMs": 17400.0,
+      "endMs": 18020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " легко",
+      "startMs": 18020.0,
+      "endMs": 18580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сбивают",
+      "startMs": 18580.0,
+      "endMs": 19100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " с",
+      "startMs": 19100.0,
+      "endMs": 19340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " толку.",
+      "startMs": 19340.0,
+      "endMs": 20660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Но",
+      "startMs": 20660.0,
+      "endMs": 21640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " правительство",
+      "startMs": 21640.0,
+      "endMs": 22320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 22320.0,
+      "endMs": 22540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " парламент",
+      "startMs": 22540.0,
+      "endMs": 23100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " работают",
+      "startMs": 23100.0,
+      "endMs": 23880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 23880.0,
+      "endMs": 24020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Берне.",
+      "startMs": 24020.0,
+      "endMs": 25020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Какой",
+      "startMs": 25020.0,
+      "endMs": 25520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ответ",
+      "startMs": 25520.0,
+      "endMs": 25860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " тебя",
+      "startMs": 25860.0,
+      "endMs": 26100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " почти",
+      "startMs": 26100.0,
+      "endMs": 26560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " поймал?",
+      "startMs": 26560.0,
+      "endMs": 27500.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 27.5,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

@@ -1,0 +1,48 @@
+{
+  "status": "mixed_see_individual_ideas",
+  "scope": "bounded next 9 concepts × 4 languages; fact-check and check prior ideas before production",
+  "ideas": [
+    {
+      "id": "Zoom",
+      "concept": "Определить страну по увеличенной детали флага, затем раскрыть целый флаг."
+    },
+    {
+      "id": "Route",
+      "concept": "Собрать путь через три соседние страны из двух возможных маршрутов.",
+      "status": "export_verified_in_daily_boost_v2_not_uploaded",
+      "batch": "daily-boost-v2"
+    },
+    {
+      "id": "Pair",
+      "concept": "Соединить два похожих названия стран с их столицами."
+    },
+    {
+      "id": "Silhouette",
+      "concept": "Узнать страну по отрицательному пространству внутри рамки."
+    },
+    {
+      "id": "Distance",
+      "concept": "Выбрать ближайшую из трёх столиц к заданной точке, с проверенными расстояниями."
+    },
+    {
+      "id": "Island",
+      "concept": "Найти единственное островное государство среди трёх стран.",
+      "status": "export_verified_in_daily_boost_v2_not_uploaded",
+      "batch": "daily-boost-v2"
+    },
+    {
+      "id": "Hemisphere",
+      "concept": "Распределить две столицы по сторонам экватора с широтами.",
+      "status": "export_verified_in_daily_boost_v2_not_uploaded",
+      "batch": "daily-boost-v2"
+    },
+    {
+      "id": "FlagOrder",
+      "concept": "Восстановить правильный порядок трёх флагов после короткого показа."
+    },
+    {
+      "id": "MapError",
+      "concept": "Найти одну неверную пару страна–материк с объяснением."
+    }
+  ]
+}

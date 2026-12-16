@@ -1,0 +1,578 @@
+{
+  "id": "WeeklyWellingtonUK",
+  "source_text": "Яка столиця південніше? Канберра, Веллінгтон чи Буенос-Айрес? Веллінгтон, столиця Нової Зеландії. Він розташований приблизно на сорок першому градусі південної широти. Це найпівденніша столиця суверенної держави. Відчуття холоду може ошукати: близькість до полюса визначає широта, а не звичне уявлення про погоду. Ти спочатку обрав Канберру?",
+  "transcript": "Яка столиця південніше? Канберра Велімгтон чи Буеносайрес? Велімгтон столиця нової Зеландії. Він розташований приблизно на 41 градусі південної широти. Це найпівденніше столиця суверенної держави. Відчуття холоду може ошукати. Близькість до понюса визначає широта, а не звичне уявлення про погоду. Ти спочатку обрав Канберу?",
+  "word_similarity": 0.851,
+  "recognized_words": [
+    {
+      "text": "Яка",
+      "start": 0.0,
+      "end": 0.46,
+      "probability": 0.7332704663276672
+    },
+    {
+      "text": "столиця",
+      "start": 0.46,
+      "end": 1.22,
+      "probability": 0.9265611171722412
+    },
+    {
+      "text": "південніше?",
+      "start": 1.22,
+      "end": 2.08,
+      "probability": 0.9021566212177277
+    },
+    {
+      "text": "Канберра",
+      "start": 2.52,
+      "end": 3.14,
+      "probability": 0.7921621441841126
+    },
+    {
+      "text": "Велімгтон",
+      "start": 3.14,
+      "end": 3.98,
+      "probability": 0.7632448822259903
+    },
+    {
+      "text": "чи",
+      "start": 3.98,
+      "end": 4.28,
+      "probability": 0.9509774446487427
+    },
+    {
+      "text": "Буеносайрес?",
+      "start": 4.28,
+      "end": 5.14,
+      "probability": 0.8348683544567653
+    },
+    {
+      "text": "Велімгтон",
+      "start": 5.64,
+      "end": 6.32,
+      "probability": 0.9826452136039734
+    },
+    {
+      "text": "столиця",
+      "start": 6.5,
+      "end": 7.2,
+      "probability": 0.9862073858579
+    },
+    {
+      "text": "нової",
+      "start": 7.2,
+      "end": 7.56,
+      "probability": 0.8779931962490082
+    },
+    {
+      "text": "Зеландії.",
+      "start": 7.56,
+      "end": 8.18,
+      "probability": 0.9453762322664261
+    },
+    {
+      "text": "Він",
+      "start": 8.64,
+      "end": 8.98,
+      "probability": 0.9959707260131836
+    },
+    {
+      "text": "розташований",
+      "start": 8.98,
+      "end": 9.68,
+      "probability": 0.9459722995758056
+    },
+    {
+      "text": "приблизно",
+      "start": 9.68,
+      "end": 10.32,
+      "probability": 0.9965974688529968
+    },
+    {
+      "text": "на",
+      "start": 10.32,
+      "end": 10.46,
+      "probability": 0.9963288903236389
+    },
+    {
+      "text": "41",
+      "start": 10.46,
+      "end": 10.78,
+      "probability": 0.9437854886054993
+    },
+    {
+      "text": "градусі",
+      "start": 10.78,
+      "end": 11.9,
+      "probability": 0.8864264090855917
+    },
+    {
+      "text": "південної",
+      "start": 11.9,
+      "end": 12.58,
+      "probability": 0.9459556937217712
+    },
+    {
+      "text": "широти.",
+      "start": 12.58,
+      "end": 13.04,
+      "probability": 0.8463158210118612
+    },
+    {
+      "text": "Це",
+      "start": 13.78,
+      "end": 13.98,
+      "probability": 0.9842467308044434
+    },
+    {
+      "text": "найпівденніше",
+      "start": 13.98,
+      "end": 15.0,
+      "probability": 0.960396306855338
+    },
+    {
+      "text": "столиця",
+      "start": 15.0,
+      "end": 15.6,
+      "probability": 0.9807215531667074
+    },
+    {
+      "text": "суверенної",
+      "start": 15.6,
+      "end": 16.48,
+      "probability": 0.9181190609931946
+    },
+    {
+      "text": "держави.",
+      "start": 16.48,
+      "end": 16.98,
+      "probability": 0.9921722610791525
+    },
+    {
+      "text": "Відчуття",
+      "start": 17.56,
+      "end": 18.2,
+      "probability": 0.9735411167144775
+    },
+    {
+      "text": "холоду",
+      "start": 18.2,
+      "end": 18.8,
+      "probability": 0.9933316111564636
+    },
+    {
+      "text": "може",
+      "start": 18.8,
+      "end": 19.34,
+      "probability": 0.9937250018119812
+    },
+    {
+      "text": "ошукати.",
+      "start": 19.34,
+      "end": 19.92,
+      "probability": 0.9241023808717728
+    },
+    {
+      "text": "Близькість",
+      "start": 20.48,
+      "end": 21.08,
+      "probability": 0.7927488267421723
+    },
+    {
+      "text": "до",
+      "start": 21.08,
+      "end": 21.22,
+      "probability": 0.9822447896003723
+    },
+    {
+      "text": "понюса",
+      "start": 21.22,
+      "end": 21.74,
+      "probability": 0.8187090953191122
+    },
+    {
+      "text": "визначає",
+      "start": 21.74,
+      "end": 22.52,
+      "probability": 0.9640409499406815
+    },
+    {
+      "text": "широта,",
+      "start": 22.52,
+      "end": 23.0,
+      "probability": 0.8049687147140503
+    },
+    {
+      "text": "а",
+      "start": 23.48,
+      "end": 23.58,
+      "probability": 0.9862625598907471
+    },
+    {
+      "text": "не",
+      "start": 23.58,
+      "end": 23.74,
+      "probability": 0.69327312707901
+    },
+    {
+      "text": "звичне",
+      "start": 23.74,
+      "end": 24.24,
+      "probability": 0.95914226770401
+    },
+    {
+      "text": "уявлення",
+      "start": 24.24,
+      "end": 24.82,
+      "probability": 0.9796937555074692
+    },
+    {
+      "text": "про",
+      "start": 24.82,
+      "end": 25.02,
+      "probability": 0.8000084757804871
+    },
+    {
+      "text": "погоду.",
+      "start": 25.02,
+      "end": 25.4,
+      "probability": 0.9457519948482513
+    },
+    {
+      "text": "Ти",
+      "start": 26.12,
+      "end": 26.38,
+      "probability": 0.8131246566772461
+    },
+    {
+      "text": "спочатку",
+      "start": 26.38,
+      "end": 26.92,
+      "probability": 0.9183271825313568
+    },
+    {
+      "text": "обрав",
+      "start": 26.92,
+      "end": 27.24,
+      "probability": 0.9824468195438385
+    },
+    {
+      "text": "Канберу?",
+      "start": 27.24,
+      "end": 27.8,
+      "probability": 0.8732655942440033
+    }
+  ],
+  "captions": [
+    {
+      "text": "Яка",
+      "startMs": 0.0,
+      "endMs": 460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столиця",
+      "startMs": 460.0,
+      "endMs": 1220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " південніше?",
+      "startMs": 1220.0,
+      "endMs": 2520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Канберра,",
+      "startMs": 2520.0,
+      "endMs": 3140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Веллінгтон",
+      "startMs": 3140.0,
+      "endMs": 3980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " чи",
+      "startMs": 3980.0,
+      "endMs": 4280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Буенос-Айрес?",
+      "startMs": 4280.0,
+      "endMs": 5640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Веллінгтон,",
+      "startMs": 5640.0,
+      "endMs": 6500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столиця",
+      "startMs": 6500.0,
+      "endMs": 7200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Нової",
+      "startMs": 7200.0,
+      "endMs": 7560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Зеландії.",
+      "startMs": 7560.0,
+      "endMs": 8640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Він",
+      "startMs": 8640.0,
+      "endMs": 8980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " розташований",
+      "startMs": 8980.0,
+      "endMs": 9680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " приблизно",
+      "startMs": 9680.0,
+      "endMs": 10320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 10320.0,
+      "endMs": 10460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сорок",
+      "startMs": 10460.0,
+      "endMs": 10620.000000000002,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " першому",
+      "startMs": 10620.000000000002,
+      "endMs": 10780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " градусі",
+      "startMs": 10780.0,
+      "endMs": 11900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " південної",
+      "startMs": 11900.0,
+      "endMs": 12580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " широти.",
+      "startMs": 12580.0,
+      "endMs": 13780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Це",
+      "startMs": 13780.0,
+      "endMs": 13980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " найпівденніша",
+      "startMs": 13980.0,
+      "endMs": 15000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столиця",
+      "startMs": 15000.0,
+      "endMs": 15600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " суверенної",
+      "startMs": 15600.0,
+      "endMs": 16480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " держави.",
+      "startMs": 16480.0,
+      "endMs": 17560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Відчуття",
+      "startMs": 17560.0,
+      "endMs": 18200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " холоду",
+      "startMs": 18200.0,
+      "endMs": 18800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " може",
+      "startMs": 18800.0,
+      "endMs": 19340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ошукати:",
+      "startMs": 19340.0,
+      "endMs": 20480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " близькість",
+      "startMs": 20480.0,
+      "endMs": 21080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " до",
+      "startMs": 21080.0,
+      "endMs": 21220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " полюса",
+      "startMs": 21220.0,
+      "endMs": 21740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " визначає",
+      "startMs": 21740.0,
+      "endMs": 22520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " широта,",
+      "startMs": 22520.0,
+      "endMs": 23480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " а",
+      "startMs": 23480.0,
+      "endMs": 23580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 23580.0,
+      "endMs": 23740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " звичне",
+      "startMs": 23740.0,
+      "endMs": 24240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " уявлення",
+      "startMs": 24240.0,
+      "endMs": 24820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " про",
+      "startMs": 24820.0,
+      "endMs": 25020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " погоду.",
+      "startMs": 25020.0,
+      "endMs": 26120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ти",
+      "startMs": 26120.0,
+      "endMs": 26380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " спочатку",
+      "startMs": 26380.0,
+      "endMs": 26920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " обрав",
+      "startMs": 26920.0,
+      "endMs": 27240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Канберру?",
+      "startMs": 27240.0,
+      "endMs": 28100.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 28.1,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

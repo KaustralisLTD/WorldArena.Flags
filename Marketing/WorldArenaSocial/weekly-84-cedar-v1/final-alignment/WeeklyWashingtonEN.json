@@ -1,0 +1,922 @@
+{
+  "id": "WeeklyWashingtonEN",
+  "source_text": "Same name. Wrong coast. Is the capital of the United States inside Washington State? The name makes it sound obvious. No. Washington, D.C. is a separate federal district. Washington State lies in the northwest of the country. The national capital lies on the eastern side, beside Maryland and Virginia. D.C. means District of Columbia. Two places share a name, not a location. Share this with someone planning an American trip.",
+  "transcript": "Same name. Wrong coast. Is the capital of the United States inside Washington state? The name makes it sound obvious. No. Washington DC is a separate federal district. Washington state lies in the northwest of the country. The national capital lies on the eastern side beside Maryland and Virginia. DC means District of Columbia. Two places share a name, not a location. Share this with someone planning an American trip.",
+  "word_similarity": 1.0,
+  "recognized_words": [
+    {
+      "text": "Same",
+      "start": 0.0,
+      "end": 0.3,
+      "probability": 0.811587929725647
+    },
+    {
+      "text": "name.",
+      "start": 0.3,
+      "end": 0.62,
+      "probability": 0.970103919506073
+    },
+    {
+      "text": "Wrong",
+      "start": 1.2,
+      "end": 1.38,
+      "probability": 0.9369892477989197
+    },
+    {
+      "text": "coast.",
+      "start": 1.38,
+      "end": 1.8,
+      "probability": 0.5683948993682861
+    },
+    {
+      "text": "Is",
+      "start": 2.42,
+      "end": 2.58,
+      "probability": 0.9761090278625488
+    },
+    {
+      "text": "the",
+      "start": 2.58,
+      "end": 2.72,
+      "probability": 0.9944862723350525
+    },
+    {
+      "text": "capital",
+      "start": 2.72,
+      "end": 3.0,
+      "probability": 0.8288046717643738
+    },
+    {
+      "text": "of",
+      "start": 3.0,
+      "end": 3.2,
+      "probability": 0.9974568486213684
+    },
+    {
+      "text": "the",
+      "start": 3.2,
+      "end": 3.26,
+      "probability": 0.9958778619766235
+    },
+    {
+      "text": "United",
+      "start": 3.26,
+      "end": 3.4,
+      "probability": 0.9410560131072998
+    },
+    {
+      "text": "States",
+      "start": 3.4,
+      "end": 3.82,
+      "probability": 0.9959086179733276
+    },
+    {
+      "text": "inside",
+      "start": 3.82,
+      "end": 4.18,
+      "probability": 0.9824215769767761
+    },
+    {
+      "text": "Washington",
+      "start": 4.18,
+      "end": 4.66,
+      "probability": 0.9979698061943054
+    },
+    {
+      "text": "state?",
+      "start": 4.66,
+      "end": 4.98,
+      "probability": 0.5094814896583557
+    },
+    {
+      "text": "The",
+      "start": 5.54,
+      "end": 5.78,
+      "probability": 0.9864073991775513
+    },
+    {
+      "text": "name",
+      "start": 5.78,
+      "end": 6.0,
+      "probability": 0.9985793828964233
+    },
+    {
+      "text": "makes",
+      "start": 6.0,
+      "end": 6.22,
+      "probability": 0.9988046884536743
+    },
+    {
+      "text": "it",
+      "start": 6.22,
+      "end": 6.36,
+      "probability": 0.9988324046134949
+    },
+    {
+      "text": "sound",
+      "start": 6.36,
+      "end": 6.54,
+      "probability": 0.9961233735084534
+    },
+    {
+      "text": "obvious.",
+      "start": 6.54,
+      "end": 6.86,
+      "probability": 0.9988197684288025
+    },
+    {
+      "text": "No.",
+      "start": 7.66,
+      "end": 7.9,
+      "probability": 0.9867979884147644
+    },
+    {
+      "text": "Washington",
+      "start": 8.42,
+      "end": 8.84,
+      "probability": 0.9980473518371582
+    },
+    {
+      "text": "DC",
+      "start": 8.84,
+      "end": 9.28,
+      "probability": 0.6594083309173584
+    },
+    {
+      "text": "is",
+      "start": 9.28,
+      "end": 9.84,
+      "probability": 0.9886171221733093
+    },
+    {
+      "text": "a",
+      "start": 9.84,
+      "end": 9.96,
+      "probability": 0.9976270794868469
+    },
+    {
+      "text": "separate",
+      "start": 9.96,
+      "end": 10.26,
+      "probability": 0.9964417815208435
+    },
+    {
+      "text": "federal",
+      "start": 10.26,
+      "end": 10.6,
+      "probability": 0.9413838982582092
+    },
+    {
+      "text": "district.",
+      "start": 10.6,
+      "end": 11.06,
+      "probability": 0.9938578009605408
+    },
+    {
+      "text": "Washington",
+      "start": 11.7,
+      "end": 12.1,
+      "probability": 0.9977719187736511
+    },
+    {
+      "text": "state",
+      "start": 12.1,
+      "end": 12.48,
+      "probability": 0.7664154767990112
+    },
+    {
+      "text": "lies",
+      "start": 12.48,
+      "end": 12.76,
+      "probability": 0.9915191531181335
+    },
+    {
+      "text": "in",
+      "start": 12.76,
+      "end": 12.92,
+      "probability": 0.46377503871917725
+    },
+    {
+      "text": "the",
+      "start": 12.92,
+      "end": 13.02,
+      "probability": 0.9987096786499023
+    },
+    {
+      "text": "northwest",
+      "start": 13.02,
+      "end": 13.26,
+      "probability": 0.8621780872344971
+    },
+    {
+      "text": "of",
+      "start": 13.26,
+      "end": 13.6,
+      "probability": 0.9995808005332947
+    },
+    {
+      "text": "the",
+      "start": 13.6,
+      "end": 13.68,
+      "probability": 0.9995027780532837
+    },
+    {
+      "text": "country.",
+      "start": 13.68,
+      "end": 13.96,
+      "probability": 0.9981708526611328
+    },
+    {
+      "text": "The",
+      "start": 14.64,
+      "end": 14.74,
+      "probability": 0.9972112774848938
+    },
+    {
+      "text": "national",
+      "start": 14.74,
+      "end": 15.02,
+      "probability": 0.9612522125244141
+    },
+    {
+      "text": "capital",
+      "start": 15.02,
+      "end": 15.38,
+      "probability": 0.9600123167037964
+    },
+    {
+      "text": "lies",
+      "start": 15.38,
+      "end": 15.7,
+      "probability": 0.9961913824081421
+    },
+    {
+      "text": "on",
+      "start": 15.7,
+      "end": 15.86,
+      "probability": 0.9942692518234253
+    },
+    {
+      "text": "the",
+      "start": 15.86,
+      "end": 15.96,
+      "probability": 0.9997074007987976
+    },
+    {
+      "text": "eastern",
+      "start": 15.96,
+      "end": 16.2,
+      "probability": 0.9552115797996521
+    },
+    {
+      "text": "side",
+      "start": 16.2,
+      "end": 16.62,
+      "probability": 0.9995875954627991
+    },
+    {
+      "text": "beside",
+      "start": 16.62,
+      "end": 17.02,
+      "probability": 0.10203313082456589
+    },
+    {
+      "text": "Maryland",
+      "start": 17.02,
+      "end": 17.44,
+      "probability": 0.9966222047805786
+    },
+    {
+      "text": "and",
+      "start": 17.44,
+      "end": 17.74,
+      "probability": 0.9966727495193481
+    },
+    {
+      "text": "Virginia.",
+      "start": 17.74,
+      "end": 18.0,
+      "probability": 0.9985997080802917
+    },
+    {
+      "text": "DC",
+      "start": 18.88,
+      "end": 19.28,
+      "probability": 0.9145706295967102
+    },
+    {
+      "text": "means",
+      "start": 19.28,
+      "end": 19.7,
+      "probability": 0.9963899254798889
+    },
+    {
+      "text": "District",
+      "start": 19.7,
+      "end": 20.04,
+      "probability": 0.4322727620601654
+    },
+    {
+      "text": "of",
+      "start": 20.04,
+      "end": 20.26,
+      "probability": 0.9970465302467346
+    },
+    {
+      "text": "Columbia.",
+      "start": 20.26,
+      "end": 20.68,
+      "probability": 0.9527485370635986
+    },
+    {
+      "text": "Two",
+      "start": 21.26,
+      "end": 21.48,
+      "probability": 0.9728522300720215
+    },
+    {
+      "text": "places",
+      "start": 21.48,
+      "end": 21.76,
+      "probability": 0.9972388744354248
+    },
+    {
+      "text": "share",
+      "start": 21.76,
+      "end": 22.06,
+      "probability": 0.9978588223457336
+    },
+    {
+      "text": "a",
+      "start": 22.06,
+      "end": 22.2,
+      "probability": 0.9977933168411255
+    },
+    {
+      "text": "name,",
+      "start": 22.2,
+      "end": 22.44,
+      "probability": 0.9992293119430542
+    },
+    {
+      "text": "not",
+      "start": 22.76,
+      "end": 22.98,
+      "probability": 0.9968088269233704
+    },
+    {
+      "text": "a",
+      "start": 22.98,
+      "end": 23.1,
+      "probability": 0.9994958639144897
+    },
+    {
+      "text": "location.",
+      "start": 23.1,
+      "end": 23.44,
+      "probability": 0.9993104934692383
+    },
+    {
+      "text": "Share",
+      "start": 24.08,
+      "end": 24.34,
+      "probability": 0.9935247898101807
+    },
+    {
+      "text": "this",
+      "start": 24.34,
+      "end": 24.54,
+      "probability": 0.9972816705703735
+    },
+    {
+      "text": "with",
+      "start": 24.54,
+      "end": 24.68,
+      "probability": 0.9914191961288452
+    },
+    {
+      "text": "someone",
+      "start": 24.68,
+      "end": 24.96,
+      "probability": 0.998749852180481
+    },
+    {
+      "text": "planning",
+      "start": 24.96,
+      "end": 25.3,
+      "probability": 0.9986655712127686
+    },
+    {
+      "text": "an",
+      "start": 25.3,
+      "end": 25.48,
+      "probability": 0.9981984496116638
+    },
+    {
+      "text": "American",
+      "start": 25.48,
+      "end": 25.78,
+      "probability": 0.9902703762054443
+    },
+    {
+      "text": "trip.",
+      "start": 25.78,
+      "end": 26.06,
+      "probability": 0.9858028888702393
+    }
+  ],
+  "captions": [
+    {
+      "text": "Same",
+      "startMs": 0.0,
+      "endMs": 300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " name.",
+      "startMs": 300.0,
+      "endMs": 1200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Wrong",
+      "startMs": 1200.0,
+      "endMs": 1380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " coast.",
+      "startMs": 1380.0,
+      "endMs": 2420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Is",
+      "startMs": 2420.0,
+      "endMs": 2580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 2580.0,
+      "endMs": 2720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital",
+      "startMs": 2720.0,
+      "endMs": 3000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 3000.0,
+      "endMs": 3200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 3200.0,
+      "endMs": 3260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " United",
+      "startMs": 3260.0,
+      "endMs": 3400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " States",
+      "startMs": 3400.0,
+      "endMs": 3820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " inside",
+      "startMs": 3820.0,
+      "endMs": 4180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Washington",
+      "startMs": 4180.0,
+      "endMs": 4660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " State?",
+      "startMs": 4660.0,
+      "endMs": 5540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 5540.0,
+      "endMs": 5780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " name",
+      "startMs": 5780.0,
+      "endMs": 6000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " makes",
+      "startMs": 6000.0,
+      "endMs": 6220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 6220.0,
+      "endMs": 6360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sound",
+      "startMs": 6360.0,
+      "endMs": 6540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " obvious.",
+      "startMs": 6540.0,
+      "endMs": 7660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " No.",
+      "startMs": 7660.0,
+      "endMs": 8420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Washington,",
+      "startMs": 8420.0,
+      "endMs": 8840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " D.C.",
+      "startMs": 8840.0,
+      "endMs": 9280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 9280.0,
+      "endMs": 9840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 9840.0,
+      "endMs": 9960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " separate",
+      "startMs": 9960.0,
+      "endMs": 10260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " federal",
+      "startMs": 10260.0,
+      "endMs": 10600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " district.",
+      "startMs": 10600.0,
+      "endMs": 11700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Washington",
+      "startMs": 11700.0,
+      "endMs": 12100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " State",
+      "startMs": 12100.0,
+      "endMs": 12480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " lies",
+      "startMs": 12480.0,
+      "endMs": 12760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 12760.0,
+      "endMs": 12920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 12920.0,
+      "endMs": 13020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " northwest",
+      "startMs": 13020.0,
+      "endMs": 13260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 13260.0,
+      "endMs": 13600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 13600.0,
+      "endMs": 13680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " country.",
+      "startMs": 13680.0,
+      "endMs": 14640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 14640.0,
+      "endMs": 14740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " national",
+      "startMs": 14740.0,
+      "endMs": 15020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital",
+      "startMs": 15020.0,
+      "endMs": 15380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " lies",
+      "startMs": 15380.0,
+      "endMs": 15700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 15700.0,
+      "endMs": 15860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 15860.0,
+      "endMs": 15960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " eastern",
+      "startMs": 15960.0,
+      "endMs": 16200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " side,",
+      "startMs": 16200.0,
+      "endMs": 16620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " beside",
+      "startMs": 16620.0,
+      "endMs": 17020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Maryland",
+      "startMs": 17020.0,
+      "endMs": 17440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 17440.0,
+      "endMs": 17740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Virginia.",
+      "startMs": 17740.0,
+      "endMs": 18880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " D.C.",
+      "startMs": 18880.0,
+      "endMs": 19280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " means",
+      "startMs": 19280.0,
+      "endMs": 19700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " District",
+      "startMs": 19700.0,
+      "endMs": 20040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 20040.0,
+      "endMs": 20260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Columbia.",
+      "startMs": 20260.0,
+      "endMs": 21260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Two",
+      "startMs": 21260.0,
+      "endMs": 21480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " places",
+      "startMs": 21480.0,
+      "endMs": 21760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " share",
+      "startMs": 21760.0,
+      "endMs": 22060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 22060.0,
+      "endMs": 22200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " name,",
+      "startMs": 22200.0,
+      "endMs": 22760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " not",
+      "startMs": 22760.0,
+      "endMs": 22980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 22980.0,
+      "endMs": 23100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " location.",
+      "startMs": 23100.0,
+      "endMs": 24080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Share",
+      "startMs": 24080.0,
+      "endMs": 24340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " this",
+      "startMs": 24340.0,
+      "endMs": 24540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " with",
+      "startMs": 24540.0,
+      "endMs": 24680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " someone",
+      "startMs": 24680.0,
+      "endMs": 24960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " planning",
+      "startMs": 24960.0,
+      "endMs": 25300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " an",
+      "startMs": 25300.0,
+      "endMs": 25480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " American",
+      "startMs": 25480.0,
+      "endMs": 25780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " trip.",
+      "startMs": 25780.0,
+      "endMs": 26550.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 26.55,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

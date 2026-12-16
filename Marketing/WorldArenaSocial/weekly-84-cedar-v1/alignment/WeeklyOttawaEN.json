@@ -1,0 +1,896 @@
+{
+  "id": "WeeklyOttawaEN",
+  "source_text": "Toronto is the trap. Canada’s national capital: Toronto, Ottawa or Montreal? Do not choose the most familiar skyline. Ottawa is the capital. It sits in Ontario, beside the Ottawa River, across from Quebec. Toronto is the capital of Ontario, which is a province. That is the trick: a city can be a capital without being the capital of the whole country. Did you mix up the two levels?",
+  "transcript": "Toronto is the trap. Canada's national capital Toronto Ottawa or Montreal do not choose the most familiar skyline Ottawa is the capital it sits in Ontario beside the Ottawa River across from Quebec Toronto is the capital of Ontario which is a province That is the trick a city can be a capital without being the capital of the whole country Did you mix up the two levels?",
+  "word_similarity": 1.0,
+  "recognized_words": [
+    {
+      "text": "Toronto",
+      "start": 0.0,
+      "end": 0.36,
+      "probability": 0.9333857893943787
+    },
+    {
+      "text": "is",
+      "start": 0.36,
+      "end": 0.98,
+      "probability": 0.9767265319824219
+    },
+    {
+      "text": "the",
+      "start": 0.98,
+      "end": 1.16,
+      "probability": 0.9575633406639099
+    },
+    {
+      "text": "trap.",
+      "start": 1.16,
+      "end": 1.4,
+      "probability": 0.8596755266189575
+    },
+    {
+      "text": "Canada's",
+      "start": 1.94,
+      "end": 2.46,
+      "probability": 0.9945577681064606
+    },
+    {
+      "text": "national",
+      "start": 2.46,
+      "end": 2.74,
+      "probability": 0.85185307264328
+    },
+    {
+      "text": "capital",
+      "start": 2.74,
+      "end": 3.08,
+      "probability": 0.976040780544281
+    },
+    {
+      "text": "Toronto",
+      "start": 3.08,
+      "end": 3.56,
+      "probability": 0.10730071365833282
+    },
+    {
+      "text": "Ottawa",
+      "start": 3.56,
+      "end": 4.2,
+      "probability": 0.5104498267173767
+    },
+    {
+      "text": "or",
+      "start": 4.2,
+      "end": 4.5,
+      "probability": 0.9576727747917175
+    },
+    {
+      "text": "Montreal",
+      "start": 4.5,
+      "end": 4.88,
+      "probability": 0.9350747466087341
+    },
+    {
+      "text": "do",
+      "start": 4.88,
+      "end": 5.66,
+      "probability": 0.5081442594528198
+    },
+    {
+      "text": "not",
+      "start": 5.66,
+      "end": 5.86,
+      "probability": 0.9971234202384949
+    },
+    {
+      "text": "choose",
+      "start": 5.86,
+      "end": 6.12,
+      "probability": 0.9906446933746338
+    },
+    {
+      "text": "the",
+      "start": 6.12,
+      "end": 6.3,
+      "probability": 0.9964950680732727
+    },
+    {
+      "text": "most",
+      "start": 6.3,
+      "end": 6.46,
+      "probability": 0.9995220899581909
+    },
+    {
+      "text": "familiar",
+      "start": 6.46,
+      "end": 6.84,
+      "probability": 0.9895199537277222
+    },
+    {
+      "text": "skyline",
+      "start": 6.84,
+      "end": 7.4,
+      "probability": 0.9648941159248352
+    },
+    {
+      "text": "Ottawa",
+      "start": 7.92,
+      "end": 8.26,
+      "probability": 0.18521648645401
+    },
+    {
+      "text": "is",
+      "start": 8.26,
+      "end": 8.58,
+      "probability": 0.99610435962677
+    },
+    {
+      "text": "the",
+      "start": 8.58,
+      "end": 8.7,
+      "probability": 0.998830258846283
+    },
+    {
+      "text": "capital",
+      "start": 8.7,
+      "end": 9.0,
+      "probability": 0.9867786169052124
+    },
+    {
+      "text": "it",
+      "start": 9.0,
+      "end": 9.56,
+      "probability": 0.2682749330997467
+    },
+    {
+      "text": "sits",
+      "start": 9.56,
+      "end": 9.74,
+      "probability": 0.9958220720291138
+    },
+    {
+      "text": "in",
+      "start": 9.74,
+      "end": 9.94,
+      "probability": 0.9953834414482117
+    },
+    {
+      "text": "Ontario",
+      "start": 9.94,
+      "end": 10.28,
+      "probability": 0.9594460725784302
+    },
+    {
+      "text": "beside",
+      "start": 10.28,
+      "end": 10.78,
+      "probability": 0.9718385338783264
+    },
+    {
+      "text": "the",
+      "start": 10.78,
+      "end": 11.0,
+      "probability": 0.9982447624206543
+    },
+    {
+      "text": "Ottawa",
+      "start": 11.0,
+      "end": 11.24,
+      "probability": 0.994844913482666
+    },
+    {
+      "text": "River",
+      "start": 11.24,
+      "end": 11.56,
+      "probability": 0.8195717930793762
+    },
+    {
+      "text": "across",
+      "start": 11.56,
+      "end": 12.08,
+      "probability": 0.9654788970947266
+    },
+    {
+      "text": "from",
+      "start": 12.08,
+      "end": 12.34,
+      "probability": 0.9982174038887024
+    },
+    {
+      "text": "Quebec",
+      "start": 12.34,
+      "end": 12.62,
+      "probability": 0.9754691123962402
+    },
+    {
+      "text": "Toronto",
+      "start": 13.200000000000001,
+      "end": 13.5,
+      "probability": 0.7894039154052734
+    },
+    {
+      "text": "is",
+      "start": 13.5,
+      "end": 13.98,
+      "probability": 0.9983242154121399
+    },
+    {
+      "text": "the",
+      "start": 13.98,
+      "end": 14.1,
+      "probability": 0.9992967844009399
+    },
+    {
+      "text": "capital",
+      "start": 14.1,
+      "end": 14.34,
+      "probability": 0.9901680946350098
+    },
+    {
+      "text": "of",
+      "start": 14.34,
+      "end": 14.56,
+      "probability": 0.9992930889129639
+    },
+    {
+      "text": "Ontario",
+      "start": 14.56,
+      "end": 14.9,
+      "probability": 0.98206627368927
+    },
+    {
+      "text": "which",
+      "start": 14.9,
+      "end": 15.54,
+      "probability": 0.8733981847763062
+    },
+    {
+      "text": "is",
+      "start": 15.54,
+      "end": 15.64,
+      "probability": 0.9990932941436768
+    },
+    {
+      "text": "a",
+      "start": 15.64,
+      "end": 15.74,
+      "probability": 0.9958979487419128
+    },
+    {
+      "text": "province",
+      "start": 15.74,
+      "end": 16.06,
+      "probability": 0.9901478886604309
+    },
+    {
+      "text": "That",
+      "start": 16.68,
+      "end": 16.96,
+      "probability": 0.181971475481987
+    },
+    {
+      "text": "is",
+      "start": 16.96,
+      "end": 17.1,
+      "probability": 0.9990862607955933
+    },
+    {
+      "text": "the",
+      "start": 17.1,
+      "end": 17.22,
+      "probability": 0.998342752456665
+    },
+    {
+      "text": "trick",
+      "start": 17.22,
+      "end": 17.5,
+      "probability": 0.9963523149490356
+    },
+    {
+      "text": "a",
+      "start": 17.5,
+      "end": 17.96,
+      "probability": 0.5739470720291138
+    },
+    {
+      "text": "city",
+      "start": 17.96,
+      "end": 18.18,
+      "probability": 0.9950768351554871
+    },
+    {
+      "text": "can",
+      "start": 18.18,
+      "end": 18.38,
+      "probability": 0.9980308413505554
+    },
+    {
+      "text": "be",
+      "start": 18.38,
+      "end": 18.5,
+      "probability": 0.9994511008262634
+    },
+    {
+      "text": "a",
+      "start": 18.5,
+      "end": 18.6,
+      "probability": 0.9977564215660095
+    },
+    {
+      "text": "capital",
+      "start": 18.6,
+      "end": 18.92,
+      "probability": 0.9945147037506104
+    },
+    {
+      "text": "without",
+      "start": 18.92,
+      "end": 19.4,
+      "probability": 0.9969919919967651
+    },
+    {
+      "text": "being",
+      "start": 19.4,
+      "end": 19.68,
+      "probability": 0.9990146160125732
+    },
+    {
+      "text": "the",
+      "start": 19.68,
+      "end": 19.82,
+      "probability": 0.9989213943481445
+    },
+    {
+      "text": "capital",
+      "start": 19.82,
+      "end": 20.12,
+      "probability": 0.9973679184913635
+    },
+    {
+      "text": "of",
+      "start": 20.12,
+      "end": 20.3,
+      "probability": 0.9995658993721008
+    },
+    {
+      "text": "the",
+      "start": 20.3,
+      "end": 20.4,
+      "probability": 0.9996820688247681
+    },
+    {
+      "text": "whole",
+      "start": 20.4,
+      "end": 20.56,
+      "probability": 0.9996964931488037
+    },
+    {
+      "text": "country",
+      "start": 20.56,
+      "end": 20.94,
+      "probability": 0.9976550340652466
+    },
+    {
+      "text": "Did",
+      "start": 21.48,
+      "end": 21.76,
+      "probability": 0.5532578825950623
+    },
+    {
+      "text": "you",
+      "start": 21.76,
+      "end": 21.94,
+      "probability": 0.9926992058753967
+    },
+    {
+      "text": "mix",
+      "start": 21.94,
+      "end": 22.12,
+      "probability": 0.9888910055160522
+    },
+    {
+      "text": "up",
+      "start": 22.12,
+      "end": 22.3,
+      "probability": 0.994470477104187
+    },
+    {
+      "text": "the",
+      "start": 22.3,
+      "end": 22.42,
+      "probability": 0.9987232089042664
+    },
+    {
+      "text": "two",
+      "start": 22.42,
+      "end": 22.58,
+      "probability": 0.992212176322937
+    },
+    {
+      "text": "levels?",
+      "start": 22.58,
+      "end": 22.84,
+      "probability": 0.9966492056846619
+    }
+  ],
+  "captions": [
+    {
+      "text": "Toronto",
+      "startMs": 0.0,
+      "endMs": 360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 360.0,
+      "endMs": 980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 980.0,
+      "endMs": 1160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " trap.",
+      "startMs": 1160.0,
+      "endMs": 1940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Canada’s",
+      "startMs": 1940.0,
+      "endMs": 2460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " national",
+      "startMs": 2460.0,
+      "endMs": 2740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital:",
+      "startMs": 2740.0,
+      "endMs": 3080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Toronto,",
+      "startMs": 3080.0,
+      "endMs": 3560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ottawa",
+      "startMs": 3560.0,
+      "endMs": 4200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " or",
+      "startMs": 4200.0,
+      "endMs": 4500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Montreal?",
+      "startMs": 4500.0,
+      "endMs": 4880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Do",
+      "startMs": 4880.0,
+      "endMs": 5660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " not",
+      "startMs": 5660.0,
+      "endMs": 5860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " choose",
+      "startMs": 5860.0,
+      "endMs": 6120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 6120.0,
+      "endMs": 6300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " most",
+      "startMs": 6300.0,
+      "endMs": 6460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " familiar",
+      "startMs": 6460.0,
+      "endMs": 6840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " skyline.",
+      "startMs": 6840.0,
+      "endMs": 7920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ottawa",
+      "startMs": 7920.0,
+      "endMs": 8260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 8260.0,
+      "endMs": 8580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 8580.0,
+      "endMs": 8700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital.",
+      "startMs": 8700.0,
+      "endMs": 9000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " It",
+      "startMs": 9000.0,
+      "endMs": 9560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sits",
+      "startMs": 9560.0,
+      "endMs": 9740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 9740.0,
+      "endMs": 9940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ontario,",
+      "startMs": 9940.0,
+      "endMs": 10280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " beside",
+      "startMs": 10280.0,
+      "endMs": 10780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 10780.0,
+      "endMs": 11000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ottawa",
+      "startMs": 11000.0,
+      "endMs": 11240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " River,",
+      "startMs": 11240.0,
+      "endMs": 11560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " across",
+      "startMs": 11560.0,
+      "endMs": 12080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " from",
+      "startMs": 12080.0,
+      "endMs": 12340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Quebec.",
+      "startMs": 12340.0,
+      "endMs": 13200.000000000002,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Toronto",
+      "startMs": 13200.000000000002,
+      "endMs": 13500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 13500.0,
+      "endMs": 13980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 13980.0,
+      "endMs": 14100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital",
+      "startMs": 14100.0,
+      "endMs": 14340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 14340.0,
+      "endMs": 14560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ontario,",
+      "startMs": 14560.0,
+      "endMs": 14900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " which",
+      "startMs": 14900.0,
+      "endMs": 15540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 15540.0,
+      "endMs": 15640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 15640.0,
+      "endMs": 15740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " province.",
+      "startMs": 15740.0,
+      "endMs": 16680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " That",
+      "startMs": 16680.0,
+      "endMs": 16960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 16960.0,
+      "endMs": 17100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 17100.0,
+      "endMs": 17220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " trick:",
+      "startMs": 17220.0,
+      "endMs": 17500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 17500.0,
+      "endMs": 17960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " city",
+      "startMs": 17960.0,
+      "endMs": 18180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " can",
+      "startMs": 18180.0,
+      "endMs": 18380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " be",
+      "startMs": 18380.0,
+      "endMs": 18500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 18500.0,
+      "endMs": 18600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital",
+      "startMs": 18600.0,
+      "endMs": 18920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " without",
+      "startMs": 18920.0,
+      "endMs": 19400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " being",
+      "startMs": 19400.0,
+      "endMs": 19680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 19680.0,
+      "endMs": 19820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital",
+      "startMs": 19820.0,
+      "endMs": 20120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 20120.0,
+      "endMs": 20300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 20300.0,
+      "endMs": 20400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " whole",
+      "startMs": 20400.0,
+      "endMs": 20560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " country.",
+      "startMs": 20560.0,
+      "endMs": 21480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Did",
+      "startMs": 21480.0,
+      "endMs": 21760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 21760.0,
+      "endMs": 21940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " mix",
+      "startMs": 21940.0,
+      "endMs": 22120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " up",
+      "startMs": 22120.0,
+      "endMs": 22300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 22300.0,
+      "endMs": 22420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " two",
+      "startMs": 22420.0,
+      "endMs": 22580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " levels?",
+      "startMs": 22580.0,
+      "endMs": 22990.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 23.15,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

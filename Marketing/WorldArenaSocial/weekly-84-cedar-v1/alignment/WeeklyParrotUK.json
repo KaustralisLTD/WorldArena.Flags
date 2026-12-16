@@ -1,0 +1,597 @@
+{
+  "id": "WeeklyParrotUK",
+  "source_text": "Фіолетовий на прапорі? Яка країна розмістила в центрі свого прапора цього незвичного папугу? Домініка. Це папуга сіссеру. Його груди фіолетові, а десять зелених зірок позначають десять парафій острова. Не плутай Домініку з Домініканською Республікою: це різні держави зі схожими назвами. Покажи тому, хто їх плутає.",
+  "transcript": "Фіолетовий, на прапорі? Яка країна розмістила в центрі свого прапора цього незвичного папугу? Домініка. Це папуга сісеру. Його груди фіолетові, а 10 зелених зірок позначають 10 парафій острова. Не плутай Домініку з Доміниканською Республікою. Це різні держави зі схожими назвами. Покажи тому, хто їх плутає.",
+  "word_similarity": 0.911,
+  "recognized_words": [
+    {
+      "text": "Фіолетовий,",
+      "start": 0.0,
+      "end": 1.06,
+      "probability": 0.878106153011322
+    },
+    {
+      "text": "на",
+      "start": 1.3,
+      "end": 1.54,
+      "probability": 0.9197793006896973
+    },
+    {
+      "text": "прапорі?",
+      "start": 1.54,
+      "end": 2.1,
+      "probability": 0.9471084177494049
+    },
+    {
+      "text": "Яка",
+      "start": 2.78,
+      "end": 3.24,
+      "probability": 0.8861537873744965
+    },
+    {
+      "text": "країна",
+      "start": 3.24,
+      "end": 3.84,
+      "probability": 0.9977624217669169
+    },
+    {
+      "text": "розмістила",
+      "start": 3.84,
+      "end": 4.52,
+      "probability": 0.9637850284576416
+    },
+    {
+      "text": "в",
+      "start": 4.52,
+      "end": 4.64,
+      "probability": 0.8681401014328003
+    },
+    {
+      "text": "центрі",
+      "start": 4.64,
+      "end": 5.08,
+      "probability": 0.9335109293460846
+    },
+    {
+      "text": "свого",
+      "start": 5.08,
+      "end": 5.3,
+      "probability": 0.9854164123535156
+    },
+    {
+      "text": "прапора",
+      "start": 5.3,
+      "end": 5.84,
+      "probability": 0.9964145024617513
+    },
+    {
+      "text": "цього",
+      "start": 5.84,
+      "end": 6.42,
+      "probability": 0.9089073240756989
+    },
+    {
+      "text": "незвичного",
+      "start": 6.42,
+      "end": 7.1,
+      "probability": 0.8309840261936188
+    },
+    {
+      "text": "папугу?",
+      "start": 7.1,
+      "end": 7.78,
+      "probability": 0.8775670329729716
+    },
+    {
+      "text": "Домініка.",
+      "start": 8.36,
+      "end": 9.22,
+      "probability": 0.9509000778198242
+    },
+    {
+      "text": "Це",
+      "start": 9.84,
+      "end": 10.12,
+      "probability": 0.9610540270805359
+    },
+    {
+      "text": "папуга",
+      "start": 10.12,
+      "end": 10.64,
+      "probability": 0.9426856835683187
+    },
+    {
+      "text": "сісеру.",
+      "start": 10.64,
+      "end": 11.26,
+      "probability": 0.47454071044921875
+    },
+    {
+      "text": "Його",
+      "start": 11.9,
+      "end": 12.16,
+      "probability": 0.9898184140523275
+    },
+    {
+      "text": "груди",
+      "start": 12.16,
+      "end": 12.56,
+      "probability": 0.7348634203275045
+    },
+    {
+      "text": "фіолетові,",
+      "start": 12.56,
+      "end": 13.62,
+      "probability": 0.9209784388542175
+    },
+    {
+      "text": "а",
+      "start": 13.66,
+      "end": 13.88,
+      "probability": 0.975613534450531
+    },
+    {
+      "text": "10",
+      "start": 13.88,
+      "end": 14.28,
+      "probability": 0.7845950126647949
+    },
+    {
+      "text": "зелених",
+      "start": 14.28,
+      "end": 14.88,
+      "probability": 0.9427723586559296
+    },
+    {
+      "text": "зірок",
+      "start": 14.88,
+      "end": 15.28,
+      "probability": 0.9262546300888062
+    },
+    {
+      "text": "позначають",
+      "start": 15.28,
+      "end": 16.16,
+      "probability": 0.7551704247792562
+    },
+    {
+      "text": "10",
+      "start": 16.16,
+      "end": 16.6,
+      "probability": 0.9137859344482422
+    },
+    {
+      "text": "парафій",
+      "start": 16.6,
+      "end": 17.22,
+      "probability": 0.9286175966262817
+    },
+    {
+      "text": "острова.",
+      "start": 17.22,
+      "end": 17.76,
+      "probability": 0.9393464028835297
+    },
+    {
+      "text": "Не",
+      "start": 18.4,
+      "end": 18.62,
+      "probability": 0.8188859820365906
+    },
+    {
+      "text": "плутай",
+      "start": 18.62,
+      "end": 19.06,
+      "probability": 0.8559453884760538
+    },
+    {
+      "text": "Домініку",
+      "start": 19.06,
+      "end": 19.64,
+      "probability": 0.8696479558944702
+    },
+    {
+      "text": "з",
+      "start": 19.64,
+      "end": 20.02,
+      "probability": 0.9643657803535461
+    },
+    {
+      "text": "Доміниканською",
+      "start": 20.02,
+      "end": 20.86,
+      "probability": 0.8577894307672977
+    },
+    {
+      "text": "Республікою.",
+      "start": 20.86,
+      "end": 21.6,
+      "probability": 0.9177487322262355
+    },
+    {
+      "text": "Це",
+      "start": 22.04,
+      "end": 22.26,
+      "probability": 0.970237135887146
+    },
+    {
+      "text": "різні",
+      "start": 22.26,
+      "end": 22.64,
+      "probability": 0.9954669078191122
+    },
+    {
+      "text": "держави",
+      "start": 22.64,
+      "end": 23.32,
+      "probability": 0.9977624615033468
+    },
+    {
+      "text": "зі",
+      "start": 23.32,
+      "end": 23.72,
+      "probability": 0.8596176207065582
+    },
+    {
+      "text": "схожими",
+      "start": 23.72,
+      "end": 24.22,
+      "probability": 0.993449330329895
+    },
+    {
+      "text": "назвами.",
+      "start": 24.22,
+      "end": 24.72,
+      "probability": 0.9801609516143799
+    },
+    {
+      "text": "Покажи",
+      "start": 25.24,
+      "end": 25.72,
+      "probability": 0.9732752641042074
+    },
+    {
+      "text": "тому,",
+      "start": 25.72,
+      "end": 26.02,
+      "probability": 0.9841280579566956
+    },
+    {
+      "text": "хто",
+      "start": 26.38,
+      "end": 26.72,
+      "probability": 0.9975771307945251
+    },
+    {
+      "text": "їх",
+      "start": 26.72,
+      "end": 26.88,
+      "probability": 0.9985623955726624
+    },
+    {
+      "text": "плутає.",
+      "start": 26.88,
+      "end": 27.42,
+      "probability": 0.8934892018636068
+    }
+  ],
+  "captions": [
+    {
+      "text": "Фіолетовий",
+      "startMs": 0.0,
+      "endMs": 1300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 1300.0,
+      "endMs": 1540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " прапорі?",
+      "startMs": 1540.0,
+      "endMs": 2780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Яка",
+      "startMs": 2780.0,
+      "endMs": 3240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " країна",
+      "startMs": 3240.0,
+      "endMs": 3840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " розмістила",
+      "startMs": 3840.0,
+      "endMs": 4520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 4520.0,
+      "endMs": 4640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " центрі",
+      "startMs": 4640.0,
+      "endMs": 5080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " свого",
+      "startMs": 5080.0,
+      "endMs": 5300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " прапора",
+      "startMs": 5300.0,
+      "endMs": 5840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " цього",
+      "startMs": 5840.0,
+      "endMs": 6420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " незвичного",
+      "startMs": 6420.0,
+      "endMs": 7100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " папугу?",
+      "startMs": 7100.0,
+      "endMs": 8360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Домініка.",
+      "startMs": 8360.0,
+      "endMs": 9840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Це",
+      "startMs": 9840.0,
+      "endMs": 10120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " папуга",
+      "startMs": 10120.0,
+      "endMs": 10640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сіссеру.",
+      "startMs": 10640.0,
+      "endMs": 11900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Його",
+      "startMs": 11900.0,
+      "endMs": 12160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " груди",
+      "startMs": 12160.0,
+      "endMs": 12560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " фіолетові,",
+      "startMs": 12560.0,
+      "endMs": 13660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " а",
+      "startMs": 13660.0,
+      "endMs": 13880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " десять",
+      "startMs": 13880.0,
+      "endMs": 14280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " зелених",
+      "startMs": 14280.0,
+      "endMs": 14880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " зірок",
+      "startMs": 14880.0,
+      "endMs": 15280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " позначають",
+      "startMs": 15280.0,
+      "endMs": 16160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " десять",
+      "startMs": 16160.0,
+      "endMs": 16600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " парафій",
+      "startMs": 16600.0,
+      "endMs": 17220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " острова.",
+      "startMs": 17220.0,
+      "endMs": 18400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Не",
+      "startMs": 18400.0,
+      "endMs": 18620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " плутай",
+      "startMs": 18620.0,
+      "endMs": 19060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Домініку",
+      "startMs": 19060.0,
+      "endMs": 19640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " з",
+      "startMs": 19640.0,
+      "endMs": 20020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Домініканською",
+      "startMs": 20020.0,
+      "endMs": 20860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Республікою:",
+      "startMs": 20860.0,
+      "endMs": 22040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " це",
+      "startMs": 22040.0,
+      "endMs": 22260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " різні",
+      "startMs": 22260.0,
+      "endMs": 22640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " держави",
+      "startMs": 22640.0,
+      "endMs": 23320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " зі",
+      "startMs": 23320.0,
+      "endMs": 23720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " схожими",
+      "startMs": 23720.0,
+      "endMs": 24220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " назвами.",
+      "startMs": 24220.0,
+      "endMs": 25240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Покажи",
+      "startMs": 25240.0,
+      "endMs": 25720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " тому,",
+      "startMs": 25720.0,
+      "endMs": 26380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " хто",
+      "startMs": 26380.0,
+      "endMs": 26720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " їх",
+      "startMs": 26720.0,
+      "endMs": 26880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " плутає.",
+      "startMs": 26880.0,
+      "endMs": 27570.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 27.7,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

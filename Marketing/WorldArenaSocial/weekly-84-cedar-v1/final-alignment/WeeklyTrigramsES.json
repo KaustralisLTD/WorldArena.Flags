@@ -1,0 +1,714 @@
+{
+  "id": "WeeklyTrigramsES",
+  "source_text": "Esas barras son un código. ¿Los cuatro grupos de barras de la bandera surcoreana son iguales? No. Cada trigrama es distinto. Representan cielo, tierra, agua y fuego. Las líneas continuas y partidas forman combinaciones diferentes alrededor del centro rojo y azul. Cada esquina tiene su significado. Mira otra vez: ¿dónde hay tres líneas continuas?",
+  "transcript": "Esas barras son un código. ¿Los cuatro grupos de barras de la bandera surcoreana son iguales? No. Cada trijama es distinto. Representan cielo, tierra, agua y fuego. Las líneas continuas y partidas forman combinaciones diferentes alrededor del centro rojo y azul. Cada esquina tiene su significado. Mira otra vez dónde hay tres líneas continuas.",
+  "word_similarity": 0.981,
+  "recognized_words": [
+    {
+      "text": "Esas",
+      "start": 0.0,
+      "end": 0.38,
+      "probability": 0.7963074445724487
+    },
+    {
+      "text": "barras",
+      "start": 0.38,
+      "end": 0.76,
+      "probability": 0.9692569673061371
+    },
+    {
+      "text": "son",
+      "start": 0.76,
+      "end": 1.06,
+      "probability": 0.9854745864868164
+    },
+    {
+      "text": "un",
+      "start": 1.06,
+      "end": 1.24,
+      "probability": 0.9966688752174377
+    },
+    {
+      "text": "código.",
+      "start": 1.24,
+      "end": 1.56,
+      "probability": 0.9877830147743225
+    },
+    {
+      "text": "¿Los",
+      "start": 2.32,
+      "end": 2.64,
+      "probability": 0.8823827703793844
+    },
+    {
+      "text": "cuatro",
+      "start": 2.64,
+      "end": 3.04,
+      "probability": 0.7355849146842957
+    },
+    {
+      "text": "grupos",
+      "start": 3.04,
+      "end": 3.38,
+      "probability": 0.9979544878005981
+    },
+    {
+      "text": "de",
+      "start": 3.38,
+      "end": 3.64,
+      "probability": 0.997931718826294
+    },
+    {
+      "text": "barras",
+      "start": 3.64,
+      "end": 4.02,
+      "probability": 0.9859394729137421
+    },
+    {
+      "text": "de",
+      "start": 4.02,
+      "end": 4.28,
+      "probability": 0.9702807664871216
+    },
+    {
+      "text": "la",
+      "start": 4.28,
+      "end": 4.38,
+      "probability": 0.9904547333717346
+    },
+    {
+      "text": "bandera",
+      "start": 4.38,
+      "end": 4.78,
+      "probability": 0.971096009016037
+    },
+    {
+      "text": "surcoreana",
+      "start": 4.78,
+      "end": 5.44,
+      "probability": 0.9695821404457092
+    },
+    {
+      "text": "son",
+      "start": 5.44,
+      "end": 5.86,
+      "probability": 0.92952561378479
+    },
+    {
+      "text": "iguales?",
+      "start": 5.86,
+      "end": 6.4,
+      "probability": 0.9976896047592163
+    },
+    {
+      "text": "No.",
+      "start": 7.1,
+      "end": 7.42,
+      "probability": 0.9295355081558228
+    },
+    {
+      "text": "Cada",
+      "start": 8.1,
+      "end": 8.4,
+      "probability": 0.9811402559280396
+    },
+    {
+      "text": "trijama",
+      "start": 8.4,
+      "end": 8.96,
+      "probability": 0.8651749889055887
+    },
+    {
+      "text": "es",
+      "start": 8.96,
+      "end": 9.34,
+      "probability": 0.9970986843109131
+    },
+    {
+      "text": "distinto.",
+      "start": 9.34,
+      "end": 9.88,
+      "probability": 0.9983631074428558
+    },
+    {
+      "text": "Representan",
+      "start": 10.48,
+      "end": 11.22,
+      "probability": 0.8540827929973602
+    },
+    {
+      "text": "cielo,",
+      "start": 11.22,
+      "end": 11.56,
+      "probability": 0.9922192096710205
+    },
+    {
+      "text": "tierra,",
+      "start": 12.1,
+      "end": 12.3,
+      "probability": 0.996061384677887
+    },
+    {
+      "text": "agua",
+      "start": 12.82,
+      "end": 13.14,
+      "probability": 0.9985272884368896
+    },
+    {
+      "text": "y",
+      "start": 13.14,
+      "end": 13.5,
+      "probability": 0.9278042912483215
+    },
+    {
+      "text": "fuego.",
+      "start": 13.5,
+      "end": 13.78,
+      "probability": 0.9988631010055542
+    },
+    {
+      "text": "Las",
+      "start": 14.52,
+      "end": 14.72,
+      "probability": 0.9958637952804565
+    },
+    {
+      "text": "líneas",
+      "start": 14.72,
+      "end": 15.1,
+      "probability": 0.9959054986635844
+    },
+    {
+      "text": "continuas",
+      "start": 15.1,
+      "end": 15.66,
+      "probability": 0.9952406287193298
+    },
+    {
+      "text": "y",
+      "start": 15.66,
+      "end": 15.78,
+      "probability": 0.9931364059448242
+    },
+    {
+      "text": "partidas",
+      "start": 15.78,
+      "end": 16.2,
+      "probability": 0.9973856210708618
+    },
+    {
+      "text": "forman",
+      "start": 16.2,
+      "end": 17.0,
+      "probability": 0.8882395327091217
+    },
+    {
+      "text": "combinaciones",
+      "start": 17.0,
+      "end": 17.62,
+      "probability": 0.9975555837154388
+    },
+    {
+      "text": "diferentes",
+      "start": 17.62,
+      "end": 18.2,
+      "probability": 0.9987534284591675
+    },
+    {
+      "text": "alrededor",
+      "start": 18.2,
+      "end": 18.84,
+      "probability": 0.9822710156440735
+    },
+    {
+      "text": "del",
+      "start": 18.84,
+      "end": 19.36,
+      "probability": 0.9972935318946838
+    },
+    {
+      "text": "centro",
+      "start": 19.36,
+      "end": 19.66,
+      "probability": 0.9951450228691101
+    },
+    {
+      "text": "rojo",
+      "start": 19.66,
+      "end": 20.16,
+      "probability": 0.9962987005710602
+    },
+    {
+      "text": "y",
+      "start": 20.16,
+      "end": 20.4,
+      "probability": 0.9978233575820923
+    },
+    {
+      "text": "azul.",
+      "start": 20.4,
+      "end": 20.64,
+      "probability": 0.9989942908287048
+    },
+    {
+      "text": "Cada",
+      "start": 21.44,
+      "end": 21.76,
+      "probability": 0.9850800633430481
+    },
+    {
+      "text": "esquina",
+      "start": 21.76,
+      "end": 22.24,
+      "probability": 0.9939503967761993
+    },
+    {
+      "text": "tiene",
+      "start": 22.24,
+      "end": 22.58,
+      "probability": 0.998612642288208
+    },
+    {
+      "text": "su",
+      "start": 22.58,
+      "end": 22.78,
+      "probability": 0.9946111440658569
+    },
+    {
+      "text": "significado.",
+      "start": 22.78,
+      "end": 23.44,
+      "probability": 0.9995749294757843
+    },
+    {
+      "text": "Mira",
+      "start": 24.1,
+      "end": 24.42,
+      "probability": 0.909721851348877
+    },
+    {
+      "text": "otra",
+      "start": 24.42,
+      "end": 24.62,
+      "probability": 0.9983161687850952
+    },
+    {
+      "text": "vez",
+      "start": 24.62,
+      "end": 24.92,
+      "probability": 0.999440610408783
+    },
+    {
+      "text": "dónde",
+      "start": 24.92,
+      "end": 25.74,
+      "probability": 0.09849609434604645
+    },
+    {
+      "text": "hay",
+      "start": 25.74,
+      "end": 26.04,
+      "probability": 0.9982916712760925
+    },
+    {
+      "text": "tres",
+      "start": 26.04,
+      "end": 26.32,
+      "probability": 0.904706597328186
+    },
+    {
+      "text": "líneas",
+      "start": 26.32,
+      "end": 26.76,
+      "probability": 0.998840848604838
+    },
+    {
+      "text": "continuas.",
+      "start": 26.76,
+      "end": 27.3,
+      "probability": 0.9970401525497437
+    }
+  ],
+  "captions": [
+    {
+      "text": "Esas",
+      "startMs": 0.0,
+      "endMs": 380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " barras",
+      "startMs": 380.0,
+      "endMs": 760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " son",
+      "startMs": 760.0,
+      "endMs": 1060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " un",
+      "startMs": 1060.0,
+      "endMs": 1240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " código.",
+      "startMs": 1240.0,
+      "endMs": 2320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Los",
+      "startMs": 2320.0,
+      "endMs": 2640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cuatro",
+      "startMs": 2640.0,
+      "endMs": 3040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " grupos",
+      "startMs": 3040.0,
+      "endMs": 3380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 3380.0,
+      "endMs": 3640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " barras",
+      "startMs": 3640.0,
+      "endMs": 4019.9999999999995,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 4019.9999999999995,
+      "endMs": 4280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 4280.0,
+      "endMs": 4380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " bandera",
+      "startMs": 4380.0,
+      "endMs": 4780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " surcoreana",
+      "startMs": 4780.0,
+      "endMs": 5440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " son",
+      "startMs": 5440.0,
+      "endMs": 5860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " iguales?",
+      "startMs": 5860.0,
+      "endMs": 7100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " No.",
+      "startMs": 7100.0,
+      "endMs": 8100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Cada",
+      "startMs": 8100.0,
+      "endMs": 8400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " trigrama",
+      "startMs": 8400.0,
+      "endMs": 8960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " es",
+      "startMs": 8960.0,
+      "endMs": 9340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " distinto.",
+      "startMs": 9340.0,
+      "endMs": 10480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Representan",
+      "startMs": 10480.0,
+      "endMs": 11220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cielo,",
+      "startMs": 11220.0,
+      "endMs": 12100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tierra,",
+      "startMs": 12100.0,
+      "endMs": 12820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " agua",
+      "startMs": 12820.0,
+      "endMs": 13140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 13140.0,
+      "endMs": 13500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " fuego.",
+      "startMs": 13500.0,
+      "endMs": 14520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Las",
+      "startMs": 14520.0,
+      "endMs": 14720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " líneas",
+      "startMs": 14720.0,
+      "endMs": 15100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " continuas",
+      "startMs": 15100.0,
+      "endMs": 15660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 15660.0,
+      "endMs": 15780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " partidas",
+      "startMs": 15780.0,
+      "endMs": 16200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " forman",
+      "startMs": 16200.0,
+      "endMs": 17000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " combinaciones",
+      "startMs": 17000.0,
+      "endMs": 17620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " diferentes",
+      "startMs": 17620.0,
+      "endMs": 18200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " alrededor",
+      "startMs": 18200.0,
+      "endMs": 18840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " del",
+      "startMs": 18840.0,
+      "endMs": 19360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " centro",
+      "startMs": 19360.0,
+      "endMs": 19660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " rojo",
+      "startMs": 19660.0,
+      "endMs": 20160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 20160.0,
+      "endMs": 20400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " azul.",
+      "startMs": 20400.0,
+      "endMs": 21440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Cada",
+      "startMs": 21440.0,
+      "endMs": 21760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " esquina",
+      "startMs": 21760.0,
+      "endMs": 22240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tiene",
+      "startMs": 22240.0,
+      "endMs": 22580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " su",
+      "startMs": 22580.0,
+      "endMs": 22780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " significado.",
+      "startMs": 22780.0,
+      "endMs": 24100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Mira",
+      "startMs": 24100.0,
+      "endMs": 24420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " otra",
+      "startMs": 24420.0,
+      "endMs": 24620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " vez:",
+      "startMs": 24620.0,
+      "endMs": 24920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿dónde",
+      "startMs": 24920.0,
+      "endMs": 25740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " hay",
+      "startMs": 25740.0,
+      "endMs": 26040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tres",
+      "startMs": 26040.0,
+      "endMs": 26320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " líneas",
+      "startMs": 26320.0,
+      "endMs": 26760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " continuas?",
+      "startMs": 26760.0,
+      "endMs": 27500.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 27.5,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

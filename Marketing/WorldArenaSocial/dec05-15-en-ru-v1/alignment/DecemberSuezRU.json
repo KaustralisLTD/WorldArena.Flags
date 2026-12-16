@@ -1,0 +1,636 @@
+{
+  "id": "DecemberSuezRU",
+  "source_text": "Не Атлантический и Тихий. Какие два моря соединяет Суэцкий канал? Знакомая пара океанов относится к другому месту. Средиземное и Красное. Канал проходит через Суэцкий перешеек в Египте. Из Красного моря корабли идут дальше к Индийскому океану. Но вопрос был о двух концах канала. Не перепутал два знаменитых канала?",
+  "transcript": "не атлантический и тихий. Какие два моря соединяет Суэцкий канал? Знакомая пара океанов относится к другому месту. Средиземная и красная. Канал проходит через Суэцкий перешерик в Египте. Из Красного моря корабли идут дальше к индийскому океану. Но вопрос был о двух концах канала. Не перепутал два знаменитых канала.",
+  "word_similarity": 0.938,
+  "recognized_words": [
+    {
+      "text": "не",
+      "start": 0.0,
+      "end": 0.3,
+      "probability": 0.4991500675678253
+    },
+    {
+      "text": "атлантический",
+      "start": 0.3,
+      "end": 1.36,
+      "probability": 0.8679556608200073
+    },
+    {
+      "text": "и",
+      "start": 1.36,
+      "end": 1.62,
+      "probability": 0.901174008846283
+    },
+    {
+      "text": "тихий.",
+      "start": 1.62,
+      "end": 2.02,
+      "probability": 0.8280651768048605
+    },
+    {
+      "text": "Какие",
+      "start": 2.56,
+      "end": 2.92,
+      "probability": 0.978941798210144
+    },
+    {
+      "text": "два",
+      "start": 2.92,
+      "end": 3.2,
+      "probability": 0.9118216633796692
+    },
+    {
+      "text": "моря",
+      "start": 3.2,
+      "end": 3.66,
+      "probability": 0.9976955652236938
+    },
+    {
+      "text": "соединяет",
+      "start": 3.66,
+      "end": 4.36,
+      "probability": 0.9432252844174703
+    },
+    {
+      "text": "Суэцкий",
+      "start": 4.36,
+      "end": 4.88,
+      "probability": 0.7847709357738495
+    },
+    {
+      "text": "канал?",
+      "start": 4.88,
+      "end": 5.18,
+      "probability": 0.975319504737854
+    },
+    {
+      "text": "Знакомая",
+      "start": 5.94,
+      "end": 6.66,
+      "probability": 0.9797209898630778
+    },
+    {
+      "text": "пара",
+      "start": 6.66,
+      "end": 7.04,
+      "probability": 0.995589941740036
+    },
+    {
+      "text": "океанов",
+      "start": 7.04,
+      "end": 7.54,
+      "probability": 0.9855772852897644
+    },
+    {
+      "text": "относится",
+      "start": 7.54,
+      "end": 8.42,
+      "probability": 0.9563248157501221
+    },
+    {
+      "text": "к",
+      "start": 8.42,
+      "end": 8.58,
+      "probability": 0.9979442954063416
+    },
+    {
+      "text": "другому",
+      "start": 8.58,
+      "end": 9.0,
+      "probability": 0.990222692489624
+    },
+    {
+      "text": "месту.",
+      "start": 9.0,
+      "end": 9.46,
+      "probability": 0.9926469326019287
+    },
+    {
+      "text": "Средиземная",
+      "start": 9.84,
+      "end": 10.72,
+      "probability": 0.9250082850456238
+    },
+    {
+      "text": "и",
+      "start": 10.72,
+      "end": 10.98,
+      "probability": 0.9855278134346008
+    },
+    {
+      "text": "красная.",
+      "start": 10.98,
+      "end": 11.44,
+      "probability": 0.850230485200882
+    },
+    {
+      "text": "Канал",
+      "start": 12.2,
+      "end": 12.62,
+      "probability": 0.9625834822654724
+    },
+    {
+      "text": "проходит",
+      "start": 12.62,
+      "end": 13.1,
+      "probability": 0.9777419865131378
+    },
+    {
+      "text": "через",
+      "start": 13.1,
+      "end": 13.36,
+      "probability": 0.9986565113067627
+    },
+    {
+      "text": "Суэцкий",
+      "start": 13.36,
+      "end": 13.9,
+      "probability": 0.9311312437057495
+    },
+    {
+      "text": "перешерик",
+      "start": 13.9,
+      "end": 14.44,
+      "probability": 0.8283914774656296
+    },
+    {
+      "text": "в",
+      "start": 14.44,
+      "end": 14.56,
+      "probability": 0.9937548637390137
+    },
+    {
+      "text": "Египте.",
+      "start": 14.56,
+      "end": 15.02,
+      "probability": 0.9515213370323181
+    },
+    {
+      "text": "Из",
+      "start": 15.78,
+      "end": 15.96,
+      "probability": 0.9780653119087219
+    },
+    {
+      "text": "Красного",
+      "start": 15.96,
+      "end": 16.44,
+      "probability": 0.9461579918861389
+    },
+    {
+      "text": "моря",
+      "start": 16.44,
+      "end": 16.9,
+      "probability": 0.9959205985069275
+    },
+    {
+      "text": "корабли",
+      "start": 16.9,
+      "end": 17.52,
+      "probability": 0.9228866100311279
+    },
+    {
+      "text": "идут",
+      "start": 17.52,
+      "end": 17.76,
+      "probability": 0.9868859052658081
+    },
+    {
+      "text": "дальше",
+      "start": 17.76,
+      "end": 18.08,
+      "probability": 0.996740996837616
+    },
+    {
+      "text": "к",
+      "start": 18.08,
+      "end": 18.3,
+      "probability": 0.9841493964195251
+    },
+    {
+      "text": "индийскому",
+      "start": 18.3,
+      "end": 18.84,
+      "probability": 0.9100625514984131
+    },
+    {
+      "text": "океану.",
+      "start": 18.84,
+      "end": 19.42,
+      "probability": 0.9941400736570358
+    },
+    {
+      "text": "Но",
+      "start": 20.02,
+      "end": 20.32,
+      "probability": 0.9922250509262085
+    },
+    {
+      "text": "вопрос",
+      "start": 20.32,
+      "end": 20.66,
+      "probability": 0.9954121708869934
+    },
+    {
+      "text": "был",
+      "start": 20.66,
+      "end": 20.92,
+      "probability": 0.9989674091339111
+    },
+    {
+      "text": "о",
+      "start": 20.92,
+      "end": 21.14,
+      "probability": 0.9405473470687866
+    },
+    {
+      "text": "двух",
+      "start": 21.14,
+      "end": 21.36,
+      "probability": 0.9652554988861084
+    },
+    {
+      "text": "концах",
+      "start": 21.36,
+      "end": 21.82,
+      "probability": 0.942020833492279
+    },
+    {
+      "text": "канала.",
+      "start": 21.82,
+      "end": 22.24,
+      "probability": 0.9955157339572906
+    },
+    {
+      "text": "Не",
+      "start": 22.9,
+      "end": 23.12,
+      "probability": 0.9644842147827148
+    },
+    {
+      "text": "перепутал",
+      "start": 23.12,
+      "end": 23.68,
+      "probability": 0.9987699588139852
+    },
+    {
+      "text": "два",
+      "start": 23.68,
+      "end": 23.94,
+      "probability": 0.9024478197097778
+    },
+    {
+      "text": "знаменитых",
+      "start": 23.94,
+      "end": 24.58,
+      "probability": 0.9924650639295578
+    },
+    {
+      "text": "канала.",
+      "start": 24.58,
+      "end": 24.96,
+      "probability": 0.9977913200855255
+    }
+  ],
+  "captions": [
+    {
+      "text": "Не",
+      "startMs": 0.0,
+      "endMs": 300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Атлантический",
+      "startMs": 300.0,
+      "endMs": 1360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 1360.0,
+      "endMs": 1620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Тихий.",
+      "startMs": 1620.0,
+      "endMs": 2560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Какие",
+      "startMs": 2560.0,
+      "endMs": 2920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " два",
+      "startMs": 2920.0,
+      "endMs": 3200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " моря",
+      "startMs": 3200.0,
+      "endMs": 3660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " соединяет",
+      "startMs": 3660.0,
+      "endMs": 4360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Суэцкий",
+      "startMs": 4360.0,
+      "endMs": 4880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " канал?",
+      "startMs": 4880.0,
+      "endMs": 5940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Знакомая",
+      "startMs": 5940.0,
+      "endMs": 6660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " пара",
+      "startMs": 6660.0,
+      "endMs": 7040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " океанов",
+      "startMs": 7040.0,
+      "endMs": 7540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " относится",
+      "startMs": 7540.0,
+      "endMs": 8420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " к",
+      "startMs": 8420.0,
+      "endMs": 8580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " другому",
+      "startMs": 8580.0,
+      "endMs": 9000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " месту.",
+      "startMs": 9000.0,
+      "endMs": 9840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Средиземное",
+      "startMs": 9840.0,
+      "endMs": 10720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 10720.0,
+      "endMs": 10980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Красное.",
+      "startMs": 10980.0,
+      "endMs": 12200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Канал",
+      "startMs": 12200.0,
+      "endMs": 12620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " проходит",
+      "startMs": 12620.0,
+      "endMs": 13100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " через",
+      "startMs": 13100.0,
+      "endMs": 13360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Суэцкий",
+      "startMs": 13360.0,
+      "endMs": 13900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " перешеек",
+      "startMs": 13900.0,
+      "endMs": 14440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 14440.0,
+      "endMs": 14560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Египте.",
+      "startMs": 14560.0,
+      "endMs": 15780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Из",
+      "startMs": 15780.0,
+      "endMs": 15960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Красного",
+      "startMs": 15960.0,
+      "endMs": 16440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " моря",
+      "startMs": 16440.0,
+      "endMs": 16900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " корабли",
+      "startMs": 16900.0,
+      "endMs": 17520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " идут",
+      "startMs": 17520.0,
+      "endMs": 17760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " дальше",
+      "startMs": 17760.0,
+      "endMs": 18080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " к",
+      "startMs": 18080.0,
+      "endMs": 18300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Индийскому",
+      "startMs": 18300.0,
+      "endMs": 18840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " океану.",
+      "startMs": 18840.0,
+      "endMs": 20020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Но",
+      "startMs": 20020.0,
+      "endMs": 20320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вопрос",
+      "startMs": 20320.0,
+      "endMs": 20660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " был",
+      "startMs": 20660.0,
+      "endMs": 20920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " о",
+      "startMs": 20920.0,
+      "endMs": 21140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " двух",
+      "startMs": 21140.0,
+      "endMs": 21360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " концах",
+      "startMs": 21360.0,
+      "endMs": 21820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " канала.",
+      "startMs": 21820.0,
+      "endMs": 22900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Не",
+      "startMs": 22900.0,
+      "endMs": 23120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " перепутал",
+      "startMs": 23120.0,
+      "endMs": 23680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " два",
+      "startMs": 23680.0,
+      "endMs": 23940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " знаменитых",
+      "startMs": 23940.0,
+      "endMs": 24580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " канала?",
+      "startMs": 24580.0,
+      "endMs": 25110.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 25.15,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

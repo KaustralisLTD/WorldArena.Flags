@@ -1,0 +1,572 @@
+{
+  "id": "DecemberMozambiqueChannelRU",
+  "source_text": "У этого промежутка есть имя. Что отделяет Мадагаскар от материковой Африки: Красное море или Мозамбикский пролив? Мозамбикский пролив. Пролив лежит между Мадагаскаром и Мозамбиком, в Индийском океане. Красное море гораздо севернее. Название материкового соседа острова помогает вспомнить ответ. Покажешь пролив на карте без подписей?",
+  "transcript": "У этого промежутка есть имя, что отделяет Мадагаскар от материковой Африки, Красное море или Мозамбикский пролив. Пролив лежит между Мадагаскаром и Мозамбиком в Индийском океане. Красное море гораздо севернее. Название материкового соседа острова помогает вспомнить ответ. Покажешь пролив на карте без подписей.",
+  "word_similarity": 0.977,
+  "recognized_words": [
+    {
+      "text": "У",
+      "start": 0.0,
+      "end": 0.64,
+      "probability": 0.8447518348693848
+    },
+    {
+      "text": "этого",
+      "start": 0.64,
+      "end": 0.94,
+      "probability": 0.9906400442123413
+    },
+    {
+      "text": "промежутка",
+      "start": 0.94,
+      "end": 1.68,
+      "probability": 0.9926415979862213
+    },
+    {
+      "text": "есть",
+      "start": 1.68,
+      "end": 2.16,
+      "probability": 0.9913923740386963
+    },
+    {
+      "text": "имя,",
+      "start": 2.16,
+      "end": 2.94,
+      "probability": 0.9844440817832947
+    },
+    {
+      "text": "что",
+      "start": 3.06,
+      "end": 3.42,
+      "probability": 0.981848955154419
+    },
+    {
+      "text": "отделяет",
+      "start": 3.42,
+      "end": 3.98,
+      "probability": 0.9885614216327667
+    },
+    {
+      "text": "Мадагаскар",
+      "start": 3.98,
+      "end": 4.66,
+      "probability": 0.8928466637929281
+    },
+    {
+      "text": "от",
+      "start": 4.66,
+      "end": 4.88,
+      "probability": 0.9875412583351135
+    },
+    {
+      "text": "материковой",
+      "start": 4.88,
+      "end": 5.48,
+      "probability": 0.8625030517578125
+    },
+    {
+      "text": "Африки,",
+      "start": 5.48,
+      "end": 5.94,
+      "probability": 0.9731138050556183
+    },
+    {
+      "text": "Красное",
+      "start": 6.3,
+      "end": 6.88,
+      "probability": 0.9340327680110931
+    },
+    {
+      "text": "море",
+      "start": 6.88,
+      "end": 7.44,
+      "probability": 0.9937606155872345
+    },
+    {
+      "text": "или",
+      "start": 7.44,
+      "end": 7.84,
+      "probability": 0.9373122453689575
+    },
+    {
+      "text": "Мозамбикский",
+      "start": 7.84,
+      "end": 8.56,
+      "probability": 0.8129173417886099
+    },
+    {
+      "text": "пролив.",
+      "start": 8.56,
+      "end": 8.94,
+      "probability": 0.9319749474525452
+    },
+    {
+      "text": "Пролив",
+      "start": 10.68,
+      "end": 11.64,
+      "probability": 0.7494622270266215
+    },
+    {
+      "text": "лежит",
+      "start": 11.64,
+      "end": 12.04,
+      "probability": 0.9968566298484802
+    },
+    {
+      "text": "между",
+      "start": 12.04,
+      "end": 12.28,
+      "probability": 0.9961349964141846
+    },
+    {
+      "text": "Мадагаскаром",
+      "start": 12.28,
+      "end": 13.16,
+      "probability": 0.9880242262567792
+    },
+    {
+      "text": "и",
+      "start": 13.16,
+      "end": 13.56,
+      "probability": 0.9937326312065125
+    },
+    {
+      "text": "Мозамбиком",
+      "start": 13.56,
+      "end": 14.12,
+      "probability": 0.9892065763473511
+    },
+    {
+      "text": "в",
+      "start": 14.12,
+      "end": 14.74,
+      "probability": 0.7929174304008484
+    },
+    {
+      "text": "Индийском",
+      "start": 14.74,
+      "end": 15.24,
+      "probability": 0.9531326740980148
+    },
+    {
+      "text": "океане.",
+      "start": 15.24,
+      "end": 15.68,
+      "probability": 0.9837570786476135
+    },
+    {
+      "text": "Красное",
+      "start": 16.32,
+      "end": 16.82,
+      "probability": 0.9918589293956757
+    },
+    {
+      "text": "море",
+      "start": 16.82,
+      "end": 17.24,
+      "probability": 0.9991383850574493
+    },
+    {
+      "text": "гораздо",
+      "start": 17.24,
+      "end": 17.62,
+      "probability": 0.7039187550544739
+    },
+    {
+      "text": "севернее.",
+      "start": 17.62,
+      "end": 18.38,
+      "probability": 0.9444224238395691
+    },
+    {
+      "text": "Название",
+      "start": 19.08,
+      "end": 19.52,
+      "probability": 0.9746468961238861
+    },
+    {
+      "text": "материкового",
+      "start": 19.52,
+      "end": 20.24,
+      "probability": 0.881048858165741
+    },
+    {
+      "text": "соседа",
+      "start": 20.24,
+      "end": 20.68,
+      "probability": 0.9729931155840555
+    },
+    {
+      "text": "острова",
+      "start": 20.68,
+      "end": 21.12,
+      "probability": 0.8988313972949982
+    },
+    {
+      "text": "помогает",
+      "start": 21.12,
+      "end": 21.98,
+      "probability": 0.9901313185691833
+    },
+    {
+      "text": "вспомнить",
+      "start": 21.98,
+      "end": 22.42,
+      "probability": 0.9983744223912557
+    },
+    {
+      "text": "ответ.",
+      "start": 22.42,
+      "end": 22.74,
+      "probability": 0.9982794523239136
+    },
+    {
+      "text": "Покажешь",
+      "start": 23.4,
+      "end": 23.88,
+      "probability": 0.9873724281787872
+    },
+    {
+      "text": "пролив",
+      "start": 23.88,
+      "end": 24.2,
+      "probability": 0.9896697203318278
+    },
+    {
+      "text": "на",
+      "start": 24.2,
+      "end": 24.36,
+      "probability": 0.9967448711395264
+    },
+    {
+      "text": "карте",
+      "start": 24.36,
+      "end": 24.68,
+      "probability": 0.9720695614814758
+    },
+    {
+      "text": "без",
+      "start": 24.68,
+      "end": 24.84,
+      "probability": 0.9676914811134338
+    },
+    {
+      "text": "подписей.",
+      "start": 24.84,
+      "end": 25.36,
+      "probability": 0.9976150989532471
+    }
+  ],
+  "captions": [
+    {
+      "text": "У",
+      "startMs": 0.0,
+      "endMs": 640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " этого",
+      "startMs": 640.0,
+      "endMs": 940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " промежутка",
+      "startMs": 940.0,
+      "endMs": 1680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " есть",
+      "startMs": 1680.0,
+      "endMs": 2160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " имя.",
+      "startMs": 2160.0,
+      "endMs": 3060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Что",
+      "startMs": 3060.0,
+      "endMs": 3420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " отделяет",
+      "startMs": 3420.0,
+      "endMs": 3980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Мадагаскар",
+      "startMs": 3980.0,
+      "endMs": 4660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " от",
+      "startMs": 4660.0,
+      "endMs": 4880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " материковой",
+      "startMs": 4880.0,
+      "endMs": 5480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Африки:",
+      "startMs": 5480.0,
+      "endMs": 6300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Красное",
+      "startMs": 6300.0,
+      "endMs": 6880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " море",
+      "startMs": 6880.0,
+      "endMs": 7440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " или",
+      "startMs": 7440.0,
+      "endMs": 7573.333333333333,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Мозамбикский",
+      "startMs": 7573.333333333333,
+      "endMs": 7706.666666666667,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " пролив?",
+      "startMs": 7706.666666666667,
+      "endMs": 7840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Мозамбикский",
+      "startMs": 7840.0,
+      "endMs": 8560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " пролив.",
+      "startMs": 8560.0,
+      "endMs": 10680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Пролив",
+      "startMs": 10680.0,
+      "endMs": 11640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " лежит",
+      "startMs": 11640.0,
+      "endMs": 12040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " между",
+      "startMs": 12040.0,
+      "endMs": 12280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Мадагаскаром",
+      "startMs": 12280.0,
+      "endMs": 13160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 13160.0,
+      "endMs": 13560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Мозамбиком,",
+      "startMs": 13560.0,
+      "endMs": 14120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 14120.0,
+      "endMs": 14740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Индийском",
+      "startMs": 14740.0,
+      "endMs": 15240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " океане.",
+      "startMs": 15240.0,
+      "endMs": 16320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Красное",
+      "startMs": 16320.0,
+      "endMs": 16820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " море",
+      "startMs": 16820.0,
+      "endMs": 17240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " гораздо",
+      "startMs": 17240.0,
+      "endMs": 17620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " севернее.",
+      "startMs": 17620.0,
+      "endMs": 19080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Название",
+      "startMs": 19080.0,
+      "endMs": 19520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " материкового",
+      "startMs": 19520.0,
+      "endMs": 20240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " соседа",
+      "startMs": 20240.0,
+      "endMs": 20680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " острова",
+      "startMs": 20680.0,
+      "endMs": 21120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " помогает",
+      "startMs": 21120.0,
+      "endMs": 21980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вспомнить",
+      "startMs": 21980.0,
+      "endMs": 22420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ответ.",
+      "startMs": 22420.0,
+      "endMs": 23400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Покажешь",
+      "startMs": 23400.0,
+      "endMs": 23880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " пролив",
+      "startMs": 23880.0,
+      "endMs": 24200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 24200.0,
+      "endMs": 24360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " карте",
+      "startMs": 24360.0,
+      "endMs": 24680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " без",
+      "startMs": 24680.0,
+      "endMs": 24840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " подписей?",
+      "startMs": 24840.0,
+      "endMs": 25800.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 25.8,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

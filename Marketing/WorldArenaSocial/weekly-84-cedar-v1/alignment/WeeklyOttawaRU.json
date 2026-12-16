@@ -1,0 +1,597 @@
+{
+  "id": "WeeklyOttawaRU",
+  "source_text": "Торонто — это ловушка. Столица Канады: Торонто, Оттава или Монреаль? Правильный ответ — Оттава. Она находится в Онтарио, у реки Оттавы, напротив Квебека. А Торонто — столица самой провинции Онтарио. Город может быть столицей региона, но не всей страны. Вот где спрятан подвох. Ты тоже смешал два уровня?",
+  "transcript": "Таронта это ловушка, столица Канады, Таронта, Атава или Монреаль. Правильный ответ, Атава. Она находится в Антарию у реки Атавы напротив Квебека, а Таронта столица самой провинции Антарию. Город может быть столица региона, но не всей страны. Вот где спрятан подвох. Ты тоже смешал два уровня.",
+  "word_similarity": 0.8,
+  "recognized_words": [
+    {
+      "text": "Таронта",
+      "start": 0.0,
+      "end": 0.72,
+      "probability": 0.6814378798007965
+    },
+    {
+      "text": "это",
+      "start": 0.72,
+      "end": 1.34,
+      "probability": 0.21012240648269653
+    },
+    {
+      "text": "ловушка,",
+      "start": 1.34,
+      "end": 2.08,
+      "probability": 0.9086174567540487
+    },
+    {
+      "text": "столица",
+      "start": 2.5,
+      "end": 3.04,
+      "probability": 0.9833064079284668
+    },
+    {
+      "text": "Канады,",
+      "start": 3.04,
+      "end": 3.52,
+      "probability": 0.9651331007480621
+    },
+    {
+      "text": "Таронта,",
+      "start": 3.66,
+      "end": 4.24,
+      "probability": 0.977839007973671
+    },
+    {
+      "text": "Атава",
+      "start": 4.46,
+      "end": 4.98,
+      "probability": 0.6845851168036461
+    },
+    {
+      "text": "или",
+      "start": 4.98,
+      "end": 5.24,
+      "probability": 0.7861199378967285
+    },
+    {
+      "text": "Монреаль.",
+      "start": 5.24,
+      "end": 5.74,
+      "probability": 0.8729760646820068
+    },
+    {
+      "text": "Правильный",
+      "start": 6.04,
+      "end": 6.58,
+      "probability": 0.9859357476234436
+    },
+    {
+      "text": "ответ,",
+      "start": 6.58,
+      "end": 6.84,
+      "probability": 0.997600257396698
+    },
+    {
+      "text": "Атава.",
+      "start": 7.32,
+      "end": 7.84,
+      "probability": 0.9091954678297043
+    },
+    {
+      "text": "Она",
+      "start": 8.32,
+      "end": 8.52,
+      "probability": 0.9922101497650146
+    },
+    {
+      "text": "находится",
+      "start": 8.52,
+      "end": 8.94,
+      "probability": 0.9929758310317993
+    },
+    {
+      "text": "в",
+      "start": 8.94,
+      "end": 9.14,
+      "probability": 0.9973605275154114
+    },
+    {
+      "text": "Антарию",
+      "start": 9.14,
+      "end": 9.62,
+      "probability": 0.8786105513572693
+    },
+    {
+      "text": "у",
+      "start": 9.62,
+      "end": 10.02,
+      "probability": 0.48735055327415466
+    },
+    {
+      "text": "реки",
+      "start": 10.02,
+      "end": 10.28,
+      "probability": 0.8941034376621246
+    },
+    {
+      "text": "Атавы",
+      "start": 10.28,
+      "end": 10.8,
+      "probability": 0.9490918070077896
+    },
+    {
+      "text": "напротив",
+      "start": 10.8,
+      "end": 11.58,
+      "probability": 0.848872721195221
+    },
+    {
+      "text": "Квебека,",
+      "start": 11.58,
+      "end": 12.12,
+      "probability": 0.8433906435966492
+    },
+    {
+      "text": "а",
+      "start": 12.58,
+      "end": 12.76,
+      "probability": 0.8278903961181641
+    },
+    {
+      "text": "Таронта",
+      "start": 12.76,
+      "end": 13.22,
+      "probability": 0.991005152463913
+    },
+    {
+      "text": "столица",
+      "start": 13.22,
+      "end": 14.0,
+      "probability": 0.7304426928361257
+    },
+    {
+      "text": "самой",
+      "start": 14.0,
+      "end": 14.34,
+      "probability": 0.9367874264717102
+    },
+    {
+      "text": "провинции",
+      "start": 14.34,
+      "end": 14.9,
+      "probability": 0.9643232623736063
+    },
+    {
+      "text": "Антарию.",
+      "start": 14.9,
+      "end": 15.58,
+      "probability": 0.8897693157196045
+    },
+    {
+      "text": "Город",
+      "start": 15.98,
+      "end": 16.48,
+      "probability": 0.9869154890378317
+    },
+    {
+      "text": "может",
+      "start": 16.48,
+      "end": 16.94,
+      "probability": 0.9685344099998474
+    },
+    {
+      "text": "быть",
+      "start": 16.94,
+      "end": 17.2,
+      "probability": 0.9996598958969116
+    },
+    {
+      "text": "столица",
+      "start": 17.2,
+      "end": 17.62,
+      "probability": 0.7856066028277079
+    },
+    {
+      "text": "региона,",
+      "start": 17.62,
+      "end": 18.22,
+      "probability": 0.8639805118242899
+    },
+    {
+      "text": "но",
+      "start": 18.46,
+      "end": 18.7,
+      "probability": 0.9971869587898254
+    },
+    {
+      "text": "не",
+      "start": 18.7,
+      "end": 18.84,
+      "probability": 0.9967767596244812
+    },
+    {
+      "text": "всей",
+      "start": 18.84,
+      "end": 19.06,
+      "probability": 0.9486653208732605
+    },
+    {
+      "text": "страны.",
+      "start": 19.06,
+      "end": 19.54,
+      "probability": 0.9982583522796631
+    },
+    {
+      "text": "Вот",
+      "start": 20.02,
+      "end": 20.16,
+      "probability": 0.9888043999671936
+    },
+    {
+      "text": "где",
+      "start": 20.16,
+      "end": 20.4,
+      "probability": 0.7141603827476501
+    },
+    {
+      "text": "спрятан",
+      "start": 20.4,
+      "end": 20.86,
+      "probability": 0.9902579933404922
+    },
+    {
+      "text": "подвох.",
+      "start": 20.86,
+      "end": 21.34,
+      "probability": 0.986611008644104
+    },
+    {
+      "text": "Ты",
+      "start": 21.72,
+      "end": 21.88,
+      "probability": 0.977982759475708
+    },
+    {
+      "text": "тоже",
+      "start": 21.88,
+      "end": 22.2,
+      "probability": 0.9915381669998169
+    },
+    {
+      "text": "смешал",
+      "start": 22.2,
+      "end": 22.72,
+      "probability": 0.9956551194190979
+    },
+    {
+      "text": "два",
+      "start": 22.72,
+      "end": 22.94,
+      "probability": 0.9405159950256348
+    },
+    {
+      "text": "уровня.",
+      "start": 22.94,
+      "end": 23.4,
+      "probability": 0.9980630576610565
+    }
+  ],
+  "captions": [
+    {
+      "text": "Торонто",
+      "startMs": 0.0,
+      "endMs": 720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " это",
+      "startMs": 720.0,
+      "endMs": 1340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ловушка.",
+      "startMs": 1340.0,
+      "endMs": 2500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Столица",
+      "startMs": 2500.0,
+      "endMs": 3040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Канады:",
+      "startMs": 3040.0,
+      "endMs": 3660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Торонто,",
+      "startMs": 3660.0,
+      "endMs": 4320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Оттава",
+      "startMs": 4320.0,
+      "endMs": 4980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " или",
+      "startMs": 4980.0,
+      "endMs": 5240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Монреаль?",
+      "startMs": 5240.0,
+      "endMs": 6040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Правильный",
+      "startMs": 6040.0,
+      "endMs": 6580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ответ",
+      "startMs": 6580.0,
+      "endMs": 7320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Оттава.",
+      "startMs": 7320.0,
+      "endMs": 8320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Она",
+      "startMs": 8320.0,
+      "endMs": 8520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " находится",
+      "startMs": 8520.0,
+      "endMs": 8940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 8940.0,
+      "endMs": 9140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Онтарио,",
+      "startMs": 9140.0,
+      "endMs": 9620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " у",
+      "startMs": 9620.0,
+      "endMs": 10020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " реки",
+      "startMs": 10020.0,
+      "endMs": 10280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Оттавы,",
+      "startMs": 10280.0,
+      "endMs": 10800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " напротив",
+      "startMs": 10800.0,
+      "endMs": 11580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Квебека.",
+      "startMs": 11580.0,
+      "endMs": 12580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " А",
+      "startMs": 12580.0,
+      "endMs": 12760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Торонто",
+      "startMs": 12760.0,
+      "endMs": 13220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столица",
+      "startMs": 13220.0,
+      "endMs": 14000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " самой",
+      "startMs": 14000.0,
+      "endMs": 14340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " провинции",
+      "startMs": 14340.0,
+      "endMs": 14900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Онтарио.",
+      "startMs": 14900.0,
+      "endMs": 15980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Город",
+      "startMs": 15980.0,
+      "endMs": 16480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " может",
+      "startMs": 16480.0,
+      "endMs": 16940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " быть",
+      "startMs": 16940.0,
+      "endMs": 17200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столицей",
+      "startMs": 17200.0,
+      "endMs": 17620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " региона,",
+      "startMs": 17620.0,
+      "endMs": 18460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " но",
+      "startMs": 18460.0,
+      "endMs": 18700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 18700.0,
+      "endMs": 18840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " всей",
+      "startMs": 18840.0,
+      "endMs": 19060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " страны.",
+      "startMs": 19060.0,
+      "endMs": 20020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Вот",
+      "startMs": 20020.0,
+      "endMs": 20160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " где",
+      "startMs": 20160.0,
+      "endMs": 20400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " спрятан",
+      "startMs": 20400.0,
+      "endMs": 20860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " подвох.",
+      "startMs": 20860.0,
+      "endMs": 21720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ты",
+      "startMs": 21720.0,
+      "endMs": 21880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " тоже",
+      "startMs": 21880.0,
+      "endMs": 22200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " смешал",
+      "startMs": 22200.0,
+      "endMs": 22720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " два",
+      "startMs": 22720.0,
+      "endMs": 22940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " уровня?",
+      "startMs": 22940.0,
+      "endMs": 23549.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 23.6,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

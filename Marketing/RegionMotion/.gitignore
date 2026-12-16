@@ -1,0 +1,27 @@
+node_modules
+dist
+.DS_Store
+.env
+
+# Ignore the output video from Git but not videos you import into src/.
+out
+
+# Local credentials and exported videos
+.env.*
+*.mp4
+*.mov
+
+# Narration and original soundtracks used by the compositions
+!/public/**/*.wav
+
+# Superseded takes not used by the discovery compositions
+/public/discovery-voice/DiscoveryVoiceBledRU-[0-4].wav
+/public/discovery-voice/DiscoveryVoiceBledUK-[0-4].wav
+/public/discovery-voice/DiscoveryVoiceBorderRU-[0-4]-r2.wav
+/public/discovery-voice/DiscoveryVoiceBorderUK-[0-4].wav
+/public/discovery-voice/DiscoveryVoiceJamaicaRU-[0-4]-r2.wav
+/public/discovery-voice/DiscoveryVoiceJamaicaUK-[0-4].wav
+/public/discovery-voice/DiscoveryVoiceLatitudeRU-[0-4]-r2.wav
+/public/discovery-voice/DiscoveryVoiceLatitudeUK-[0-4].wav
+/public/discovery-voice/DiscoveryVoiceNameRU-[0-4]-r2.wav
+/public/discovery-voice/DiscoveryVoiceNameUK-[0-4].wav

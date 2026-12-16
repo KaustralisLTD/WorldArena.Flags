@@ -1,0 +1,783 @@
+{
+  "id": "DiscoveryCedarLatitudeES",
+  "source_text": "¡¿Roma está más al norte?! ¿Que Nueva York? Elige antes de que aparezcan las líneas. Sí. Roma está cerca de los cuarenta y dos grados norte; Nueva York, cuarenta y uno. Más exactamente: cuarenta y uno coma nueve y cuarenta coma siete. La latitud norte mayor gana. El clima de una ciudad puede despistarte. ¿Elegiste Nueva York? Compártelo con tu rival en geografía.",
+  "transcript": "¿Roma está más al norte que Nueva York? Elige antes de que aparezcan las líneas. Sí, Roma está cerca de los 42 grados norte, Nueva York 41. Más exactamente 41 ,9 y 40 ,7. La latitud norte mayor gana. El clima de una ciudad puede despistarte. ¿Elegiste Nueva York? Compártelo con tu rival en geografía.",
+  "word_similarity": 0.831,
+  "recognized_words": [
+    {
+      "text": "¿Roma",
+      "start": 0.0,
+      "end": 0.86,
+      "probability": 0.7405598759651184
+    },
+    {
+      "text": "está",
+      "start": 0.86,
+      "end": 1.16,
+      "probability": 0.9834743142127991
+    },
+    {
+      "text": "más",
+      "start": 1.16,
+      "end": 1.46,
+      "probability": 0.9943228960037231
+    },
+    {
+      "text": "al",
+      "start": 1.46,
+      "end": 1.64,
+      "probability": 0.9964709281921387
+    },
+    {
+      "text": "norte",
+      "start": 1.64,
+      "end": 1.94,
+      "probability": 0.9689075946807861
+    },
+    {
+      "text": "que",
+      "start": 1.94,
+      "end": 2.42,
+      "probability": 0.9746025800704956
+    },
+    {
+      "text": "Nueva",
+      "start": 2.42,
+      "end": 2.68,
+      "probability": 0.9895549118518829
+    },
+    {
+      "text": "York?",
+      "start": 2.68,
+      "end": 2.98,
+      "probability": 0.9995586276054382
+    },
+    {
+      "text": "Elige",
+      "start": 3.66,
+      "end": 4.0,
+      "probability": 0.9111790359020233
+    },
+    {
+      "text": "antes",
+      "start": 4.0,
+      "end": 4.4,
+      "probability": 0.992893397808075
+    },
+    {
+      "text": "de",
+      "start": 4.4,
+      "end": 4.6,
+      "probability": 0.9759668707847595
+    },
+    {
+      "text": "que",
+      "start": 4.6,
+      "end": 4.7,
+      "probability": 0.9994840621948242
+    },
+    {
+      "text": "aparezcan",
+      "start": 4.7,
+      "end": 5.12,
+      "probability": 0.9893697698911031
+    },
+    {
+      "text": "las",
+      "start": 5.12,
+      "end": 5.3,
+      "probability": 0.9940027594566345
+    },
+    {
+      "text": "líneas.",
+      "start": 5.3,
+      "end": 5.74,
+      "probability": 0.9131974379221598
+    },
+    {
+      "text": "Sí,",
+      "start": 6.32,
+      "end": 6.68,
+      "probability": 0.8084032535552979
+    },
+    {
+      "text": "Roma",
+      "start": 7.18,
+      "end": 7.46,
+      "probability": 0.9058957099914551
+    },
+    {
+      "text": "está",
+      "start": 7.46,
+      "end": 7.7,
+      "probability": 0.9927218556404114
+    },
+    {
+      "text": "cerca",
+      "start": 7.7,
+      "end": 8.02,
+      "probability": 0.9934853911399841
+    },
+    {
+      "text": "de",
+      "start": 8.02,
+      "end": 8.18,
+      "probability": 0.9990085959434509
+    },
+    {
+      "text": "los",
+      "start": 8.18,
+      "end": 8.32,
+      "probability": 0.9953951239585876
+    },
+    {
+      "text": "42",
+      "start": 8.32,
+      "end": 8.78,
+      "probability": 0.9843708872795105
+    },
+    {
+      "text": "grados",
+      "start": 8.78,
+      "end": 9.24,
+      "probability": 0.8154014348983765
+    },
+    {
+      "text": "norte,",
+      "start": 9.24,
+      "end": 9.5,
+      "probability": 0.9834975004196167
+    },
+    {
+      "text": "Nueva",
+      "start": 10.06,
+      "end": 10.32,
+      "probability": 0.995544970035553
+    },
+    {
+      "text": "York",
+      "start": 10.32,
+      "end": 10.6,
+      "probability": 0.9987353682518005
+    },
+    {
+      "text": "41.",
+      "start": 10.6,
+      "end": 11.3,
+      "probability": 0.7118133306503296
+    },
+    {
+      "text": "Más",
+      "start": 12.14,
+      "end": 12.44,
+      "probability": 0.9582344889640808
+    },
+    {
+      "text": "exactamente",
+      "start": 12.44,
+      "end": 12.82,
+      "probability": 0.9980859756469727
+    },
+    {
+      "text": "41",
+      "start": 12.82,
+      "end": 14.02,
+      "probability": 0.7021873593330383
+    },
+    {
+      "text": ",9",
+      "start": 14.02,
+      "end": 14.56,
+      "probability": 0.8698968589305878
+    },
+    {
+      "text": "y",
+      "start": 14.56,
+      "end": 15.2,
+      "probability": 0.9504510760307312
+    },
+    {
+      "text": "40",
+      "start": 15.2,
+      "end": 15.6,
+      "probability": 0.9935310482978821
+    },
+    {
+      "text": ",7.",
+      "start": 15.6,
+      "end": 16.1,
+      "probability": 0.9944975078105927
+    },
+    {
+      "text": "La",
+      "start": 16.72,
+      "end": 16.94,
+      "probability": 0.9721149206161499
+    },
+    {
+      "text": "latitud",
+      "start": 16.94,
+      "end": 17.3,
+      "probability": 0.9604639112949371
+    },
+    {
+      "text": "norte",
+      "start": 17.3,
+      "end": 17.64,
+      "probability": 0.9919242262840271
+    },
+    {
+      "text": "mayor",
+      "start": 17.64,
+      "end": 17.98,
+      "probability": 0.9765692949295044
+    },
+    {
+      "text": "gana.",
+      "start": 17.98,
+      "end": 18.24,
+      "probability": 0.9713104963302612
+    },
+    {
+      "text": "El",
+      "start": 18.86,
+      "end": 19.06,
+      "probability": 0.9912266135215759
+    },
+    {
+      "text": "clima",
+      "start": 19.06,
+      "end": 19.36,
+      "probability": 0.9969573020935059
+    },
+    {
+      "text": "de",
+      "start": 19.36,
+      "end": 19.48,
+      "probability": 0.9994798302650452
+    },
+    {
+      "text": "una",
+      "start": 19.48,
+      "end": 19.58,
+      "probability": 0.9965233206748962
+    },
+    {
+      "text": "ciudad",
+      "start": 19.58,
+      "end": 19.9,
+      "probability": 0.999526858329773
+    },
+    {
+      "text": "puede",
+      "start": 19.9,
+      "end": 20.4,
+      "probability": 0.9890479445457458
+    },
+    {
+      "text": "despistarte.",
+      "start": 20.4,
+      "end": 21.04,
+      "probability": 0.9855988820393881
+    },
+    {
+      "text": "¿Elegiste",
+      "start": 21.7,
+      "end": 22.14,
+      "probability": 0.8590231388807297
+    },
+    {
+      "text": "Nueva",
+      "start": 22.14,
+      "end": 22.4,
+      "probability": 0.9981801211833954
+    },
+    {
+      "text": "York?",
+      "start": 22.4,
+      "end": 22.7,
+      "probability": 0.9986162185668945
+    },
+    {
+      "text": "Compártelo",
+      "start": 23.14,
+      "end": 23.72,
+      "probability": 0.9702213108539581
+    },
+    {
+      "text": "con",
+      "start": 23.72,
+      "end": 23.92,
+      "probability": 0.9981028437614441
+    },
+    {
+      "text": "tu",
+      "start": 23.92,
+      "end": 24.04,
+      "probability": 0.9887306094169617
+    },
+    {
+      "text": "rival",
+      "start": 24.04,
+      "end": 24.26,
+      "probability": 0.9990541338920593
+    },
+    {
+      "text": "en",
+      "start": 24.26,
+      "end": 24.4,
+      "probability": 0.9876502156257629
+    },
+    {
+      "text": "geografía.",
+      "start": 24.4,
+      "end": 24.92,
+      "probability": 0.9589767456054688
+    }
+  ],
+  "captions": [
+    {
+      "text": "¡¿Roma",
+      "startMs": 0.0,
+      "endMs": 860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " está",
+      "startMs": 860.0,
+      "endMs": 1160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " más",
+      "startMs": 1160.0,
+      "endMs": 1460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " al",
+      "startMs": 1460.0,
+      "endMs": 1640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " norte?!",
+      "startMs": 1640.0,
+      "endMs": 1940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Que",
+      "startMs": 1940.0,
+      "endMs": 2420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Nueva",
+      "startMs": 2420.0,
+      "endMs": 2680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " York?",
+      "startMs": 2680.0,
+      "endMs": 3660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Elige",
+      "startMs": 3660.0,
+      "endMs": 4000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " antes",
+      "startMs": 4000.0,
+      "endMs": 4400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 4400.0,
+      "endMs": 4600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " que",
+      "startMs": 4600.0,
+      "endMs": 4700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " aparezcan",
+      "startMs": 4700.0,
+      "endMs": 5120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " las",
+      "startMs": 5120.0,
+      "endMs": 5300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " líneas.",
+      "startMs": 5300.0,
+      "endMs": 6320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Sí.",
+      "startMs": 6320.0,
+      "endMs": 7180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Roma",
+      "startMs": 7180.0,
+      "endMs": 7460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " está",
+      "startMs": 7460.0,
+      "endMs": 7700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cerca",
+      "startMs": 7700.0,
+      "endMs": 8020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 8020.0,
+      "endMs": 8180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " los",
+      "startMs": 8180.0,
+      "endMs": 8320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cuarenta",
+      "startMs": 8320.0,
+      "endMs": 8473.333333333332,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 8473.333333333332,
+      "endMs": 8626.666666666666,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " dos",
+      "startMs": 8626.666666666666,
+      "endMs": 8780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " grados",
+      "startMs": 8780.0,
+      "endMs": 9240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " norte;",
+      "startMs": 9240.0,
+      "endMs": 10060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Nueva",
+      "startMs": 10060.0,
+      "endMs": 10320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " York,",
+      "startMs": 10320.0,
+      "endMs": 10600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cuarenta",
+      "startMs": 10600.0,
+      "endMs": 10833.333333333334,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 10833.333333333334,
+      "endMs": 11066.666666666666,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " uno.",
+      "startMs": 11066.666666666666,
+      "endMs": 12140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Más",
+      "startMs": 12140.0,
+      "endMs": 12440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " exactamente:",
+      "startMs": 12440.0,
+      "endMs": 12820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cuarenta",
+      "startMs": 12820.0,
+      "endMs": 14560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 14560.0,
+      "endMs": 15200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " uno",
+      "startMs": 15200.0,
+      "endMs": 15328.571428571428,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " coma",
+      "startMs": 15328.571428571428,
+      "endMs": 15457.142857142857,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " nueve",
+      "startMs": 15457.142857142857,
+      "endMs": 15585.714285714286,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 15585.714285714286,
+      "endMs": 15714.285714285716,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cuarenta",
+      "startMs": 15714.285714285716,
+      "endMs": 15842.857142857143,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " coma",
+      "startMs": 15842.857142857143,
+      "endMs": 15971.428571428572,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " siete.",
+      "startMs": 15971.428571428572,
+      "endMs": 16720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " La",
+      "startMs": 16720.0,
+      "endMs": 16940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " latitud",
+      "startMs": 16940.0,
+      "endMs": 17300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " norte",
+      "startMs": 17300.0,
+      "endMs": 17640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " mayor",
+      "startMs": 17640.0,
+      "endMs": 17980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " gana.",
+      "startMs": 17980.0,
+      "endMs": 18860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " El",
+      "startMs": 18860.0,
+      "endMs": 19060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " clima",
+      "startMs": 19060.0,
+      "endMs": 19360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 19360.0,
+      "endMs": 19480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " una",
+      "startMs": 19480.0,
+      "endMs": 19580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ciudad",
+      "startMs": 19580.0,
+      "endMs": 19900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " puede",
+      "startMs": 19900.0,
+      "endMs": 20400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " despistarte.",
+      "startMs": 20400.0,
+      "endMs": 21700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Elegiste",
+      "startMs": 21700.0,
+      "endMs": 22140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Nueva",
+      "startMs": 22140.0,
+      "endMs": 22400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " York?",
+      "startMs": 22400.0,
+      "endMs": 23140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Compártelo",
+      "startMs": 23140.0,
+      "endMs": 23720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " con",
+      "startMs": 23720.0,
+      "endMs": 23920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tu",
+      "startMs": 23920.0,
+      "endMs": 24040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " rival",
+      "startMs": 24040.0,
+      "endMs": 24260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 24260.0,
+      "endMs": 24400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " geografía.",
+      "startMs": 24400.0,
+      "endMs": 25070.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 25.15,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

@@ -1,0 +1,611 @@
+{
+  "id": "WeeklyAbujaUK",
+  "source_text": "Стара відповідь застаріла. Столиця Нігерії: Лагос чи Абуджа? Сьогодні столиця — Абуджа. Вона змінила Лагос у тисяча дев’ятсот дев’яносто першому році. Лагос лишається великим відомим містом, тому стара відповідь звучить переконливо. Географія іноді перевіряє зміну в часі, а не просто місце на карті. Яку колишню столицю ти пам’ятаєш?",
+  "transcript": "Стара відповідь застаріла, столиця Нігерії, Лавос чи Абуджа. Сьогодні столиця Абуджа, вона змінила Лагос у 1991 році. Лагос лишається великим відомим містом, тому стара відповідь звучить переконливо. Географія іноді перевіряє зміну в часі, а не просто місце на карті. Яку колишню столицю ти пам 'ятаєш?",
+  "word_similarity": 0.891,
+  "recognized_words": [
+    {
+      "text": "Стара",
+      "start": 0.0,
+      "end": 0.84,
+      "probability": 0.6697424054145813
+    },
+    {
+      "text": "відповідь",
+      "start": 0.84,
+      "end": 1.54,
+      "probability": 0.9619536101818085
+    },
+    {
+      "text": "застаріла,",
+      "start": 1.54,
+      "end": 2.24,
+      "probability": 0.8823423027992249
+    },
+    {
+      "text": "столиця",
+      "start": 2.68,
+      "end": 3.32,
+      "probability": 0.9242480595906576
+    },
+    {
+      "text": "Нігерії,",
+      "start": 3.32,
+      "end": 3.82,
+      "probability": 0.8950546264648438
+    },
+    {
+      "text": "Лавос",
+      "start": 4.26,
+      "end": 4.66,
+      "probability": 0.8456042607625326
+    },
+    {
+      "text": "чи",
+      "start": 4.66,
+      "end": 5.08,
+      "probability": 0.9418470859527588
+    },
+    {
+      "text": "Абуджа.",
+      "start": 5.08,
+      "end": 5.56,
+      "probability": 0.9348273277282715
+    },
+    {
+      "text": "Сьогодні",
+      "start": 6.14,
+      "end": 6.6,
+      "probability": 0.9903528392314911
+    },
+    {
+      "text": "столиця",
+      "start": 6.6,
+      "end": 7.18,
+      "probability": 0.938894788424174
+    },
+    {
+      "text": "Абуджа,",
+      "start": 7.18,
+      "end": 7.98,
+      "probability": 0.936027193069458
+    },
+    {
+      "text": "вона",
+      "start": 8.26,
+      "end": 8.84,
+      "probability": 0.9917402565479279
+    },
+    {
+      "text": "змінила",
+      "start": 8.84,
+      "end": 9.36,
+      "probability": 0.991048127412796
+    },
+    {
+      "text": "Лагос",
+      "start": 9.36,
+      "end": 9.76,
+      "probability": 0.7000646988550822
+    },
+    {
+      "text": "у",
+      "start": 9.76,
+      "end": 10.22,
+      "probability": 0.9251333475112915
+    },
+    {
+      "text": "1991",
+      "start": 10.22,
+      "end": 11.6,
+      "probability": 0.9930758476257324
+    },
+    {
+      "text": "році.",
+      "start": 11.6,
+      "end": 12.86,
+      "probability": 0.9920839369297028
+    },
+    {
+      "text": "Лагос",
+      "start": 13.44,
+      "end": 14.0,
+      "probability": 0.9859637022018433
+    },
+    {
+      "text": "лишається",
+      "start": 14.0,
+      "end": 14.74,
+      "probability": 0.9894130825996399
+    },
+    {
+      "text": "великим",
+      "start": 14.74,
+      "end": 15.24,
+      "probability": 0.9544296065966288
+    },
+    {
+      "text": "відомим",
+      "start": 15.24,
+      "end": 15.68,
+      "probability": 0.8783603310585022
+    },
+    {
+      "text": "містом,",
+      "start": 15.68,
+      "end": 16.12,
+      "probability": 0.9723466038703918
+    },
+    {
+      "text": "тому",
+      "start": 16.52,
+      "end": 16.8,
+      "probability": 0.9947797060012817
+    },
+    {
+      "text": "стара",
+      "start": 16.8,
+      "end": 17.2,
+      "probability": 0.7575043737888336
+    },
+    {
+      "text": "відповідь",
+      "start": 17.2,
+      "end": 17.94,
+      "probability": 0.9989122003316879
+    },
+    {
+      "text": "звучить",
+      "start": 17.94,
+      "end": 18.38,
+      "probability": 0.9769278168678284
+    },
+    {
+      "text": "переконливо.",
+      "start": 18.38,
+      "end": 18.98,
+      "probability": 0.9854961832364401
+    },
+    {
+      "text": "Географія",
+      "start": 20.04,
+      "end": 20.86,
+      "probability": 0.9890149980783463
+    },
+    {
+      "text": "іноді",
+      "start": 20.86,
+      "end": 21.54,
+      "probability": 0.9927725195884705
+    },
+    {
+      "text": "перевіряє",
+      "start": 21.54,
+      "end": 22.12,
+      "probability": 0.9897563755512238
+    },
+    {
+      "text": "зміну",
+      "start": 22.12,
+      "end": 22.5,
+      "probability": 0.9786895712216696
+    },
+    {
+      "text": "в",
+      "start": 22.5,
+      "end": 22.6,
+      "probability": 0.9883942604064941
+    },
+    {
+      "text": "часі,",
+      "start": 22.6,
+      "end": 23.06,
+      "probability": 0.9962778389453888
+    },
+    {
+      "text": "а",
+      "start": 23.5,
+      "end": 23.6,
+      "probability": 0.9882764220237732
+    },
+    {
+      "text": "не",
+      "start": 23.6,
+      "end": 23.72,
+      "probability": 0.9821951985359192
+    },
+    {
+      "text": "просто",
+      "start": 23.72,
+      "end": 24.04,
+      "probability": 0.9948751330375671
+    },
+    {
+      "text": "місце",
+      "start": 24.04,
+      "end": 24.68,
+      "probability": 0.9425781567891439
+    },
+    {
+      "text": "на",
+      "start": 24.68,
+      "end": 24.8,
+      "probability": 0.9971423745155334
+    },
+    {
+      "text": "карті.",
+      "start": 24.8,
+      "end": 25.22,
+      "probability": 0.8938527405261993
+    },
+    {
+      "text": "Яку",
+      "start": 26.02,
+      "end": 26.42,
+      "probability": 0.8942240476608276
+    },
+    {
+      "text": "колишню",
+      "start": 26.42,
+      "end": 26.94,
+      "probability": 0.9893516302108765
+    },
+    {
+      "text": "столицю",
+      "start": 26.94,
+      "end": 27.54,
+      "probability": 0.9017980098724365
+    },
+    {
+      "text": "ти",
+      "start": 27.54,
+      "end": 27.86,
+      "probability": 0.969638466835022
+    },
+    {
+      "text": "пам",
+      "start": 27.86,
+      "end": 28.08,
+      "probability": 0.9876325130462646
+    },
+    {
+      "text": "'ятаєш?",
+      "start": 28.08,
+      "end": 28.58,
+      "probability": 0.9205970168113708
+    }
+  ],
+  "captions": [
+    {
+      "text": "Стара",
+      "startMs": 0.0,
+      "endMs": 840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " відповідь",
+      "startMs": 840.0,
+      "endMs": 1540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " застаріла.",
+      "startMs": 1540.0,
+      "endMs": 2680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Столиця",
+      "startMs": 2680.0,
+      "endMs": 3320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Нігерії:",
+      "startMs": 3320.0,
+      "endMs": 4260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Лагос",
+      "startMs": 4260.0,
+      "endMs": 4660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " чи",
+      "startMs": 4660.0,
+      "endMs": 5080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Абуджа?",
+      "startMs": 5080.0,
+      "endMs": 6140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Сьогодні",
+      "startMs": 6140.0,
+      "endMs": 6600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столиця",
+      "startMs": 6600.0,
+      "endMs": 7180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Абуджа.",
+      "startMs": 7180.0,
+      "endMs": 8260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Вона",
+      "startMs": 8260.0,
+      "endMs": 8840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " змінила",
+      "startMs": 8840.0,
+      "endMs": 9360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Лагос",
+      "startMs": 9360.0,
+      "endMs": 9760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " у",
+      "startMs": 9760.0,
+      "endMs": 10220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " тисяча",
+      "startMs": 10220.0,
+      "endMs": 10565.000000000002,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " дев’ятсот",
+      "startMs": 10565.000000000002,
+      "endMs": 10910.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " дев’яносто",
+      "startMs": 10910.0,
+      "endMs": 11254.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " першому",
+      "startMs": 11254.999999999998,
+      "endMs": 11600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " році.",
+      "startMs": 11600.0,
+      "endMs": 13440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Лагос",
+      "startMs": 13440.0,
+      "endMs": 14000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " лишається",
+      "startMs": 14000.0,
+      "endMs": 14740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " великим",
+      "startMs": 14740.0,
+      "endMs": 15240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " відомим",
+      "startMs": 15240.0,
+      "endMs": 15680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " містом,",
+      "startMs": 15680.0,
+      "endMs": 16520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " тому",
+      "startMs": 16520.0,
+      "endMs": 16800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " стара",
+      "startMs": 16800.0,
+      "endMs": 17200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " відповідь",
+      "startMs": 17200.0,
+      "endMs": 17940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " звучить",
+      "startMs": 17940.0,
+      "endMs": 18380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " переконливо.",
+      "startMs": 18380.0,
+      "endMs": 20040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Географія",
+      "startMs": 20040.0,
+      "endMs": 20860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " іноді",
+      "startMs": 20860.0,
+      "endMs": 21540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " перевіряє",
+      "startMs": 21540.0,
+      "endMs": 22120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " зміну",
+      "startMs": 22120.0,
+      "endMs": 22500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 22500.0,
+      "endMs": 22600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " часі,",
+      "startMs": 22600.0,
+      "endMs": 23500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " а",
+      "startMs": 23500.0,
+      "endMs": 23600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 23600.0,
+      "endMs": 23720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " просто",
+      "startMs": 23720.0,
+      "endMs": 24040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " місце",
+      "startMs": 24040.0,
+      "endMs": 24680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 24680.0,
+      "endMs": 24800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " карті.",
+      "startMs": 24800.0,
+      "endMs": 26020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Яку",
+      "startMs": 26020.0,
+      "endMs": 26420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " колишню",
+      "startMs": 26420.0,
+      "endMs": 26940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столицю",
+      "startMs": 26940.0,
+      "endMs": 27540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ти",
+      "startMs": 27540.0,
+      "endMs": 27860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " пам’ятаєш?",
+      "startMs": 27860.0,
+      "endMs": 28750.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 28.75,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

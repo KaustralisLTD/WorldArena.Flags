@@ -1,0 +1,658 @@
+{
+  "id": "DecemberQuitoRU",
+  "source_text": "Почти на экваторе. Исторический центр Кито стоит точно на нулевой широте или всё-таки немного в стороне? Немного южнее. Исторический центр расположен примерно на двух десятых градуса южной широты. Совсем рядом с экватором, но не точно на линии. Разница небольшая, но важная. Название Эквадор подтолкнуло к ошибке?",
+  "transcript": "Почти на экваторе. Исторический центр Кита стоит точно на нулевой широте или все -таки немного в стороне. Немного южнее. Исторический центр расположен примерно на двух десятых градуса южной широты. Совсем рядом с экватором, но не точно на лимии. Разница небольшая, но важная. Название эквадор подтолкнуло к ошибке. Редактор субтитров А .Синецкая Корректор А .Егорова",
+  "word_similarity": 0.86,
+  "recognized_words": [
+    {
+      "text": "Почти",
+      "start": 0.0,
+      "end": 0.48,
+      "probability": 0.8057102262973785
+    },
+    {
+      "text": "на",
+      "start": 0.48,
+      "end": 0.8,
+      "probability": 0.9924219250679016
+    },
+    {
+      "text": "экваторе.",
+      "start": 0.8,
+      "end": 1.5,
+      "probability": 0.9733040779829025
+    },
+    {
+      "text": "Исторический",
+      "start": 2.16,
+      "end": 2.88,
+      "probability": 0.973816528916359
+    },
+    {
+      "text": "центр",
+      "start": 2.88,
+      "end": 3.2,
+      "probability": 0.9961289167404175
+    },
+    {
+      "text": "Кита",
+      "start": 3.2,
+      "end": 3.64,
+      "probability": 0.5366120040416718
+    },
+    {
+      "text": "стоит",
+      "start": 3.64,
+      "end": 4.4,
+      "probability": 0.9773876070976257
+    },
+    {
+      "text": "точно",
+      "start": 4.4,
+      "end": 4.86,
+      "probability": 0.9924091100692749
+    },
+    {
+      "text": "на",
+      "start": 4.86,
+      "end": 5.08,
+      "probability": 0.9993719458580017
+    },
+    {
+      "text": "нулевой",
+      "start": 5.08,
+      "end": 5.44,
+      "probability": 0.9061639904975891
+    },
+    {
+      "text": "широте",
+      "start": 5.44,
+      "end": 6.0,
+      "probability": 0.9111322363217672
+    },
+    {
+      "text": "или",
+      "start": 6.0,
+      "end": 6.6,
+      "probability": 0.7981851100921631
+    },
+    {
+      "text": "все",
+      "start": 6.6,
+      "end": 6.8,
+      "probability": 0.44501376152038574
+    },
+    {
+      "text": "-таки",
+      "start": 6.8,
+      "end": 7.04,
+      "probability": 0.9279410541057587
+    },
+    {
+      "text": "немного",
+      "start": 7.04,
+      "end": 7.28,
+      "probability": 0.9950754046440125
+    },
+    {
+      "text": "в",
+      "start": 7.28,
+      "end": 7.52,
+      "probability": 0.9821001887321472
+    },
+    {
+      "text": "стороне.",
+      "start": 7.52,
+      "end": 8.0,
+      "probability": 0.9992832839488983
+    },
+    {
+      "text": "Немного",
+      "start": 8.8,
+      "end": 9.36,
+      "probability": 0.9801758726437887
+    },
+    {
+      "text": "южнее.",
+      "start": 9.36,
+      "end": 9.82,
+      "probability": 0.9936187863349915
+    },
+    {
+      "text": "Исторический",
+      "start": 10.48,
+      "end": 11.26,
+      "probability": 0.9966170340776443
+    },
+    {
+      "text": "центр",
+      "start": 11.26,
+      "end": 11.66,
+      "probability": 0.9927207827568054
+    },
+    {
+      "text": "расположен",
+      "start": 11.66,
+      "end": 12.64,
+      "probability": 0.9952152570088705
+    },
+    {
+      "text": "примерно",
+      "start": 12.64,
+      "end": 12.92,
+      "probability": 0.9971030354499817
+    },
+    {
+      "text": "на",
+      "start": 12.92,
+      "end": 13.24,
+      "probability": 0.9982184767723083
+    },
+    {
+      "text": "двух",
+      "start": 13.24,
+      "end": 13.48,
+      "probability": 0.45537081360816956
+    },
+    {
+      "text": "десятых",
+      "start": 13.48,
+      "end": 14.06,
+      "probability": 0.9839665591716766
+    },
+    {
+      "text": "градуса",
+      "start": 14.06,
+      "end": 14.56,
+      "probability": 0.9742888808250427
+    },
+    {
+      "text": "южной",
+      "start": 14.56,
+      "end": 15.22,
+      "probability": 0.968184252580007
+    },
+    {
+      "text": "широты.",
+      "start": 15.22,
+      "end": 15.64,
+      "probability": 0.9853195250034332
+    },
+    {
+      "text": "Совсем",
+      "start": 16.46,
+      "end": 17.0,
+      "probability": 0.9779722094535828
+    },
+    {
+      "text": "рядом",
+      "start": 17.0,
+      "end": 17.26,
+      "probability": 0.9997314810752869
+    },
+    {
+      "text": "с",
+      "start": 17.26,
+      "end": 17.48,
+      "probability": 0.9993738532066345
+    },
+    {
+      "text": "экватором,",
+      "start": 17.48,
+      "end": 18.06,
+      "probability": 0.9954090267419815
+    },
+    {
+      "text": "но",
+      "start": 18.46,
+      "end": 18.6,
+      "probability": 0.9959878325462341
+    },
+    {
+      "text": "не",
+      "start": 18.6,
+      "end": 18.76,
+      "probability": 0.9952901601791382
+    },
+    {
+      "text": "точно",
+      "start": 18.76,
+      "end": 19.04,
+      "probability": 0.985456645488739
+    },
+    {
+      "text": "на",
+      "start": 19.04,
+      "end": 19.32,
+      "probability": 0.9955462217330933
+    },
+    {
+      "text": "лимии.",
+      "start": 19.32,
+      "end": 19.62,
+      "probability": 0.8710135618845621
+    },
+    {
+      "text": "Разница",
+      "start": 20.52,
+      "end": 21.06,
+      "probability": 0.9756975471973419
+    },
+    {
+      "text": "небольшая,",
+      "start": 21.06,
+      "end": 21.92,
+      "probability": 0.989232212305069
+    },
+    {
+      "text": "но",
+      "start": 22.18,
+      "end": 22.24,
+      "probability": 0.9977026581764221
+    },
+    {
+      "text": "важная.",
+      "start": 22.24,
+      "end": 22.7,
+      "probability": 0.9956028461456299
+    },
+    {
+      "text": "Название",
+      "start": 23.46,
+      "end": 24.02,
+      "probability": 0.9826078861951828
+    },
+    {
+      "text": "эквадор",
+      "start": 24.02,
+      "end": 24.68,
+      "probability": 0.7614989951252937
+    },
+    {
+      "text": "подтолкнуло",
+      "start": 24.68,
+      "end": 25.88,
+      "probability": 0.9672778964042663
+    },
+    {
+      "text": "к",
+      "start": 25.88,
+      "end": 26.0,
+      "probability": 0.9842413067817688
+    },
+    {
+      "text": "ошибке.",
+      "start": 26.0,
+      "end": 26.4,
+      "probability": 0.9979706406593323
+    },
+    {
+      "text": "Редактор",
+      "start": 26.4,
+      "end": 26.56,
+      "probability": 0.5645027497666888
+    },
+    {
+      "text": "субтитров",
+      "start": 26.56,
+      "end": 26.58,
+      "probability": 0.996703314781189
+    },
+    {
+      "text": "А",
+      "start": 26.58,
+      "end": 26.58,
+      "probability": 0.16720949113368988
+    },
+    {
+      "text": ".Синецкая",
+      "start": 26.58,
+      "end": 26.58,
+      "probability": 0.7280281543731689
+    },
+    {
+      "text": "Корректор",
+      "start": 26.58,
+      "end": 26.58,
+      "probability": 0.9958608746528625
+    },
+    {
+      "text": "А",
+      "start": 26.58,
+      "end": 26.58,
+      "probability": 0.5793516635894775
+    },
+    {
+      "text": ".Егорова",
+      "start": 26.58,
+      "end": 26.58,
+      "probability": 0.9348894834518433
+    }
+  ],
+  "captions": [
+    {
+      "text": "Почти",
+      "startMs": 0.0,
+      "endMs": 480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 480.0,
+      "endMs": 800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " экваторе.",
+      "startMs": 800.0,
+      "endMs": 2160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Исторический",
+      "startMs": 2160.0,
+      "endMs": 2880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " центр",
+      "startMs": 2880.0,
+      "endMs": 3200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Кито",
+      "startMs": 3200.0,
+      "endMs": 3640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " стоит",
+      "startMs": 3640.0,
+      "endMs": 4400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " точно",
+      "startMs": 4400.0,
+      "endMs": 4860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 4860.0,
+      "endMs": 5080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " нулевой",
+      "startMs": 5080.0,
+      "endMs": 5440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " широте",
+      "startMs": 5440.0,
+      "endMs": 6000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " или",
+      "startMs": 6000.0,
+      "endMs": 6600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " всё-таки",
+      "startMs": 6600.0,
+      "endMs": 7040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " немного",
+      "startMs": 7040.0,
+      "endMs": 7280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 7280.0,
+      "endMs": 7520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " стороне?",
+      "startMs": 7520.0,
+      "endMs": 8800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Немного",
+      "startMs": 8800.0,
+      "endMs": 9360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " южнее.",
+      "startMs": 9360.0,
+      "endMs": 10480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Исторический",
+      "startMs": 10480.0,
+      "endMs": 11260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " центр",
+      "startMs": 11260.0,
+      "endMs": 11660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " расположен",
+      "startMs": 11660.0,
+      "endMs": 12640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " примерно",
+      "startMs": 12640.0,
+      "endMs": 12920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 12920.0,
+      "endMs": 13240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " двух",
+      "startMs": 13240.0,
+      "endMs": 13480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " десятых",
+      "startMs": 13480.0,
+      "endMs": 14060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " градуса",
+      "startMs": 14060.0,
+      "endMs": 14560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " южной",
+      "startMs": 14560.0,
+      "endMs": 15220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " широты.",
+      "startMs": 15220.0,
+      "endMs": 16460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Совсем",
+      "startMs": 16460.0,
+      "endMs": 17000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " рядом",
+      "startMs": 17000.0,
+      "endMs": 17260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " с",
+      "startMs": 17260.0,
+      "endMs": 17480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " экватором,",
+      "startMs": 17480.0,
+      "endMs": 18460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " но",
+      "startMs": 18460.0,
+      "endMs": 18600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 18600.0,
+      "endMs": 18760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " точно",
+      "startMs": 18760.0,
+      "endMs": 19040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 19040.0,
+      "endMs": 19320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " линии.",
+      "startMs": 19320.0,
+      "endMs": 20520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Разница",
+      "startMs": 20520.0,
+      "endMs": 21060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " небольшая,",
+      "startMs": 21060.0,
+      "endMs": 22180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " но",
+      "startMs": 22180.0,
+      "endMs": 22240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " важная.",
+      "startMs": 22240.0,
+      "endMs": 23460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Название",
+      "startMs": 23460.0,
+      "endMs": 24020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Эквадор",
+      "startMs": 24020.0,
+      "endMs": 24680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " подтолкнуло",
+      "startMs": 24680.0,
+      "endMs": 25880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " к",
+      "startMs": 25880.0,
+      "endMs": 26000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ошибке?",
+      "startMs": 26000.0,
+      "endMs": 26600.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 26.6,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

@@ -1,0 +1,847 @@
+{
+  "id": "WeeklyElementsES",
+  "source_text": "Hielo y fuego. Una bandera. ¿Qué país relaciona el azul, blanco y rojo con su paisaje? Los colores por sí solos no bastan. Islandia. Mira la cruz roja dentro de la blanca. El diseñador vinculó los colores con el azul de las montañas, el hielo y el fuego. Una paleta conocida cobra sentido local en una isla de glaciares y volcanes. ¿Lo imaginaste antes de la respuesta?",
+  "transcript": "hielo y fuego. Una bandera. ¿Qué país relaciona el azul blanco y rojo con su paisaje? Los colores por sí solos no bastan. Islandia. Miran a cruz roja dentro de la blanca. El diseñador vinculó los colores con el azul de las montañas, el hielo y el fuego. Una paleta conocida cobra sentido local en una isla de glaciares y volcanes.",
+  "word_similarity": 0.922,
+  "recognized_words": [
+    {
+      "text": "hielo",
+      "start": 0.0,
+      "end": 0.66,
+      "probability": 0.7394232054551443
+    },
+    {
+      "text": "y",
+      "start": 0.66,
+      "end": 1.08,
+      "probability": 0.9547960758209229
+    },
+    {
+      "text": "fuego.",
+      "start": 1.08,
+      "end": 1.42,
+      "probability": 0.9977329969406128
+    },
+    {
+      "text": "Una",
+      "start": 2.0,
+      "end": 2.26,
+      "probability": 0.634532630443573
+    },
+    {
+      "text": "bandera.",
+      "start": 2.26,
+      "end": 2.7,
+      "probability": 0.9960609674453735
+    },
+    {
+      "text": "¿Qué",
+      "start": 3.3,
+      "end": 3.4,
+      "probability": 0.9720178246498108
+    },
+    {
+      "text": "país",
+      "start": 3.4,
+      "end": 3.74,
+      "probability": 0.9964479207992554
+    },
+    {
+      "text": "relaciona",
+      "start": 3.74,
+      "end": 4.32,
+      "probability": 0.9313566088676453
+    },
+    {
+      "text": "el",
+      "start": 4.32,
+      "end": 4.44,
+      "probability": 0.98786860704422
+    },
+    {
+      "text": "azul",
+      "start": 4.44,
+      "end": 4.66,
+      "probability": 0.9875816106796265
+    },
+    {
+      "text": "blanco",
+      "start": 4.66,
+      "end": 5.04,
+      "probability": 0.9882211983203888
+    },
+    {
+      "text": "y",
+      "start": 5.04,
+      "end": 5.16,
+      "probability": 0.9985501170158386
+    },
+    {
+      "text": "rojo",
+      "start": 5.16,
+      "end": 5.48,
+      "probability": 0.9981017112731934
+    },
+    {
+      "text": "con",
+      "start": 5.48,
+      "end": 5.78,
+      "probability": 0.9690406322479248
+    },
+    {
+      "text": "su",
+      "start": 5.78,
+      "end": 5.94,
+      "probability": 0.9983782768249512
+    },
+    {
+      "text": "paisaje?",
+      "start": 5.94,
+      "end": 6.4,
+      "probability": 0.9967281818389893
+    },
+    {
+      "text": "Los",
+      "start": 7.14,
+      "end": 7.32,
+      "probability": 0.9568568468093872
+    },
+    {
+      "text": "colores",
+      "start": 7.32,
+      "end": 7.7,
+      "probability": 0.9985478818416595
+    },
+    {
+      "text": "por",
+      "start": 7.7,
+      "end": 7.92,
+      "probability": 0.8449833989143372
+    },
+    {
+      "text": "sí",
+      "start": 7.92,
+      "end": 8.06,
+      "probability": 0.9555217027664185
+    },
+    {
+      "text": "solos",
+      "start": 8.06,
+      "end": 8.42,
+      "probability": 0.9904782474040985
+    },
+    {
+      "text": "no",
+      "start": 8.42,
+      "end": 8.68,
+      "probability": 0.9468194246292114
+    },
+    {
+      "text": "bastan.",
+      "start": 8.68,
+      "end": 9.1,
+      "probability": 0.9959560036659241
+    },
+    {
+      "text": "Islandia.",
+      "start": 9.7,
+      "end": 10.36,
+      "probability": 0.8893460035324097
+    },
+    {
+      "text": "Miran",
+      "start": 10.88,
+      "end": 11.24,
+      "probability": 0.8034237623214722
+    },
+    {
+      "text": "a",
+      "start": 11.24,
+      "end": 11.32,
+      "probability": 0.8214647173881531
+    },
+    {
+      "text": "cruz",
+      "start": 11.32,
+      "end": 11.58,
+      "probability": 0.8153941333293915
+    },
+    {
+      "text": "roja",
+      "start": 11.58,
+      "end": 11.9,
+      "probability": 0.9973056018352509
+    },
+    {
+      "text": "dentro",
+      "start": 11.9,
+      "end": 12.26,
+      "probability": 0.9912814497947693
+    },
+    {
+      "text": "de",
+      "start": 12.26,
+      "end": 12.44,
+      "probability": 0.9993892908096313
+    },
+    {
+      "text": "la",
+      "start": 12.44,
+      "end": 12.54,
+      "probability": 0.9875838160514832
+    },
+    {
+      "text": "blanca.",
+      "start": 12.54,
+      "end": 12.84,
+      "probability": 0.9671168327331543
+    },
+    {
+      "text": "El",
+      "start": 13.56,
+      "end": 13.72,
+      "probability": 0.9904347658157349
+    },
+    {
+      "text": "diseñador",
+      "start": 13.72,
+      "end": 14.22,
+      "probability": 0.9974074165026346
+    },
+    {
+      "text": "vinculó",
+      "start": 14.22,
+      "end": 14.7,
+      "probability": 0.9863236546516418
+    },
+    {
+      "text": "los",
+      "start": 14.7,
+      "end": 14.84,
+      "probability": 0.9977707862854004
+    },
+    {
+      "text": "colores",
+      "start": 14.84,
+      "end": 15.2,
+      "probability": 0.9988372921943665
+    },
+    {
+      "text": "con",
+      "start": 15.2,
+      "end": 15.42,
+      "probability": 0.9864625334739685
+    },
+    {
+      "text": "el",
+      "start": 15.42,
+      "end": 15.54,
+      "probability": 0.9991864562034607
+    },
+    {
+      "text": "azul",
+      "start": 15.54,
+      "end": 15.78,
+      "probability": 0.9969866871833801
+    },
+    {
+      "text": "de",
+      "start": 15.78,
+      "end": 15.92,
+      "probability": 0.9988235831260681
+    },
+    {
+      "text": "las",
+      "start": 15.92,
+      "end": 16.04,
+      "probability": 0.9973013997077942
+    },
+    {
+      "text": "montañas,",
+      "start": 16.04,
+      "end": 16.62,
+      "probability": 0.9976980090141296
+    },
+    {
+      "text": "el",
+      "start": 17.06,
+      "end": 17.14,
+      "probability": 0.9981132745742798
+    },
+    {
+      "text": "hielo",
+      "start": 17.14,
+      "end": 17.6,
+      "probability": 0.9992913007736206
+    },
+    {
+      "text": "y",
+      "start": 17.6,
+      "end": 17.88,
+      "probability": 0.9629809856414795
+    },
+    {
+      "text": "el",
+      "start": 17.88,
+      "end": 17.98,
+      "probability": 0.9979788661003113
+    },
+    {
+      "text": "fuego.",
+      "start": 17.98,
+      "end": 18.2,
+      "probability": 0.9992824196815491
+    },
+    {
+      "text": "Una",
+      "start": 18.96,
+      "end": 19.16,
+      "probability": 0.978099524974823
+    },
+    {
+      "text": "paleta",
+      "start": 19.16,
+      "end": 19.52,
+      "probability": 0.9933824241161346
+    },
+    {
+      "text": "conocida",
+      "start": 19.52,
+      "end": 20.08,
+      "probability": 0.9991554319858551
+    },
+    {
+      "text": "cobra",
+      "start": 20.08,
+      "end": 20.58,
+      "probability": 0.8723515272140503
+    },
+    {
+      "text": "sentido",
+      "start": 20.58,
+      "end": 20.9,
+      "probability": 0.9691361784934998
+    },
+    {
+      "text": "local",
+      "start": 20.9,
+      "end": 21.3,
+      "probability": 0.9983980059623718
+    },
+    {
+      "text": "en",
+      "start": 21.3,
+      "end": 21.64,
+      "probability": 0.9951199293136597
+    },
+    {
+      "text": "una",
+      "start": 21.64,
+      "end": 21.8,
+      "probability": 0.994170606136322
+    },
+    {
+      "text": "isla",
+      "start": 21.8,
+      "end": 22.08,
+      "probability": 0.9942269027233124
+    },
+    {
+      "text": "de",
+      "start": 22.08,
+      "end": 22.2,
+      "probability": 0.9994404911994934
+    },
+    {
+      "text": "glaciares",
+      "start": 22.2,
+      "end": 22.72,
+      "probability": 0.9728588859240214
+    },
+    {
+      "text": "y",
+      "start": 22.72,
+      "end": 22.92,
+      "probability": 0.9984349608421326
+    },
+    {
+      "text": "volcanes.",
+      "start": 22.92,
+      "end": 23.44,
+      "probability": 0.9785014986991882
+    }
+  ],
+  "captions": [
+    {
+      "text": "Hielo",
+      "startMs": 0.0,
+      "endMs": 660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 660.0,
+      "endMs": 1080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " fuego.",
+      "startMs": 1080.0,
+      "endMs": 2000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Una",
+      "startMs": 2000.0,
+      "endMs": 2260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " bandera.",
+      "startMs": 2260.0,
+      "endMs": 3300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Qué",
+      "startMs": 3300.0,
+      "endMs": 3400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " país",
+      "startMs": 3400.0,
+      "endMs": 3740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " relaciona",
+      "startMs": 3740.0,
+      "endMs": 4320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 4320.0,
+      "endMs": 4440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " azul,",
+      "startMs": 4440.0,
+      "endMs": 4660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " blanco",
+      "startMs": 4660.0,
+      "endMs": 5040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 5040.0,
+      "endMs": 5160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " rojo",
+      "startMs": 5160.0,
+      "endMs": 5480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " con",
+      "startMs": 5480.0,
+      "endMs": 5780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " su",
+      "startMs": 5780.0,
+      "endMs": 5940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " paisaje?",
+      "startMs": 5940.0,
+      "endMs": 7140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Los",
+      "startMs": 7140.0,
+      "endMs": 7320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " colores",
+      "startMs": 7320.0,
+      "endMs": 7700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " por",
+      "startMs": 7700.0,
+      "endMs": 7920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sí",
+      "startMs": 7920.0,
+      "endMs": 8060.000000000001,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " solos",
+      "startMs": 8060.000000000001,
+      "endMs": 8420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " no",
+      "startMs": 8420.0,
+      "endMs": 8680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " bastan.",
+      "startMs": 8680.0,
+      "endMs": 9700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Islandia.",
+      "startMs": 9700.0,
+      "endMs": 10880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Mira",
+      "startMs": 10880.0,
+      "endMs": 11100.000000000002,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 11100.000000000002,
+      "endMs": 11320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cruz",
+      "startMs": 11320.0,
+      "endMs": 11580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " roja",
+      "startMs": 11580.0,
+      "endMs": 11900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " dentro",
+      "startMs": 11900.0,
+      "endMs": 12260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 12260.0,
+      "endMs": 12440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 12440.0,
+      "endMs": 12540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " blanca.",
+      "startMs": 12540.0,
+      "endMs": 13560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " El",
+      "startMs": 13560.0,
+      "endMs": 13720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " diseñador",
+      "startMs": 13720.0,
+      "endMs": 14220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " vinculó",
+      "startMs": 14220.0,
+      "endMs": 14700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " los",
+      "startMs": 14700.0,
+      "endMs": 14840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " colores",
+      "startMs": 14840.0,
+      "endMs": 15200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " con",
+      "startMs": 15200.0,
+      "endMs": 15420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 15420.0,
+      "endMs": 15540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " azul",
+      "startMs": 15540.0,
+      "endMs": 15780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 15780.0,
+      "endMs": 15920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " las",
+      "startMs": 15920.0,
+      "endMs": 16040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " montañas,",
+      "startMs": 16040.0,
+      "endMs": 17060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 17060.0,
+      "endMs": 17140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " hielo",
+      "startMs": 17140.0,
+      "endMs": 17600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 17600.0,
+      "endMs": 17880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 17880.0,
+      "endMs": 17980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " fuego.",
+      "startMs": 17980.0,
+      "endMs": 18960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Una",
+      "startMs": 18960.0,
+      "endMs": 19160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " paleta",
+      "startMs": 19160.0,
+      "endMs": 19520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " conocida",
+      "startMs": 19520.0,
+      "endMs": 20080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cobra",
+      "startMs": 20080.0,
+      "endMs": 20580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sentido",
+      "startMs": 20580.0,
+      "endMs": 20900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " local",
+      "startMs": 20900.0,
+      "endMs": 21300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 21300.0,
+      "endMs": 21640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " una",
+      "startMs": 21640.0,
+      "endMs": 21800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " isla",
+      "startMs": 21800.0,
+      "endMs": 22080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 22080.0,
+      "endMs": 22200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " glaciares",
+      "startMs": 22200.0,
+      "endMs": 22720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 22720.0,
+      "endMs": 22920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " volcanes.",
+      "startMs": 22920.0,
+      "endMs": 23081.428571428576,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Lo",
+      "startMs": 23081.428571428576,
+      "endMs": 23242.857142857145,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " imaginaste",
+      "startMs": 23242.857142857145,
+      "endMs": 23404.285714285717,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " antes",
+      "startMs": 23404.285714285717,
+      "endMs": 23565.714285714286,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 23565.714285714286,
+      "endMs": 23727.14285714286,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 23727.14285714286,
+      "endMs": 23888.571428571428,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " respuesta?",
+      "startMs": 23888.571428571428,
+      "endMs": 23590.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 24.05,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

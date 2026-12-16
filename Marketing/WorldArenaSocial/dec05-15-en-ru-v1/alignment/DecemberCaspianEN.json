@@ -1,0 +1,834 @@
+{
+  "id": "DecemberCaspianEN",
+  "source_text": "Its name gives the wrong clue. Which is larger by surface area: Lake Superior or the Caspian Sea? There is a category trap. The Caspian is larger. Geographically, it is the world’s largest inland body of water, often called the largest lake. The word Sea does not connect it to the ocean. Names and physical geography do not always match. Which name would fool your friend?",
+  "transcript": "Its name gives the wrong clue. Which is larger by surface area? Lake Superior or the Caspian Sea? There is a category trap. The Caspian is larger. Geographically, it is the world's largest inland body of water, often called the largest lake. The word sea does not connect it to the ocean. Names and physical geography do not always match.",
+  "word_similarity": 0.952,
+  "recognized_words": [
+    {
+      "text": "Its",
+      "start": 0.0,
+      "end": 0.14,
+      "probability": 0.6851590871810913
+    },
+    {
+      "text": "name",
+      "start": 0.14,
+      "end": 0.46,
+      "probability": 0.9940751791000366
+    },
+    {
+      "text": "gives",
+      "start": 0.46,
+      "end": 0.78,
+      "probability": 0.9833905100822449
+    },
+    {
+      "text": "the",
+      "start": 0.78,
+      "end": 0.98,
+      "probability": 0.9967077970504761
+    },
+    {
+      "text": "wrong",
+      "start": 0.98,
+      "end": 1.2,
+      "probability": 0.9924037456512451
+    },
+    {
+      "text": "clue.",
+      "start": 1.2,
+      "end": 1.58,
+      "probability": 0.9978528022766113
+    },
+    {
+      "text": "Which",
+      "start": 2.38,
+      "end": 2.58,
+      "probability": 0.9530935287475586
+    },
+    {
+      "text": "is",
+      "start": 2.58,
+      "end": 2.78,
+      "probability": 0.9964041709899902
+    },
+    {
+      "text": "larger",
+      "start": 2.78,
+      "end": 3.06,
+      "probability": 0.9942708015441895
+    },
+    {
+      "text": "by",
+      "start": 3.06,
+      "end": 3.3,
+      "probability": 0.9964855909347534
+    },
+    {
+      "text": "surface",
+      "start": 3.3,
+      "end": 3.56,
+      "probability": 0.9937366247177124
+    },
+    {
+      "text": "area?",
+      "start": 3.56,
+      "end": 3.92,
+      "probability": 0.9988780617713928
+    },
+    {
+      "text": "Lake",
+      "start": 4.44,
+      "end": 4.6,
+      "probability": 0.979504406452179
+    },
+    {
+      "text": "Superior",
+      "start": 4.6,
+      "end": 4.92,
+      "probability": 0.9635558128356934
+    },
+    {
+      "text": "or",
+      "start": 4.92,
+      "end": 5.58,
+      "probability": 0.533600926399231
+    },
+    {
+      "text": "the",
+      "start": 5.58,
+      "end": 5.7,
+      "probability": 0.9448924660682678
+    },
+    {
+      "text": "Caspian",
+      "start": 5.7,
+      "end": 6.12,
+      "probability": 0.9945188164710999
+    },
+    {
+      "text": "Sea?",
+      "start": 6.12,
+      "end": 6.38,
+      "probability": 0.9757916927337646
+    },
+    {
+      "text": "There",
+      "start": 7.16,
+      "end": 7.34,
+      "probability": 0.9907354116439819
+    },
+    {
+      "text": "is",
+      "start": 7.34,
+      "end": 7.5,
+      "probability": 0.995043158531189
+    },
+    {
+      "text": "a",
+      "start": 7.5,
+      "end": 7.6,
+      "probability": 0.9976242184638977
+    },
+    {
+      "text": "category",
+      "start": 7.6,
+      "end": 7.98,
+      "probability": 0.9645391702651978
+    },
+    {
+      "text": "trap.",
+      "start": 7.98,
+      "end": 8.32,
+      "probability": 0.9843304753303528
+    },
+    {
+      "text": "The",
+      "start": 9.08,
+      "end": 9.18,
+      "probability": 0.9928805828094482
+    },
+    {
+      "text": "Caspian",
+      "start": 9.18,
+      "end": 9.66,
+      "probability": 0.9950331846872965
+    },
+    {
+      "text": "is",
+      "start": 9.66,
+      "end": 9.84,
+      "probability": 0.9957605004310608
+    },
+    {
+      "text": "larger.",
+      "start": 9.84,
+      "end": 10.12,
+      "probability": 0.9328557252883911
+    },
+    {
+      "text": "Geographically,",
+      "start": 10.920000000000003,
+      "end": 11.46,
+      "probability": 0.9930929740269979
+    },
+    {
+      "text": "it",
+      "start": 11.8,
+      "end": 11.86,
+      "probability": 0.9869025945663452
+    },
+    {
+      "text": "is",
+      "start": 11.86,
+      "end": 11.96,
+      "probability": 0.9966116547584534
+    },
+    {
+      "text": "the",
+      "start": 11.96,
+      "end": 12.08,
+      "probability": 0.9943987727165222
+    },
+    {
+      "text": "world's",
+      "start": 12.08,
+      "end": 12.38,
+      "probability": 0.9854712784290314
+    },
+    {
+      "text": "largest",
+      "start": 12.38,
+      "end": 12.76,
+      "probability": 0.9984158277511597
+    },
+    {
+      "text": "inland",
+      "start": 12.76,
+      "end": 13.02,
+      "probability": 0.9492185711860657
+    },
+    {
+      "text": "body",
+      "start": 13.02,
+      "end": 13.42,
+      "probability": 0.9986729621887207
+    },
+    {
+      "text": "of",
+      "start": 13.42,
+      "end": 13.56,
+      "probability": 0.998200535774231
+    },
+    {
+      "text": "water,",
+      "start": 13.56,
+      "end": 13.82,
+      "probability": 0.9984720349311829
+    },
+    {
+      "text": "often",
+      "start": 14.12,
+      "end": 14.52,
+      "probability": 0.998573899269104
+    },
+    {
+      "text": "called",
+      "start": 14.52,
+      "end": 14.8,
+      "probability": 0.996935248374939
+    },
+    {
+      "text": "the",
+      "start": 14.8,
+      "end": 14.98,
+      "probability": 0.9332523941993713
+    },
+    {
+      "text": "largest",
+      "start": 14.98,
+      "end": 15.22,
+      "probability": 0.5447643995285034
+    },
+    {
+      "text": "lake.",
+      "start": 15.22,
+      "end": 15.58,
+      "probability": 0.9782015085220337
+    },
+    {
+      "text": "The",
+      "start": 16.38,
+      "end": 16.52,
+      "probability": 0.9980621933937073
+    },
+    {
+      "text": "word",
+      "start": 16.52,
+      "end": 16.7,
+      "probability": 0.9946737289428711
+    },
+    {
+      "text": "sea",
+      "start": 16.7,
+      "end": 17.02,
+      "probability": 0.6838138699531555
+    },
+    {
+      "text": "does",
+      "start": 17.02,
+      "end": 17.48,
+      "probability": 0.9583081603050232
+    },
+    {
+      "text": "not",
+      "start": 17.48,
+      "end": 17.7,
+      "probability": 0.9985265731811523
+    },
+    {
+      "text": "connect",
+      "start": 17.7,
+      "end": 18.06,
+      "probability": 0.9965826869010925
+    },
+    {
+      "text": "it",
+      "start": 18.06,
+      "end": 18.18,
+      "probability": 0.9936151504516602
+    },
+    {
+      "text": "to",
+      "start": 18.18,
+      "end": 18.3,
+      "probability": 0.9979428648948669
+    },
+    {
+      "text": "the",
+      "start": 18.3,
+      "end": 18.38,
+      "probability": 0.9992561936378479
+    },
+    {
+      "text": "ocean.",
+      "start": 18.38,
+      "end": 18.62,
+      "probability": 0.9979445338249207
+    },
+    {
+      "text": "Names",
+      "start": 19.48,
+      "end": 19.76,
+      "probability": 0.9978755712509155
+    },
+    {
+      "text": "and",
+      "start": 19.76,
+      "end": 19.92,
+      "probability": 0.9499148726463318
+    },
+    {
+      "text": "physical",
+      "start": 19.92,
+      "end": 20.14,
+      "probability": 0.99265056848526
+    },
+    {
+      "text": "geography",
+      "start": 20.14,
+      "end": 20.68,
+      "probability": 0.9954937696456909
+    },
+    {
+      "text": "do",
+      "start": 20.68,
+      "end": 20.9,
+      "probability": 0.9957510232925415
+    },
+    {
+      "text": "not",
+      "start": 20.9,
+      "end": 21.06,
+      "probability": 0.9995482563972473
+    },
+    {
+      "text": "always",
+      "start": 21.06,
+      "end": 21.3,
+      "probability": 0.9994569420814514
+    },
+    {
+      "text": "match.",
+      "start": 21.3,
+      "end": 21.6,
+      "probability": 0.9993062019348145
+    }
+  ],
+  "captions": [
+    {
+      "text": "Its",
+      "startMs": 0.0,
+      "endMs": 140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " name",
+      "startMs": 140.0,
+      "endMs": 460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " gives",
+      "startMs": 460.0,
+      "endMs": 780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 780.0,
+      "endMs": 980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " wrong",
+      "startMs": 980.0,
+      "endMs": 1200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " clue.",
+      "startMs": 1200.0,
+      "endMs": 2380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Which",
+      "startMs": 2380.0,
+      "endMs": 2580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 2580.0,
+      "endMs": 2780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " larger",
+      "startMs": 2780.0,
+      "endMs": 3060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " by",
+      "startMs": 3060.0,
+      "endMs": 3300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " surface",
+      "startMs": 3300.0,
+      "endMs": 3560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " area:",
+      "startMs": 3560.0,
+      "endMs": 4440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Lake",
+      "startMs": 4440.0,
+      "endMs": 4600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Superior",
+      "startMs": 4600.0,
+      "endMs": 4920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " or",
+      "startMs": 4920.0,
+      "endMs": 5580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 5580.0,
+      "endMs": 5700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Caspian",
+      "startMs": 5700.0,
+      "endMs": 6120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Sea?",
+      "startMs": 6120.0,
+      "endMs": 7160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " There",
+      "startMs": 7160.0,
+      "endMs": 7340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 7340.0,
+      "endMs": 7500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 7500.0,
+      "endMs": 7600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " category",
+      "startMs": 7600.0,
+      "endMs": 7980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " trap.",
+      "startMs": 7980.0,
+      "endMs": 9080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 9080.0,
+      "endMs": 9180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Caspian",
+      "startMs": 9180.0,
+      "endMs": 9660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 9660.0,
+      "endMs": 9840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " larger.",
+      "startMs": 9840.0,
+      "endMs": 10920.000000000004,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Geographically,",
+      "startMs": 10920.000000000004,
+      "endMs": 11800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 11800.0,
+      "endMs": 11860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 11860.0,
+      "endMs": 11960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 11960.0,
+      "endMs": 12080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " world’s",
+      "startMs": 12080.0,
+      "endMs": 12380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " largest",
+      "startMs": 12380.0,
+      "endMs": 12760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " inland",
+      "startMs": 12760.0,
+      "endMs": 13020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " body",
+      "startMs": 13020.0,
+      "endMs": 13420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 13420.0,
+      "endMs": 13560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " water,",
+      "startMs": 13560.0,
+      "endMs": 14120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " often",
+      "startMs": 14120.0,
+      "endMs": 14520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " called",
+      "startMs": 14520.0,
+      "endMs": 14800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 14800.0,
+      "endMs": 14980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " largest",
+      "startMs": 14980.0,
+      "endMs": 15220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " lake.",
+      "startMs": 15220.0,
+      "endMs": 16379.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 16379.999999999998,
+      "endMs": 16520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " word",
+      "startMs": 16520.0,
+      "endMs": 16700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Sea",
+      "startMs": 16700.0,
+      "endMs": 17020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " does",
+      "startMs": 17020.0,
+      "endMs": 17480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " not",
+      "startMs": 17480.0,
+      "endMs": 17700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " connect",
+      "startMs": 17700.0,
+      "endMs": 18060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 18060.0,
+      "endMs": 18180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 18180.0,
+      "endMs": 18300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 18300.0,
+      "endMs": 18380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ocean.",
+      "startMs": 18380.0,
+      "endMs": 19480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Names",
+      "startMs": 19480.0,
+      "endMs": 19760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 19760.0,
+      "endMs": 19920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " physical",
+      "startMs": 19920.0,
+      "endMs": 20140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " geography",
+      "startMs": 20140.0,
+      "endMs": 20680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " do",
+      "startMs": 20680.0,
+      "endMs": 20900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " not",
+      "startMs": 20900.0,
+      "endMs": 21060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " always",
+      "startMs": 21060.0,
+      "endMs": 21300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " match.",
+      "startMs": 21300.0,
+      "endMs": 21385.714285714286,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Which",
+      "startMs": 21385.714285714286,
+      "endMs": 21471.428571428572,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " name",
+      "startMs": 21471.428571428572,
+      "endMs": 21557.14285714286,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " would",
+      "startMs": 21557.14285714286,
+      "endMs": 21642.85714285714,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " fool",
+      "startMs": 21642.85714285714,
+      "endMs": 21728.571428571428,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " your",
+      "startMs": 21728.571428571428,
+      "endMs": 21814.285714285714,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " friend?",
+      "startMs": 21814.285714285714,
+      "endMs": 21750.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 21.9,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

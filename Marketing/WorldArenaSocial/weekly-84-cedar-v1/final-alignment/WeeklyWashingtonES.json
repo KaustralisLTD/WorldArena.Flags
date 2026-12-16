@@ -1,0 +1,741 @@
+{
+  "id": "WeeklyWashingtonES",
+  "source_text": "Mismo nombre. Otra costa. ¿La capital de Estados Unidos está dentro del estado de Washington? El nombre parece dar la respuesta. No. Washington D. C. es un distrito federal separado. El estado está al noroeste del país; la capital, al este, junto a Maryland y Virginia. D. C. significa Distrito de Columbia. Comparten nombre, pero no ubicación.",
+  "transcript": "Mismo nombre, otra costa. ¿La capital de Estados Unidos está dentro del estado de Washington? El nombre parece dar la respuesta. No. Washington DC es un distrito federal separado. El estado está al noroeste del país. La capital, al este, junto a Maryland y Virginia. DC significa distrito de Colombia. Comparten nombre, pero no ubicación.",
+  "word_similarity": 0.929,
+  "recognized_words": [
+    {
+      "text": "Mismo",
+      "start": 0.0,
+      "end": 0.5,
+      "probability": 0.626075267791748
+    },
+    {
+      "text": "nombre,",
+      "start": 0.5,
+      "end": 0.92,
+      "probability": 0.899535059928894
+    },
+    {
+      "text": "otra",
+      "start": 1.44,
+      "end": 1.76,
+      "probability": 0.91471928358078
+    },
+    {
+      "text": "costa.",
+      "start": 1.76,
+      "end": 2.26,
+      "probability": 0.9947931468486786
+    },
+    {
+      "text": "¿La",
+      "start": 3.02,
+      "end": 3.1,
+      "probability": 0.9353430271148682
+    },
+    {
+      "text": "capital",
+      "start": 3.1,
+      "end": 3.44,
+      "probability": 0.9274945855140686
+    },
+    {
+      "text": "de",
+      "start": 3.44,
+      "end": 3.68,
+      "probability": 0.9974575638771057
+    },
+    {
+      "text": "Estados",
+      "start": 3.68,
+      "end": 3.94,
+      "probability": 0.8423314690589905
+    },
+    {
+      "text": "Unidos",
+      "start": 3.94,
+      "end": 4.38,
+      "probability": 0.998396098613739
+    },
+    {
+      "text": "está",
+      "start": 4.38,
+      "end": 4.98,
+      "probability": 0.9765068888664246
+    },
+    {
+      "text": "dentro",
+      "start": 4.98,
+      "end": 5.28,
+      "probability": 0.9870820045471191
+    },
+    {
+      "text": "del",
+      "start": 5.28,
+      "end": 5.5,
+      "probability": 0.9779406785964966
+    },
+    {
+      "text": "estado",
+      "start": 5.5,
+      "end": 5.76,
+      "probability": 0.7058625817298889
+    },
+    {
+      "text": "de",
+      "start": 5.76,
+      "end": 5.94,
+      "probability": 0.9969663023948669
+    },
+    {
+      "text": "Washington?",
+      "start": 5.94,
+      "end": 6.26,
+      "probability": 0.9963418841362
+    },
+    {
+      "text": "El",
+      "start": 7.16,
+      "end": 7.36,
+      "probability": 0.8632583022117615
+    },
+    {
+      "text": "nombre",
+      "start": 7.36,
+      "end": 7.68,
+      "probability": 0.9996237754821777
+    },
+    {
+      "text": "parece",
+      "start": 7.68,
+      "end": 7.96,
+      "probability": 0.995391845703125
+    },
+    {
+      "text": "dar",
+      "start": 7.96,
+      "end": 8.24,
+      "probability": 0.9976691603660583
+    },
+    {
+      "text": "la",
+      "start": 8.24,
+      "end": 8.38,
+      "probability": 0.996425449848175
+    },
+    {
+      "text": "respuesta.",
+      "start": 8.38,
+      "end": 8.68,
+      "probability": 0.9993498921394348
+    },
+    {
+      "text": "No.",
+      "start": 9.62,
+      "end": 9.84,
+      "probability": 0.9520509839057922
+    },
+    {
+      "text": "Washington",
+      "start": 10.42,
+      "end": 10.96,
+      "probability": 0.9943246245384216
+    },
+    {
+      "text": "DC",
+      "start": 10.96,
+      "end": 11.24,
+      "probability": 0.7817642092704773
+    },
+    {
+      "text": "es",
+      "start": 11.24,
+      "end": 11.9,
+      "probability": 0.9488946199417114
+    },
+    {
+      "text": "un",
+      "start": 11.9,
+      "end": 12.06,
+      "probability": 0.997989296913147
+    },
+    {
+      "text": "distrito",
+      "start": 12.06,
+      "end": 12.5,
+      "probability": 0.9657858610153198
+    },
+    {
+      "text": "federal",
+      "start": 12.5,
+      "end": 12.88,
+      "probability": 0.9529275894165039
+    },
+    {
+      "text": "separado.",
+      "start": 12.88,
+      "end": 13.46,
+      "probability": 0.9971683919429779
+    },
+    {
+      "text": "El",
+      "start": 14.22,
+      "end": 14.32,
+      "probability": 0.9907580614089966
+    },
+    {
+      "text": "estado",
+      "start": 14.32,
+      "end": 14.66,
+      "probability": 0.8257141709327698
+    },
+    {
+      "text": "está",
+      "start": 14.66,
+      "end": 15.24,
+      "probability": 0.9840118885040283
+    },
+    {
+      "text": "al",
+      "start": 15.24,
+      "end": 15.44,
+      "probability": 0.9819390177726746
+    },
+    {
+      "text": "noroeste",
+      "start": 15.44,
+      "end": 15.92,
+      "probability": 0.9649275342623392
+    },
+    {
+      "text": "del",
+      "start": 15.92,
+      "end": 16.12,
+      "probability": 0.9969931840896606
+    },
+    {
+      "text": "país.",
+      "start": 16.12,
+      "end": 16.36,
+      "probability": 0.9976243376731873
+    },
+    {
+      "text": "La",
+      "start": 16.94,
+      "end": 17.1,
+      "probability": 0.9505752325057983
+    },
+    {
+      "text": "capital,",
+      "start": 17.1,
+      "end": 17.44,
+      "probability": 0.992659866809845
+    },
+    {
+      "text": "al",
+      "start": 17.82,
+      "end": 18.04,
+      "probability": 0.9343687891960144
+    },
+    {
+      "text": "este,",
+      "start": 18.04,
+      "end": 18.3,
+      "probability": 0.6832926869392395
+    },
+    {
+      "text": "junto",
+      "start": 18.76,
+      "end": 19.0,
+      "probability": 0.9898764491081238
+    },
+    {
+      "text": "a",
+      "start": 19.0,
+      "end": 19.2,
+      "probability": 0.9948049187660217
+    },
+    {
+      "text": "Maryland",
+      "start": 19.2,
+      "end": 19.48,
+      "probability": 0.9745408892631531
+    },
+    {
+      "text": "y",
+      "start": 19.48,
+      "end": 19.84,
+      "probability": 0.9964357614517212
+    },
+    {
+      "text": "Virginia.",
+      "start": 19.84,
+      "end": 20.18,
+      "probability": 0.9729570746421814
+    },
+    {
+      "text": "DC",
+      "start": 20.98,
+      "end": 21.3,
+      "probability": 0.946870744228363
+    },
+    {
+      "text": "significa",
+      "start": 21.3,
+      "end": 22.16,
+      "probability": 0.9760564565658569
+    },
+    {
+      "text": "distrito",
+      "start": 22.16,
+      "end": 22.86,
+      "probability": 0.5850411728024483
+    },
+    {
+      "text": "de",
+      "start": 22.86,
+      "end": 22.96,
+      "probability": 0.992660403251648
+    },
+    {
+      "text": "Colombia.",
+      "start": 22.96,
+      "end": 23.36,
+      "probability": 0.7449718713760376
+    },
+    {
+      "text": "Comparten",
+      "start": 23.84,
+      "end": 24.48,
+      "probability": 0.7218841761350632
+    },
+    {
+      "text": "nombre,",
+      "start": 24.48,
+      "end": 24.8,
+      "probability": 0.9933090209960938
+    },
+    {
+      "text": "pero",
+      "start": 25.18,
+      "end": 25.38,
+      "probability": 0.9952946305274963
+    },
+    {
+      "text": "no",
+      "start": 25.38,
+      "end": 25.6,
+      "probability": 0.9965161085128784
+    },
+    {
+      "text": "ubicación.",
+      "start": 25.6,
+      "end": 26.12,
+      "probability": 0.9932616154352824
+    }
+  ],
+  "captions": [
+    {
+      "text": "Mismo",
+      "startMs": 0.0,
+      "endMs": 500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " nombre.",
+      "startMs": 500.0,
+      "endMs": 1440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Otra",
+      "startMs": 1440.0,
+      "endMs": 1760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " costa.",
+      "startMs": 1760.0,
+      "endMs": 3020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿La",
+      "startMs": 3020.0,
+      "endMs": 3100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital",
+      "startMs": 3100.0,
+      "endMs": 3440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 3440.0,
+      "endMs": 3680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Estados",
+      "startMs": 3680.0,
+      "endMs": 3940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Unidos",
+      "startMs": 3940.0,
+      "endMs": 4380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " está",
+      "startMs": 4380.0,
+      "endMs": 4980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " dentro",
+      "startMs": 4980.0,
+      "endMs": 5280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " del",
+      "startMs": 5280.0,
+      "endMs": 5500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " estado",
+      "startMs": 5500.0,
+      "endMs": 5760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 5760.0,
+      "endMs": 5940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Washington?",
+      "startMs": 5940.0,
+      "endMs": 7160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " El",
+      "startMs": 7160.0,
+      "endMs": 7360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " nombre",
+      "startMs": 7360.0,
+      "endMs": 7680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " parece",
+      "startMs": 7680.0,
+      "endMs": 7960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " dar",
+      "startMs": 7960.0,
+      "endMs": 8240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 8240.0,
+      "endMs": 8380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " respuesta.",
+      "startMs": 8380.0,
+      "endMs": 9620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " No.",
+      "startMs": 9620.0,
+      "endMs": 10420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Washington",
+      "startMs": 10420.0,
+      "endMs": 10960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " D.",
+      "startMs": 10960.0,
+      "endMs": 11100.000000000002,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " C.",
+      "startMs": 11100.000000000002,
+      "endMs": 11240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " es",
+      "startMs": 11240.0,
+      "endMs": 11900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " un",
+      "startMs": 11900.0,
+      "endMs": 12060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " distrito",
+      "startMs": 12060.0,
+      "endMs": 12500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " federal",
+      "startMs": 12500.0,
+      "endMs": 12880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " separado.",
+      "startMs": 12880.0,
+      "endMs": 14220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " El",
+      "startMs": 14220.0,
+      "endMs": 14320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " estado",
+      "startMs": 14320.0,
+      "endMs": 14660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " está",
+      "startMs": 14660.0,
+      "endMs": 15240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " al",
+      "startMs": 15240.0,
+      "endMs": 15440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " noroeste",
+      "startMs": 15440.0,
+      "endMs": 15920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " del",
+      "startMs": 15920.0,
+      "endMs": 16120.000000000002,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " país;",
+      "startMs": 16120.000000000002,
+      "endMs": 16940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 16940.0,
+      "endMs": 17100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital,",
+      "startMs": 17100.0,
+      "endMs": 17820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " al",
+      "startMs": 17820.0,
+      "endMs": 18040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " este,",
+      "startMs": 18040.0,
+      "endMs": 18760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " junto",
+      "startMs": 18760.0,
+      "endMs": 19000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 19000.0,
+      "endMs": 19200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Maryland",
+      "startMs": 19200.0,
+      "endMs": 19480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 19480.0,
+      "endMs": 19840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Virginia.",
+      "startMs": 19840.0,
+      "endMs": 20980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " D.",
+      "startMs": 20980.0,
+      "endMs": 21140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " C.",
+      "startMs": 21140.0,
+      "endMs": 21300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " significa",
+      "startMs": 21300.0,
+      "endMs": 22160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Distrito",
+      "startMs": 22160.0,
+      "endMs": 22860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 22860.0,
+      "endMs": 22960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Columbia.",
+      "startMs": 22960.0,
+      "endMs": 23840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Comparten",
+      "startMs": 23840.0,
+      "endMs": 24480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " nombre,",
+      "startMs": 24480.0,
+      "endMs": 25180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pero",
+      "startMs": 25180.0,
+      "endMs": 25380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " no",
+      "startMs": 25380.0,
+      "endMs": 25600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ubicación.",
+      "startMs": 25600.0,
+      "endMs": 26550.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 26.55,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

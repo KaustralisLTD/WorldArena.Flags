@@ -1,0 +1,811 @@
+{
+  "id": "WeeklyParrotEN",
+  "source_text": "Purple on a flag? Look at the tiny bird in the centre. Which country put this unusual colour on its national flag? Dominica. The bird is the Sisserou parrot. Its purple breast is part of the design, and the ten green stars around it represent the island’s ten parishes. Do not confuse Dominica with the Dominican Republic: those are different countries.",
+  "transcript": "Purple on a flag? Look at the tiny bird in the center. Which country put this on usual color on its national flag? Dominica. The bird is the Cissaroo parrot. Its purple breast is part of the design, and the 10 green stars around it represent the island's 10 parishes. Do not confuse Dominica with the Dominican Republic. Those are different countries.",
+  "word_similarity": 0.894,
+  "recognized_words": [
+    {
+      "text": "Purple",
+      "start": 0.0,
+      "end": 0.34,
+      "probability": 0.7814366221427917
+    },
+    {
+      "text": "on",
+      "start": 0.34,
+      "end": 0.68,
+      "probability": 0.9709713459014893
+    },
+    {
+      "text": "a",
+      "start": 0.68,
+      "end": 0.76,
+      "probability": 0.9926878213882446
+    },
+    {
+      "text": "flag?",
+      "start": 0.76,
+      "end": 0.98,
+      "probability": 0.9640868902206421
+    },
+    {
+      "text": "Look",
+      "start": 1.5,
+      "end": 1.74,
+      "probability": 0.967272937297821
+    },
+    {
+      "text": "at",
+      "start": 1.74,
+      "end": 1.88,
+      "probability": 0.9984413981437683
+    },
+    {
+      "text": "the",
+      "start": 1.88,
+      "end": 1.98,
+      "probability": 0.99290931224823
+    },
+    {
+      "text": "tiny",
+      "start": 1.98,
+      "end": 2.26,
+      "probability": 0.9825145602226257
+    },
+    {
+      "text": "bird",
+      "start": 2.26,
+      "end": 2.52,
+      "probability": 0.9987792372703552
+    },
+    {
+      "text": "in",
+      "start": 2.52,
+      "end": 2.68,
+      "probability": 0.9981855750083923
+    },
+    {
+      "text": "the",
+      "start": 2.68,
+      "end": 2.78,
+      "probability": 0.9993067979812622
+    },
+    {
+      "text": "center.",
+      "start": 2.78,
+      "end": 3.02,
+      "probability": 0.9635846018791199
+    },
+    {
+      "text": "Which",
+      "start": 3.62,
+      "end": 3.78,
+      "probability": 0.9963892698287964
+    },
+    {
+      "text": "country",
+      "start": 3.78,
+      "end": 4.14,
+      "probability": 0.9982142448425293
+    },
+    {
+      "text": "put",
+      "start": 4.14,
+      "end": 4.34,
+      "probability": 0.9931924939155579
+    },
+    {
+      "text": "this",
+      "start": 4.34,
+      "end": 4.52,
+      "probability": 0.9979656934738159
+    },
+    {
+      "text": "on",
+      "start": 4.52,
+      "end": 4.66,
+      "probability": 0.5248087048530579
+    },
+    {
+      "text": "usual",
+      "start": 4.66,
+      "end": 4.96,
+      "probability": 0.7483262419700623
+    },
+    {
+      "text": "color",
+      "start": 4.96,
+      "end": 5.36,
+      "probability": 0.9839121699333191
+    },
+    {
+      "text": "on",
+      "start": 5.36,
+      "end": 5.58,
+      "probability": 0.9952007532119751
+    },
+    {
+      "text": "its",
+      "start": 5.58,
+      "end": 5.72,
+      "probability": 0.9678944945335388
+    },
+    {
+      "text": "national",
+      "start": 5.72,
+      "end": 6.08,
+      "probability": 0.980938196182251
+    },
+    {
+      "text": "flag?",
+      "start": 6.08,
+      "end": 6.4,
+      "probability": 0.9994727969169617
+    },
+    {
+      "text": "Dominica.",
+      "start": 7.1,
+      "end": 7.62,
+      "probability": 0.8092650771141052
+    },
+    {
+      "text": "The",
+      "start": 8.26,
+      "end": 8.38,
+      "probability": 0.9916212558746338
+    },
+    {
+      "text": "bird",
+      "start": 8.38,
+      "end": 8.66,
+      "probability": 0.991398811340332
+    },
+    {
+      "text": "is",
+      "start": 8.66,
+      "end": 8.88,
+      "probability": 0.9985132813453674
+    },
+    {
+      "text": "the",
+      "start": 8.88,
+      "end": 9.02,
+      "probability": 0.995422899723053
+    },
+    {
+      "text": "Cissaroo",
+      "start": 9.02,
+      "end": 9.5,
+      "probability": 0.5218122638761997
+    },
+    {
+      "text": "parrot.",
+      "start": 9.5,
+      "end": 9.74,
+      "probability": 0.679497241973877
+    },
+    {
+      "text": "Its",
+      "start": 10.38,
+      "end": 10.5,
+      "probability": 0.89480060338974
+    },
+    {
+      "text": "purple",
+      "start": 10.5,
+      "end": 10.82,
+      "probability": 0.9954251646995544
+    },
+    {
+      "text": "breast",
+      "start": 10.82,
+      "end": 11.16,
+      "probability": 0.9954054355621338
+    },
+    {
+      "text": "is",
+      "start": 11.16,
+      "end": 11.32,
+      "probability": 0.999303936958313
+    },
+    {
+      "text": "part",
+      "start": 11.32,
+      "end": 11.56,
+      "probability": 0.9972434043884277
+    },
+    {
+      "text": "of",
+      "start": 11.56,
+      "end": 11.66,
+      "probability": 0.999864935874939
+    },
+    {
+      "text": "the",
+      "start": 11.66,
+      "end": 11.74,
+      "probability": 0.9988769888877869
+    },
+    {
+      "text": "design,",
+      "start": 11.74,
+      "end": 12.06,
+      "probability": 0.9983920454978943
+    },
+    {
+      "text": "and",
+      "start": 12.5,
+      "end": 12.7,
+      "probability": 0.9970163106918335
+    },
+    {
+      "text": "the",
+      "start": 12.7,
+      "end": 12.82,
+      "probability": 0.9968083500862122
+    },
+    {
+      "text": "10",
+      "start": 12.82,
+      "end": 13.06,
+      "probability": 0.5844519734382629
+    },
+    {
+      "text": "green",
+      "start": 13.06,
+      "end": 13.32,
+      "probability": 0.9800225496292114
+    },
+    {
+      "text": "stars",
+      "start": 13.32,
+      "end": 13.64,
+      "probability": 0.9985887408256531
+    },
+    {
+      "text": "around",
+      "start": 13.64,
+      "end": 14.02,
+      "probability": 0.9990770816802979
+    },
+    {
+      "text": "it",
+      "start": 14.02,
+      "end": 14.2,
+      "probability": 0.9983813762664795
+    },
+    {
+      "text": "represent",
+      "start": 14.2,
+      "end": 14.8,
+      "probability": 0.9669130444526672
+    },
+    {
+      "text": "the",
+      "start": 14.8,
+      "end": 15.02,
+      "probability": 0.9980477094650269
+    },
+    {
+      "text": "island's",
+      "start": 15.02,
+      "end": 15.42,
+      "probability": 0.9039249420166016
+    },
+    {
+      "text": "10",
+      "start": 15.42,
+      "end": 15.62,
+      "probability": 0.9131553769111633
+    },
+    {
+      "text": "parishes.",
+      "start": 15.62,
+      "end": 16.04,
+      "probability": 0.93099445104599
+    },
+    {
+      "text": "Do",
+      "start": 16.72,
+      "end": 16.9,
+      "probability": 0.9885988235473633
+    },
+    {
+      "text": "not",
+      "start": 16.9,
+      "end": 17.1,
+      "probability": 0.9904894828796387
+    },
+    {
+      "text": "confuse",
+      "start": 17.1,
+      "end": 17.48,
+      "probability": 0.9992357492446899
+    },
+    {
+      "text": "Dominica",
+      "start": 17.48,
+      "end": 17.96,
+      "probability": 0.9843092560768127
+    },
+    {
+      "text": "with",
+      "start": 17.96,
+      "end": 18.18,
+      "probability": 0.999262273311615
+    },
+    {
+      "text": "the",
+      "start": 18.18,
+      "end": 18.26,
+      "probability": 0.9859986305236816
+    },
+    {
+      "text": "Dominican",
+      "start": 18.26,
+      "end": 18.58,
+      "probability": 0.980810821056366
+    },
+    {
+      "text": "Republic.",
+      "start": 18.58,
+      "end": 18.98,
+      "probability": 0.9732275009155273
+    },
+    {
+      "text": "Those",
+      "start": 19.58,
+      "end": 19.8,
+      "probability": 0.9914044141769409
+    },
+    {
+      "text": "are",
+      "start": 19.8,
+      "end": 19.98,
+      "probability": 0.999159574508667
+    },
+    {
+      "text": "different",
+      "start": 19.98,
+      "end": 20.26,
+      "probability": 0.9981092214584351
+    },
+    {
+      "text": "countries.",
+      "start": 20.26,
+      "end": 20.6,
+      "probability": 0.9985153079032898
+    }
+  ],
+  "captions": [
+    {
+      "text": "Purple",
+      "startMs": 0.0,
+      "endMs": 340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 340.0,
+      "endMs": 680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 680.0,
+      "endMs": 760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " flag?",
+      "startMs": 760.0,
+      "endMs": 1500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Look",
+      "startMs": 1500.0,
+      "endMs": 1740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " at",
+      "startMs": 1740.0,
+      "endMs": 1880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 1880.0,
+      "endMs": 1980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tiny",
+      "startMs": 1980.0,
+      "endMs": 2260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " bird",
+      "startMs": 2260.0,
+      "endMs": 2520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 2520.0,
+      "endMs": 2680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 2680.0,
+      "endMs": 2780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " centre.",
+      "startMs": 2780.0,
+      "endMs": 3620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Which",
+      "startMs": 3620.0,
+      "endMs": 3780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " country",
+      "startMs": 3780.0,
+      "endMs": 4140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " put",
+      "startMs": 4140.0,
+      "endMs": 4340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " this",
+      "startMs": 4340.0,
+      "endMs": 4520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " unusual",
+      "startMs": 4520.0,
+      "endMs": 4939.999999999999,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " colour",
+      "startMs": 4939.999999999999,
+      "endMs": 5360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 5360.0,
+      "endMs": 5580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " its",
+      "startMs": 5580.0,
+      "endMs": 5720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " national",
+      "startMs": 5720.0,
+      "endMs": 6080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " flag?",
+      "startMs": 6080.0,
+      "endMs": 7100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Dominica.",
+      "startMs": 7100.0,
+      "endMs": 8260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 8260.0,
+      "endMs": 8380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " bird",
+      "startMs": 8380.0,
+      "endMs": 8660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 8660.0,
+      "endMs": 8880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 8880.0,
+      "endMs": 9020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Sisserou",
+      "startMs": 9020.0,
+      "endMs": 9500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " parrot.",
+      "startMs": 9500.0,
+      "endMs": 10380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Its",
+      "startMs": 10380.0,
+      "endMs": 10500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " purple",
+      "startMs": 10500.0,
+      "endMs": 10820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " breast",
+      "startMs": 10820.0,
+      "endMs": 11160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 11160.0,
+      "endMs": 11320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " part",
+      "startMs": 11320.0,
+      "endMs": 11560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 11560.0,
+      "endMs": 11660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 11660.0,
+      "endMs": 11740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " design,",
+      "startMs": 11740.0,
+      "endMs": 12500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 12500.0,
+      "endMs": 12700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 12700.0,
+      "endMs": 12820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ten",
+      "startMs": 12820.0,
+      "endMs": 13060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " green",
+      "startMs": 13060.0,
+      "endMs": 13320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " stars",
+      "startMs": 13320.0,
+      "endMs": 13640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " around",
+      "startMs": 13640.0,
+      "endMs": 14020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 14020.0,
+      "endMs": 14200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " represent",
+      "startMs": 14200.0,
+      "endMs": 14800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 14800.0,
+      "endMs": 15020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " island’s",
+      "startMs": 15020.0,
+      "endMs": 15420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ten",
+      "startMs": 15420.0,
+      "endMs": 15620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " parishes.",
+      "startMs": 15620.0,
+      "endMs": 16720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Do",
+      "startMs": 16720.0,
+      "endMs": 16900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " not",
+      "startMs": 16900.0,
+      "endMs": 17100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " confuse",
+      "startMs": 17100.0,
+      "endMs": 17480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Dominica",
+      "startMs": 17480.0,
+      "endMs": 17960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " with",
+      "startMs": 17960.0,
+      "endMs": 18180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 18180.0,
+      "endMs": 18260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Dominican",
+      "startMs": 18260.0,
+      "endMs": 18580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Republic:",
+      "startMs": 18580.0,
+      "endMs": 19580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " those",
+      "startMs": 19580.0,
+      "endMs": 19800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " are",
+      "startMs": 19800.0,
+      "endMs": 19980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " different",
+      "startMs": 19980.0,
+      "endMs": 20260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " countries.",
+      "startMs": 20260.0,
+      "endMs": 21150.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 21.15,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

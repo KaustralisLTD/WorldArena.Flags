@@ -1,0 +1,687 @@
+{
+  "id": "DecemberThreeCapitalsRU",
+  "source_text": "Одной столицы мало. Сколько столиц у Южной Африки: одна, две или три? Йоханнесбург здесь отвлекает. Три. Претория — административная, Кейптаун — законодательная, Блумфонтейн — судебная. У каждого города своя роль, поэтому ответ одним названием неполный. А Йоханнесбург, хотя и крупнейший город страны, в этот список не входит. Какие названия ты уже знал?",
+  "transcript": "Одной из столиц, мало. Сколько столиц у Южной Африки? Одна, две или три. Йоханнезбург здесь отвлекает. Три. Притория административная. Кейптаун законодательная. Блумфонтейн судебная. У каждого города своя роль. Поэтому ответ одним названием не полный. А Йоханнезбург, хотя и крупнейший город страны, в этот список не входит.",
+  "word_similarity": 0.844,
+  "recognized_words": [
+    {
+      "text": "Одной",
+      "start": 0.0,
+      "end": 0.4,
+      "probability": 0.5055729448795319
+    },
+    {
+      "text": "из",
+      "start": 0.4,
+      "end": 0.58,
+      "probability": 0.8294733166694641
+    },
+    {
+      "text": "столиц,",
+      "start": 0.58,
+      "end": 0.9,
+      "probability": 0.8203921020030975
+    },
+    {
+      "text": "мало.",
+      "start": 1.06,
+      "end": 1.46,
+      "probability": 0.9154577851295471
+    },
+    {
+      "text": "Сколько",
+      "start": 2.14,
+      "end": 2.56,
+      "probability": 0.9333178102970123
+    },
+    {
+      "text": "столиц",
+      "start": 2.56,
+      "end": 3.04,
+      "probability": 0.9960391223430634
+    },
+    {
+      "text": "у",
+      "start": 3.04,
+      "end": 3.24,
+      "probability": 0.9722559452056885
+    },
+    {
+      "text": "Южной",
+      "start": 3.24,
+      "end": 3.56,
+      "probability": 0.9670523007710775
+    },
+    {
+      "text": "Африки?",
+      "start": 3.56,
+      "end": 4.02,
+      "probability": 0.9754313826560974
+    },
+    {
+      "text": "Одна,",
+      "start": 4.48,
+      "end": 4.88,
+      "probability": 0.9698175489902496
+    },
+    {
+      "text": "две",
+      "start": 5.18,
+      "end": 5.38,
+      "probability": 0.9538482427597046
+    },
+    {
+      "text": "или",
+      "start": 5.38,
+      "end": 5.8,
+      "probability": 0.8922339677810669
+    },
+    {
+      "text": "три.",
+      "start": 5.8,
+      "end": 6.06,
+      "probability": 0.9965487122535706
+    },
+    {
+      "text": "Йоханнезбург",
+      "start": 6.76,
+      "end": 7.6,
+      "probability": 0.7815892100334167
+    },
+    {
+      "text": "здесь",
+      "start": 7.6,
+      "end": 7.9,
+      "probability": 0.9304391741752625
+    },
+    {
+      "text": "отвлекает.",
+      "start": 7.9,
+      "end": 8.56,
+      "probability": 0.9980329275131226
+    },
+    {
+      "text": "Три.",
+      "start": 9.16,
+      "end": 9.36,
+      "probability": 0.9124937057495117
+    },
+    {
+      "text": "Притория",
+      "start": 10.08,
+      "end": 10.64,
+      "probability": 0.7179414927959442
+    },
+    {
+      "text": "административная.",
+      "start": 10.64,
+      "end": 11.7,
+      "probability": 0.9813725352287292
+    },
+    {
+      "text": "Кейптаун",
+      "start": 12.34,
+      "end": 12.94,
+      "probability": 0.908029568195343
+    },
+    {
+      "text": "законодательная.",
+      "start": 13.26,
+      "end": 14.08,
+      "probability": 0.8959929645061493
+    },
+    {
+      "text": "Блумфонтейн",
+      "start": 14.6,
+      "end": 15.4,
+      "probability": 0.8710040375590324
+    },
+    {
+      "text": "судебная.",
+      "start": 15.66,
+      "end": 16.14,
+      "probability": 0.9812222321828207
+    },
+    {
+      "text": "У",
+      "start": 16.88,
+      "end": 17.02,
+      "probability": 0.992621898651123
+    },
+    {
+      "text": "каждого",
+      "start": 17.02,
+      "end": 17.5,
+      "probability": 0.9995586574077606
+    },
+    {
+      "text": "города",
+      "start": 17.5,
+      "end": 17.82,
+      "probability": 0.9962775111198425
+    },
+    {
+      "text": "своя",
+      "start": 17.82,
+      "end": 18.4,
+      "probability": 0.9594363868236542
+    },
+    {
+      "text": "роль.",
+      "start": 18.4,
+      "end": 18.62,
+      "probability": 0.9931408762931824
+    },
+    {
+      "text": "Поэтому",
+      "start": 19.12,
+      "end": 19.46,
+      "probability": 0.9690801501274109
+    },
+    {
+      "text": "ответ",
+      "start": 19.46,
+      "end": 19.88,
+      "probability": 0.9882856607437134
+    },
+    {
+      "text": "одним",
+      "start": 19.88,
+      "end": 20.3,
+      "probability": 0.9918984174728394
+    },
+    {
+      "text": "названием",
+      "start": 20.3,
+      "end": 20.9,
+      "probability": 0.9892062842845917
+    },
+    {
+      "text": "не",
+      "start": 20.9,
+      "end": 21.3,
+      "probability": 0.5134240388870239
+    },
+    {
+      "text": "полный.",
+      "start": 21.3,
+      "end": 21.7,
+      "probability": 0.9901742339134216
+    },
+    {
+      "text": "А",
+      "start": 22.14,
+      "end": 22.32,
+      "probability": 0.9383607506752014
+    },
+    {
+      "text": "Йоханнезбург,",
+      "start": 22.32,
+      "end": 23.1,
+      "probability": 0.9961731632550558
+    },
+    {
+      "text": "хотя",
+      "start": 23.38,
+      "end": 23.58,
+      "probability": 0.9732308983802795
+    },
+    {
+      "text": "и",
+      "start": 23.58,
+      "end": 23.76,
+      "probability": 0.9963738322257996
+    },
+    {
+      "text": "крупнейший",
+      "start": 23.76,
+      "end": 24.28,
+      "probability": 0.9934178988138834
+    },
+    {
+      "text": "город",
+      "start": 24.28,
+      "end": 24.52,
+      "probability": 0.9989352822303772
+    },
+    {
+      "text": "страны,",
+      "start": 24.52,
+      "end": 25.06,
+      "probability": 0.9957733154296875
+    },
+    {
+      "text": "в",
+      "start": 25.36,
+      "end": 25.54,
+      "probability": 0.998695433139801
+    },
+    {
+      "text": "этот",
+      "start": 25.54,
+      "end": 25.7,
+      "probability": 0.9986621141433716
+    },
+    {
+      "text": "список",
+      "start": 25.7,
+      "end": 26.16,
+      "probability": 0.9993423819541931
+    },
+    {
+      "text": "не",
+      "start": 26.16,
+      "end": 26.46,
+      "probability": 0.9936256408691406
+    },
+    {
+      "text": "входит.",
+      "start": 26.46,
+      "end": 26.76,
+      "probability": 0.977410763502121
+    }
+  ],
+  "captions": [
+    {
+      "text": "Одной",
+      "startMs": 0.0,
+      "endMs": 400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столицы",
+      "startMs": 400.0,
+      "endMs": 1060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " мало.",
+      "startMs": 1060.0,
+      "endMs": 2140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Сколько",
+      "startMs": 2140.0,
+      "endMs": 2560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столиц",
+      "startMs": 2560.0,
+      "endMs": 3040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " у",
+      "startMs": 3040.0,
+      "endMs": 3240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Южной",
+      "startMs": 3240.0,
+      "endMs": 3560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Африки:",
+      "startMs": 3560.0,
+      "endMs": 4480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " одна,",
+      "startMs": 4480.0,
+      "endMs": 5180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " две",
+      "startMs": 5180.0,
+      "endMs": 5380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " или",
+      "startMs": 5380.0,
+      "endMs": 5800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " три?",
+      "startMs": 5800.0,
+      "endMs": 6760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Йоханнесбург",
+      "startMs": 6760.0,
+      "endMs": 7600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " здесь",
+      "startMs": 7600.0,
+      "endMs": 7900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " отвлекает.",
+      "startMs": 7900.0,
+      "endMs": 9160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Три.",
+      "startMs": 9160.0,
+      "endMs": 10080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Претория",
+      "startMs": 10080.0,
+      "endMs": 10640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " административная,",
+      "startMs": 10640.0,
+      "endMs": 12340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Кейптаун",
+      "startMs": 12340.0,
+      "endMs": 13260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " законодательная,",
+      "startMs": 13260.0,
+      "endMs": 14600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Блумфонтейн",
+      "startMs": 14600.0,
+      "endMs": 15660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " судебная.",
+      "startMs": 15660.0,
+      "endMs": 16880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " У",
+      "startMs": 16880.0,
+      "endMs": 17020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " каждого",
+      "startMs": 17020.0,
+      "endMs": 17500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " города",
+      "startMs": 17500.0,
+      "endMs": 17820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " своя",
+      "startMs": 17820.0,
+      "endMs": 18400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " роль,",
+      "startMs": 18400.0,
+      "endMs": 19120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " поэтому",
+      "startMs": 19120.0,
+      "endMs": 19460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ответ",
+      "startMs": 19460.0,
+      "endMs": 19880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " одним",
+      "startMs": 19880.0,
+      "endMs": 20300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " названием",
+      "startMs": 20300.0,
+      "endMs": 20900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " неполный.",
+      "startMs": 20900.0,
+      "endMs": 22140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " А",
+      "startMs": 22140.0,
+      "endMs": 22320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Йоханнесбург,",
+      "startMs": 22320.0,
+      "endMs": 23380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " хотя",
+      "startMs": 23380.0,
+      "endMs": 23580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 23580.0,
+      "endMs": 23760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " крупнейший",
+      "startMs": 23760.0,
+      "endMs": 24280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " город",
+      "startMs": 24280.0,
+      "endMs": 24520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " страны,",
+      "startMs": 24520.0,
+      "endMs": 25360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 25360.0,
+      "endMs": 25540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " этот",
+      "startMs": 25540.0,
+      "endMs": 25700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " список",
+      "startMs": 25700.0,
+      "endMs": 26160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 26160.0,
+      "endMs": 26460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " входит.",
+      "startMs": 26460.0,
+      "endMs": 26760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Размер",
+      "startMs": 26760.0,
+      "endMs": 28040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " города",
+      "startMs": 28040.0,
+      "endMs": 28440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 28440.0,
+      "endMs": 28780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " определяет",
+      "startMs": 28780.0,
+      "endMs": 29440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " его",
+      "startMs": 29440.0,
+      "endMs": 29600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столичный",
+      "startMs": 29600.0,
+      "endMs": 30160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " статус.",
+      "startMs": 30160.0,
+      "endMs": 30266.666666666664,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Какие",
+      "startMs": 30266.666666666664,
+      "endMs": 30373.333333333336,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " названия",
+      "startMs": 30373.333333333336,
+      "endMs": 30480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ты",
+      "startMs": 30480.0,
+      "endMs": 30586.666666666664,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " уже",
+      "startMs": 30586.666666666664,
+      "endMs": 30693.333333333336,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " знал?",
+      "startMs": 30693.333333333336,
+      "endMs": 30729.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 26.78,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening.",
+  "edit": {
+    "removed_sentence": "Размер города не определяет его столичный статус.",
+    "cut_start": 26.66,
+    "cut_end": 30.68,
+    "match": 1.0,
+    "tempo": 1
+  }
+}

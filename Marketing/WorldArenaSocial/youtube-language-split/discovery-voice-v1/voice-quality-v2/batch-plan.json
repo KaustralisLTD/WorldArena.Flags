@@ -1,0 +1,243 @@
+{
+  "requested_total": 20,
+  "languages": {
+    "en": 5,
+    "ru": 5,
+    "uk": 5,
+    "es": 5
+  },
+  "voice": "cedar",
+  "provider": "OpenAI",
+  "existing_publications_preserved": true,
+  "publish_only_after_pilot_review": false,
+  "items": [
+    {
+      "source_id": "DiscoveryVoiceBorderEN",
+      "language": "en",
+      "new_version_id": "discovery-cedar-v2/DiscoveryCedarBorderEN",
+      "status": "exported_verified",
+      "source_file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/mp4/DiscoveryVoiceBorderEN.mp4",
+      "source_sha256": "41d9c930f1e5eaf78b593816a31d9d9cafaeb1e5a3cec5f4ace95c778ef12de9",
+      "file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/voice-quality-v2/mp4/DiscoveryCedarBorderEN.mp4",
+      "sha256": "cf18c55df3f6a1c0ab204b260c1a5c5aa4bce28c57317614b92ab4e562772ffc",
+      "production_verified_at": "2026-11-19T12:16:29.484717+00:00"
+    },
+    {
+      "source_id": "DiscoveryVoiceBorderRU",
+      "language": "ru",
+      "new_version_id": "discovery-cedar-v2/DiscoveryCedarBorderRU",
+      "status": "exported_verified",
+      "source_file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/mp4/DiscoveryVoiceBorderRU.mp4",
+      "source_sha256": "fc09fbb74cb90f650a3dbfccfa8c68534bd36c47049d789cbf9318aac7a2bf2e",
+      "file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/voice-quality-v2/mp4/DiscoveryCedarBorderRU.mp4",
+      "sha256": "21149d6c4ca0bdf045fb961ac31c058f5b15ab6e2721cde4d25c1e5a8f6d0a75",
+      "production_verified_at": "2026-11-19T12:16:29.484717+00:00"
+    },
+    {
+      "source_id": "DiscoveryVoiceBorderUK",
+      "language": "uk",
+      "new_version_id": "discovery-cedar-v2/DiscoveryCedarBorderUK",
+      "status": "exported_verified",
+      "source_file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/mp4/DiscoveryVoiceBorderUK.mp4",
+      "source_sha256": "35f86999502f384bd80ef77676251830ba78ac646eb7d6527b1b2bac29fbe473",
+      "file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/voice-quality-v2/DiscoveryCedarBorderUK.mp4",
+      "sha256": "9b19edbf9da2e2e64c6a4d993eb5245852727de8a86e1d964fd50c95bbfea548",
+      "production_verified_at": "2026-11-19T12:16:29.484717+00:00"
+    },
+    {
+      "source_id": "DiscoveryVoiceBorderES",
+      "language": "es",
+      "new_version_id": "discovery-cedar-v2/DiscoveryCedarBorderES",
+      "status": "exported_verified",
+      "source_file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/mp4/DiscoveryVoiceBorderES.mp4",
+      "source_sha256": "ac443c2efa4603352437ec3bed2cc446a0b434ae48a8d2932cae55f00a5f8b8c",
+      "file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/voice-quality-v2/mp4/DiscoveryCedarBorderES.mp4",
+      "sha256": "e96b8bd036b5af3448189301a52749b611726a34cb10dfa376843128f691a82a",
+      "production_verified_at": "2026-11-19T12:16:29.484717+00:00"
+    },
+    {
+      "source_id": "DiscoveryVoiceBledEN",
+      "language": "en",
+      "new_version_id": "discovery-cedar-v2/DiscoveryCedarBledEN",
+      "status": "exported_verified",
+      "source_file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/mp4/DiscoveryVoiceBledEN.mp4",
+      "source_sha256": "192a3e3d02c46c6facd784a289d2c52a1021affa34869209b8195b40cb8e2f9b",
+      "file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/voice-quality-v2/mp4/DiscoveryCedarBledEN.mp4",
+      "sha256": "deb356ed26c3e53a92bfdd0fefd54329c6dc8c355a16bdb9f6868e0e632bb442",
+      "production_verified_at": "2026-11-19T12:16:29.484717+00:00"
+    },
+    {
+      "source_id": "DiscoveryVoiceBledRU",
+      "language": "ru",
+      "new_version_id": "discovery-cedar-v2/DiscoveryCedarBledRU",
+      "status": "exported_verified",
+      "source_file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/mp4/DiscoveryVoiceBledRU.mp4",
+      "source_sha256": "be8265a62eb82354ac69c4e56f9c04ed3b292c8136f6d8aa8184ab387c801644",
+      "file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/voice-quality-v2/mp4/DiscoveryCedarBledRU.mp4",
+      "sha256": "cc488d42f8d312a2fb5eb1e1e12a5c56bec058695dab6049ee77189b73f943bc",
+      "production_verified_at": "2026-11-19T12:16:29.484717+00:00"
+    },
+    {
+      "source_id": "DiscoveryVoiceBledUK",
+      "language": "uk",
+      "new_version_id": "discovery-cedar-v2/DiscoveryCedarBledUK",
+      "status": "exported_verified",
+      "source_file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/mp4/DiscoveryVoiceBledUK.mp4",
+      "source_sha256": "7230d72521803f53faefbc549dd3759cc252efca328e8164baac795290baaafb",
+      "file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/voice-quality-v2/mp4/DiscoveryCedarBledUK.mp4",
+      "sha256": "784aa9cc11a46431dfd3aa341fd107e95e4da611f9e1b0021fcfd32a1248ecfa",
+      "production_verified_at": "2026-11-19T12:16:29.484717+00:00"
+    },
+    {
+      "source_id": "DiscoveryVoiceBledES",
+      "language": "es",
+      "new_version_id": "discovery-cedar-v2/DiscoveryCedarBledES",
+      "status": "exported_verified",
+      "source_file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/mp4/DiscoveryVoiceBledES.mp4",
+      "source_sha256": "ce0b29f42cbc6fddeb597f1c42c1ba6d36d39cb2153db869a48569335f578133",
+      "file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/voice-quality-v2/mp4/DiscoveryCedarBledES.mp4",
+      "sha256": "09905b373841aba97441bef4b8efa8dce6e1d7d983860ea0019ed7d2d648dba3",
+      "production_verified_at": "2026-11-19T12:16:29.484717+00:00"
+    },
+    {
+      "source_id": "DiscoveryVoiceNameEN",
+      "language": "en",
+      "new_version_id": "discovery-cedar-v2/DiscoveryCedarNameEN",
+      "status": "exported_verified",
+      "source_file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/mp4/DiscoveryVoiceNameEN.mp4",
+      "source_sha256": "98414c00f2d36b568091ea6278025b52a1bc4d01325b1a07c342c6cb328fdcef",
+      "file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/voice-quality-v2/mp4/DiscoveryCedarNameEN.mp4",
+      "sha256": "317c5fd40c452189665f459d828f774195969d3fec9426f22d69b65c5d20905d",
+      "production_verified_at": "2026-11-19T12:16:29.484717+00:00"
+    },
+    {
+      "source_id": "DiscoveryVoiceNameRU",
+      "language": "ru",
+      "new_version_id": "discovery-cedar-v2/DiscoveryCedarNameRU",
+      "status": "exported_verified",
+      "source_file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/mp4/DiscoveryVoiceNameRU.mp4",
+      "source_sha256": "0b2cf85f5a05bb9d791161dbb94bc66828675f03f7a552c63e0839422af0cbf2",
+      "file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/voice-quality-v2/mp4/DiscoveryCedarNameRU.mp4",
+      "sha256": "1a4f64ed2ec5338a01d7de3de4cab860702e9bb73e0d268b6f687c2b2a6ee3b2",
+      "production_verified_at": "2026-11-19T12:16:29.484717+00:00"
+    },
+    {
+      "source_id": "DiscoveryVoiceNameUK",
+      "language": "uk",
+      "new_version_id": "discovery-cedar-v2/DiscoveryCedarNameUK",
+      "status": "exported_verified",
+      "source_file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/mp4/DiscoveryVoiceNameUK.mp4",
+      "source_sha256": "827fd9617b15171d6147a56c8083edfa984b742559f5f3c4fa567a84f2cde994",
+      "file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/voice-quality-v2/mp4/DiscoveryCedarNameUK.mp4",
+      "sha256": "a390116f246aa8cf246dbdee33b84a0b7044014e9a327711325d6c5dad9b876b",
+      "production_verified_at": "2026-11-19T12:16:29.484717+00:00"
+    },
+    {
+      "source_id": "DiscoveryVoiceNameES",
+      "language": "es",
+      "new_version_id": "discovery-cedar-v2/DiscoveryCedarNameES",
+      "status": "exported_verified",
+      "source_file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/mp4/DiscoveryVoiceNameES.mp4",
+      "source_sha256": "a36b37fa0dc25ae03a7e087ba62bf71792d32f0586cc8b53b15a466ddf73589d",
+      "file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/voice-quality-v2/mp4/DiscoveryCedarNameES.mp4",
+      "sha256": "5bec5d67b45e4102a79563d61e308c346bc16a471776ed80a1ad8f47a93580e3",
+      "production_verified_at": "2026-11-19T12:16:29.484717+00:00"
+    },
+    {
+      "source_id": "DiscoveryVoiceJamaicaEN",
+      "language": "en",
+      "new_version_id": "discovery-cedar-v2/DiscoveryCedarJamaicaEN",
+      "status": "exported_verified",
+      "source_file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/mp4/DiscoveryVoiceJamaicaEN.mp4",
+      "source_sha256": "d5f1e0d166749110200bfd264fc39269ee4a36c40b1cf251b071ab38d3000686",
+      "file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/voice-quality-v2/mp4/DiscoveryCedarJamaicaEN.mp4",
+      "sha256": "28351e2779dec3cbc7e418e1167d9309607f7ea12e2cbab3107e35eb3b4f10e0",
+      "production_verified_at": "2026-11-19T12:16:29.484717+00:00"
+    },
+    {
+      "source_id": "DiscoveryVoiceJamaicaRU",
+      "language": "ru",
+      "new_version_id": "discovery-cedar-v2/DiscoveryCedarJamaicaRU",
+      "status": "exported_verified",
+      "source_file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/mp4/DiscoveryVoiceJamaicaRU.mp4",
+      "source_sha256": "954ac410325f03d72b6e93da120a939943a40a085a58f03c5f9f54eba3191abd",
+      "file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/voice-quality-v2/mp4/DiscoveryCedarJamaicaRU.mp4",
+      "sha256": "020d387b4279a1716ba04d8de121e29062bb3b32c3c05416d237d68a352b349a",
+      "production_verified_at": "2026-11-19T12:16:29.484717+00:00"
+    },
+    {
+      "source_id": "DiscoveryVoiceJamaicaUK",
+      "language": "uk",
+      "new_version_id": "discovery-cedar-v2/DiscoveryCedarJamaicaUK",
+      "status": "exported_verified",
+      "source_file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/mp4/DiscoveryVoiceJamaicaUK.mp4",
+      "source_sha256": "eb5e6b53260c5d42fd09f1c907a220d87c9e21f1d2941a0276fdf94c5bccaabb",
+      "file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/voice-quality-v2/mp4/DiscoveryCedarJamaicaUK.mp4",
+      "sha256": "165b081880c54c53ebb98ae754d1384152ad4aba833ce2f1d529545af050c3d7",
+      "production_verified_at": "2026-11-19T12:16:29.484717+00:00"
+    },
+    {
+      "source_id": "DiscoveryVoiceJamaicaES",
+      "language": "es",
+      "new_version_id": "discovery-cedar-v2/DiscoveryCedarJamaicaES",
+      "status": "exported_verified",
+      "source_file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/mp4/DiscoveryVoiceJamaicaES.mp4",
+      "source_sha256": "25dec30c76473473b238889058279e6ee7cbe5b3e6e257b5ec5c424f124cfee2",
+      "file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/voice-quality-v2/mp4/DiscoveryCedarJamaicaES.mp4",
+      "sha256": "5a42a92f2ff44ea9055eee39e9804a090b53ed9e2127b2317b7b0b95065511fc",
+      "production_verified_at": "2026-11-19T12:16:29.484717+00:00"
+    },
+    {
+      "source_id": "DiscoveryVoiceLatitudeEN",
+      "language": "en",
+      "new_version_id": "discovery-cedar-v2/DiscoveryCedarLatitudeEN",
+      "status": "exported_verified",
+      "source_file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/mp4/DiscoveryVoiceLatitudeEN.mp4",
+      "source_sha256": "db329b72cd9f30a43a14c3377857c831784d100ba70b9f31a2166f73a67e2680",
+      "file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/voice-quality-v2/mp4/DiscoveryCedarLatitudeEN.mp4",
+      "sha256": "f37e5dabe636e4f30a7acc7eb38d8b310f154a524ef32fe6641ce1248e5f905f",
+      "production_verified_at": "2026-11-19T12:16:29.484717+00:00"
+    },
+    {
+      "source_id": "DiscoveryVoiceLatitudeRU",
+      "language": "ru",
+      "new_version_id": "discovery-cedar-v2/DiscoveryCedarLatitudeRU",
+      "status": "exported_verified",
+      "source_file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/mp4/DiscoveryVoiceLatitudeRU.mp4",
+      "source_sha256": "4b5a57b646be7b3ce04b02ee77c46b5cf9e811d95ffa9cf2ba5bf0a0322032be",
+      "file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/voice-quality-v2/mp4/DiscoveryCedarLatitudeRU.mp4",
+      "sha256": "407940e59d33ba4f576fc81edd442580cf867b74c163a14b31d8215d242e506d",
+      "production_verified_at": "2026-11-19T12:16:29.484717+00:00"
+    },
+    {
+      "source_id": "DiscoveryVoiceLatitudeUK",
+      "language": "uk",
+      "new_version_id": "discovery-cedar-v2/DiscoveryCedarLatitudeUK",
+      "status": "exported_verified",
+      "source_file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/mp4/DiscoveryVoiceLatitudeUK.mp4",
+      "source_sha256": "ba1dc0768e559f4e93b2aef5b0163730ed626e40002c67992ecb53065ce71455",
+      "file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/voice-quality-v2/mp4/DiscoveryCedarLatitudeUK.mp4",
+      "sha256": "45aa7d698949dd6447479e0785075357ae6a6a3201eb8f7eaa096cc9c4c172d8",
+      "production_verified_at": "2026-11-19T12:16:29.484717+00:00"
+    },
+    {
+      "source_id": "DiscoveryVoiceLatitudeES",
+      "language": "es",
+      "new_version_id": "discovery-cedar-v2/DiscoveryCedarLatitudeES",
+      "status": "exported_verified",
+      "source_file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/mp4/DiscoveryVoiceLatitudeES.mp4",
+      "source_sha256": "301c3166e868a82ac64ba076045e2309db1bea2dace5c7d9cac19434e31e4aa3",
+      "file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/voice-quality-v2/mp4/DiscoveryCedarLatitudeES.mp4",
+      "sha256": "d324ff4e078a0abcc694b1a8caf476d698eac459b252a7d3eb8a3853b7d9fe8b",
+      "production_verified_at": "2026-11-19T12:16:29.484717+00:00"
+    }
+  ],
+  "rendered": 20,
+  "remaining": 0,
+  "pilot_approved_by_user": true,
+  "remaining19_authorized": true,
+  "publication_requires_export_qa_and_native_dedup": true,
+  "status": "completed_20_of_20",
+  "completed_at": "2026-11-19T12:17:36.179252+00:00",
+  "ready": 20
+}

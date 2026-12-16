@@ -1,0 +1,56 @@
+{
+  "en": {
+    "pick": "CHOOSE ONE",
+    "answer": "THE ANSWER",
+    "cta": "Play more — links on the channel",
+    "pair": {
+      "title": "Angkor Wat.\nWhich country?",
+      "hint": "A temple from the Khmer world.",
+      "choices": [
+        "Thailand",
+        "Cambodia",
+        "Vietnam"
+      ],
+      "correct": 1,
+      "answer": "B · CAMBODIA",
+      "explain": "Angkor was a Khmer Empire centre.\nIts temples stand in Cambodia.",
+      "label": "ANGKOR"
+    }
+  },
+  "ru": {
+    "pick": "ВЫБЕРИ ОТВЕТ",
+    "answer": "ПРАВИЛЬНЫЙ ОТВЕТ",
+    "cta": "Играть дальше — ссылки на канале",
+    "pair": {
+      "title": "Ангкор-Ват.\nНазови страну.",
+      "hint": "Храм из мира кхмеров.",
+      "choices": [
+        "Таиланд",
+        "Камбоджа",
+        "Вьетнам"
+      ],
+      "correct": 1,
+      "answer": "Б · КАМБОДЖА",
+      "explain": "Ангкор — центр Кхмерской империи.\nСегодня его храмы — в Камбодже.",
+      "label": "АНГКОР"
+    }
+  },
+  "uk": {
+    "pick": "ОБЕРИ ВІДПОВІДЬ",
+    "answer": "ПРАВИЛЬНА ВІДПОВІДЬ",
+    "cta": "Грати далі — посилання на каналі",
+    "pair": {
+      "title": "Ангкор-Ват.\nНазви країну.",
+      "hint": "Храм зі світу кхмерів.",
+      "choices": [
+        "Таїланд",
+        "Камбоджа",
+        "В’єтнам"
+      ],
+      "correct": 1,
+      "answer": "Б · КАМБОДЖА",
+      "explain": "Ангкор — центр Кхмерської імперії.\nСьогодні його храми — у Камбоджі.",
+      "label": "АНГКОР"
+    }
+  }
+}

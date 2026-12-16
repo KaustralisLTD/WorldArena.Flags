@@ -1,0 +1,584 @@
+{
+  "id": "WeeklyReykjavikRU",
+  "source_text": "Кто выиграет на севере? Осло, Хельсинки или Рейкьявик: какая столица севернее? Рейкьявик, столица Исландии. Он расположен примерно на шестьдесят четвёртом градусе северной широты. Это самая северная столица суверенного государства. Административные центры отдельных территорий — другая категория. Здесь решает широта, а не количество снега на фотографиях.",
+  "transcript": "Кто выиграет на севере? Осла, Хенсинге или Рейкевик? Какая столица севернее? Рейкевик столица Исландии. Он расположен примерно на 64 градусе с северной широты. Это самая северная столица суверенного государства. Административные центры отдельных территорий другая категория. Здесь решает широта, а не количество снега на фотографиях.",
+  "word_similarity": 0.864,
+  "recognized_words": [
+    {
+      "text": "Кто",
+      "start": 0.0,
+      "end": 0.32,
+      "probability": 0.7968796491622925
+    },
+    {
+      "text": "выиграет",
+      "start": 0.32,
+      "end": 1.14,
+      "probability": 0.9679941137631735
+    },
+    {
+      "text": "на",
+      "start": 1.14,
+      "end": 1.7,
+      "probability": 0.71368408203125
+    },
+    {
+      "text": "севере?",
+      "start": 1.7,
+      "end": 2.2,
+      "probability": 0.9434128602345785
+    },
+    {
+      "text": "Осла,",
+      "start": 2.78,
+      "end": 3.2,
+      "probability": 0.6661703586578369
+    },
+    {
+      "text": "Хенсинге",
+      "start": 3.52,
+      "end": 4.1,
+      "probability": 0.6607669442892075
+    },
+    {
+      "text": "или",
+      "start": 4.1,
+      "end": 4.54,
+      "probability": 0.9317187666893005
+    },
+    {
+      "text": "Рейкевик?",
+      "start": 4.54,
+      "end": 5.14,
+      "probability": 0.8689369797706604
+    },
+    {
+      "text": "Какая",
+      "start": 5.68,
+      "end": 6.14,
+      "probability": 0.9867945313453674
+    },
+    {
+      "text": "столица",
+      "start": 6.14,
+      "end": 6.66,
+      "probability": 0.9918142755826315
+    },
+    {
+      "text": "севернее?",
+      "start": 6.66,
+      "end": 7.3,
+      "probability": 0.8426807969808578
+    },
+    {
+      "text": "Рейкевик",
+      "start": 7.9,
+      "end": 8.64,
+      "probability": 0.9922350764274597
+    },
+    {
+      "text": "столица",
+      "start": 9.04,
+      "end": 9.48,
+      "probability": 0.9945034583409628
+    },
+    {
+      "text": "Исландии.",
+      "start": 9.48,
+      "end": 10.06,
+      "probability": 0.9123249500989914
+    },
+    {
+      "text": "Он",
+      "start": 10.56,
+      "end": 10.72,
+      "probability": 0.9903951287269592
+    },
+    {
+      "text": "расположен",
+      "start": 10.72,
+      "end": 11.42,
+      "probability": 0.9964059193929037
+    },
+    {
+      "text": "примерно",
+      "start": 11.42,
+      "end": 11.98,
+      "probability": 0.9923757910728455
+    },
+    {
+      "text": "на",
+      "start": 11.98,
+      "end": 12.24,
+      "probability": 0.9938710927963257
+    },
+    {
+      "text": "64",
+      "start": 12.24,
+      "end": 12.76,
+      "probability": 0.6859073638916016
+    },
+    {
+      "text": "градусе",
+      "start": 12.76,
+      "end": 13.96,
+      "probability": 0.8610260685284933
+    },
+    {
+      "text": "с",
+      "start": 13.96,
+      "end": 14.28,
+      "probability": 0.7665276527404785
+    },
+    {
+      "text": "северной",
+      "start": 14.28,
+      "end": 14.66,
+      "probability": 0.8967024236917496
+    },
+    {
+      "text": "широты.",
+      "start": 14.66,
+      "end": 15.06,
+      "probability": 0.6321883400281271
+    },
+    {
+      "text": "Это",
+      "start": 15.9,
+      "end": 16.16,
+      "probability": 0.9833409190177917
+    },
+    {
+      "text": "самая",
+      "start": 16.16,
+      "end": 16.68,
+      "probability": 0.8586916029453278
+    },
+    {
+      "text": "северная",
+      "start": 16.68,
+      "end": 17.2,
+      "probability": 0.9935084730386734
+    },
+    {
+      "text": "столица",
+      "start": 17.2,
+      "end": 17.76,
+      "probability": 0.9988252719243368
+    },
+    {
+      "text": "суверенного",
+      "start": 17.76,
+      "end": 18.42,
+      "probability": 0.9469597488641739
+    },
+    {
+      "text": "государства.",
+      "start": 18.42,
+      "end": 19.14,
+      "probability": 0.9987292587757111
+    },
+    {
+      "text": "Административные",
+      "start": 19.86,
+      "end": 20.82,
+      "probability": 0.9480865682874408
+    },
+    {
+      "text": "центры",
+      "start": 20.82,
+      "end": 21.26,
+      "probability": 0.9578005969524384
+    },
+    {
+      "text": "отдельных",
+      "start": 21.26,
+      "end": 21.9,
+      "probability": 0.7955485582351685
+    },
+    {
+      "text": "территорий",
+      "start": 21.9,
+      "end": 22.48,
+      "probability": 0.9917936523755392
+    },
+    {
+      "text": "другая",
+      "start": 22.88,
+      "end": 23.28,
+      "probability": 0.994232177734375
+    },
+    {
+      "text": "категория.",
+      "start": 23.28,
+      "end": 23.86,
+      "probability": 0.9956154823303223
+    },
+    {
+      "text": "Здесь",
+      "start": 24.5,
+      "end": 24.94,
+      "probability": 0.994491457939148
+    },
+    {
+      "text": "решает",
+      "start": 24.94,
+      "end": 25.62,
+      "probability": 0.9747423529624939
+    },
+    {
+      "text": "широта,",
+      "start": 25.62,
+      "end": 26.06,
+      "probability": 0.9072609941164652
+    },
+    {
+      "text": "а",
+      "start": 26.54,
+      "end": 26.6,
+      "probability": 0.9923346638679504
+    },
+    {
+      "text": "не",
+      "start": 26.6,
+      "end": 26.7,
+      "probability": 0.997534990310669
+    },
+    {
+      "text": "количество",
+      "start": 26.7,
+      "end": 27.08,
+      "probability": 0.9752532839775085
+    },
+    {
+      "text": "снега",
+      "start": 27.08,
+      "end": 27.6,
+      "probability": 0.9885208606719971
+    },
+    {
+      "text": "на",
+      "start": 27.6,
+      "end": 27.68,
+      "probability": 0.996296226978302
+    },
+    {
+      "text": "фотографиях.",
+      "start": 27.68,
+      "end": 28.26,
+      "probability": 0.9956246018409729
+    }
+  ],
+  "captions": [
+    {
+      "text": "Кто",
+      "startMs": 0.0,
+      "endMs": 320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " выиграет",
+      "startMs": 320.0,
+      "endMs": 1140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 1140.0,
+      "endMs": 1700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " севере?",
+      "startMs": 1700.0,
+      "endMs": 2780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Осло,",
+      "startMs": 2780.0,
+      "endMs": 3439.9999999999995,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Хельсинки",
+      "startMs": 3439.9999999999995,
+      "endMs": 4100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " или",
+      "startMs": 4100.0,
+      "endMs": 4540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Рейкьявик:",
+      "startMs": 4540.0,
+      "endMs": 5680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " какая",
+      "startMs": 5680.0,
+      "endMs": 6140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столица",
+      "startMs": 6140.0,
+      "endMs": 6660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " севернее?",
+      "startMs": 6660.0,
+      "endMs": 7900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Рейкьявик,",
+      "startMs": 7900.0,
+      "endMs": 9040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столица",
+      "startMs": 9040.0,
+      "endMs": 9480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Исландии.",
+      "startMs": 9480.0,
+      "endMs": 10560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Он",
+      "startMs": 10560.0,
+      "endMs": 10720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " расположен",
+      "startMs": 10720.0,
+      "endMs": 11420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " примерно",
+      "startMs": 11420.0,
+      "endMs": 11980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 11980.0,
+      "endMs": 12240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " шестьдесят",
+      "startMs": 12240.0,
+      "endMs": 12500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " четвёртом",
+      "startMs": 12500.0,
+      "endMs": 12760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " градусе",
+      "startMs": 12760.0,
+      "endMs": 14280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " северной",
+      "startMs": 14280.0,
+      "endMs": 14660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " широты.",
+      "startMs": 14660.0,
+      "endMs": 15900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Это",
+      "startMs": 15900.0,
+      "endMs": 16160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " самая",
+      "startMs": 16160.0,
+      "endMs": 16680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " северная",
+      "startMs": 16680.0,
+      "endMs": 17200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столица",
+      "startMs": 17200.0,
+      "endMs": 17760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " суверенного",
+      "startMs": 17760.0,
+      "endMs": 18420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " государства.",
+      "startMs": 18420.0,
+      "endMs": 19860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Административные",
+      "startMs": 19860.0,
+      "endMs": 20820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " центры",
+      "startMs": 20820.0,
+      "endMs": 21260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " отдельных",
+      "startMs": 21260.0,
+      "endMs": 21900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " территорий",
+      "startMs": 21900.0,
+      "endMs": 22880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " другая",
+      "startMs": 22880.0,
+      "endMs": 23280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " категория.",
+      "startMs": 23280.0,
+      "endMs": 24500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Здесь",
+      "startMs": 24500.0,
+      "endMs": 24940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " решает",
+      "startMs": 24940.0,
+      "endMs": 25620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " широта,",
+      "startMs": 25620.0,
+      "endMs": 26540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " а",
+      "startMs": 26540.0,
+      "endMs": 26600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 26600.0,
+      "endMs": 26700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " количество",
+      "startMs": 26700.0,
+      "endMs": 27080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " снега",
+      "startMs": 27080.0,
+      "endMs": 27600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 27600.0,
+      "endMs": 27680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " фотографиях.",
+      "startMs": 27680.0,
+      "endMs": 29300.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 29.3,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

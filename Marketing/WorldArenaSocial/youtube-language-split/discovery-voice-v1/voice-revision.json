@@ -1,0 +1,562 @@
+[
+  {
+    "id": "DiscoveryVoiceBorderRU",
+    "beats": [
+      {
+        "index": 0,
+        "text": "Франция — сосед Бразилии?!",
+        "from_frame": 0,
+        "duration_frames": 63,
+        "audio": "DiscoveryVoiceBorderRU-0-r2.wav",
+        "seconds": 1.9458541666666667
+      },
+      {
+        "index": 1,
+        "text": "Между ними океан. Где же проходит общая граница?",
+        "from_frame": 63,
+        "duration_frames": 114,
+        "audio": "DiscoveryVoiceBorderRU-1-r2.wav",
+        "seconds": 3.6653125
+      },
+      {
+        "index": 2,
+        "text": "Во Французской Гвиане, в Южной Америке. Это часть Франции.",
+        "from_frame": 177,
+        "duration_frames": 133,
+        "audio": "DiscoveryVoiceBorderRU-2-r2.wav",
+        "seconds": 4.278604166666667
+      },
+      {
+        "index": 3,
+        "text": "Поэтому Бразилия — её сухопутный сосед. Более того: это самая длинная сухопутная граница Франции. Карта одной Европы скрывает разгадку.",
+        "from_frame": 310,
+        "duration_frames": 290,
+        "audio": "DiscoveryVoiceBorderRU-3-r2.wav",
+        "seconds": 9.517645833333333
+      },
+      {
+        "index": 4,
+        "text": "Кто бы с этим поспорил? Покажи ему эту карту.",
+        "from_frame": 600,
+        "duration_frames": 110,
+        "audio": "DiscoveryVoiceBorderRU-4-r2.wav",
+        "seconds": 3.515645833333333
+      }
+    ],
+    "duration_frames": 722,
+    "voice_model": "ru-dmitri",
+    "voice_revision": 2,
+    "voice_tempo": 1,
+    "tts_input": [
+      "Франция — сосед Бразилии?!",
+      "Между ними океан. Где же проходит общая граница?",
+      "Во Французской Гвиане, в Южной Америке. Это часть Франции.",
+      "Поэтому Бразилия — её сухопутный сосед. Более того: это самая длинная сухопутная граница Франции. Карта одной Европы скрывает разгадку.",
+      "Кто бы с этим поспорил? Покажи ему эту карту."
+    ]
+  },
+  {
+    "id": "DiscoveryVoiceBledRU",
+    "beats": [
+      {
+        "index": 0,
+        "text": "Швейцария? Присмотрись.",
+        "from_frame": 0,
+        "duration_frames": 75,
+        "audio": "DiscoveryVoiceBledRU-0-r2.wav",
+        "seconds": 2.3629166666666666
+      },
+      {
+        "index": 1,
+        "text": "Церковь на острове — твоя подсказка. Швейцария, Словения или Австрия?",
+        "from_frame": 75,
+        "duration_frames": 143,
+        "audio": "DiscoveryVoiceBledRU-1-r2.wav",
+        "seconds": 4.6267708333333335
+      },
+      {
+        "index": 2,
+        "text": "Словения. Это озеро Блед.",
+        "from_frame": 218,
+        "duration_frames": 88,
+        "audio": "DiscoveryVoiceBledRU-2-r2.wav",
+        "seconds": 2.7826458333333335
+      },
+      {
+        "index": 3,
+        "text": "Церковь стоит на острове посреди озера. Одни горы могли бы сбить с толку. Здесь важна именно пара: маленький остров и церковь на нём.",
+        "from_frame": 306,
+        "duration_frames": 269,
+        "audio": "DiscoveryVoiceBledRU-3-r2.wav",
+        "seconds": 8.83275
+      },
+      {
+        "index": 4,
+        "text": "Какая деталь подсказала ответ? Ещё страны — по ссылкам на канале.",
+        "from_frame": 575,
+        "duration_frames": 137,
+        "audio": "DiscoveryVoiceBledRU-4-r2.wav",
+        "seconds": 4.4299375
+      }
+    ],
+    "duration_frames": 724,
+    "voice_model": "ru-dmitri",
+    "voice_revision": 2,
+    "voice_tempo": 1,
+    "tts_input": [
+      "Швейцария? Присмотрись.",
+      "Церковь на острове — твоя подсказка. Швейцария, Словения или Австрия?",
+      "Словения. Это озеро Блед.",
+      "Церковь стоит на острове посреди озера. Одни горы могли бы сбить с толку. Здесь важна именно пара: маленький остров и церковь на нём.",
+      "Какая деталь подсказала ответ? Ещё страны — по ссылкам на канале."
+    ]
+  },
+  {
+    "id": "DiscoveryVoiceNameRU",
+    "beats": [
+      {
+        "index": 0,
+        "text": "Ты знаешь эту страну.",
+        "from_frame": 0,
+        "duration_frames": 52,
+        "audio": "DiscoveryVoiceNameRU-0-r2.wav",
+        "seconds": 1.5758333333333334
+      },
+      {
+        "index": 1,
+        "text": "Но узнаешь её собственное название? Венгрия, Финляндия или Польша?",
+        "from_frame": 52,
+        "duration_frames": 146,
+        "audio": "DiscoveryVoiceNameRU-1-r2.wav",
+        "seconds": 4.710166666666667
+      },
+      {
+        "index": 2,
+        "text": "Это Венгрия. Так страна называется на венгерском языке.",
+        "from_frame": 198,
+        "duration_frames": 125,
+        "audio": "DiscoveryVoiceNameRU-2-r2.wav",
+        "seconds": 4.012791666666667
+      },
+      {
+        "index": 3,
+        "text": "Местное название страны может совсем не походить на привычное нам. Её столица — Будапешт. Ловушкой было незнакомое слово, а не незнакомая страна.",
+        "from_frame": 323,
+        "duration_frames": 280,
+        "audio": "DiscoveryVoiceNameRU-3-r2.wav",
+        "seconds": 9.188666666666666
+      },
+      {
+        "index": 4,
+        "text": "Узнал название? Напиши, как называют твою страну дома.",
+        "from_frame": 603,
+        "duration_frames": 117,
+        "audio": "DiscoveryVoiceNameRU-4-r2.wav",
+        "seconds": 3.7422291666666667
+      }
+    ],
+    "duration_frames": 732,
+    "voice_model": "ru-dmitri",
+    "voice_revision": 2,
+    "voice_tempo": 1,
+    "tts_input": [
+      "Ты знаешь эту страну.",
+      "Но узнаешь её собственное название? Венгрия, Финляндия или Польша?",
+      "Это Венгрия. Так страна называется на венгерском языке.",
+      "Местное название страны может совсем не походить на привычное нам. Её столица — Будапешт. Ловушкой было незнакомое слово, а не незнакомая страна.",
+      "Узнал название? Напиши, как называют твою страну дома."
+    ]
+  },
+  {
+    "id": "DiscoveryVoiceJamaicaRU",
+    "beats": [
+      {
+        "index": 0,
+        "text": "Ни красного. Ни белого.",
+        "from_frame": 0,
+        "duration_frames": 78,
+        "audio": "DiscoveryVoiceJamaicaRU-0-r2.wav",
+        "seconds": 2.4444583333333334
+      },
+      {
+        "index": 1,
+        "text": "И синего тоже нет. Узнаешь флаг по трём оставшимся цветам?",
+        "from_frame": 78,
+        "duration_frames": 126,
+        "audio": "DiscoveryVoiceJamaicaRU-1-r2.wav",
+        "seconds": 4.0478125
+      },
+      {
+        "index": 2,
+        "text": "Ямайка. Зелёный, чёрный и золотой.",
+        "from_frame": 204,
+        "duration_frames": 97,
+        "audio": "DiscoveryVoiceJamaicaRU-2-r2.wav",
+        "seconds": 3.070854166666667
+      },
+      {
+        "index": 3,
+        "text": "Посмотри на рисунок: золотой диагональный крест, зелёные треугольники сверху и снизу, чёрные — по бокам. Сочетание цветов уже выдавало ответ.",
+        "from_frame": 301,
+        "duration_frames": 263,
+        "audio": "DiscoveryVoiceJamaicaRU-3-r2.wav",
+        "seconds": 8.622354166666666
+      },
+      {
+        "index": 4,
+        "text": "Какой цвет помог первым? Больше квизов про флаги — на канале.",
+        "from_frame": 564,
+        "duration_frames": 131,
+        "audio": "DiscoveryVoiceJamaicaRU-4-r2.wav",
+        "seconds": 4.2214583333333335
+      }
+    ],
+    "duration_frames": 707,
+    "voice_model": "ru-dmitri",
+    "voice_revision": 2,
+    "voice_tempo": 1,
+    "tts_input": [
+      "Ни красного. Ни белого.",
+      "И синего тоже нет. Узнаешь флаг по трём оставшимся цветам?",
+      "Ямайка. Зелёный, чёрный и золотой.",
+      "Посмотри на рисунок: золотой диагональный крест, зелёные треугольники сверху и снизу, чёрные — по бокам. Сочетание цветов уже выдавало ответ.",
+      "Какой цвет помог первым? Больше квизов про флаги — на канале."
+    ]
+  },
+  {
+    "id": "DiscoveryVoiceLatitudeRU",
+    "beats": [
+      {
+        "index": 0,
+        "text": "Рим севернее?!",
+        "from_frame": 0,
+        "duration_frames": 43,
+        "audio": "DiscoveryVoiceLatitudeRU-0-r2.wav",
+        "seconds": 1.2947083333333333
+      },
+      {
+        "index": 1,
+        "text": "Чем Нью-Йорк? Выбери, пока не появились линии.",
+        "from_frame": 43,
+        "duration_frames": 108,
+        "audio": "DiscoveryVoiceLatitudeRU-1-r2.wav",
+        "seconds": 3.4446666666666665
+      },
+      {
+        "index": 2,
+        "text": "Да. Рим — примерно сорок два градуса северной широты, Нью-Йорк — сорок один.",
+        "from_frame": 151,
+        "duration_frames": 160,
+        "audio": "DiscoveryVoiceLatitudeRU-2-r2.wav",
+        "seconds": 5.1991875
+      },
+      {
+        "index": 3,
+        "text": "Точнее: сорок одна целая девять десятых и сорок целых семь десятых. Больше северная широта — севернее город. Климат здесь легко сбивает с толку.",
+        "from_frame": 311,
+        "duration_frames": 291,
+        "audio": "DiscoveryVoiceLatitudeRU-3-r2.wav",
+        "seconds": 9.559270833333333
+      },
+      {
+        "index": 4,
+        "text": "Тоже выбрал Нью-Йорк? Покажи это своему сопернику по географии.",
+        "from_frame": 602,
+        "duration_frames": 138,
+        "audio": "DiscoveryVoiceLatitudeRU-4-r2.wav",
+        "seconds": 4.439770833333333
+      }
+    ],
+    "duration_frames": 752,
+    "voice_model": "ru-dmitri",
+    "voice_revision": 2,
+    "voice_tempo": 1,
+    "tts_input": [
+      "Рим севернее?!",
+      "Чем Нью-Йорк? Выбери, пока не появились линии.",
+      "Да. Рим — примерно сорок два градуса северной широты, Нью-Йорк — сорок один.",
+      "Точнее: сорок одна целая девять десятых и сорок целых семь десятых. Больше северная широта — севернее город. Климат здесь легко сбивает с толку.",
+      "Тоже выбрал Нью-Йорк? Покажи это своему сопернику по географии."
+    ]
+  },
+  {
+    "id": "DiscoveryVoiceBorderUK",
+    "beats": [
+      {
+        "index": 0,
+        "text": "Франція — сусід Бразилії?!",
+        "from_frame": 0,
+        "duration_frames": 82,
+        "audio": "DiscoveryVoiceBorderUK-0-r2.wav",
+        "seconds": 2.5801875
+      },
+      {
+        "index": 1,
+        "text": "Між ними океан. Де ж проходить спільний кордон?",
+        "from_frame": 82,
+        "duration_frames": 121,
+        "audio": "DiscoveryVoiceBorderUK-1-r2.wav",
+        "seconds": 3.8859375
+      },
+      {
+        "index": 2,
+        "text": "У Французькій Гвіані, в Південній Америці. Це частина Франції.",
+        "from_frame": 203,
+        "duration_frames": 180,
+        "audio": "DiscoveryVoiceBorderUK-2-r2.wav",
+        "seconds": 5.859270833333333
+      },
+      {
+        "index": 3,
+        "text": "Тому Бразилія — її сухопутний сусід. Ба більше: це найдовший сухопутний кордон Франції. Карта самої Європи приховує розгадку.",
+        "from_frame": 383,
+        "duration_frames": 327,
+        "audio": "DiscoveryVoiceBorderUK-3-r2.wav",
+        "seconds": 10.740916666666667
+      },
+      {
+        "index": 4,
+        "text": "Хто б із цим посперечався? Покажи йому цю карту.",
+        "from_frame": 710,
+        "duration_frames": 124,
+        "audio": "DiscoveryVoiceBorderUK-4-r2.wav",
+        "seconds": 3.9741458333333335
+      }
+    ],
+    "duration_frames": 846,
+    "voice_model": "uk-ukrainian_tts-mykyta",
+    "voice_revision": 2,
+    "voice_tempo": 1.0642479213907785,
+    "tts_input": [
+      "фра́нція — сусі́д брази́лії?!",
+      "між ни́ми океа́н. де ж прохо́дить спі́льний кордо́н?",
+      "у францу́зькій гвіа́ні, в півде́нній аме́риці. це части́на фра́нції.",
+      "то́му брази́лія — її́ сухопу́тний сусі́д. ба бі́льше: це найдо́вший сухопу́тний кордо́н фра́нції. ка́рта само́ї євро́пи прихо́вує розга́дку.",
+      "хто б із цим поспере́чався? покажи́ йому́ цю ка́рту."
+    ]
+  },
+  {
+    "id": "DiscoveryVoiceBledUK",
+    "beats": [
+      {
+        "index": 0,
+        "text": "Швейцарія? Придивись.",
+        "from_frame": 0,
+        "duration_frames": 65,
+        "audio": "DiscoveryVoiceBledUK-0-r2.wav",
+        "seconds": 2.001729166666667
+      },
+      {
+        "index": 1,
+        "text": "Церква на острові — твоя підказка. Швейцарія, Словенія чи Австрія?",
+        "from_frame": 65,
+        "duration_frames": 185,
+        "audio": "DiscoveryVoiceBledUK-1-r2.wav",
+        "seconds": 6.025041666666667
+      },
+      {
+        "index": 2,
+        "text": "Словенія. Це озеро Блед.",
+        "from_frame": 250,
+        "duration_frames": 84,
+        "audio": "DiscoveryVoiceBledUK-2-r2.wav",
+        "seconds": 2.6384166666666666
+      },
+      {
+        "index": 3,
+        "text": "Церква стоїть на острові посеред озера. Самі гори могли б збити з пантелику. Тут важливе поєднання: маленький острів і церква на ньому.",
+        "from_frame": 334,
+        "duration_frames": 325,
+        "audio": "DiscoveryVoiceBledUK-3-r2.wav",
+        "seconds": 10.691520833333334
+      },
+      {
+        "index": 4,
+        "text": "Яка деталь підказала відповідь? Ще країни — за посиланнями на каналі.",
+        "from_frame": 659,
+        "duration_frames": 175,
+        "audio": "DiscoveryVoiceBledUK-4-r2.wav",
+        "seconds": 5.6874375
+      }
+    ],
+    "duration_frames": 846,
+    "voice_model": "uk-ukrainian_tts-mykyta",
+    "voice_revision": 2,
+    "voice_tempo": 1.0737079029142522,
+    "tts_input": [
+      "швейца́рія? придиви́сь.",
+      "це́рква на о́строві — твоя́ підка́зка. швейца́рія, слове́нія чи а́встрія?",
+      "слове́нія. це о́зеро блед.",
+      "це́рква стої́ть на о́строві посе́ред о́зера. самі́ го́ри могли́ б зби́ти з пантели́ку. тут важли́ве поєдна́ння: мале́нький о́стрів і це́рква на ньо́му.",
+      "яка́ дета́ль підказа́ла ві́дповідь? ще краї́ни — за посила́ннями на кана́лі."
+    ]
+  },
+  {
+    "id": "DiscoveryVoiceNameUK",
+    "beats": [
+      {
+        "index": 0,
+        "text": "Ти знаєш цю країну.",
+        "from_frame": 0,
+        "duration_frames": 56,
+        "audio": "DiscoveryVoiceNameUK-0-r2.wav",
+        "seconds": 1.7012708333333333
+      },
+      {
+        "index": 1,
+        "text": "А впізнаєш її власну назву? Угорщина, Фінляндія чи Польща?",
+        "from_frame": 56,
+        "duration_frames": 168,
+        "audio": "DiscoveryVoiceNameUK-1-r2.wav",
+        "seconds": 5.4550625
+      },
+      {
+        "index": 2,
+        "text": "Це Угорщина. Так країна називається угорською мовою.",
+        "from_frame": 224,
+        "duration_frames": 138,
+        "audio": "DiscoveryVoiceNameUK-2-r2.wav",
+        "seconds": 4.461
+      },
+      {
+        "index": 3,
+        "text": "Місцева назва країни може зовсім не нагадувати звичну для нас. Її столиця — Будапешт. Пасткою було незнайоме слово, а не незнайома країна.",
+        "from_frame": 362,
+        "duration_frames": 328,
+        "audio": "DiscoveryVoiceNameUK-3-r2.wav",
+        "seconds": 10.795145833333333
+      },
+      {
+        "index": 4,
+        "text": "Упізнав назву? Напиши, як називають твою країну вдома.",
+        "from_frame": 690,
+        "duration_frames": 143,
+        "audio": "DiscoveryVoiceNameUK-4-r2.wav",
+        "seconds": 4.606583333333333
+      }
+    ],
+    "duration_frames": 845,
+    "voice_model": "uk-ukrainian_tts-mykyta",
+    "voice_revision": 2,
+    "voice_tempo": 1.1197178130511465,
+    "tts_input": [
+      "ти зна́єш цю краї́ну.",
+      "а впізна́єш її́ вла́сну на́зву? уго́рщина, фінля́ндія чи по́льща?",
+      "це уго́рщина. так краї́на назива́ється уго́рською мо́вою.",
+      "місце́ва на́зва краї́ни мо́же зо́всім не нага́дувати зви́чну для нас. її́ столи́ця — будапе́шт. па́сткою було́ незнайо́ме сло́во, а не незнайо́ма краї́на.",
+      "упізна́в на́зву? напиши́, як назива́ють твою́ краї́ну вдо́ма."
+    ]
+  },
+  {
+    "id": "DiscoveryVoiceJamaicaUK",
+    "beats": [
+      {
+        "index": 0,
+        "text": "Ні червоного. Ні білого.",
+        "from_frame": 0,
+        "duration_frames": 76,
+        "audio": "DiscoveryVoiceJamaicaUK-0-r2.wav",
+        "seconds": 2.3904375
+      },
+      {
+        "index": 1,
+        "text": "І синього теж немає. Упізнаєш прапор за трьома іншими кольорами?",
+        "from_frame": 76,
+        "duration_frames": 168,
+        "audio": "DiscoveryVoiceJamaicaUK-1-r2.wav",
+        "seconds": 5.448979166666667
+      },
+      {
+        "index": 2,
+        "text": "Ямайка. Зелений, чорний і золотий.",
+        "from_frame": 244,
+        "duration_frames": 104,
+        "audio": "DiscoveryVoiceJamaicaUK-2-r2.wav",
+        "seconds": 3.3242708333333333
+      },
+      {
+        "index": 3,
+        "text": "Поглянь на малюнок: золотий діагональний хрест, зелені трикутники вгорі й унизу, чорні — з боків. Поєднання кольорів уже підказувало відповідь.",
+        "from_frame": 348,
+        "duration_frames": 326,
+        "audio": "DiscoveryVoiceJamaicaUK-3-r2.wav",
+        "seconds": 10.701770833333333
+      },
+      {
+        "index": 4,
+        "text": "Який колір допоміг першим? Більше квізів про прапори — на каналі.",
+        "from_frame": 674,
+        "duration_frames": 160,
+        "audio": "DiscoveryVoiceJamaicaUK-4-r2.wav",
+        "seconds": 5.18825
+      }
+    ],
+    "duration_frames": 846,
+    "voice_model": "uk-ukrainian_tts-mykyta",
+    "voice_revision": 2,
+    "voice_tempo": 1.1162778197698833,
+    "tts_input": [
+      "ні черво́ного. ні бі́лого.",
+      "і си́нього теж нема́є. упізна́єш пра́пор за трьома́ і́ншими кольора́ми?",
+      "яма́йка. зеле́ний, чо́рний і золоти́й.",
+      "погля́нь на малю́нок: золоти́й діагона́льний хрест, зеле́ні трику́тники вго́рі й унизу́, чо́рні — з бокі́в. поєдна́ння кольорі́в уже́ підка́зувало ві́дповідь.",
+      "яки́й ко́лір допомі́г пе́ршим? бі́льше кві́зів про прапори́ — на кана́лі."
+    ]
+  },
+  {
+    "id": "DiscoveryVoiceLatitudeUK",
+    "beats": [
+      {
+        "index": 0,
+        "text": "Рим північніше?!",
+        "from_frame": 0,
+        "duration_frames": 48,
+        "audio": "DiscoveryVoiceLatitudeUK-0-r2.wav",
+        "seconds": 1.4484791666666668
+      },
+      {
+        "index": 1,
+        "text": "За Нью-Йорк? Обери, поки не з’явилися лінії.",
+        "from_frame": 48,
+        "duration_frames": 112,
+        "audio": "DiscoveryVoiceLatitudeUK-1-r2.wav",
+        "seconds": 3.566708333333333
+      },
+      {
+        "index": 2,
+        "text": "Так. Рим — приблизно сорок два градуси північної широти, Нью-Йорк — сорок один.",
+        "from_frame": 160,
+        "duration_frames": 194,
+        "audio": "DiscoveryVoiceLatitudeUK-2-r2.wav",
+        "seconds": 6.3226458333333335
+      },
+      {
+        "index": 3,
+        "text": "Точніше: сорок одна ціла дев’ять десятих і сорок цілих сім десятих. Більша північна широта — північніше місто. Клімат тут легко збиває з пантелику.",
+        "from_frame": 354,
+        "duration_frames": 340,
+        "audio": "DiscoveryVoiceLatitudeUK-3-r2.wav",
+        "seconds": 11.186270833333333
+      },
+      {
+        "index": 4,
+        "text": "Теж обрав Нью-Йорк? Покажи це своєму супернику з географії.",
+        "from_frame": 694,
+        "duration_frames": 140,
+        "audio": "DiscoveryVoiceLatitudeUK-4-r2.wav",
+        "seconds": 4.519270833333334
+      }
+    ],
+    "duration_frames": 846,
+    "voice_model": "uk-ukrainian_tts-mykyta",
+    "voice_revision": 2,
+    "voice_tempo": 1.1790576971529352,
+    "tts_input": [
+      "рим півні́чніше?!",
+      "за нью йо́рк? обери́, по́ки не з'яви́лися лі́нії.",
+      "так. рим — прибли́зно со́рок два гра́дуси півні́чної широти́, нью йо́рк — со́рок оди́н.",
+      "точні́ше: со́рок одна́ ці́ла де́в'ять деся́тих і со́рок ці́лих сім деся́тих. бі́льша півні́чна широта́ — півні́чніше мі́сто. клі́мат тут ле́гко збива́є з пантели́ку.",
+      "теж обра́в нью йо́рк? покажи́ це своє́му супе́рнику з геогра́фії."
+    ]
+  }
+]

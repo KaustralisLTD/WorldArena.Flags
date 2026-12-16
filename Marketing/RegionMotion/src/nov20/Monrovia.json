@@ -1,0 +1,56 @@
+{
+  "en": {
+    "pick": "CHOOSE ONE",
+    "answer": "THE ANSWER",
+    "cta": "Play more — links on the channel",
+    "pair": {
+      "title": "A capital named\nafter a president.",
+      "hint": "Which one honours James Monroe?",
+      "choices": [
+        "Dakar",
+        "Monrovia",
+        "Accra"
+      ],
+      "correct": 1,
+      "answer": "B · MONROVIA",
+      "explain": "Monrovia is Liberia's capital.\nIts name honours James Monroe.",
+      "label": "JAMES MONROE"
+    }
+  },
+  "ru": {
+    "pick": "ВЫБЕРИ ОТВЕТ",
+    "answer": "ПРАВИЛЬНЫЙ ОТВЕТ",
+    "cta": "Играть дальше — ссылки на канале",
+    "pair": {
+      "title": "Столица в честь\nпрезидента.",
+      "hint": "Какая названа в честь Джеймса Монро?",
+      "choices": [
+        "Дакар",
+        "Монровия",
+        "Аккра"
+      ],
+      "correct": 1,
+      "answer": "Б · МОНРОВИЯ",
+      "explain": "Монровия — столица Либерии.\nНазвание дано в честь Джеймса Монро.",
+      "label": "ДЖЕЙМС МОНРО"
+    }
+  },
+  "uk": {
+    "pick": "ОБЕРИ ВІДПОВІДЬ",
+    "answer": "ПРАВИЛЬНА ВІДПОВІДЬ",
+    "cta": "Грати далі — посилання на каналі",
+    "pair": {
+      "title": "Столиця на честь\nпрезидента.",
+      "hint": "Яка названа на честь Джеймса Монро?",
+      "choices": [
+        "Дакар",
+        "Монровія",
+        "Аккра"
+      ],
+      "correct": 1,
+      "answer": "Б · МОНРОВІЯ",
+      "explain": "Монровія — столиця Ліберії.\nНазва дана на честь Джеймса Монро.",
+      "label": "ДЖЕЙМС МОНРО"
+    }
+  }
+}

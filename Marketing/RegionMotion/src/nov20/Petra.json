@@ -1,0 +1,56 @@
+{
+  "en": {
+    "pick": "CHOOSE ONE",
+    "answer": "THE ANSWER",
+    "cta": "Play more — links on the channel",
+    "pair": {
+      "title": "A city carved\ninto rock.",
+      "hint": "Which country is home to Petra?",
+      "choices": [
+        "Egypt",
+        "Greece",
+        "Jordan"
+      ],
+      "correct": 2,
+      "answer": "C · JORDAN",
+      "explain": "Petra was a Nabataean city.\nIts rock-cut façades are in Jordan.",
+      "label": "PETRA"
+    }
+  },
+  "ru": {
+    "pick": "ВЫБЕРИ ОТВЕТ",
+    "answer": "ПРАВИЛЬНЫЙ ОТВЕТ",
+    "cta": "Играть дальше — ссылки на канале",
+    "pair": {
+      "title": "Город, высеченный\nв скале.",
+      "hint": "В какой стране находится Петра?",
+      "choices": [
+        "Египет",
+        "Греция",
+        "Иордания"
+      ],
+      "correct": 2,
+      "answer": "В · ИОРДАНИЯ",
+      "explain": "Петра — древний город набатеев.\nЕго скальные фасады — в Иордании.",
+      "label": "ПЕТРА"
+    }
+  },
+  "uk": {
+    "pick": "ОБЕРИ ВІДПОВІДЬ",
+    "answer": "ПРАВИЛЬНА ВІДПОВІДЬ",
+    "cta": "Грати далі — посилання на каналі",
+    "pair": {
+      "title": "Місто, висічене\nу скелі.",
+      "hint": "У якій країні розташована Петра?",
+      "choices": [
+        "Єгипет",
+        "Греція",
+        "Йорданія"
+      ],
+      "correct": 2,
+      "answer": "В · ЙОРДАНІЯ",
+      "explain": "Петра — давнє місто набатеїв.\nЙого скельні фасади — в Йорданії.",
+      "label": "ПЕТРА"
+    }
+  }
+}

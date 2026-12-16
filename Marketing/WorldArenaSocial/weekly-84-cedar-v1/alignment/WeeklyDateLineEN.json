@@ -1,0 +1,764 @@
+{
+  "id": "WeeklyDateLineEN",
+  "source_text": "Tomorrow is next door. These two islands are neighbours. How can they sometimes be on different calendar dates? The Diomede Islands sit on opposite sides of the International Date Line. Little Diomede belongs to the United States; Big Diomede belongs to Russia. The water gap is small, but the calendar boundary runs between them. Send this to someone who is always late.",
+  "transcript": "Tomorrow is next door. These two islands are neighbors. How can they sometimes be on different calendar dates? The Diomedes Islands sit on opposite sides of the international dateline. Little Diomedes belongs to the United States, Big Diomedes belongs to Russia. The water gap is small, but the calendar boundary runs between them.",
+  "word_similarity": 0.835,
+  "recognized_words": [
+    {
+      "text": "Tomorrow",
+      "start": 0.0,
+      "end": 0.34,
+      "probability": 0.7466869354248047
+    },
+    {
+      "text": "is",
+      "start": 0.34,
+      "end": 0.66,
+      "probability": 0.9928067922592163
+    },
+    {
+      "text": "next",
+      "start": 0.66,
+      "end": 0.88,
+      "probability": 0.9688897728919983
+    },
+    {
+      "text": "door.",
+      "start": 0.88,
+      "end": 1.2,
+      "probability": 0.9523677229881287
+    },
+    {
+      "text": "These",
+      "start": 1.88,
+      "end": 2.02,
+      "probability": 0.9843499064445496
+    },
+    {
+      "text": "two",
+      "start": 2.02,
+      "end": 2.2,
+      "probability": 0.9643087983131409
+    },
+    {
+      "text": "islands",
+      "start": 2.2,
+      "end": 2.5,
+      "probability": 0.988694965839386
+    },
+    {
+      "text": "are",
+      "start": 2.5,
+      "end": 2.7,
+      "probability": 0.9986127614974976
+    },
+    {
+      "text": "neighbors.",
+      "start": 2.7,
+      "end": 2.96,
+      "probability": 0.9563469886779785
+    },
+    {
+      "text": "How",
+      "start": 3.84,
+      "end": 4.06,
+      "probability": 0.9922506213188171
+    },
+    {
+      "text": "can",
+      "start": 4.06,
+      "end": 4.26,
+      "probability": 0.9979117512702942
+    },
+    {
+      "text": "they",
+      "start": 4.26,
+      "end": 4.38,
+      "probability": 0.9991627931594849
+    },
+    {
+      "text": "sometimes",
+      "start": 4.38,
+      "end": 4.74,
+      "probability": 0.9921236634254456
+    },
+    {
+      "text": "be",
+      "start": 4.74,
+      "end": 5.02,
+      "probability": 0.9932370781898499
+    },
+    {
+      "text": "on",
+      "start": 5.02,
+      "end": 5.14,
+      "probability": 0.9983990788459778
+    },
+    {
+      "text": "different",
+      "start": 5.14,
+      "end": 5.42,
+      "probability": 0.9965739250183105
+    },
+    {
+      "text": "calendar",
+      "start": 5.42,
+      "end": 5.8,
+      "probability": 0.9687244296073914
+    },
+    {
+      "text": "dates?",
+      "start": 5.8,
+      "end": 6.16,
+      "probability": 0.9979425072669983
+    },
+    {
+      "text": "The",
+      "start": 7.02,
+      "end": 7.1,
+      "probability": 0.9832797050476074
+    },
+    {
+      "text": "Diomedes",
+      "start": 7.1,
+      "end": 7.6,
+      "probability": 0.41678036749362946
+    },
+    {
+      "text": "Islands",
+      "start": 7.6,
+      "end": 7.82,
+      "probability": 0.43531733751296997
+    },
+    {
+      "text": "sit",
+      "start": 7.82,
+      "end": 8.36,
+      "probability": 0.9701811075210571
+    },
+    {
+      "text": "on",
+      "start": 8.36,
+      "end": 8.54,
+      "probability": 0.9968782663345337
+    },
+    {
+      "text": "opposite",
+      "start": 8.54,
+      "end": 8.9,
+      "probability": 0.9863132238388062
+    },
+    {
+      "text": "sides",
+      "start": 8.9,
+      "end": 9.28,
+      "probability": 0.9976945519447327
+    },
+    {
+      "text": "of",
+      "start": 9.28,
+      "end": 9.48,
+      "probability": 0.9993964433670044
+    },
+    {
+      "text": "the",
+      "start": 9.48,
+      "end": 9.6,
+      "probability": 0.9987910389900208
+    },
+    {
+      "text": "international",
+      "start": 9.6,
+      "end": 10.02,
+      "probability": 0.6944825649261475
+    },
+    {
+      "text": "dateline.",
+      "start": 10.02,
+      "end": 10.62,
+      "probability": 0.6589828431606293
+    },
+    {
+      "text": "Little",
+      "start": 11.36,
+      "end": 11.6,
+      "probability": 0.9858559370040894
+    },
+    {
+      "text": "Diomedes",
+      "start": 11.6,
+      "end": 12.12,
+      "probability": 0.9107544422149658
+    },
+    {
+      "text": "belongs",
+      "start": 12.12,
+      "end": 12.3,
+      "probability": 0.9669784903526306
+    },
+    {
+      "text": "to",
+      "start": 12.3,
+      "end": 12.56,
+      "probability": 0.9984283447265625
+    },
+    {
+      "text": "the",
+      "start": 12.56,
+      "end": 12.66,
+      "probability": 0.9939432740211487
+    },
+    {
+      "text": "United",
+      "start": 12.66,
+      "end": 12.84,
+      "probability": 0.9584527015686035
+    },
+    {
+      "text": "States,",
+      "start": 12.84,
+      "end": 13.26,
+      "probability": 0.9948745369911194
+    },
+    {
+      "text": "Big",
+      "start": 13.8,
+      "end": 14.0,
+      "probability": 0.7970283031463623
+    },
+    {
+      "text": "Diomedes",
+      "start": 14.0,
+      "end": 14.52,
+      "probability": 0.9780435760815939
+    },
+    {
+      "text": "belongs",
+      "start": 14.52,
+      "end": 14.7,
+      "probability": 0.9895016551017761
+    },
+    {
+      "text": "to",
+      "start": 14.7,
+      "end": 14.96,
+      "probability": 0.9980329871177673
+    },
+    {
+      "text": "Russia.",
+      "start": 14.96,
+      "end": 15.2,
+      "probability": 0.9952238202095032
+    },
+    {
+      "text": "The",
+      "start": 16.0,
+      "end": 16.08,
+      "probability": 0.9910678267478943
+    },
+    {
+      "text": "water",
+      "start": 16.08,
+      "end": 16.3,
+      "probability": 0.9690822958946228
+    },
+    {
+      "text": "gap",
+      "start": 16.3,
+      "end": 16.54,
+      "probability": 0.9728906750679016
+    },
+    {
+      "text": "is",
+      "start": 16.54,
+      "end": 16.7,
+      "probability": 0.9992154836654663
+    },
+    {
+      "text": "small,",
+      "start": 16.7,
+      "end": 17.02,
+      "probability": 0.9990353584289551
+    },
+    {
+      "text": "but",
+      "start": 17.38,
+      "end": 17.56,
+      "probability": 0.9932460188865662
+    },
+    {
+      "text": "the",
+      "start": 17.56,
+      "end": 17.68,
+      "probability": 0.9963461756706238
+    },
+    {
+      "text": "calendar",
+      "start": 17.68,
+      "end": 18.02,
+      "probability": 0.9666408896446228
+    },
+    {
+      "text": "boundary",
+      "start": 18.02,
+      "end": 18.48,
+      "probability": 0.9949550032615662
+    },
+    {
+      "text": "runs",
+      "start": 18.48,
+      "end": 18.82,
+      "probability": 0.9983738660812378
+    },
+    {
+      "text": "between",
+      "start": 18.82,
+      "end": 19.12,
+      "probability": 0.9981687068939209
+    },
+    {
+      "text": "them.",
+      "start": 19.12,
+      "end": 19.34,
+      "probability": 0.9985167384147644
+    }
+  ],
+  "captions": [
+    {
+      "text": "Tomorrow",
+      "startMs": 0.0,
+      "endMs": 340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 340.0,
+      "endMs": 660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " next",
+      "startMs": 660.0,
+      "endMs": 880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " door.",
+      "startMs": 880.0,
+      "endMs": 1880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " These",
+      "startMs": 1880.0,
+      "endMs": 2020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " two",
+      "startMs": 2020.0,
+      "endMs": 2200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " islands",
+      "startMs": 2200.0,
+      "endMs": 2500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " are",
+      "startMs": 2500.0,
+      "endMs": 2700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " neighbours.",
+      "startMs": 2700.0,
+      "endMs": 3840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " How",
+      "startMs": 3840.0,
+      "endMs": 4059.9999999999995,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " can",
+      "startMs": 4059.9999999999995,
+      "endMs": 4260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " they",
+      "startMs": 4260.0,
+      "endMs": 4380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sometimes",
+      "startMs": 4380.0,
+      "endMs": 4740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " be",
+      "startMs": 4740.0,
+      "endMs": 5020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 5020.0,
+      "endMs": 5140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " different",
+      "startMs": 5140.0,
+      "endMs": 5420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " calendar",
+      "startMs": 5420.0,
+      "endMs": 5800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " dates?",
+      "startMs": 5800.0,
+      "endMs": 7020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 7020.0,
+      "endMs": 7100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Diomede",
+      "startMs": 7100.0,
+      "endMs": 7600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Islands",
+      "startMs": 7600.0,
+      "endMs": 7820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sit",
+      "startMs": 7820.0,
+      "endMs": 8360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 8360.0,
+      "endMs": 8540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " opposite",
+      "startMs": 8540.0,
+      "endMs": 8900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sides",
+      "startMs": 8900.0,
+      "endMs": 9280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 9280.0,
+      "endMs": 9480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 9480.0,
+      "endMs": 9600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " International",
+      "startMs": 9600.0,
+      "endMs": 10020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Date",
+      "startMs": 10020.0,
+      "endMs": 10320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Line.",
+      "startMs": 10320.0,
+      "endMs": 11360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Little",
+      "startMs": 11360.0,
+      "endMs": 11600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Diomede",
+      "startMs": 11600.0,
+      "endMs": 12120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " belongs",
+      "startMs": 12120.0,
+      "endMs": 12300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 12300.0,
+      "endMs": 12560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 12560.0,
+      "endMs": 12660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " United",
+      "startMs": 12660.0,
+      "endMs": 12840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " States;",
+      "startMs": 12840.0,
+      "endMs": 13800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Big",
+      "startMs": 13800.0,
+      "endMs": 14000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Diomede",
+      "startMs": 14000.0,
+      "endMs": 14520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " belongs",
+      "startMs": 14520.0,
+      "endMs": 14700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 14700.0,
+      "endMs": 14960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Russia.",
+      "startMs": 14960.0,
+      "endMs": 16000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 16000.0,
+      "endMs": 16079.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " water",
+      "startMs": 16079.999999999998,
+      "endMs": 16300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " gap",
+      "startMs": 16300.0,
+      "endMs": 16540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 16540.0,
+      "endMs": 16700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " small,",
+      "startMs": 16700.0,
+      "endMs": 17380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " but",
+      "startMs": 17380.0,
+      "endMs": 17560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 17560.0,
+      "endMs": 17680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " calendar",
+      "startMs": 17680.0,
+      "endMs": 18020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " boundary",
+      "startMs": 18020.0,
+      "endMs": 18480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " runs",
+      "startMs": 18480.0,
+      "endMs": 18820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " between",
+      "startMs": 18820.0,
+      "endMs": 19120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " them.",
+      "startMs": 19120.0,
+      "endMs": 19190.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Send",
+      "startMs": 19190.0,
+      "endMs": 19260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " this",
+      "startMs": 19260.0,
+      "endMs": 19330.000000000004,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 19330.000000000004,
+      "endMs": 19400.000000000004,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " someone",
+      "startMs": 19400.000000000004,
+      "endMs": 19470.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " who",
+      "startMs": 19470.0,
+      "endMs": 19540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 19540.0,
+      "endMs": 19610.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " always",
+      "startMs": 19610.0,
+      "endMs": 19680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " late.",
+      "startMs": 19680.0,
+      "endMs": 19490.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 19.75,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

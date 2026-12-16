@@ -1,0 +1,977 @@
+{
+  "id": "WeeklyRiverES",
+  "source_text": "Cruza el cero dos veces. Sigue este río africano. ¿Cruza el ecuador una vez, dos veces o nunca? Dos veces. Es el sistema fluvial del Congo. Su gran curva pasa del hemisferio sur al norte y vuelve al sur antes de llegar al Atlántico. El ecuador es una línea de latitud, no una barrera que detenga el agua. Repasa la curva. ¿Viste los dos cruces?",
+  "transcript": "cruza el cero dos veces sigue este río africano cruza el ecuador una vez dos veces o nunca dos veces es el sistema fluvial del Congo su gran curva pasa del hemisferio sur al norte y vuelve al sur antes de llegar al atlántico el ecuador es una línea de latitud no una barrera que detenga el agua repasa la curva viste los dos cruces Este es el canal de subtítulos en español de la Iglesia de Jesucristo de los Santos de los Últimos días.",
+  "word_similarity": 0.867,
+  "recognized_words": [
+    {
+      "text": "cruza",
+      "start": 0.0,
+      "end": 0.4,
+      "probability": 0.6792664974927902
+    },
+    {
+      "text": "el",
+      "start": 0.4,
+      "end": 0.76,
+      "probability": 0.975864827632904
+    },
+    {
+      "text": "cero",
+      "start": 0.76,
+      "end": 1.2,
+      "probability": 0.8032451272010803
+    },
+    {
+      "text": "dos",
+      "start": 1.2,
+      "end": 1.52,
+      "probability": 0.9756633639335632
+    },
+    {
+      "text": "veces",
+      "start": 1.52,
+      "end": 1.92,
+      "probability": 0.9986363053321838
+    },
+    {
+      "text": "sigue",
+      "start": 1.92,
+      "end": 2.92,
+      "probability": 0.18515446782112122
+    },
+    {
+      "text": "este",
+      "start": 2.92,
+      "end": 3.34,
+      "probability": 0.9862828850746155
+    },
+    {
+      "text": "río",
+      "start": 3.34,
+      "end": 3.62,
+      "probability": 0.9437513947486877
+    },
+    {
+      "text": "africano",
+      "start": 3.62,
+      "end": 4.14,
+      "probability": 0.9933582743008932
+    },
+    {
+      "text": "cruza",
+      "start": 4.14,
+      "end": 5.1,
+      "probability": 0.8937086164951324
+    },
+    {
+      "text": "el",
+      "start": 5.1,
+      "end": 5.24,
+      "probability": 0.9891568422317505
+    },
+    {
+      "text": "ecuador",
+      "start": 5.24,
+      "end": 5.58,
+      "probability": 0.9902901450792948
+    },
+    {
+      "text": "una",
+      "start": 5.58,
+      "end": 5.94,
+      "probability": 0.9877530336380005
+    },
+    {
+      "text": "vez",
+      "start": 5.94,
+      "end": 6.26,
+      "probability": 0.9963676929473877
+    },
+    {
+      "text": "dos",
+      "start": 6.26,
+      "end": 6.78,
+      "probability": 0.7770113348960876
+    },
+    {
+      "text": "veces",
+      "start": 6.78,
+      "end": 7.2,
+      "probability": 0.9974814057350159
+    },
+    {
+      "text": "o",
+      "start": 7.2,
+      "end": 7.72,
+      "probability": 0.9875872731208801
+    },
+    {
+      "text": "nunca",
+      "start": 7.72,
+      "end": 8.02,
+      "probability": 0.9970141649246216
+    },
+    {
+      "text": "dos",
+      "start": 8.599999999999998,
+      "end": 8.96,
+      "probability": 0.8807607293128967
+    },
+    {
+      "text": "veces",
+      "start": 8.96,
+      "end": 9.36,
+      "probability": 0.9989210367202759
+    },
+    {
+      "text": "es",
+      "start": 9.36,
+      "end": 10.06,
+      "probability": 0.9611121416091919
+    },
+    {
+      "text": "el",
+      "start": 10.06,
+      "end": 10.18,
+      "probability": 0.9985911250114441
+    },
+    {
+      "text": "sistema",
+      "start": 10.18,
+      "end": 10.6,
+      "probability": 0.9917446970939636
+    },
+    {
+      "text": "fluvial",
+      "start": 10.6,
+      "end": 11.06,
+      "probability": 0.9763272702693939
+    },
+    {
+      "text": "del",
+      "start": 11.06,
+      "end": 11.26,
+      "probability": 0.988020122051239
+    },
+    {
+      "text": "Congo",
+      "start": 11.26,
+      "end": 11.62,
+      "probability": 0.8000596165657043
+    },
+    {
+      "text": "su",
+      "start": 11.62,
+      "end": 12.42,
+      "probability": 0.8974484801292419
+    },
+    {
+      "text": "gran",
+      "start": 12.42,
+      "end": 12.62,
+      "probability": 0.9580003023147583
+    },
+    {
+      "text": "curva",
+      "start": 12.62,
+      "end": 13.06,
+      "probability": 0.9960042238235474
+    },
+    {
+      "text": "pasa",
+      "start": 13.06,
+      "end": 13.62,
+      "probability": 0.9829244017601013
+    },
+    {
+      "text": "del",
+      "start": 13.62,
+      "end": 13.84,
+      "probability": 0.9825614094734192
+    },
+    {
+      "text": "hemisferio",
+      "start": 13.84,
+      "end": 14.32,
+      "probability": 0.9860475957393646
+    },
+    {
+      "text": "sur",
+      "start": 14.32,
+      "end": 14.6,
+      "probability": 0.9455590844154358
+    },
+    {
+      "text": "al",
+      "start": 14.6,
+      "end": 15.14,
+      "probability": 0.989985466003418
+    },
+    {
+      "text": "norte",
+      "start": 15.14,
+      "end": 15.48,
+      "probability": 0.9990960359573364
+    },
+    {
+      "text": "y",
+      "start": 15.759999999999998,
+      "end": 16.12,
+      "probability": 0.9936321377754211
+    },
+    {
+      "text": "vuelve",
+      "start": 16.12,
+      "end": 16.44,
+      "probability": 0.9966464340686798
+    },
+    {
+      "text": "al",
+      "start": 16.44,
+      "end": 16.6,
+      "probability": 0.9974150657653809
+    },
+    {
+      "text": "sur",
+      "start": 16.6,
+      "end": 16.86,
+      "probability": 0.9809831976890564
+    },
+    {
+      "text": "antes",
+      "start": 16.86,
+      "end": 17.52,
+      "probability": 0.9843595623970032
+    },
+    {
+      "text": "de",
+      "start": 17.52,
+      "end": 17.7,
+      "probability": 0.999148964881897
+    },
+    {
+      "text": "llegar",
+      "start": 17.7,
+      "end": 17.92,
+      "probability": 0.9982988238334656
+    },
+    {
+      "text": "al",
+      "start": 17.92,
+      "end": 18.22,
+      "probability": 0.9952394962310791
+    },
+    {
+      "text": "atlántico",
+      "start": 18.22,
+      "end": 18.72,
+      "probability": 0.9552646577358246
+    },
+    {
+      "text": "el",
+      "start": 18.72,
+      "end": 19.64,
+      "probability": 0.9240187406539917
+    },
+    {
+      "text": "ecuador",
+      "start": 19.64,
+      "end": 20.0,
+      "probability": 0.9987927277882894
+    },
+    {
+      "text": "es",
+      "start": 20.0,
+      "end": 20.58,
+      "probability": 0.993819534778595
+    },
+    {
+      "text": "una",
+      "start": 20.58,
+      "end": 20.74,
+      "probability": 0.9970341920852661
+    },
+    {
+      "text": "línea",
+      "start": 20.74,
+      "end": 21.0,
+      "probability": 0.9966439008712769
+    },
+    {
+      "text": "de",
+      "start": 21.0,
+      "end": 21.16,
+      "probability": 0.9973375201225281
+    },
+    {
+      "text": "latitud",
+      "start": 21.16,
+      "end": 21.6,
+      "probability": 0.9673109650611877
+    },
+    {
+      "text": "no",
+      "start": 21.6,
+      "end": 22.32,
+      "probability": 0.9398448467254639
+    },
+    {
+      "text": "una",
+      "start": 22.32,
+      "end": 22.52,
+      "probability": 0.9966359734535217
+    },
+    {
+      "text": "barrera",
+      "start": 22.52,
+      "end": 22.9,
+      "probability": 0.992989718914032
+    },
+    {
+      "text": "que",
+      "start": 22.9,
+      "end": 23.08,
+      "probability": 0.9987854361534119
+    },
+    {
+      "text": "detenga",
+      "start": 23.08,
+      "end": 23.44,
+      "probability": 0.9809969365596771
+    },
+    {
+      "text": "el",
+      "start": 23.44,
+      "end": 23.6,
+      "probability": 0.9980415105819702
+    },
+    {
+      "text": "agua",
+      "start": 23.6,
+      "end": 23.84,
+      "probability": 0.9994093179702759
+    },
+    {
+      "text": "repasa",
+      "start": 23.84,
+      "end": 25.02,
+      "probability": 0.9727047681808472
+    },
+    {
+      "text": "la",
+      "start": 25.02,
+      "end": 25.2,
+      "probability": 0.9914066791534424
+    },
+    {
+      "text": "curva",
+      "start": 25.2,
+      "end": 25.68,
+      "probability": 0.9973662793636322
+    },
+    {
+      "text": "viste",
+      "start": 25.68,
+      "end": 26.46,
+      "probability": 0.9583469331264496
+    },
+    {
+      "text": "los",
+      "start": 26.46,
+      "end": 26.64,
+      "probability": 0.9936664700508118
+    },
+    {
+      "text": "dos",
+      "start": 26.64,
+      "end": 26.82,
+      "probability": 0.9931667447090149
+    },
+    {
+      "text": "cruces",
+      "start": 26.82,
+      "end": 27.24,
+      "probability": 0.9935919642448425
+    },
+    {
+      "text": "Este",
+      "start": 27.24,
+      "end": 27.24,
+      "probability": 0.007601041812449694
+    },
+    {
+      "text": "es",
+      "start": 27.24,
+      "end": 27.24,
+      "probability": 0.4396943151950836
+    },
+    {
+      "text": "el",
+      "start": 27.24,
+      "end": 27.24,
+      "probability": 0.7807006239891052
+    },
+    {
+      "text": "canal",
+      "start": 27.24,
+      "end": 27.24,
+      "probability": 0.41817882657051086
+    },
+    {
+      "text": "de",
+      "start": 27.24,
+      "end": 27.24,
+      "probability": 0.817720353603363
+    },
+    {
+      "text": "subtítulos",
+      "start": 27.24,
+      "end": 27.24,
+      "probability": 0.6908090934157372
+    },
+    {
+      "text": "en",
+      "start": 27.24,
+      "end": 27.24,
+      "probability": 0.6501204371452332
+    },
+    {
+      "text": "español",
+      "start": 27.24,
+      "end": 27.24,
+      "probability": 0.7452120780944824
+    },
+    {
+      "text": "de",
+      "start": 27.24,
+      "end": 27.24,
+      "probability": 0.6857857704162598
+    },
+    {
+      "text": "la",
+      "start": 27.24,
+      "end": 27.24,
+      "probability": 0.6333911418914795
+    },
+    {
+      "text": "Iglesia",
+      "start": 27.24,
+      "end": 27.24,
+      "probability": 0.7195269167423248
+    },
+    {
+      "text": "de",
+      "start": 27.24,
+      "end": 27.24,
+      "probability": 0.9657416939735413
+    },
+    {
+      "text": "Jesucristo",
+      "start": 27.24,
+      "end": 27.32,
+      "probability": 0.8450961410999298
+    },
+    {
+      "text": "de",
+      "start": 27.32,
+      "end": 27.36,
+      "probability": 0.9889125823974609
+    },
+    {
+      "text": "los",
+      "start": 27.36,
+      "end": 27.36,
+      "probability": 0.8512915968894958
+    },
+    {
+      "text": "Santos",
+      "start": 27.36,
+      "end": 27.36,
+      "probability": 0.7533401846885681
+    },
+    {
+      "text": "de",
+      "start": 27.36,
+      "end": 27.46,
+      "probability": 0.9312445521354675
+    },
+    {
+      "text": "los",
+      "start": 27.46,
+      "end": 27.46,
+      "probability": 0.9348933100700378
+    },
+    {
+      "text": "Últimos",
+      "start": 27.46,
+      "end": 27.48,
+      "probability": 0.9241570085287094
+    },
+    {
+      "text": "días.",
+      "start": 27.48,
+      "end": 27.48,
+      "probability": 0.859398603439331
+    }
+  ],
+  "captions": [
+    {
+      "text": "Cruza",
+      "startMs": 0.0,
+      "endMs": 400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 400.0,
+      "endMs": 760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cero",
+      "startMs": 760.0,
+      "endMs": 1200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " dos",
+      "startMs": 1200.0,
+      "endMs": 1520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " veces.",
+      "startMs": 1520.0,
+      "endMs": 1920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Sigue",
+      "startMs": 1920.0,
+      "endMs": 2920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " este",
+      "startMs": 2920.0,
+      "endMs": 3340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " río",
+      "startMs": 3340.0,
+      "endMs": 3620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " africano.",
+      "startMs": 3620.0,
+      "endMs": 4140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Cruza",
+      "startMs": 4140.0,
+      "endMs": 5100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 5100.0,
+      "endMs": 5240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ecuador",
+      "startMs": 5240.0,
+      "endMs": 5580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " una",
+      "startMs": 5580.0,
+      "endMs": 5940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " vez,",
+      "startMs": 5940.0,
+      "endMs": 6260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " dos",
+      "startMs": 6260.0,
+      "endMs": 6780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " veces",
+      "startMs": 6780.0,
+      "endMs": 7200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " o",
+      "startMs": 7200.0,
+      "endMs": 7720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " nunca?",
+      "startMs": 7720.0,
+      "endMs": 8599.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Dos",
+      "startMs": 8599.999999999998,
+      "endMs": 8960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " veces.",
+      "startMs": 8960.0,
+      "endMs": 9360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Es",
+      "startMs": 9360.0,
+      "endMs": 10060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 10060.0,
+      "endMs": 10180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sistema",
+      "startMs": 10180.0,
+      "endMs": 10600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " fluvial",
+      "startMs": 10600.0,
+      "endMs": 11060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " del",
+      "startMs": 11060.0,
+      "endMs": 11260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Congo.",
+      "startMs": 11260.0,
+      "endMs": 11620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Su",
+      "startMs": 11620.0,
+      "endMs": 12420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " gran",
+      "startMs": 12420.0,
+      "endMs": 12620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " curva",
+      "startMs": 12620.0,
+      "endMs": 13060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pasa",
+      "startMs": 13060.0,
+      "endMs": 13620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " del",
+      "startMs": 13620.0,
+      "endMs": 13840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " hemisferio",
+      "startMs": 13840.0,
+      "endMs": 14320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sur",
+      "startMs": 14320.0,
+      "endMs": 14600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " al",
+      "startMs": 14600.0,
+      "endMs": 15140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " norte",
+      "startMs": 15140.0,
+      "endMs": 15759.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 15759.999999999998,
+      "endMs": 16120.000000000002,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " vuelve",
+      "startMs": 16120.000000000002,
+      "endMs": 16440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " al",
+      "startMs": 16440.0,
+      "endMs": 16600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sur",
+      "startMs": 16600.0,
+      "endMs": 16860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " antes",
+      "startMs": 16860.0,
+      "endMs": 17520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 17520.0,
+      "endMs": 17700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " llegar",
+      "startMs": 17700.0,
+      "endMs": 17920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " al",
+      "startMs": 17920.0,
+      "endMs": 18220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Atlántico.",
+      "startMs": 18220.0,
+      "endMs": 18720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " El",
+      "startMs": 18720.0,
+      "endMs": 19640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ecuador",
+      "startMs": 19640.0,
+      "endMs": 20000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " es",
+      "startMs": 20000.0,
+      "endMs": 20580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " una",
+      "startMs": 20580.0,
+      "endMs": 20740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " línea",
+      "startMs": 20740.0,
+      "endMs": 21000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 21000.0,
+      "endMs": 21160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " latitud,",
+      "startMs": 21160.0,
+      "endMs": 21600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " no",
+      "startMs": 21600.0,
+      "endMs": 22320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " una",
+      "startMs": 22320.0,
+      "endMs": 22520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " barrera",
+      "startMs": 22520.0,
+      "endMs": 22900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " que",
+      "startMs": 22900.0,
+      "endMs": 23080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " detenga",
+      "startMs": 23080.0,
+      "endMs": 23440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 23440.0,
+      "endMs": 23600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " agua.",
+      "startMs": 23600.0,
+      "endMs": 23840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Repasa",
+      "startMs": 23840.0,
+      "endMs": 25020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 25020.0,
+      "endMs": 25200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " curva.",
+      "startMs": 25200.0,
+      "endMs": 25680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Viste",
+      "startMs": 25680.0,
+      "endMs": 26460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " los",
+      "startMs": 26460.0,
+      "endMs": 26640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " dos",
+      "startMs": 26640.0,
+      "endMs": 26820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cruces?",
+      "startMs": 26820.0,
+      "endMs": 27500.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 27.5,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

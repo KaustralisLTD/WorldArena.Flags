@@ -1,0 +1,592 @@
+{
+  "id": "WeeklyLongitudeRU",
+  "source_text": "Интуиция сейчас подведёт. Что восточнее: Нью-Йорк или чилийский Сантьяго? Сантьяго находится восточнее. Он примерно на семьдесят первом градусе западной долготы, а Нью-Йорк — на семьдесят четвёртом. Меньшая западная долгота означает положение восточнее. Южная Америка не лежит строго под Северной: смотреть нужно на меридианы. Какой город ты выбрал?",
+  "transcript": "Интуиция сейчас подведет, что восточнее Нью -Йорк или Чилийский Сантьяго? Сантьяго находится восточнее, он примерно на 71 -м градусе западной долготы, а Нью -Йорк на 74 -м. Меньшая западная долгота означает положение восточнее. Южная Америка не лежит строго подсеверной, смотреть Нужно на меридианы.",
+  "word_similarity": 0.764,
+  "recognized_words": [
+    {
+      "text": "Интуиция",
+      "start": 0.0,
+      "end": 0.66,
+      "probability": 0.9384458065032959
+    },
+    {
+      "text": "сейчас",
+      "start": 0.66,
+      "end": 1.2,
+      "probability": 0.9879987239837646
+    },
+    {
+      "text": "подведет,",
+      "start": 1.2,
+      "end": 1.88,
+      "probability": 0.895400603612264
+    },
+    {
+      "text": "что",
+      "start": 2.34,
+      "end": 2.68,
+      "probability": 0.9711209535598755
+    },
+    {
+      "text": "восточнее",
+      "start": 2.68,
+      "end": 3.38,
+      "probability": 0.8226177468895912
+    },
+    {
+      "text": "Нью",
+      "start": 3.62,
+      "end": 3.88,
+      "probability": 0.9535447061061859
+    },
+    {
+      "text": "-Йорк",
+      "start": 3.88,
+      "end": 4.28,
+      "probability": 0.986383318901062
+    },
+    {
+      "text": "или",
+      "start": 4.28,
+      "end": 4.66,
+      "probability": 0.9321948289871216
+    },
+    {
+      "text": "Чилийский",
+      "start": 4.66,
+      "end": 5.2,
+      "probability": 0.8349583297967911
+    },
+    {
+      "text": "Сантьяго?",
+      "start": 5.2,
+      "end": 5.82,
+      "probability": 0.7936834096908569
+    },
+    {
+      "text": "Сантьяго",
+      "start": 6.52,
+      "end": 7.26,
+      "probability": 0.9836920380592347
+    },
+    {
+      "text": "находится",
+      "start": 7.26,
+      "end": 7.98,
+      "probability": 0.9946590065956116
+    },
+    {
+      "text": "восточнее,",
+      "start": 7.98,
+      "end": 8.78,
+      "probability": 0.9783472716808319
+    },
+    {
+      "text": "он",
+      "start": 9.36,
+      "end": 9.52,
+      "probability": 0.9914532899856567
+    },
+    {
+      "text": "примерно",
+      "start": 9.52,
+      "end": 10.04,
+      "probability": 0.9970712661743164
+    },
+    {
+      "text": "на",
+      "start": 10.04,
+      "end": 10.48,
+      "probability": 0.9959489107131958
+    },
+    {
+      "text": "71",
+      "start": 10.48,
+      "end": 10.98,
+      "probability": 0.9780097603797913
+    },
+    {
+      "text": "-м",
+      "start": 10.98,
+      "end": 11.52,
+      "probability": 0.507466658949852
+    },
+    {
+      "text": "градусе",
+      "start": 11.52,
+      "end": 12.02,
+      "probability": 0.9839860796928406
+    },
+    {
+      "text": "западной",
+      "start": 12.02,
+      "end": 12.52,
+      "probability": 0.8365538517634074
+    },
+    {
+      "text": "долготы,",
+      "start": 12.52,
+      "end": 12.96,
+      "probability": 0.8256686528523763
+    },
+    {
+      "text": "а",
+      "start": 13.46,
+      "end": 13.76,
+      "probability": 0.986868679523468
+    },
+    {
+      "text": "Нью",
+      "start": 13.76,
+      "end": 13.98,
+      "probability": 0.9771907925605774
+    },
+    {
+      "text": "-Йорк",
+      "start": 13.98,
+      "end": 14.34,
+      "probability": 0.9948801845312119
+    },
+    {
+      "text": "на",
+      "start": 14.34,
+      "end": 14.72,
+      "probability": 0.7048037648200989
+    },
+    {
+      "text": "74",
+      "start": 14.72,
+      "end": 15.36,
+      "probability": 0.9841848611831665
+    },
+    {
+      "text": "-м.",
+      "start": 15.36,
+      "end": 15.88,
+      "probability": 0.953924685716629
+    },
+    {
+      "text": "Меньшая",
+      "start": 16.58,
+      "end": 17.08,
+      "probability": 0.8038484454154968
+    },
+    {
+      "text": "западная",
+      "start": 17.08,
+      "end": 17.62,
+      "probability": 0.9901084899902344
+    },
+    {
+      "text": "долгота",
+      "start": 17.62,
+      "end": 18.14,
+      "probability": 0.9756122628847758
+    },
+    {
+      "text": "означает",
+      "start": 18.14,
+      "end": 19.06,
+      "probability": 0.9931131303310394
+    },
+    {
+      "text": "положение",
+      "start": 19.06,
+      "end": 19.68,
+      "probability": 0.93852898478508
+    },
+    {
+      "text": "восточнее.",
+      "start": 19.68,
+      "end": 20.44,
+      "probability": 0.9893192499876022
+    },
+    {
+      "text": "Южная",
+      "start": 21.36,
+      "end": 21.86,
+      "probability": 0.9899542927742004
+    },
+    {
+      "text": "Америка",
+      "start": 21.86,
+      "end": 22.38,
+      "probability": 0.9891199668248495
+    },
+    {
+      "text": "не",
+      "start": 22.38,
+      "end": 22.78,
+      "probability": 0.9070912003517151
+    },
+    {
+      "text": "лежит",
+      "start": 22.78,
+      "end": 23.18,
+      "probability": 0.9935996234416962
+    },
+    {
+      "text": "строго",
+      "start": 23.18,
+      "end": 23.56,
+      "probability": 0.9894583821296692
+    },
+    {
+      "text": "подсеверной,",
+      "start": 23.56,
+      "end": 24.28,
+      "probability": 0.9424139261245728
+    },
+    {
+      "text": "смотреть",
+      "start": 24.68,
+      "end": 25.16,
+      "probability": 0.9968234300613403
+    },
+    {
+      "text": "Нужно",
+      "start": 25.16,
+      "end": 25.88,
+      "probability": 0.6710493341088295
+    },
+    {
+      "text": "на",
+      "start": 25.88,
+      "end": 25.98,
+      "probability": 0.2824994623661041
+    },
+    {
+      "text": "меридианы.",
+      "start": 25.98,
+      "end": 26.52,
+      "probability": 0.7873182892799377
+    }
+  ],
+  "captions": [
+    {
+      "text": "Интуиция",
+      "startMs": 0.0,
+      "endMs": 660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сейчас",
+      "startMs": 660.0,
+      "endMs": 1200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " подведёт.",
+      "startMs": 1200.0,
+      "endMs": 2340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Что",
+      "startMs": 2340.0,
+      "endMs": 2680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " восточнее:",
+      "startMs": 2680.0,
+      "endMs": 3620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Нью-Йорк",
+      "startMs": 3620.0,
+      "endMs": 4280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " или",
+      "startMs": 4280.0,
+      "endMs": 4660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " чилийский",
+      "startMs": 4660.0,
+      "endMs": 5200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Сантьяго?",
+      "startMs": 5200.0,
+      "endMs": 6520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Сантьяго",
+      "startMs": 6520.0,
+      "endMs": 7260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " находится",
+      "startMs": 7260.0,
+      "endMs": 7980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " восточнее.",
+      "startMs": 7980.0,
+      "endMs": 9360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Он",
+      "startMs": 9360.0,
+      "endMs": 9520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " примерно",
+      "startMs": 9520.0,
+      "endMs": 10040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 10040.0,
+      "endMs": 10480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " семьдесят",
+      "startMs": 10480.0,
+      "endMs": 11000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " первом",
+      "startMs": 11000.0,
+      "endMs": 11520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " градусе",
+      "startMs": 11520.0,
+      "endMs": 12020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " западной",
+      "startMs": 12020.0,
+      "endMs": 12520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " долготы,",
+      "startMs": 12520.0,
+      "endMs": 13460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " а",
+      "startMs": 13460.0,
+      "endMs": 13760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Нью-Йорк",
+      "startMs": 13760.0,
+      "endMs": 14340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 14340.0,
+      "endMs": 14720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " семьдесят",
+      "startMs": 14720.0,
+      "endMs": 15300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " четвёртом.",
+      "startMs": 15300.0,
+      "endMs": 16580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Меньшая",
+      "startMs": 16580.0,
+      "endMs": 17080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " западная",
+      "startMs": 17080.0,
+      "endMs": 17620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " долгота",
+      "startMs": 17620.0,
+      "endMs": 18140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " означает",
+      "startMs": 18140.0,
+      "endMs": 19060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " положение",
+      "startMs": 19060.0,
+      "endMs": 19680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " восточнее.",
+      "startMs": 19680.0,
+      "endMs": 21360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Южная",
+      "startMs": 21360.0,
+      "endMs": 21860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Америка",
+      "startMs": 21860.0,
+      "endMs": 22380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 22380.0,
+      "endMs": 22780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " лежит",
+      "startMs": 22780.0,
+      "endMs": 23180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " строго",
+      "startMs": 23180.0,
+      "endMs": 23560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " под",
+      "startMs": 23560.0,
+      "endMs": 23920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Северной:",
+      "startMs": 23920.0,
+      "endMs": 24680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " смотреть",
+      "startMs": 24680.0,
+      "endMs": 25160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " нужно",
+      "startMs": 25160.0,
+      "endMs": 25880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 25880.0,
+      "endMs": 25980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " меридианы.",
+      "startMs": 25980.0,
+      "endMs": 26144.000000000004,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Какой",
+      "startMs": 26144.000000000004,
+      "endMs": 26308.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " город",
+      "startMs": 26308.0,
+      "endMs": 26472.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ты",
+      "startMs": 26472.0,
+      "endMs": 26636.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " выбрал?",
+      "startMs": 26636.0,
+      "endMs": 26669.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 26.8,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

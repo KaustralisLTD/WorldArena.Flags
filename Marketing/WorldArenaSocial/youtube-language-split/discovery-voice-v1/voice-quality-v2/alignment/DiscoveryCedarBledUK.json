@@ -1,0 +1,623 @@
+{
+  "id": "DiscoveryCedarBledUK",
+  "source_text": "Швейцарія? Придивись. Церква на острові — твоя підказка. Швейцарія, Словенія чи Австрія? Словенія. Це озеро Блед. Церква стоїть на острові посеред озера. Самі гори могли б збити з пантелику. Тут важливе поєднання: маленький острів і церква на ньому. Яка деталь підказала відповідь? Ще країни — за посиланнями на каналі.",
+  "transcript": "Швейцарія? Придивись. Церква на острові? Твоя підказка. Швейцарія, Словенія чи Австрія? Словенія? Це озеро Блед. Церква стоїть на острові посеред озера. Самі гори могли б збити з пантелику. Тут важливе поєднання. Маленький острів і церква на ньому. Яка деталь підказала відповідь? Ще країни? За посиланнями на каналі.",
+  "word_similarity": 1.0,
+  "recognized_words": [
+    {
+      "text": "Швейцарія?",
+      "start": 0.0,
+      "end": 0.7,
+      "probability": 0.9753267765045166
+    },
+    {
+      "text": "Придивись.",
+      "start": 1.02,
+      "end": 1.62,
+      "probability": 0.8450840711593628
+    },
+    {
+      "text": "Церква",
+      "start": 2.28,
+      "end": 2.68,
+      "probability": 0.9319826513528824
+    },
+    {
+      "text": "на",
+      "start": 2.68,
+      "end": 2.78,
+      "probability": 0.9922418594360352
+    },
+    {
+      "text": "острові?",
+      "start": 2.78,
+      "end": 3.36,
+      "probability": 0.9668322602907816
+    },
+    {
+      "text": "Твоя",
+      "start": 3.76,
+      "end": 4.1,
+      "probability": 0.9853692650794983
+    },
+    {
+      "text": "підказка.",
+      "start": 4.1,
+      "end": 4.7,
+      "probability": 0.9413598477840424
+    },
+    {
+      "text": "Швейцарія,",
+      "start": 5.16,
+      "end": 5.9,
+      "probability": 0.9764115512371063
+    },
+    {
+      "text": "Словенія",
+      "start": 6.06,
+      "end": 6.64,
+      "probability": 0.9103249311447144
+    },
+    {
+      "text": "чи",
+      "start": 6.64,
+      "end": 6.9,
+      "probability": 0.8628848195075989
+    },
+    {
+      "text": "Австрія?",
+      "start": 6.9,
+      "end": 7.36,
+      "probability": 0.9380325675010681
+    },
+    {
+      "text": "Словенія?",
+      "start": 7.9,
+      "end": 8.52,
+      "probability": 0.986977681517601
+    },
+    {
+      "text": "Це",
+      "start": 8.96,
+      "end": 9.22,
+      "probability": 0.9440663456916809
+    },
+    {
+      "text": "озеро",
+      "start": 9.22,
+      "end": 9.68,
+      "probability": 0.8789110779762268
+    },
+    {
+      "text": "Блед.",
+      "start": 9.68,
+      "end": 9.98,
+      "probability": 0.8599691390991211
+    },
+    {
+      "text": "Церква",
+      "start": 10.629999999999999,
+      "end": 11.06,
+      "probability": 0.9625848680734634
+    },
+    {
+      "text": "стоїть",
+      "start": 11.06,
+      "end": 11.48,
+      "probability": 0.9867436488469442
+    },
+    {
+      "text": "на",
+      "start": 11.48,
+      "end": 11.6,
+      "probability": 0.9987175464630127
+    },
+    {
+      "text": "острові",
+      "start": 11.6,
+      "end": 12.14,
+      "probability": 0.995241661866506
+    },
+    {
+      "text": "посеред",
+      "start": 12.14,
+      "end": 12.98,
+      "probability": 0.9572511514027914
+    },
+    {
+      "text": "озера.",
+      "start": 12.98,
+      "end": 13.38,
+      "probability": 0.8891628384590149
+    },
+    {
+      "text": "Самі",
+      "start": 14.1,
+      "end": 14.5,
+      "probability": 0.990974485874176
+    },
+    {
+      "text": "гори",
+      "start": 14.5,
+      "end": 14.82,
+      "probability": 0.9752294421195984
+    },
+    {
+      "text": "могли",
+      "start": 14.82,
+      "end": 15.22,
+      "probability": 0.9075443744659424
+    },
+    {
+      "text": "б",
+      "start": 15.22,
+      "end": 15.44,
+      "probability": 0.9912669062614441
+    },
+    {
+      "text": "збити",
+      "start": 15.44,
+      "end": 15.76,
+      "probability": 0.9518731832504272
+    },
+    {
+      "text": "з",
+      "start": 15.76,
+      "end": 15.9,
+      "probability": 0.7441484928131104
+    },
+    {
+      "text": "пантелику.",
+      "start": 15.9,
+      "end": 16.4,
+      "probability": 0.9021795988082886
+    },
+    {
+      "text": "Тут",
+      "start": 17.14,
+      "end": 17.48,
+      "probability": 0.9873472452163696
+    },
+    {
+      "text": "важливе",
+      "start": 17.48,
+      "end": 18.2,
+      "probability": 0.9829773902893066
+    },
+    {
+      "text": "поєднання.",
+      "start": 18.2,
+      "end": 18.74,
+      "probability": 0.9578866720199585
+    },
+    {
+      "text": "Маленький",
+      "start": 19.24,
+      "end": 19.78,
+      "probability": 0.9922820925712585
+    },
+    {
+      "text": "острів",
+      "start": 19.78,
+      "end": 20.3,
+      "probability": 0.9745833575725555
+    },
+    {
+      "text": "і",
+      "start": 20.3,
+      "end": 20.72,
+      "probability": 0.7355633974075317
+    },
+    {
+      "text": "церква",
+      "start": 20.72,
+      "end": 21.16,
+      "probability": 0.9886731952428818
+    },
+    {
+      "text": "на",
+      "start": 21.16,
+      "end": 21.26,
+      "probability": 0.9907268285751343
+    },
+    {
+      "text": "ньому.",
+      "start": 21.26,
+      "end": 21.54,
+      "probability": 0.9857724905014038
+    },
+    {
+      "text": "Яка",
+      "start": 22.12,
+      "end": 22.52,
+      "probability": 0.9453248977661133
+    },
+    {
+      "text": "деталь",
+      "start": 22.52,
+      "end": 22.88,
+      "probability": 0.9932473003864288
+    },
+    {
+      "text": "підказала",
+      "start": 22.88,
+      "end": 23.42,
+      "probability": 0.9727723151445389
+    },
+    {
+      "text": "відповідь?",
+      "start": 23.42,
+      "end": 24.22,
+      "probability": 0.9907195866107941
+    },
+    {
+      "text": "Ще",
+      "start": 24.48,
+      "end": 24.86,
+      "probability": 0.800829142332077
+    },
+    {
+      "text": "країни?",
+      "start": 24.86,
+      "end": 25.3,
+      "probability": 0.8121150632699331
+    },
+    {
+      "text": "За",
+      "start": 25.6,
+      "end": 25.84,
+      "probability": 0.8719486594200134
+    },
+    {
+      "text": "посиланнями",
+      "start": 25.84,
+      "end": 26.5,
+      "probability": 0.8494922369718552
+    },
+    {
+      "text": "на",
+      "start": 26.5,
+      "end": 26.62,
+      "probability": 0.9969717264175415
+    },
+    {
+      "text": "каналі.",
+      "start": 26.62,
+      "end": 27.02,
+      "probability": 0.9297446310520172
+    }
+  ],
+  "captions": [
+    {
+      "text": "Швейцарія?",
+      "startMs": 0.0,
+      "endMs": 1020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Придивись.",
+      "startMs": 1020.0,
+      "endMs": 2280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Церква",
+      "startMs": 2280.0,
+      "endMs": 2680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 2680.0,
+      "endMs": 2780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " острові",
+      "startMs": 2780.0,
+      "endMs": 3760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " твоя",
+      "startMs": 3760.0,
+      "endMs": 4100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " підказка.",
+      "startMs": 4100.0,
+      "endMs": 5160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Швейцарія,",
+      "startMs": 5160.0,
+      "endMs": 6060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Словенія",
+      "startMs": 6060.0,
+      "endMs": 6640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " чи",
+      "startMs": 6640.0,
+      "endMs": 6900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Австрія?",
+      "startMs": 6900.0,
+      "endMs": 7900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Словенія.",
+      "startMs": 7900.0,
+      "endMs": 8960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Це",
+      "startMs": 8960.0,
+      "endMs": 9220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " озеро",
+      "startMs": 9220.0,
+      "endMs": 9680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Блед.",
+      "startMs": 9680.0,
+      "endMs": 10629.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Церква",
+      "startMs": 10629.999999999998,
+      "endMs": 11060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " стоїть",
+      "startMs": 11060.0,
+      "endMs": 11480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 11480.0,
+      "endMs": 11600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " острові",
+      "startMs": 11600.0,
+      "endMs": 12140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " посеред",
+      "startMs": 12140.0,
+      "endMs": 12980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " озера.",
+      "startMs": 12980.0,
+      "endMs": 14100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Самі",
+      "startMs": 14100.0,
+      "endMs": 14500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " гори",
+      "startMs": 14500.0,
+      "endMs": 14820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " могли",
+      "startMs": 14820.0,
+      "endMs": 15220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " б",
+      "startMs": 15220.0,
+      "endMs": 15440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " збити",
+      "startMs": 15440.0,
+      "endMs": 15760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " з",
+      "startMs": 15760.0,
+      "endMs": 15900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " пантелику.",
+      "startMs": 15900.0,
+      "endMs": 17140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Тут",
+      "startMs": 17140.0,
+      "endMs": 17480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " важливе",
+      "startMs": 17480.0,
+      "endMs": 18200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " поєднання:",
+      "startMs": 18200.0,
+      "endMs": 19240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " маленький",
+      "startMs": 19240.0,
+      "endMs": 19780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " острів",
+      "startMs": 19780.0,
+      "endMs": 20300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " і",
+      "startMs": 20300.0,
+      "endMs": 20720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " церква",
+      "startMs": 20720.0,
+      "endMs": 21160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 21160.0,
+      "endMs": 21260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ньому.",
+      "startMs": 21260.0,
+      "endMs": 22120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Яка",
+      "startMs": 22120.0,
+      "endMs": 22520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " деталь",
+      "startMs": 22520.0,
+      "endMs": 22880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " підказала",
+      "startMs": 22880.0,
+      "endMs": 23420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " відповідь?",
+      "startMs": 23420.0,
+      "endMs": 24480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ще",
+      "startMs": 24480.0,
+      "endMs": 24860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " країни",
+      "startMs": 24860.0,
+      "endMs": 25600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " за",
+      "startMs": 25600.0,
+      "endMs": 25840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " посиланнями",
+      "startMs": 25840.0,
+      "endMs": 26500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 26500.0,
+      "endMs": 26620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " каналі.",
+      "startMs": 26620.0,
+      "endMs": 27169.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 27.25,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

@@ -1,0 +1,811 @@
+{
+  "id": "WeeklyStarsES",
+  "source_text": "No son estrellas al azar. Brasil tiene veintisiete estrellas en su bandera. ¿Cuentan ciudades, estados o trofeos de fútbol? Veintiséis estados, más el Distrito Federal. Cada estrella representa una de esas unidades. El diseño muestra un cielo estrellado, pero su número también explica cómo se organiza el país. Por eso decir «veintisiete estados» no sería exacto. ¿Habrías acertado la estrella extra?",
+  "transcript": "No son estrellas al azar. Brasil tiene 27 estrellas en su bandera. Cuentan ciudades, estados o trofeos de fútbol, 26 estados, más el Distrito Federal. Cada estrella representa una de esas unidades. El diseño muestra un cielo estrellado, pero su número también explica cómo se organiza el país. Por eso decir 27 estados, lo sería exacto. Habrías ¿Has acertado la estrella extra?",
+  "word_similarity": 0.927,
+  "recognized_words": [
+    {
+      "text": "No",
+      "start": 0.0,
+      "end": 0.32,
+      "probability": 0.6738130450248718
+    },
+    {
+      "text": "son",
+      "start": 0.32,
+      "end": 0.74,
+      "probability": 0.9640586376190186
+    },
+    {
+      "text": "estrellas",
+      "start": 0.74,
+      "end": 1.34,
+      "probability": 0.9588425755500793
+    },
+    {
+      "text": "al",
+      "start": 1.34,
+      "end": 1.54,
+      "probability": 0.8179529309272766
+    },
+    {
+      "text": "azar.",
+      "start": 1.54,
+      "end": 1.84,
+      "probability": 0.9833492040634155
+    },
+    {
+      "text": "Brasil",
+      "start": 2.58,
+      "end": 3.16,
+      "probability": 0.9765080213546753
+    },
+    {
+      "text": "tiene",
+      "start": 3.16,
+      "end": 3.58,
+      "probability": 0.99755859375
+    },
+    {
+      "text": "27",
+      "start": 3.58,
+      "end": 4.34,
+      "probability": 0.9868263006210327
+    },
+    {
+      "text": "estrellas",
+      "start": 4.34,
+      "end": 5.02,
+      "probability": 0.9954549868901571
+    },
+    {
+      "text": "en",
+      "start": 5.02,
+      "end": 5.16,
+      "probability": 0.9973148703575134
+    },
+    {
+      "text": "su",
+      "start": 5.16,
+      "end": 5.3,
+      "probability": 0.9583408832550049
+    },
+    {
+      "text": "bandera.",
+      "start": 5.3,
+      "end": 5.72,
+      "probability": 0.996521383523941
+    },
+    {
+      "text": "Cuentan",
+      "start": 6.44,
+      "end": 6.92,
+      "probability": 0.9192099769910177
+    },
+    {
+      "text": "ciudades,",
+      "start": 6.92,
+      "end": 7.38,
+      "probability": 0.9924886524677277
+    },
+    {
+      "text": "estados",
+      "start": 7.82,
+      "end": 8.26,
+      "probability": 0.9814177751541138
+    },
+    {
+      "text": "o",
+      "start": 8.26,
+      "end": 8.64,
+      "probability": 0.7467252016067505
+    },
+    {
+      "text": "trofeos",
+      "start": 8.64,
+      "end": 9.04,
+      "probability": 0.97784290711085
+    },
+    {
+      "text": "de",
+      "start": 9.04,
+      "end": 9.14,
+      "probability": 0.9987128973007202
+    },
+    {
+      "text": "fútbol,",
+      "start": 9.14,
+      "end": 9.48,
+      "probability": 0.9921064376831055
+    },
+    {
+      "text": "26",
+      "start": 10.0,
+      "end": 10.62,
+      "probability": 0.9843558669090271
+    },
+    {
+      "text": "estados,",
+      "start": 10.62,
+      "end": 11.16,
+      "probability": 0.9951316118240356
+    },
+    {
+      "text": "más",
+      "start": 11.52,
+      "end": 11.92,
+      "probability": 0.8656439185142517
+    },
+    {
+      "text": "el",
+      "start": 11.92,
+      "end": 12.1,
+      "probability": 0.9921824336051941
+    },
+    {
+      "text": "Distrito",
+      "start": 12.1,
+      "end": 12.46,
+      "probability": 0.7195887267589569
+    },
+    {
+      "text": "Federal.",
+      "start": 12.46,
+      "end": 12.8,
+      "probability": 0.9786988496780396
+    },
+    {
+      "text": "Cada",
+      "start": 13.82,
+      "end": 14.08,
+      "probability": 0.9892162084579468
+    },
+    {
+      "text": "estrella",
+      "start": 14.08,
+      "end": 14.56,
+      "probability": 0.9959271252155304
+    },
+    {
+      "text": "representa",
+      "start": 14.56,
+      "end": 14.88,
+      "probability": 0.9982078075408936
+    },
+    {
+      "text": "una",
+      "start": 14.88,
+      "end": 15.46,
+      "probability": 0.9939810633659363
+    },
+    {
+      "text": "de",
+      "start": 15.46,
+      "end": 15.64,
+      "probability": 0.9994644522666931
+    },
+    {
+      "text": "esas",
+      "start": 15.64,
+      "end": 15.82,
+      "probability": 0.989288330078125
+    },
+    {
+      "text": "unidades.",
+      "start": 15.82,
+      "end": 16.26,
+      "probability": 0.997083991765976
+    },
+    {
+      "text": "El",
+      "start": 17.26,
+      "end": 17.5,
+      "probability": 0.9923235177993774
+    },
+    {
+      "text": "diseño",
+      "start": 17.5,
+      "end": 17.9,
+      "probability": 0.9930649697780609
+    },
+    {
+      "text": "muestra",
+      "start": 17.9,
+      "end": 18.34,
+      "probability": 0.9975121915340424
+    },
+    {
+      "text": "un",
+      "start": 18.34,
+      "end": 18.5,
+      "probability": 0.9765955209732056
+    },
+    {
+      "text": "cielo",
+      "start": 18.5,
+      "end": 18.74,
+      "probability": 0.9956848621368408
+    },
+    {
+      "text": "estrellado,",
+      "start": 18.74,
+      "end": 19.32,
+      "probability": 0.9947647253672282
+    },
+    {
+      "text": "pero",
+      "start": 19.72,
+      "end": 19.92,
+      "probability": 0.9971729516983032
+    },
+    {
+      "text": "su",
+      "start": 19.92,
+      "end": 20.1,
+      "probability": 0.9996945858001709
+    },
+    {
+      "text": "número",
+      "start": 20.1,
+      "end": 20.36,
+      "probability": 0.9978985786437988
+    },
+    {
+      "text": "también",
+      "start": 20.36,
+      "end": 20.7,
+      "probability": 0.997654139995575
+    },
+    {
+      "text": "explica",
+      "start": 20.7,
+      "end": 21.28,
+      "probability": 0.9957457780838013
+    },
+    {
+      "text": "cómo",
+      "start": 21.28,
+      "end": 21.6,
+      "probability": 0.9632022380828857
+    },
+    {
+      "text": "se",
+      "start": 21.6,
+      "end": 21.78,
+      "probability": 0.9997082352638245
+    },
+    {
+      "text": "organiza",
+      "start": 21.78,
+      "end": 22.22,
+      "probability": 0.9397646486759186
+    },
+    {
+      "text": "el",
+      "start": 22.22,
+      "end": 22.3,
+      "probability": 0.9924331903457642
+    },
+    {
+      "text": "país.",
+      "start": 22.3,
+      "end": 22.5,
+      "probability": 0.998552143573761
+    },
+    {
+      "text": "Por",
+      "start": 23.5,
+      "end": 23.78,
+      "probability": 0.9885962605476379
+    },
+    {
+      "text": "eso",
+      "start": 23.78,
+      "end": 23.96,
+      "probability": 0.997357189655304
+    },
+    {
+      "text": "decir",
+      "start": 23.96,
+      "end": 24.3,
+      "probability": 0.9828224778175354
+    },
+    {
+      "text": "27",
+      "start": 24.3,
+      "end": 24.76,
+      "probability": 0.9207704067230225
+    },
+    {
+      "text": "estados,",
+      "start": 24.76,
+      "end": 25.46,
+      "probability": 0.997450441122055
+    },
+    {
+      "text": "lo",
+      "start": 25.84,
+      "end": 26.08,
+      "probability": 0.4232672154903412
+    },
+    {
+      "text": "sería",
+      "start": 26.08,
+      "end": 26.32,
+      "probability": 0.9935553669929504
+    },
+    {
+      "text": "exacto.",
+      "start": 26.32,
+      "end": 26.86,
+      "probability": 0.9960764646530151
+    },
+    {
+      "text": "Habrías",
+      "start": 27.48,
+      "end": 27.9,
+      "probability": 0.78372722864151
+    },
+    {
+      "text": "¿Has",
+      "start": 27.9,
+      "end": 28.02,
+      "probability": 0.5282012820243835
+    },
+    {
+      "text": "acertado",
+      "start": 28.02,
+      "end": 28.46,
+      "probability": 0.9759609699249268
+    },
+    {
+      "text": "la",
+      "start": 28.46,
+      "end": 28.58,
+      "probability": 0.9935951828956604
+    },
+    {
+      "text": "estrella",
+      "start": 28.58,
+      "end": 28.98,
+      "probability": 0.994400143623352
+    },
+    {
+      "text": "extra?",
+      "start": 28.98,
+      "end": 29.22,
+      "probability": 0.9113038778305054
+    }
+  ],
+  "captions": [
+    {
+      "text": "No",
+      "startMs": 0.0,
+      "endMs": 320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " son",
+      "startMs": 320.0,
+      "endMs": 740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " estrellas",
+      "startMs": 740.0,
+      "endMs": 1340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " al",
+      "startMs": 1340.0,
+      "endMs": 1540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " azar.",
+      "startMs": 1540.0,
+      "endMs": 2580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Brasil",
+      "startMs": 2580.0,
+      "endMs": 3160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tiene",
+      "startMs": 3160.0,
+      "endMs": 3580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " veintisiete",
+      "startMs": 3580.0,
+      "endMs": 4340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " estrellas",
+      "startMs": 4340.0,
+      "endMs": 5020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 5020.0,
+      "endMs": 5160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " su",
+      "startMs": 5160.0,
+      "endMs": 5300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " bandera.",
+      "startMs": 5300.0,
+      "endMs": 6440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Cuentan",
+      "startMs": 6440.0,
+      "endMs": 6920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ciudades,",
+      "startMs": 6920.0,
+      "endMs": 7820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " estados",
+      "startMs": 7820.0,
+      "endMs": 8260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " o",
+      "startMs": 8260.0,
+      "endMs": 8640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " trofeos",
+      "startMs": 8640.0,
+      "endMs": 9040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 9040.0,
+      "endMs": 9140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " fútbol?",
+      "startMs": 9140.0,
+      "endMs": 10000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Veintiséis",
+      "startMs": 10000.0,
+      "endMs": 10620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " estados,",
+      "startMs": 10620.0,
+      "endMs": 11520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " más",
+      "startMs": 11520.0,
+      "endMs": 11920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 11920.0,
+      "endMs": 12100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Distrito",
+      "startMs": 12100.0,
+      "endMs": 12460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Federal.",
+      "startMs": 12460.0,
+      "endMs": 13820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Cada",
+      "startMs": 13820.0,
+      "endMs": 14080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " estrella",
+      "startMs": 14080.0,
+      "endMs": 14560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " representa",
+      "startMs": 14560.0,
+      "endMs": 14880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " una",
+      "startMs": 14880.0,
+      "endMs": 15460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 15460.0,
+      "endMs": 15640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " esas",
+      "startMs": 15640.0,
+      "endMs": 15820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " unidades.",
+      "startMs": 15820.0,
+      "endMs": 17260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " El",
+      "startMs": 17260.0,
+      "endMs": 17500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " diseño",
+      "startMs": 17500.0,
+      "endMs": 17900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " muestra",
+      "startMs": 17900.0,
+      "endMs": 18340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " un",
+      "startMs": 18340.0,
+      "endMs": 18500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cielo",
+      "startMs": 18500.0,
+      "endMs": 18740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " estrellado,",
+      "startMs": 18740.0,
+      "endMs": 19720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pero",
+      "startMs": 19720.0,
+      "endMs": 19920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " su",
+      "startMs": 19920.0,
+      "endMs": 20100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " número",
+      "startMs": 20100.0,
+      "endMs": 20360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " también",
+      "startMs": 20360.0,
+      "endMs": 20700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " explica",
+      "startMs": 20700.0,
+      "endMs": 21280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cómo",
+      "startMs": 21280.0,
+      "endMs": 21600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " se",
+      "startMs": 21600.0,
+      "endMs": 21780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " organiza",
+      "startMs": 21780.0,
+      "endMs": 22220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 22220.0,
+      "endMs": 22300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " país.",
+      "startMs": 22300.0,
+      "endMs": 23500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Por",
+      "startMs": 23500.0,
+      "endMs": 23780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " eso",
+      "startMs": 23780.0,
+      "endMs": 23960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " decir",
+      "startMs": 23960.0,
+      "endMs": 24300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " «veintisiete",
+      "startMs": 24300.0,
+      "endMs": 24760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " estados»",
+      "startMs": 24760.0,
+      "endMs": 25840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " no",
+      "startMs": 25840.0,
+      "endMs": 26080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sería",
+      "startMs": 26080.0,
+      "endMs": 26320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " exacto.",
+      "startMs": 26320.0,
+      "endMs": 27480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Habrías",
+      "startMs": 27480.0,
+      "endMs": 28020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " acertado",
+      "startMs": 28020.0,
+      "endMs": 28460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 28460.0,
+      "endMs": 28580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " estrella",
+      "startMs": 28580.0,
+      "endMs": 28980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " extra?",
+      "startMs": 28980.0,
+      "endMs": 29369.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 29.45,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

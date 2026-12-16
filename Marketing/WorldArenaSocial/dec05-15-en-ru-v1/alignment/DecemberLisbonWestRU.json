@@ -1,0 +1,584 @@
+{
+  "id": "DecemberLisbonWestRU",
+  "source_text": "Лондон проигрывает на западе. Какая столица западнее: Лондон или Лиссабон? Не отвлекайся на то, какая находится севернее. Лиссабон. Лиссабон — примерно девять градусов западной долготы. Лондон — рядом с нулевым меридианом. Запад и восток сравнивают по долготе, а не по широте. Кому хочется сразу выбрать Лондон?",
+  "transcript": "Лондон проигрывает на Западе. Какая столица западнее Лондон или Лиссабон? Не отвлекайся на то, какая находится Севернее Лиссабон. Лиссабон примерно 9 градусов западной долготы. Лондон рядом с нулевым меридианом. Запад и восток сравнивают по долготе, а не по широте. Кому хочется сразу выбрать Лондон?",
+  "word_similarity": 0.977,
+  "recognized_words": [
+    {
+      "text": "Лондон",
+      "start": 0.0,
+      "end": 0.62,
+      "probability": 0.9244053165117899
+    },
+    {
+      "text": "проигрывает",
+      "start": 0.62,
+      "end": 1.46,
+      "probability": 0.9853509465853373
+    },
+    {
+      "text": "на",
+      "start": 1.46,
+      "end": 1.7,
+      "probability": 0.998591959476471
+    },
+    {
+      "text": "Западе.",
+      "start": 1.7,
+      "end": 2.54,
+      "probability": 0.913402795791626
+    },
+    {
+      "text": "Какая",
+      "start": 2.92,
+      "end": 3.2,
+      "probability": 0.952672153711319
+    },
+    {
+      "text": "столица",
+      "start": 3.2,
+      "end": 3.76,
+      "probability": 0.9758216142654419
+    },
+    {
+      "text": "западнее",
+      "start": 3.76,
+      "end": 4.38,
+      "probability": 0.9230879743893942
+    },
+    {
+      "text": "Лондон",
+      "start": 4.84,
+      "end": 5.3,
+      "probability": 0.993917723496755
+    },
+    {
+      "text": "или",
+      "start": 5.3,
+      "end": 5.64,
+      "probability": 0.9643344879150391
+    },
+    {
+      "text": "Лиссабон?",
+      "start": 5.64,
+      "end": 6.26,
+      "probability": 0.8102067857980728
+    },
+    {
+      "text": "Не",
+      "start": 6.74,
+      "end": 6.98,
+      "probability": 0.978461503982544
+    },
+    {
+      "text": "отвлекайся",
+      "start": 6.98,
+      "end": 7.66,
+      "probability": 0.995238184928894
+    },
+    {
+      "text": "на",
+      "start": 7.66,
+      "end": 7.84,
+      "probability": 0.9941752552986145
+    },
+    {
+      "text": "то,",
+      "start": 7.84,
+      "end": 8.0,
+      "probability": 0.999492883682251
+    },
+    {
+      "text": "какая",
+      "start": 8.26,
+      "end": 8.62,
+      "probability": 0.9811365008354187
+    },
+    {
+      "text": "находится",
+      "start": 8.62,
+      "end": 9.24,
+      "probability": 0.995306670665741
+    },
+    {
+      "text": "Севернее",
+      "start": 9.24,
+      "end": 9.88,
+      "probability": 0.9014733731746674
+    },
+    {
+      "text": "Лиссабон.",
+      "start": 10.32,
+      "end": 11.0,
+      "probability": 0.9893962889909744
+    },
+    {
+      "text": "Лиссабон",
+      "start": 11.36,
+      "end": 12.2,
+      "probability": 0.9940912127494812
+    },
+    {
+      "text": "примерно",
+      "start": 12.2,
+      "end": 12.8,
+      "probability": 0.6659985184669495
+    },
+    {
+      "text": "9",
+      "start": 12.8,
+      "end": 13.36,
+      "probability": 0.8726978302001953
+    },
+    {
+      "text": "градусов",
+      "start": 13.36,
+      "end": 13.98,
+      "probability": 0.9223892986774445
+    },
+    {
+      "text": "западной",
+      "start": 13.98,
+      "end": 14.56,
+      "probability": 0.9092841148376465
+    },
+    {
+      "text": "долготы.",
+      "start": 14.56,
+      "end": 15.06,
+      "probability": 0.7690536081790924
+    },
+    {
+      "text": "Лондон",
+      "start": 15.58,
+      "end": 16.18,
+      "probability": 0.9969519972801208
+    },
+    {
+      "text": "рядом",
+      "start": 16.18,
+      "end": 16.64,
+      "probability": 0.9058449268341064
+    },
+    {
+      "text": "с",
+      "start": 16.64,
+      "end": 17.0,
+      "probability": 0.9995495676994324
+    },
+    {
+      "text": "нулевым",
+      "start": 17.0,
+      "end": 17.38,
+      "probability": 0.9708881825208664
+    },
+    {
+      "text": "меридианом.",
+      "start": 17.38,
+      "end": 18.04,
+      "probability": 0.9152965784072876
+    },
+    {
+      "text": "Запад",
+      "start": 18.66,
+      "end": 19.02,
+      "probability": 0.9947599768638611
+    },
+    {
+      "text": "и",
+      "start": 19.02,
+      "end": 19.1,
+      "probability": 0.997225821018219
+    },
+    {
+      "text": "восток",
+      "start": 19.1,
+      "end": 19.56,
+      "probability": 0.8181862334410349
+    },
+    {
+      "text": "сравнивают",
+      "start": 19.56,
+      "end": 20.4,
+      "probability": 0.9874472916126251
+    },
+    {
+      "text": "по",
+      "start": 20.4,
+      "end": 20.58,
+      "probability": 0.9771669507026672
+    },
+    {
+      "text": "долготе,",
+      "start": 20.58,
+      "end": 21.42,
+      "probability": 0.8292029723525047
+    },
+    {
+      "text": "а",
+      "start": 21.54,
+      "end": 21.6,
+      "probability": 0.9919350147247314
+    },
+    {
+      "text": "не",
+      "start": 21.6,
+      "end": 21.8,
+      "probability": 0.9978305697441101
+    },
+    {
+      "text": "по",
+      "start": 21.8,
+      "end": 21.98,
+      "probability": 0.9914679527282715
+    },
+    {
+      "text": "широте.",
+      "start": 21.98,
+      "end": 22.52,
+      "probability": 0.9887911876042684
+    },
+    {
+      "text": "Кому",
+      "start": 23.18,
+      "end": 23.42,
+      "probability": 0.9705012142658234
+    },
+    {
+      "text": "хочется",
+      "start": 23.42,
+      "end": 23.9,
+      "probability": 0.9896498918533325
+    },
+    {
+      "text": "сразу",
+      "start": 23.9,
+      "end": 24.4,
+      "probability": 0.9951903820037842
+    },
+    {
+      "text": "выбрать",
+      "start": 24.4,
+      "end": 24.84,
+      "probability": 0.9979782104492188
+    },
+    {
+      "text": "Лондон?",
+      "start": 24.84,
+      "end": 25.6,
+      "probability": 0.988165815671285
+    }
+  ],
+  "captions": [
+    {
+      "text": "Лондон",
+      "startMs": 0.0,
+      "endMs": 620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " проигрывает",
+      "startMs": 620.0,
+      "endMs": 1460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 1460.0,
+      "endMs": 1700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " западе.",
+      "startMs": 1700.0,
+      "endMs": 2920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Какая",
+      "startMs": 2920.0,
+      "endMs": 3200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столица",
+      "startMs": 3200.0,
+      "endMs": 3760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " западнее:",
+      "startMs": 3760.0,
+      "endMs": 4840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Лондон",
+      "startMs": 4840.0,
+      "endMs": 5300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " или",
+      "startMs": 5300.0,
+      "endMs": 5640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Лиссабон?",
+      "startMs": 5640.0,
+      "endMs": 6740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Не",
+      "startMs": 6740.0,
+      "endMs": 6980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " отвлекайся",
+      "startMs": 6980.0,
+      "endMs": 7660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 7660.0,
+      "endMs": 7840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " то,",
+      "startMs": 7840.0,
+      "endMs": 8260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " какая",
+      "startMs": 8260.0,
+      "endMs": 8620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " находится",
+      "startMs": 8620.0,
+      "endMs": 9240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " севернее.",
+      "startMs": 9240.0,
+      "endMs": 10320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Лиссабон.",
+      "startMs": 10320.0,
+      "endMs": 11360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Лиссабон",
+      "startMs": 11360.0,
+      "endMs": 12200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " примерно",
+      "startMs": 12200.0,
+      "endMs": 12800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " девять",
+      "startMs": 12800.0,
+      "endMs": 13360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " градусов",
+      "startMs": 13360.0,
+      "endMs": 13980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " западной",
+      "startMs": 13980.0,
+      "endMs": 14560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " долготы.",
+      "startMs": 14560.0,
+      "endMs": 15580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Лондон",
+      "startMs": 15580.0,
+      "endMs": 16180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " рядом",
+      "startMs": 16180.0,
+      "endMs": 16640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " с",
+      "startMs": 16640.0,
+      "endMs": 17000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " нулевым",
+      "startMs": 17000.0,
+      "endMs": 17380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " меридианом.",
+      "startMs": 17380.0,
+      "endMs": 18660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Запад",
+      "startMs": 18660.0,
+      "endMs": 19020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 19020.0,
+      "endMs": 19100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " восток",
+      "startMs": 19100.0,
+      "endMs": 19560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сравнивают",
+      "startMs": 19560.0,
+      "endMs": 20400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " по",
+      "startMs": 20400.0,
+      "endMs": 20580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " долготе,",
+      "startMs": 20580.0,
+      "endMs": 21540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " а",
+      "startMs": 21540.0,
+      "endMs": 21600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 21600.0,
+      "endMs": 21800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " по",
+      "startMs": 21800.0,
+      "endMs": 21980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " широте.",
+      "startMs": 21980.0,
+      "endMs": 23180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Кому",
+      "startMs": 23180.0,
+      "endMs": 23420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " хочется",
+      "startMs": 23420.0,
+      "endMs": 23900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сразу",
+      "startMs": 23900.0,
+      "endMs": 24400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " выбрать",
+      "startMs": 24400.0,
+      "endMs": 24840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Лондон?",
+      "startMs": 24840.0,
+      "endMs": 25750.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 25.8,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

@@ -1,0 +1,591 @@
+{
+  "id": "DecemberEagleRU",
+  "source_text": "Одна птица. Посчитай ещё. На флаге Албании два орла или один? Головы специально сбивают с толку. Один двуглавый орёл. У чёрной фигуры одно туловище и два крыла, зато две головы. Если считать головы вместо птиц, получится ошибка. Посмотри на силуэт целиком. Слишком быстро ответил «два»?",
+  "transcript": "Одна птица. Посчитай ещё. На флаге Албании два орла или один. Головы специально сбивают столку. Один двуглавый орёл. У чёрной фигуры одно туловище и два крыла. Зато две головы. Если считать головы вместо птиц, получится ошибка. Посмотри на силуэт целиком. Слишком быстро ответил два.",
+  "word_similarity": 0.966,
+  "recognized_words": [
+    {
+      "text": "Одна",
+      "start": 0.0,
+      "end": 0.38,
+      "probability": 0.8589960932731628
+    },
+    {
+      "text": "птица.",
+      "start": 0.38,
+      "end": 0.94,
+      "probability": 0.9891677300135294
+    },
+    {
+      "text": "Посчитай",
+      "start": 1.42,
+      "end": 2.14,
+      "probability": 0.9389824072519938
+    },
+    {
+      "text": "ещё.",
+      "start": 2.14,
+      "end": 2.5,
+      "probability": 0.5765885710716248
+    },
+    {
+      "text": "На",
+      "start": 3.24,
+      "end": 3.34,
+      "probability": 0.9838908314704895
+    },
+    {
+      "text": "флаге",
+      "start": 3.34,
+      "end": 3.72,
+      "probability": 0.9897408882776896
+    },
+    {
+      "text": "Албании",
+      "start": 3.72,
+      "end": 4.22,
+      "probability": 0.8922080000241598
+    },
+    {
+      "text": "два",
+      "start": 4.22,
+      "end": 4.78,
+      "probability": 0.6652803421020508
+    },
+    {
+      "text": "орла",
+      "start": 4.78,
+      "end": 5.22,
+      "probability": 0.9073848724365234
+    },
+    {
+      "text": "или",
+      "start": 5.22,
+      "end": 5.56,
+      "probability": 0.9552057385444641
+    },
+    {
+      "text": "один.",
+      "start": 5.56,
+      "end": 5.94,
+      "probability": 0.9889602661132812
+    },
+    {
+      "text": "Головы",
+      "start": 6.6,
+      "end": 7.14,
+      "probability": 0.9625458518664042
+    },
+    {
+      "text": "специально",
+      "start": 7.14,
+      "end": 7.74,
+      "probability": 0.9971081018447876
+    },
+    {
+      "text": "сбивают",
+      "start": 7.74,
+      "end": 8.12,
+      "probability": 0.9822148382663727
+    },
+    {
+      "text": "столку.",
+      "start": 8.12,
+      "end": 8.68,
+      "probability": 0.7588489353656769
+    },
+    {
+      "text": "Один",
+      "start": 9.18,
+      "end": 9.5,
+      "probability": 0.9955534338951111
+    },
+    {
+      "text": "двуглавый",
+      "start": 9.5,
+      "end": 10.06,
+      "probability": 0.8190728276968002
+    },
+    {
+      "text": "орёл.",
+      "start": 10.06,
+      "end": 10.42,
+      "probability": 0.9563631415367126
+    },
+    {
+      "text": "У",
+      "start": 10.94,
+      "end": 11.06,
+      "probability": 0.986693799495697
+    },
+    {
+      "text": "чёрной",
+      "start": 11.06,
+      "end": 11.44,
+      "probability": 0.9461108446121216
+    },
+    {
+      "text": "фигуры",
+      "start": 11.44,
+      "end": 11.86,
+      "probability": 0.9921707510948181
+    },
+    {
+      "text": "одно",
+      "start": 11.86,
+      "end": 12.42,
+      "probability": 0.8468829989433289
+    },
+    {
+      "text": "туловище",
+      "start": 12.42,
+      "end": 13.1,
+      "probability": 0.9496524333953857
+    },
+    {
+      "text": "и",
+      "start": 13.1,
+      "end": 13.32,
+      "probability": 0.9821481704711914
+    },
+    {
+      "text": "два",
+      "start": 13.32,
+      "end": 13.5,
+      "probability": 0.9960220456123352
+    },
+    {
+      "text": "крыла.",
+      "start": 13.5,
+      "end": 13.82,
+      "probability": 0.9879694779713949
+    },
+    {
+      "text": "Зато",
+      "start": 14.36,
+      "end": 14.76,
+      "probability": 0.9863139688968658
+    },
+    {
+      "text": "две",
+      "start": 14.76,
+      "end": 15.0,
+      "probability": 0.992932915687561
+    },
+    {
+      "text": "головы.",
+      "start": 15.0,
+      "end": 15.52,
+      "probability": 0.9873227477073669
+    },
+    {
+      "text": "Если",
+      "start": 16.22,
+      "end": 16.54,
+      "probability": 0.9943460822105408
+    },
+    {
+      "text": "считать",
+      "start": 16.54,
+      "end": 17.02,
+      "probability": 0.998949259519577
+    },
+    {
+      "text": "головы",
+      "start": 17.02,
+      "end": 17.54,
+      "probability": 0.9128771424293518
+    },
+    {
+      "text": "вместо",
+      "start": 17.54,
+      "end": 17.84,
+      "probability": 0.983594685792923
+    },
+    {
+      "text": "птиц,",
+      "start": 17.84,
+      "end": 18.26,
+      "probability": 0.9967700441678365
+    },
+    {
+      "text": "получится",
+      "start": 18.48,
+      "end": 18.96,
+      "probability": 0.9733553528785706
+    },
+    {
+      "text": "ошибка.",
+      "start": 18.96,
+      "end": 19.58,
+      "probability": 0.9995990097522736
+    },
+    {
+      "text": "Посмотри",
+      "start": 20.24,
+      "end": 20.78,
+      "probability": 0.9940515756607056
+    },
+    {
+      "text": "на",
+      "start": 20.78,
+      "end": 20.92,
+      "probability": 0.9873504042625427
+    },
+    {
+      "text": "силуэт",
+      "start": 20.92,
+      "end": 21.36,
+      "probability": 0.9126946528752645
+    },
+    {
+      "text": "целиком.",
+      "start": 21.36,
+      "end": 21.78,
+      "probability": 0.9974794387817383
+    },
+    {
+      "text": "Слишком",
+      "start": 22.74,
+      "end": 23.16,
+      "probability": 0.9759712219238281
+    },
+    {
+      "text": "быстро",
+      "start": 23.16,
+      "end": 23.54,
+      "probability": 0.9961049556732178
+    },
+    {
+      "text": "ответил",
+      "start": 23.54,
+      "end": 24.2,
+      "probability": 0.9947819709777832
+    },
+    {
+      "text": "два.",
+      "start": 24.2,
+      "end": 24.44,
+      "probability": 0.8809996247291565
+    }
+  ],
+  "captions": [
+    {
+      "text": "Одна",
+      "startMs": 0.0,
+      "endMs": 380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " птица.",
+      "startMs": 380.0,
+      "endMs": 1420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Посчитай",
+      "startMs": 1420.0,
+      "endMs": 2140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ещё.",
+      "startMs": 2140.0,
+      "endMs": 3240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " На",
+      "startMs": 3240.0,
+      "endMs": 3340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " флаге",
+      "startMs": 3340.0,
+      "endMs": 3720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Албании",
+      "startMs": 3720.0,
+      "endMs": 4220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " два",
+      "startMs": 4220.0,
+      "endMs": 4780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " орла",
+      "startMs": 4780.0,
+      "endMs": 5220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " или",
+      "startMs": 5220.0,
+      "endMs": 5560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " один?",
+      "startMs": 5560.0,
+      "endMs": 6600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Головы",
+      "startMs": 6600.0,
+      "endMs": 7140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " специально",
+      "startMs": 7140.0,
+      "endMs": 7740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сбивают",
+      "startMs": 7740.0,
+      "endMs": 8119.999999999999,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " с",
+      "startMs": 8119.999999999999,
+      "endMs": 8399.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " толку.",
+      "startMs": 8399.999999999998,
+      "endMs": 9180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Один",
+      "startMs": 9180.0,
+      "endMs": 9500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " двуглавый",
+      "startMs": 9500.0,
+      "endMs": 10060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " орёл.",
+      "startMs": 10060.0,
+      "endMs": 10940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " У",
+      "startMs": 10940.0,
+      "endMs": 11060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " чёрной",
+      "startMs": 11060.0,
+      "endMs": 11440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " фигуры",
+      "startMs": 11440.0,
+      "endMs": 11860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " одно",
+      "startMs": 11860.0,
+      "endMs": 12420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " туловище",
+      "startMs": 12420.0,
+      "endMs": 13100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 13100.0,
+      "endMs": 13320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " два",
+      "startMs": 13320.0,
+      "endMs": 13500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " крыла,",
+      "startMs": 13500.0,
+      "endMs": 14360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " зато",
+      "startMs": 14360.0,
+      "endMs": 14760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " две",
+      "startMs": 14760.0,
+      "endMs": 15000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " головы.",
+      "startMs": 15000.0,
+      "endMs": 16219.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Если",
+      "startMs": 16219.999999999998,
+      "endMs": 16540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " считать",
+      "startMs": 16540.0,
+      "endMs": 17020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " головы",
+      "startMs": 17020.0,
+      "endMs": 17540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вместо",
+      "startMs": 17540.0,
+      "endMs": 17840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " птиц,",
+      "startMs": 17840.0,
+      "endMs": 18480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " получится",
+      "startMs": 18480.0,
+      "endMs": 18960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ошибка.",
+      "startMs": 18960.0,
+      "endMs": 20240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Посмотри",
+      "startMs": 20240.0,
+      "endMs": 20780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 20780.0,
+      "endMs": 20920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " силуэт",
+      "startMs": 20920.0,
+      "endMs": 21360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " целиком.",
+      "startMs": 21360.0,
+      "endMs": 22740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Слишком",
+      "startMs": 22740.0,
+      "endMs": 23160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " быстро",
+      "startMs": 23160.0,
+      "endMs": 23540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ответил",
+      "startMs": 23540.0,
+      "endMs": 24200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " «два»?",
+      "startMs": 24200.0,
+      "endMs": 24750.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 24.75,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

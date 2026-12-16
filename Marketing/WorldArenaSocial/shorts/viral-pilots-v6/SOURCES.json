@@ -1,0 +1,19 @@
+{
+  "geometry": {
+    "source": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_admin_0_countries.geojson",
+    "license": "Public domain",
+    "license_url": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "adaptation": "Italy polygons, locally projected and rotated for silhouette challenge"
+  },
+  "latitude": {
+    "source": "https://en.wikipedia.org/wiki/List_of_national_capitals_by_latitude",
+    "cross_check": "https://egusphere.copernicus.org/preprints/2023/egusphere-2023-1280/egusphere-2023-1280.pdf",
+    "rounded_degrees_north": {
+      "Rome": 41.9,
+      "Madrid": 40.4,
+      "Athens": 38.0
+    }
+  },
+  "audio": "Original synthesized 112 BPM arrangement; no samples or third-party recordings",
+  "novelty": "Silhouette country identification, moving-card tracking, latitude ordering. Distinct from v1-v5 flag fragments, capital traps/duels, similar flags, memory, myths, repair, clues, mono, odd, scan, match, colour count, scrambled letters, sprint."
+}

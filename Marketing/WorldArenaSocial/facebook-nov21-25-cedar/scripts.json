@@ -1,0 +1,926 @@
+[
+  {
+    "id": "CedarNextFlagEN",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextFlagEN",
+    "topic": "Flag",
+    "lang": "en",
+    "title": "Upside down. Different message. | World Arena",
+    "segments": [
+      "Upside down. Different message.",
+      "Which country changes its flag’s meaning by turning it over? Watch the two colours.",
+      "The Philippines. Blue above red means peace.",
+      "Red above blue signals wartime. That rule applies when the flag flies horizontally from a pole. It is not just a printing mistake.",
+      "Look again: which version did you recognise?"
+    ],
+    "voiceover": "Upside down. Different message. Which country changes its flag’s meaning by turning it over? Watch the two colours. The Philippines. Blue above red means peace. Red above blue signals wartime. That rule applies when the flag flies horizontally from a pole. It is not just a printing mistake. Look again: which version did you recognise?",
+    "answer": "PHILIPPINES",
+    "labels": [
+      "PEACE",
+      "WARTIME"
+    ],
+    "sources": [
+      "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/4626"
+    ],
+    "game_url": "https://flags.worldarena.games",
+    "description": "https://flags.worldarena.games\n\nUpside down. Different message. Which country changes its flag’s meaning by turning it over? Watch the two colours. The Philippines. Blue above red means peace. Red above blue signals wartime. That rule applies when the flag flies horizontally from a pole. It is not just a printing mistake. Look again: which version did you recognise? Try another flag through the link.\n\n#WorldArena #GeographyQuiz #Reels\n\nAI narration: OpenAI Cedar. Original script, animation and music: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": "61596587076381",
+    "business_asset_id": "1472633925929678",
+    "proposed_at": "2026-11-21T18:00:00+01:00",
+    "planned_at": null,
+    "status": "script_ready",
+    "ready_to_publish": false,
+    "native_audit_required": true,
+    "file": null,
+    "sha256": null,
+    "publication_status": "not_uploaded",
+    "requested_voiceover": "Upside down. Different message. Which country changes its flag’s meaning by turning it over? Watch the two colours. The Philippines. Blue above red means peace. Red above blue signals wartime. That rule applies when the flag flies horizontally from a pole. It is not just a printing mistake. Look again: which version did you recognise? Try another flag through the link.",
+    "caption_tail_correction": "Independent full and padded-tail ASR confirmed final optional sentence not spoken; retained complete preceding question/share CTA and on-screen game link."
+  },
+  {
+    "id": "CedarNextFlagRU",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextFlagRU",
+    "topic": "Flag",
+    "lang": "ru",
+    "title": "Перевернули — смысл изменился. | World Arena",
+    "segments": [
+      "Перевернули — смысл изменился.",
+      "У какой страны это не ошибка флага?",
+      "У Филиппин. Синяя полоса сверху — мирное время.",
+      "Красная сверху — военное. Это правило для горизонтального флага на флагштоке. Порядок двух цветов меняет сообщение.",
+      "Какой вариант ты узнал? Покажи другу оба флага."
+    ],
+    "voiceover": "Перевернули — смысл изменился. У какой страны это не ошибка флага? У Филиппин. Синяя полоса сверху — мирное время. Красная сверху — военное. Это правило для горизонтального флага на флагштоке. Порядок двух цветов меняет сообщение. Какой вариант ты узнал? Покажи другу оба флага.",
+    "answer": "ФИЛИППИНЫ",
+    "labels": [
+      "МИРНОЕ ВРЕМЯ",
+      "ВОЕННОЕ ВРЕМЯ"
+    ],
+    "sources": [
+      "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/4626"
+    ],
+    "game_url": "https://flags.worldarena.games",
+    "description": "https://flags.worldarena.games\n\nПеревернули — смысл изменился. У какой страны это не ошибка флага? У Филиппин. Синяя полоса сверху — мирное время. Красная сверху — военное. Это правило для горизонтального флага на флагштоке. Порядок двух цветов меняет сообщение. Какой вариант ты узнал? Покажи другу оба флага.\n\n#WorldArena #GeographyQuiz #Reels\n\nСинтетическая озвучка: OpenAI Cedar. Сценарий, анимация и оригинальная музыка: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": "61596600096081",
+    "business_asset_id": "1442623565602767",
+    "proposed_at": "2026-11-21T18:00:00+01:00",
+    "planned_at": null,
+    "status": "script_ready",
+    "ready_to_publish": false,
+    "native_audit_required": true,
+    "file": null,
+    "sha256": null,
+    "publication_status": "not_uploaded"
+  },
+  {
+    "id": "CedarNextFlagUK",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextFlagUK",
+    "topic": "Flag",
+    "lang": "uk",
+    "title": "Перевернули — зміст змінився. | World Arena",
+    "segments": [
+      "Перевернули — зміст змінився.",
+      "Для якої країни це не помилка?",
+      "Для Філіппін. Синя смуга зверху — мирний час.",
+      "Червона зверху — воєнний. Це правило для горизонтального прапора на флагштоку. Порядок двох кольорів змінює повідомлення.",
+      "Який варіант ти впізнав? Покажи другу обидва прапори."
+    ],
+    "voiceover": "Перевернули — зміст змінився. Для якої країни це не помилка? Для Філіппін. Синя смуга зверху — мирний час. Червона зверху — воєнний. Це правило для горизонтального прапора на флагштоку. Порядок двох кольорів змінює повідомлення. Який варіант ти впізнав? Покажи другу обидва прапори.",
+    "answer": "ФІЛІППІНИ",
+    "labels": [
+      "МИРНИЙ ЧАС",
+      "ВОЄННИЙ ЧАС"
+    ],
+    "sources": [
+      "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/4626"
+    ],
+    "game_url": "https://flags.worldarena.games",
+    "description": "https://flags.worldarena.games\n\nПеревернули — зміст змінився. Для якої країни це не помилка? Для Філіппін. Синя смуга зверху — мирний час. Червона зверху — воєнний. Це правило для горизонтального прапора на флагштоку. Порядок двох кольорів змінює повідомлення. Який варіант ти впізнав? Покажи другу обидва прапори.\n\n#WorldArena #GeographyQuiz #Reels\n\nСинтетична озвучка: OpenAI Cedar. Сценарій, анімація й оригінальна музика: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": "61596655443558",
+    "business_asset_id": "1413281858542183",
+    "proposed_at": "2026-11-21T18:00:00+01:00",
+    "planned_at": null,
+    "status": "script_ready",
+    "ready_to_publish": false,
+    "native_audit_required": true,
+    "file": null,
+    "sha256": null,
+    "publication_status": "not_uploaded"
+  },
+  {
+    "id": "CedarNextFlagES",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextFlagES",
+    "topic": "Flag",
+    "lang": "es",
+    "title": "Al revés, cambia el mensaje. | World Arena",
+    "segments": [
+      "Al revés, cambia el mensaje.",
+      "¿Qué país cambia el significado de su bandera al darle la vuelta? Mira los colores.",
+      "Filipinas. Azul arriba significa tiempo de paz.",
+      "Rojo arriba indica tiempo de guerra. Así se coloca la bandera horizontal en un mástil. No tiene por qué ser un error de impresión.",
+      "Mírala otra vez: ¿cuál reconociste? Prueba otras banderas en el enlace."
+    ],
+    "voiceover": "Al revés, cambia el mensaje. ¿Qué país cambia el significado de su bandera al darle la vuelta? Mira los colores. Filipinas. Azul arriba significa tiempo de paz. Rojo arriba indica tiempo de guerra. Así se coloca la bandera horizontal en un mástil. No tiene por qué ser un error de impresión. Mírala otra vez: ¿cuál reconociste? Prueba otras banderas en el enlace.",
+    "answer": "FILIPINAS",
+    "labels": [
+      "PAZ",
+      "GUERRA"
+    ],
+    "sources": [
+      "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/4626"
+    ],
+    "game_url": "https://flags.worldarena.games",
+    "description": "https://flags.worldarena.games\n\nAl revés, cambia el mensaje. ¿Qué país cambia el significado de su bandera al darle la vuelta? Mira los colores. Filipinas. Azul arriba significa tiempo de paz. Rojo arriba indica tiempo de guerra. Así se coloca la bandera horizontal en un mástil. No tiene por qué ser un error de impresión. Mírala otra vez: ¿cuál reconociste? Prueba otras banderas en el enlace.\n\n#WorldArena #GeographyQuiz #Reels\n\nNarración sintética: OpenAI Cedar. Guion, animación y música original: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": null,
+    "business_asset_id": "1385454061316219",
+    "proposed_at": "2026-11-21T18:00:00+01:00",
+    "planned_at": null,
+    "status": "script_ready",
+    "ready_to_publish": false,
+    "native_audit_required": true,
+    "file": null,
+    "sha256": null,
+    "publication_status": "not_uploaded"
+  },
+  {
+    "id": "CedarNextScaleEN",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextScaleEN",
+    "topic": "Scale",
+    "lang": "en",
+    "title": "The map tricks your eyes. | World Arena",
+    "segments": [
+      "The map tricks your eyes.",
+      "Africa and Greenland can look almost equal on a Mercator map. Are they?",
+      "No. Africa is about fourteen times larger.",
+      "That projection stretches areas near the poles. Greenland looks huge because it sits far north. Compare areas, not just shapes on a flat map.",
+      "Did your first guess change? Send this to your map expert and try another quiz."
+    ],
+    "voiceover": "The map tricks your eyes. Africa and Greenland can look almost equal on a Mercator map. Are they? No. Africa is about fourteen times larger. That projection stretches areas near the poles. Greenland looks huge because it sits far north. Compare areas, not just shapes on a flat map. Did your first guess change? Send this to your map expert and try another quiz.",
+    "answer": "ABOUT 14×",
+    "labels": [
+      "AFRICA",
+      "GREENLAND"
+    ],
+    "sources": [
+      "https://news.harvard.edu/gazette/story/2026/10/correcting-the-world-map/"
+    ],
+    "game_url": "https://flags.worldarena.games",
+    "description": "https://flags.worldarena.games\n\nThe map tricks your eyes. Africa and Greenland can look almost equal on a Mercator map. Are they? No. Africa is about fourteen times larger. That projection stretches areas near the poles. Greenland looks huge because it sits far north. Compare areas, not just shapes on a flat map. Did your first guess change? Send this to your map expert and try another quiz.\n\n#WorldArena #GeographyQuiz #Reels\n\nAI narration: OpenAI Cedar. Original script, animation and music: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": "61596587076381",
+    "business_asset_id": "1472633925929678",
+    "proposed_at": "2026-11-22T18:00:00+01:00",
+    "planned_at": null,
+    "status": "script_ready",
+    "ready_to_publish": false,
+    "native_audit_required": true,
+    "file": null,
+    "sha256": null,
+    "publication_status": "not_uploaded"
+  },
+  {
+    "id": "CedarNextScaleRU",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextScaleRU",
+    "topic": "Scale",
+    "lang": "ru",
+    "title": "Карта обманывает глаза. | World Arena",
+    "segments": [
+      "Карта обманывает глаза.",
+      "Африка и Гренландия выглядят одинаковыми. Они равны?",
+      "Нет. Африка примерно в четырнадцать раз больше.",
+      "Карта Меркатора растягивает территории у полюсов. Поэтому северная Гренландия кажется огромной. Размер на такой карте не равен настоящей площади.",
+      "Твой первый ответ изменился? Покажи это знатоку географии."
+    ],
+    "voiceover": "Карта обманывает глаза. Африка и Гренландия выглядят одинаковыми. Они равны? Нет. Африка примерно в четырнадцать раз больше. Карта Меркатора растягивает территории у полюсов. Поэтому северная Гренландия кажется огромной. Размер на такой карте не равен настоящей площади. Твой первый ответ изменился? Покажи это знатоку географии.",
+    "answer": "ПРИМЕРНО 14×",
+    "labels": [
+      "АФРИКА",
+      "ГРЕНЛАНДИЯ"
+    ],
+    "sources": [
+      "https://news.harvard.edu/gazette/story/2026/10/correcting-the-world-map/"
+    ],
+    "game_url": "https://flags.worldarena.games",
+    "description": "https://flags.worldarena.games\n\nКарта обманывает глаза. Африка и Гренландия выглядят одинаковыми. Они равны? Нет. Африка примерно в четырнадцать раз больше. Карта Меркатора растягивает территории у полюсов. Поэтому северная Гренландия кажется огромной. Размер на такой карте не равен настоящей площади. Твой первый ответ изменился? Покажи это знатоку географии.\n\n#WorldArena #GeographyQuiz #Reels\n\nСинтетическая озвучка: OpenAI Cedar. Сценарий, анимация и оригинальная музыка: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": "61596600096081",
+    "business_asset_id": "1442623565602767",
+    "proposed_at": "2026-11-22T18:00:00+01:00",
+    "planned_at": null,
+    "status": "script_ready",
+    "ready_to_publish": false,
+    "native_audit_required": true,
+    "file": null,
+    "sha256": null,
+    "publication_status": "not_uploaded"
+  },
+  {
+    "id": "CedarNextScaleUK",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextScaleUK",
+    "topic": "Scale",
+    "lang": "uk",
+    "title": "Карта обманює очі. | World Arena",
+    "segments": [
+      "Карта обманює очі.",
+      "Африка й Гренландія здаються однаковими. Вони рівні?",
+      "Ні. Африка приблизно в чотирнадцять разів більша.",
+      "Карта Меркатора розтягує території біля полюсів. Тому північна Гренландія здається величезною. Розмір на карті не дорівнює справжній площі.",
+      "Твоя перша відповідь змінилася? Покажи це знавцю географії."
+    ],
+    "voiceover": "Карта обманює очі. Африка й Гренландія здаються однаковими. Вони рівні? Ні. Африка приблизно в чотирнадцять разів більша. Карта Меркатора розтягує території біля полюсів. Тому північна Гренландія здається величезною. Розмір на карті не дорівнює справжній площі. Твоя перша відповідь змінилася? Покажи це знавцю географії.",
+    "answer": "ПРИБЛИЗНО 14×",
+    "labels": [
+      "АФРИКА",
+      "ГРЕНЛАНДІЯ"
+    ],
+    "sources": [
+      "https://news.harvard.edu/gazette/story/2026/10/correcting-the-world-map/"
+    ],
+    "game_url": "https://flags.worldarena.games",
+    "description": "https://flags.worldarena.games\n\nКарта обманює очі. Африка й Гренландія здаються однаковими. Вони рівні? Ні. Африка приблизно в чотирнадцять разів більша. Карта Меркатора розтягує території біля полюсів. Тому північна Гренландія здається величезною. Розмір на карті не дорівнює справжній площі. Твоя перша відповідь змінилася? Покажи це знавцю географії.\n\n#WorldArena #GeographyQuiz #Reels\n\nСинтетична озвучка: OpenAI Cedar. Сценарій, анімація й оригінальна музика: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": "61596655443558",
+    "business_asset_id": "1413281858542183",
+    "proposed_at": "2026-11-22T18:00:00+01:00",
+    "planned_at": null,
+    "status": "script_ready",
+    "ready_to_publish": false,
+    "native_audit_required": true,
+    "file": null,
+    "sha256": null,
+    "publication_status": "not_uploaded"
+  },
+  {
+    "id": "CedarNextScaleES",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextScaleES",
+    "topic": "Scale",
+    "lang": "es",
+    "title": "El mapa engaña a tus ojos. | World Arena",
+    "segments": [
+      "El mapa engaña a tus ojos.",
+      "África y Groenlandia parecen casi iguales en un mapa de Mercator. ¿Lo son?",
+      "No. África es unas catorce veces más grande.",
+      "Esta proyección estira las zonas cercanas a los polos. Groenlandia parece enorme por estar tan al norte. Comparar siluetas aquí lleva a engaño.",
+      "¿Cambiaste de respuesta? Enséñaselo a quien más sabe de mapas y prueba otro reto."
+    ],
+    "voiceover": "El mapa engaña a tus ojos. África y Groenlandia parecen casi iguales en un mapa de Mercator. ¿Lo son? No. África es unas catorce veces más grande. Esta proyección estira las zonas cercanas a los polos. Groenlandia parece enorme por estar tan al norte. Comparar siluetas aquí lleva a engaño. ¿Cambiaste de respuesta? Enséñaselo a quien más sabe de mapas y prueba otro reto.",
+    "answer": "UNAS 14 VECES",
+    "labels": [
+      "ÁFRICA",
+      "GROENLANDIA"
+    ],
+    "sources": [
+      "https://news.harvard.edu/gazette/story/2026/10/correcting-the-world-map/"
+    ],
+    "game_url": "https://flags.worldarena.games",
+    "description": "https://flags.worldarena.games\n\nEl mapa engaña a tus ojos. África y Groenlandia parecen casi iguales en un mapa de Mercator. ¿Lo son? No. África es unas catorce veces más grande. Esta proyección estira las zonas cercanas a los polos. Groenlandia parece enorme por estar tan al norte. Comparar siluetas aquí lleva a engaño. ¿Cambiaste de respuesta? Enséñaselo a quien más sabe de mapas y prueba otro reto.\n\n#WorldArena #GeographyQuiz #Reels\n\nNarración sintética: OpenAI Cedar. Guion, animación y música original: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": null,
+    "business_asset_id": "1385454061316219",
+    "proposed_at": "2026-11-22T18:00:00+01:00",
+    "planned_at": null,
+    "status": "script_ready",
+    "ready_to_publish": false,
+    "native_audit_required": true,
+    "file": null,
+    "sha256": null,
+    "publication_status": "not_uploaded"
+  },
+  {
+    "id": "CedarNextHansEN",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextHansEN",
+    "topic": "Hans",
+    "lang": "en",
+    "title": "Canada borders Denmark?! | World Arena",
+    "segments": [
+      "Canada borders Denmark?!",
+      "There is an ocean between them. So where could they share a land border?",
+      "On Hans Island, also called Tartupaluk, in the Arctic.",
+      "A twenty twenty-two agreement divided the island between Canada and the Kingdom of Denmark, through Greenland. The tiny island is the missing piece of the map.",
+      "Would you have picked Denmark? Share the surprise, then try another country quiz."
+    ],
+    "voiceover": "Canada borders Denmark?! There is an ocean between them. So where could they share a land border? On Hans Island, also called Tartupaluk, in the Arctic. A twenty twenty-two agreement divided the island between Canada and the Kingdom of Denmark, through Greenland. The tiny island is the missing piece of the map. Would you have picked Denmark? Share the surprise, then try another country quiz.",
+    "answer": "HANS ISLAND",
+    "labels": [
+      "CANADA",
+      "DENMARK"
+    ],
+    "sources": [
+      "https://international.canada.ca/en/global-affairs/corporate/reports/arctic-policy-2024?lang=engv"
+    ],
+    "game_url": "https://flags.worldarena.games",
+    "description": "https://flags.worldarena.games\n\nCanada borders Denmark?! There is an ocean between them. So where could they share a land border? On Hans Island, also called Tartupaluk, in the Arctic. A twenty twenty-two agreement divided the island between Canada and the Kingdom of Denmark, through Greenland. The tiny island is the missing piece of the map. Would you have picked Denmark? Share the surprise, then try another country quiz.\n\n#WorldArena #GeographyQuiz #Reels\n\nAI narration: OpenAI Cedar. Original script, animation and music: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": "61596587076381",
+    "business_asset_id": "1472633925929678",
+    "proposed_at": "2026-11-23T18:00:00+01:00",
+    "planned_at": null,
+    "status": "script_ready",
+    "ready_to_publish": false,
+    "native_audit_required": true,
+    "file": null,
+    "sha256": null,
+    "publication_status": "not_uploaded"
+  },
+  {
+    "id": "CedarNextHansRU",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextHansRU",
+    "topic": "Hans",
+    "lang": "ru",
+    "title": "Канада граничит с Данией?! | World Arena",
+    "segments": [
+      "Канада граничит с Данией?!",
+      "Между ними океан. Где же может проходить сухопутная граница этих стран?",
+      "На арктическом острове Ханс, который также называют Тартупалук.",
+      "Соглашение две тысячи двадцать второго года разделило остров между Канадой и Королевством Дания, через Гренландию. Маленький остров меняет привычный ответ.",
+      "Ты бы назвал Данию? Поделись этой находкой."
+    ],
+    "voiceover": "Канада граничит с Данией?! Между ними океан. Где же может проходить сухопутная граница этих стран? На арктическом острове Ханс, который также называют Тартупалук. Соглашение две тысячи двадцать второго года разделило остров между Канадой и Королевством Дания, через Гренландию. Маленький остров меняет привычный ответ. Ты бы назвал Данию? Поделись этой находкой.",
+    "answer": "ОСТРОВ ХАНС",
+    "labels": [
+      "КАНАДА",
+      "ДАНИЯ"
+    ],
+    "sources": [
+      "https://international.canada.ca/en/global-affairs/corporate/reports/arctic-policy-2024?lang=engv"
+    ],
+    "game_url": "https://flags.worldarena.games",
+    "description": "https://flags.worldarena.games\n\nКанада граничит с Данией?! Между ними океан. Где же может проходить сухопутная граница этих стран? На арктическом острове Ханс, который также называют Тартупалук. Соглашение две тысячи двадцать второго года разделило остров между Канадой и Королевством Дания, через Гренландию. Маленький остров меняет привычный ответ. Ты бы назвал Данию? Поделись этой находкой. Ещё страны — в нашей игре.\n\n#WorldArena #GeographyQuiz #Reels\n\nСинтетическая озвучка: OpenAI Cedar. Сценарий, анимация и оригинальная музыка: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": "61596600096081",
+    "business_asset_id": "1442623565602767",
+    "proposed_at": "2026-11-23T18:00:00+01:00",
+    "planned_at": null,
+    "status": "script_ready",
+    "ready_to_publish": false,
+    "native_audit_required": true,
+    "file": null,
+    "sha256": null,
+    "publication_status": "not_uploaded",
+    "requested_voiceover": "Канада граничит с Данией?! Между ними океан. Где же может проходить сухопутная граница этих стран? На арктическом острове Ханс, который также называют Тартупалук. Соглашение две тысячи двадцать второго года разделило остров между Канадой и Королевством Дания, через Гренландию. Маленький остров меняет привычный ответ. Ты бы назвал Данию? Поделись этой находкой. Ещё страны — в нашей игре.",
+    "caption_tail_correction": "Independent full and padded-tail ASR confirmed final optional sentence not spoken; retained complete preceding question/share CTA and on-screen game link."
+  },
+  {
+    "id": "CedarNextHansUK",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextHansUK",
+    "topic": "Hans",
+    "lang": "uk",
+    "title": "Канада межує з Данією?! | World Arena",
+    "segments": [
+      "Канада межує з Данією?!",
+      "Де їхній сухопутний кордон, якщо між ними океан?",
+      "На острові Ганс в Арктиці.",
+      "Угода дві тисячі двадцять другого року розділила острів між Канадою та Королівством Данія, через Гренландію. Ось чому звична відповідь неповна.",
+      "Ти б назвав Данію? Поділися цією знахідкою."
+    ],
+    "voiceover": "Канада межує з Данією?! Де їхній сухопутний кордон, якщо між ними океан? На острові Ганс в Арктиці. Угода дві тисячі двадцять другого року розділила острів між Канадою та Королівством Данія, через Гренландію. Ось чому звична відповідь неповна. Ти б назвав Данію? Поділися цією знахідкою.",
+    "answer": "ОСТРІВ ГАНС",
+    "labels": [
+      "КАНАДА",
+      "ДАНІЯ"
+    ],
+    "sources": [
+      "https://international.canada.ca/en/global-affairs/corporate/reports/arctic-policy-2024?lang=engv"
+    ],
+    "game_url": "https://flags.worldarena.games",
+    "description": "https://flags.worldarena.games\n\nКанада межує з Данією?! Де їхній сухопутний кордон, якщо між ними океан? На острові Ганс в Арктиці. Угода дві тисячі двадцять другого року розділила острів між Канадою та Королівством Данія, через Гренландію. Ось чому звична відповідь неповна. Ти б назвав Данію? Поділися цією знахідкою.\n\n#WorldArena #GeographyQuiz #Reels\n\nСинтетична озвучка: OpenAI Cedar. Сценарій, анімація й оригінальна музика: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": "61596655443558",
+    "business_asset_id": "1413281858542183",
+    "proposed_at": "2026-11-23T18:00:00+01:00",
+    "planned_at": null,
+    "status": "script_ready",
+    "ready_to_publish": false,
+    "native_audit_required": true,
+    "file": null,
+    "sha256": null,
+    "publication_status": "not_uploaded"
+  },
+  {
+    "id": "CedarNextHansES",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextHansES",
+    "topic": "Hans",
+    "lang": "es",
+    "title": "¡Canadá limita con Dinamarca! | World Arena",
+    "segments": [
+      "¡Canadá limita con Dinamarca!",
+      "Hay un océano entre ambos. ¿Dónde podrían compartir una frontera terrestre?",
+      "En la isla de Hans, también llamada Tartupaluk, en el Ártico.",
+      "Un acuerdo de dos mil veintidós dividió la isla entre Canadá y el Reino de Dinamarca, por Groenlandia. Esa pequeña isla cambia la respuesta.",
+      "¿Habrías dicho Dinamarca? Comparte la sorpresa y prueba otro reto de países."
+    ],
+    "voiceover": "¡Canadá limita con Dinamarca! Hay un océano entre ambos. ¿Dónde podrían compartir una frontera terrestre? En la isla de Hans, también llamada Tartupaluk, en el Ártico. Un acuerdo de dos mil veintidós dividió la isla entre Canadá y el Reino de Dinamarca, por Groenlandia. Esa pequeña isla cambia la respuesta. ¿Habrías dicho Dinamarca? Comparte la sorpresa y prueba otro reto de países.",
+    "answer": "ISLA DE HANS",
+    "labels": [
+      "CANADÁ",
+      "DINAMARCA"
+    ],
+    "sources": [
+      "https://international.canada.ca/en/global-affairs/corporate/reports/arctic-policy-2024?lang=engv"
+    ],
+    "game_url": "https://flags.worldarena.games",
+    "description": "https://flags.worldarena.games\n\n¡Canadá limita con Dinamarca! Hay un océano entre ambos. ¿Dónde podrían compartir una frontera terrestre? En la isla de Hans, también llamada Tartupaluk, en el Ártico. Un acuerdo de dos mil veintidós dividió la isla entre Canadá y el Reino de Dinamarca, por Groenlandia. Esa pequeña isla cambia la respuesta. ¿Habrías dicho Dinamarca? Comparte la sorpresa y prueba otro reto de países.\n\n#WorldArena #GeographyQuiz #Reels\n\nNarración sintética: OpenAI Cedar. Guion, animación y música original: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": null,
+    "business_asset_id": "1385454061316219",
+    "proposed_at": "2026-11-23T18:00:00+01:00",
+    "planned_at": null,
+    "status": "script_ready",
+    "ready_to_publish": false,
+    "native_audit_required": true,
+    "file": null,
+    "sha256": null,
+    "publication_status": "not_uploaded"
+  },
+  {
+    "id": "CedarNextSummitEN",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextSummitEN",
+    "topic": "Summit",
+    "lang": "en",
+    "title": "Everest loses this round. | World Arena",
+    "segments": [
+      "Everest loses this round.",
+      "Which mountain peak is farthest from the centre of the Earth? Think before choosing.",
+      "Chimborazo, in Ecuador. Not Everest.",
+      "Earth bulges at the equator. That gives Chimborazo a head start. Everest still wins for height above sea level. Change the starting point, change the winner.",
+      "Which measurement did you imagine? Challenge a friend with the same question."
+    ],
+    "voiceover": "Everest loses this round. Which mountain peak is farthest from the centre of the Earth? Think before choosing. Chimborazo, in Ecuador. Not Everest. Earth bulges at the equator. That gives Chimborazo a head start. Everest still wins for height above sea level. Change the starting point, change the winner. Which measurement did you imagine? Challenge a friend with the same question.",
+    "answer": "CHIMBORAZO",
+    "labels": [
+      "FROM EARTH’S CENTRE",
+      "ABOVE SEA LEVEL"
+    ],
+    "sources": [
+      "https://oceanservice.noaa.gov/facts/highestpoint.html"
+    ],
+    "game_url": "https://flags.worldarena.games",
+    "description": "https://flags.worldarena.games\n\nEverest loses this round. Which mountain peak is farthest from the centre of the Earth? Think before choosing. Chimborazo, in Ecuador. Not Everest. Earth bulges at the equator. That gives Chimborazo a head start. Everest still wins for height above sea level. Change the starting point, change the winner. Which measurement did you imagine? Challenge a friend with the same question.\n\n#WorldArena #GeographyQuiz #Reels\n\nAI narration: OpenAI Cedar. Original script, animation and music: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": "61596587076381",
+    "business_asset_id": "1472633925929678",
+    "proposed_at": "2026-11-24T18:00:00+01:00",
+    "planned_at": null,
+    "status": "script_ready",
+    "ready_to_publish": false,
+    "native_audit_required": true,
+    "file": null,
+    "sha256": null,
+    "publication_status": "not_uploaded"
+  },
+  {
+    "id": "CedarNextSummitRU",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextSummitRU",
+    "topic": "Summit",
+    "lang": "ru",
+    "title": "Эверест здесь проигрывает. | World Arena",
+    "segments": [
+      "Эверест здесь проигрывает.",
+      "Какая вершина дальше всего от центра Земли? Не спеши с привычным ответом.",
+      "Чимборасо в Эквадоре. Не Эверест.",
+      "Земля немного выпуклее у экватора. Это даёт Чимборасо преимущество. А над уровнем моря выше всё-таки Эверест. Меняем точку отсчёта — меняется победитель.",
+      "Откуда ты начал измерять? Задай другу тот же вопрос."
+    ],
+    "voiceover": "Эверест здесь проигрывает. Какая вершина дальше всего от центра Земли? Не спеши с привычным ответом. Чимборасо в Эквадоре. Не Эверест. Земля немного выпуклее у экватора. Это даёт Чимборасо преимущество. А над уровнем моря выше всё-таки Эверест. Меняем точку отсчёта — меняется победитель. Откуда ты начал измерять? Задай другу тот же вопрос.",
+    "answer": "ЧИМБОРАСО",
+    "labels": [
+      "ОТ ЦЕНТРА ЗЕМЛИ",
+      "НАД УРОВНЕМ МОРЯ"
+    ],
+    "sources": [
+      "https://oceanservice.noaa.gov/facts/highestpoint.html"
+    ],
+    "game_url": "https://flags.worldarena.games",
+    "description": "https://flags.worldarena.games\n\nЭверест здесь проигрывает. Какая вершина дальше всего от центра Земли? Не спеши с привычным ответом. Чимборасо в Эквадоре. Не Эверест. Земля немного выпуклее у экватора. Это даёт Чимборасо преимущество. А над уровнем моря выше всё-таки Эверест. Меняем точку отсчёта — меняется победитель. Откуда ты начал измерять? Задай другу тот же вопрос.\n\n#WorldArena #GeographyQuiz #Reels\n\nСинтетическая озвучка: OpenAI Cedar. Сценарий, анимация и оригинальная музыка: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": "61596600096081",
+    "business_asset_id": "1442623565602767",
+    "proposed_at": "2026-11-24T18:00:00+01:00",
+    "planned_at": null,
+    "status": "script_ready",
+    "ready_to_publish": false,
+    "native_audit_required": true,
+    "file": null,
+    "sha256": null,
+    "publication_status": "not_uploaded"
+  },
+  {
+    "id": "CedarNextSummitUK",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextSummitUK",
+    "topic": "Summit",
+    "lang": "uk",
+    "title": "Еверест тут програє. | World Arena",
+    "segments": [
+      "Еверест тут програє.",
+      "Яка вершина найдалі від центру Землі?",
+      "Чимборасо в Еквадорі.",
+      "Земля опукліша біля екватора. Це дає Чимборасо перевагу. А над рівнем моря вищий Еверест. Змінюємо точку відліку — змінюється переможець.",
+      "Звідки ти почав вимірювати? Постав другу те саме запитання."
+    ],
+    "voiceover": "Еверест тут програє. Яка вершина найдалі від центру Землі? Чимборасо в Еквадорі. Земля опукліша біля екватора. Це дає Чимборасо перевагу. А над рівнем моря вищий Еверест. Змінюємо точку відліку — змінюється переможець. Звідки ти почав вимірювати? Постав другу те саме запитання.",
+    "answer": "ЧИМБОРАСО",
+    "labels": [
+      "ВІД ЦЕНТРУ ЗЕМЛІ",
+      "НАД РІВНЕМ МОРЯ"
+    ],
+    "sources": [
+      "https://oceanservice.noaa.gov/facts/highestpoint.html"
+    ],
+    "game_url": "https://flags.worldarena.games",
+    "description": "https://flags.worldarena.games\n\nЕверест тут програє. Яка вершина найдалі від центру Землі? Чимборасо в Еквадорі. Земля опукліша біля екватора. Це дає Чимборасо перевагу. А над рівнем моря вищий Еверест. Змінюємо точку відліку — змінюється переможець. Звідки ти почав вимірювати? Постав другу те саме запитання.\n\n#WorldArena #GeographyQuiz #Reels\n\nСинтетична озвучка: OpenAI Cedar. Сценарій, анімація й оригінальна музика: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": "61596655443558",
+    "business_asset_id": "1413281858542183",
+    "proposed_at": "2026-11-24T18:00:00+01:00",
+    "planned_at": null,
+    "status": "script_ready",
+    "ready_to_publish": false,
+    "native_audit_required": true,
+    "file": null,
+    "sha256": null,
+    "publication_status": "not_uploaded"
+  },
+  {
+    "id": "CedarNextSummitES",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextSummitES",
+    "topic": "Summit",
+    "lang": "es",
+    "title": "El Everest pierde esta ronda. | World Arena",
+    "segments": [
+      "El Everest pierde esta ronda.",
+      "¿Qué cima está más lejos del centro de la Tierra? No respondas demasiado rápido.",
+      "El Chimborazo, en Ecuador. No el Everest.",
+      "La Tierra se ensancha en el ecuador. Eso da ventaja al Chimborazo. El Everest sigue ganando en altura sobre el nivel del mar. Cambia la referencia, cambia el ganador.",
+      "¿Desde dónde medías? Hazle esta pregunta a un amigo."
+    ],
+    "voiceover": "El Everest pierde esta ronda. ¿Qué cima está más lejos del centro de la Tierra? No respondas demasiado rápido. El Chimborazo, en Ecuador. No el Everest. La Tierra se ensancha en el ecuador. Eso da ventaja al Chimborazo. El Everest sigue ganando en altura sobre el nivel del mar. Cambia la referencia, cambia el ganador. ¿Desde dónde medías? Hazle esta pregunta a un amigo.",
+    "answer": "CHIMBORAZO",
+    "labels": [
+      "DESDE EL CENTRO",
+      "SOBRE EL NIVEL DEL MAR"
+    ],
+    "sources": [
+      "https://oceanservice.noaa.gov/facts/highestpoint.html"
+    ],
+    "game_url": "https://flags.worldarena.games",
+    "description": "https://flags.worldarena.games\n\nEl Everest pierde esta ronda. ¿Qué cima está más lejos del centro de la Tierra? No respondas demasiado rápido. El Chimborazo, en Ecuador. No el Everest. La Tierra se ensancha en el ecuador. Eso da ventaja al Chimborazo. El Everest sigue ganando en altura sobre el nivel del mar. Cambia la referencia, cambia el ganador. ¿Desde dónde medías? Hazle esta pregunta a un amigo.\n\n#WorldArena #GeographyQuiz #Reels\n\nNarración sintética: OpenAI Cedar. Guion, animación y música original: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": null,
+    "business_asset_id": "1385454061316219",
+    "proposed_at": "2026-11-24T18:00:00+01:00",
+    "planned_at": null,
+    "status": "script_ready",
+    "ready_to_publish": false,
+    "native_audit_required": true,
+    "file": null,
+    "sha256": null,
+    "publication_status": "not_uploaded"
+  },
+  {
+    "id": "CedarNextCapitalsEN",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextCapitalsEN",
+    "topic": "Capitals",
+    "lang": "en",
+    "title": "Two capitals. One river. | World Arena",
+    "segments": [
+      "Two capitals. One river.",
+      "These cities face each other across the Congo. Are they in the same country?",
+      "No. Kinshasa and Brazzaville belong to two different countries.",
+      "Kinshasa is the capital of the Democratic Republic of the Congo. Brazzaville is the capital of the Republic of the Congo. Similar country names, different capitals.",
+      "Which one did you mix up? Save the pair, then test your capitals through the link."
+    ],
+    "voiceover": "Two capitals. One river. These cities face each other across the Congo. Are they in the same country? No. Kinshasa and Brazzaville belong to two different countries. Kinshasa is the capital of the Democratic Republic of the Congo. Brazzaville is the capital of the Republic of the Congo. Similar country names, different capitals. Which one did you mix up? Save the pair, then test your capitals through the link.",
+    "answer": "TWO COUNTRIES",
+    "labels": [
+      "BRAZZAVILLE",
+      "KINSHASA"
+    ],
+    "sources": [
+      "https://science.nasa.gov/earth/earth-observatory/kinshasa-and-brazzaville-4329/"
+    ],
+    "game_url": "https://capital.worldarena.games",
+    "description": "https://capital.worldarena.games\n\nTwo capitals. One river. These cities face each other across the Congo. Are they in the same country? No. Kinshasa and Brazzaville belong to two different countries. Kinshasa is the capital of the Democratic Republic of the Congo. Brazzaville is the capital of the Republic of the Congo. Similar country names, different capitals. Which one did you mix up? Save the pair, then test your capitals through the link.\n\n#WorldArena #GeographyQuiz #Reels\n\nAI narration: OpenAI Cedar. Original script, animation and music: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": "61596587076381",
+    "business_asset_id": "1472633925929678",
+    "proposed_at": "2026-11-25T18:00:00+01:00",
+    "planned_at": null,
+    "status": "script_ready",
+    "ready_to_publish": false,
+    "native_audit_required": true,
+    "file": null,
+    "sha256": null,
+    "publication_status": "not_uploaded"
+  },
+  {
+    "id": "CedarNextCapitalsRU",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextCapitalsRU",
+    "topic": "Capitals",
+    "lang": "ru",
+    "title": "Две столицы. Одна река. | World Arena",
+    "segments": [
+      "Две столицы. Одна река.",
+      "Эти города смотрят друг на друга через Конго. Они в одной стране?",
+      "Нет. Киншаса и Браззавиль — столицы разных государств.",
+      "Киншаса — столица Демократической Республики Конго. Браззавиль — Республики Конго. Похожие названия стран, но разные столицы на противоположных берегах.",
+      "Какую пару ты раньше путал? Сохрани эту подсказку и проверь столицы в игре."
+    ],
+    "voiceover": "Две столицы. Одна река. Эти города смотрят друг на друга через Конго. Они в одной стране? Нет. Киншаса и Браззавиль — столицы разных государств. Киншаса — столица Демократической Республики Конго. Браззавиль — Республики Конго. Похожие названия стран, но разные столицы на противоположных берегах. Какую пару ты раньше путал? Сохрани эту подсказку и проверь столицы в игре.",
+    "answer": "ДВЕ СТРАНЫ",
+    "labels": [
+      "БРАЗЗАВИЛЬ",
+      "КИНШАСА"
+    ],
+    "sources": [
+      "https://science.nasa.gov/earth/earth-observatory/kinshasa-and-brazzaville-4329/"
+    ],
+    "game_url": "https://capital.worldarena.games",
+    "description": "https://capital.worldarena.games\n\nДве столицы. Одна река. Эти города смотрят друг на друга через Конго. Они в одной стране? Нет. Киншаса и Браззавиль — столицы разных государств. Киншаса — столица Демократической Республики Конго. Браззавиль — Республики Конго. Похожие названия стран, но разные столицы на противоположных берегах. Какую пару ты раньше путал? Сохрани эту подсказку и проверь столицы в игре.\n\n#WorldArena #GeographyQuiz #Reels\n\nСинтетическая озвучка: OpenAI Cedar. Сценарий, анимация и оригинальная музыка: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": "61596600096081",
+    "business_asset_id": "1442623565602767",
+    "proposed_at": "2026-11-25T18:00:00+01:00",
+    "planned_at": null,
+    "status": "script_ready",
+    "ready_to_publish": false,
+    "native_audit_required": true,
+    "file": null,
+    "sha256": null,
+    "publication_status": "not_uploaded"
+  },
+  {
+    "id": "CedarNextCapitalsUK",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextCapitalsUK",
+    "topic": "Capitals",
+    "lang": "uk",
+    "title": "Дві столиці. Одна річка. | World Arena",
+    "segments": [
+      "Дві столиці. Одна річка.",
+      "Кіншаса й Браззавіль — в одній країні?",
+      "Ні, це різні держави.",
+      "Кіншаса — столиця Демократичної Республіки Конго. Браззавіль — Республіки Конго. Столиці розташовані на протилежних берегах річки Конго. Схожі назви легко переплутати.",
+      "Збережи цю пару й перевір свої знання у грі."
+    ],
+    "voiceover": "Дві столиці. Одна річка. Кіншаса й Браззавіль — в одній країні? Ні, це різні держави. Кіншаса — столиця Демократичної Республіки Конго. Браззавіль — Республіки Конго. Столиці розташовані на протилежних берегах річки Конго. Схожі назви легко переплутати. Збережи цю пару й перевір свої знання у грі.",
+    "answer": "ДВІ КРАЇНИ",
+    "labels": [
+      "БРАЗЗАВІЛЬ",
+      "КІНШАСА"
+    ],
+    "sources": [
+      "https://science.nasa.gov/earth/earth-observatory/kinshasa-and-brazzaville-4329/"
+    ],
+    "game_url": "https://capital.worldarena.games",
+    "description": "https://capital.worldarena.games\n\nДві столиці. Одна річка. Кіншаса й Браззавіль — в одній країні? Ні, це різні держави. Кіншаса — столиця Демократичної Республіки Конго. Браззавіль — Республіки Конго. Столиці розташовані на протилежних берегах річки Конго. Схожі назви легко переплутати. Збережи цю пару й перевір свої знання у грі.\n\n#WorldArena #GeographyQuiz #Reels\n\nСинтетична озвучка: OpenAI Cedar. Сценарій, анімація й оригінальна музика: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": "61596655443558",
+    "business_asset_id": "1413281858542183",
+    "proposed_at": "2026-11-25T18:00:00+01:00",
+    "planned_at": null,
+    "status": "script_ready",
+    "ready_to_publish": false,
+    "native_audit_required": true,
+    "file": null,
+    "sha256": null,
+    "publication_status": "not_uploaded"
+  },
+  {
+    "id": "CedarNextCapitalsES",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextCapitalsES",
+    "topic": "Capitals",
+    "lang": "es",
+    "title": "Dos capitales. Un río. | World Arena",
+    "segments": [
+      "Dos capitales. Un río.",
+      "Estas ciudades se miran a través del Congo. ¿Están en el mismo país?",
+      "No. Kinshasa y Brazzaville son capitales de países distintos.",
+      "Kinshasa es la capital de la República Democrática del Congo. Brazzaville, de la República del Congo. Nombres parecidos, pero dos países frente a frente.",
+      "¿Cuál confundías? Guarda esta pareja y pon a prueba tus capitales en el enlace."
+    ],
+    "voiceover": "Dos capitales. Un río. Estas ciudades se miran a través del Congo. ¿Están en el mismo país? No. Kinshasa y Brazzaville son capitales de países distintos. Kinshasa es la capital de la República Democrática del Congo. Brazzaville, de la República del Congo. Nombres parecidos, pero dos países frente a frente. ¿Cuál confundías? Guarda esta pareja y pon a prueba tus capitales en el enlace.",
+    "answer": "DOS PAÍSES",
+    "labels": [
+      "BRAZZAVILLE",
+      "KINSHASA"
+    ],
+    "sources": [
+      "https://science.nasa.gov/earth/earth-observatory/kinshasa-and-brazzaville-4329/"
+    ],
+    "game_url": "https://capital.worldarena.games",
+    "description": "https://capital.worldarena.games\n\nDos capitales. Un río. Estas ciudades se miran a través del Congo. ¿Están en el mismo país? No. Kinshasa y Brazzaville son capitales de países distintos. Kinshasa es la capital de la República Democrática del Congo. Brazzaville, de la República del Congo. Nombres parecidos, pero dos países frente a frente. ¿Cuál confundías? Guarda esta pareja y pon a prueba tus capitales en el enlace.\n\n#WorldArena #GeographyQuiz #Reels\n\nNarración sintética: OpenAI Cedar. Guion, animación y música original: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": null,
+    "business_asset_id": "1385454061316219",
+    "proposed_at": "2026-11-25T18:00:00+01:00",
+    "planned_at": null,
+    "status": "script_ready",
+    "ready_to_publish": false,
+    "native_audit_required": true,
+    "file": null,
+    "sha256": null,
+    "publication_status": "not_uploaded"
+  }
+]

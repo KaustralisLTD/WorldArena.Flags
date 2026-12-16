@@ -1,0 +1,832 @@
+{
+  "id": "WeeklyNeighboursES",
+  "source_text": "Sí, son vecinos. ¿Noruega comparte frontera terrestre con Rusia, o Finlandia siempre queda en medio? Noruega y Rusia sí se tocan. Hay que mirar muy al noreste, lejos de la parte sur de Noruega que solemos reconocer. La frontera mide unos ciento noventa y ocho kilómetros. Un mapa centrado en Europa central puede ocultar por completo esa conexión. Envíalo a tu rival de geografía.",
+  "transcript": "Sí, son vecinos. Noruega comparte frontera terrestre con Rusia o Finlandia siempre queda en medio. Noruega y Rusia sí se tocan. Hay que mirar muy al noreste, lejos de la parte sur de Noruega que solemos reconocer. La frontera mide unos 198 kilómetros. Un mapa centrado en Europa Central puede ocultar por completo esa conexión. Enviálo a tu rival de geografía. ¡Suscríbete!",
+  "word_similarity": 0.937,
+  "recognized_words": [
+    {
+      "text": "Sí,",
+      "start": 0.0,
+      "end": 0.4,
+      "probability": 0.5325178503990173
+    },
+    {
+      "text": "son",
+      "start": 0.9,
+      "end": 1.26,
+      "probability": 0.9546462297439575
+    },
+    {
+      "text": "vecinos.",
+      "start": 1.26,
+      "end": 1.82,
+      "probability": 0.9984757900238037
+    },
+    {
+      "text": "Noruega",
+      "start": 2.54,
+      "end": 3.12,
+      "probability": 0.9806215167045593
+    },
+    {
+      "text": "comparte",
+      "start": 3.12,
+      "end": 3.6,
+      "probability": 0.9932701289653778
+    },
+    {
+      "text": "frontera",
+      "start": 3.6,
+      "end": 4.12,
+      "probability": 0.9576348861058553
+    },
+    {
+      "text": "terrestre",
+      "start": 4.12,
+      "end": 4.68,
+      "probability": 0.9948127468427023
+    },
+    {
+      "text": "con",
+      "start": 4.68,
+      "end": 4.88,
+      "probability": 0.9980402588844299
+    },
+    {
+      "text": "Rusia",
+      "start": 4.88,
+      "end": 5.16,
+      "probability": 0.994616687297821
+    },
+    {
+      "text": "o",
+      "start": 5.16,
+      "end": 5.88,
+      "probability": 0.5265474915504456
+    },
+    {
+      "text": "Finlandia",
+      "start": 5.88,
+      "end": 6.44,
+      "probability": 0.9476258456707001
+    },
+    {
+      "text": "siempre",
+      "start": 6.44,
+      "end": 6.74,
+      "probability": 0.9955680966377258
+    },
+    {
+      "text": "queda",
+      "start": 6.74,
+      "end": 7.08,
+      "probability": 0.979009747505188
+    },
+    {
+      "text": "en",
+      "start": 7.08,
+      "end": 7.18,
+      "probability": 0.9973604083061218
+    },
+    {
+      "text": "medio.",
+      "start": 7.18,
+      "end": 7.42,
+      "probability": 0.9904001355171204
+    },
+    {
+      "text": "Noruega",
+      "start": 8.18,
+      "end": 8.78,
+      "probability": 0.9849923054377238
+    },
+    {
+      "text": "y",
+      "start": 8.78,
+      "end": 8.9,
+      "probability": 0.9972531199455261
+    },
+    {
+      "text": "Rusia",
+      "start": 8.9,
+      "end": 9.28,
+      "probability": 0.9952919483184814
+    },
+    {
+      "text": "sí",
+      "start": 9.28,
+      "end": 9.78,
+      "probability": 0.7950902581214905
+    },
+    {
+      "text": "se",
+      "start": 9.78,
+      "end": 9.96,
+      "probability": 0.9943158030509949
+    },
+    {
+      "text": "tocan.",
+      "start": 9.96,
+      "end": 10.3,
+      "probability": 0.9783155620098114
+    },
+    {
+      "text": "Hay",
+      "start": 11.0,
+      "end": 11.22,
+      "probability": 0.9873548150062561
+    },
+    {
+      "text": "que",
+      "start": 11.22,
+      "end": 11.36,
+      "probability": 0.9993101358413696
+    },
+    {
+      "text": "mirar",
+      "start": 11.36,
+      "end": 11.68,
+      "probability": 0.9978927671909332
+    },
+    {
+      "text": "muy",
+      "start": 11.68,
+      "end": 11.88,
+      "probability": 0.9963802695274353
+    },
+    {
+      "text": "al",
+      "start": 11.88,
+      "end": 12.06,
+      "probability": 0.9979865550994873
+    },
+    {
+      "text": "noreste,",
+      "start": 12.06,
+      "end": 12.52,
+      "probability": 0.8604893883069357
+    },
+    {
+      "text": "lejos",
+      "start": 12.98,
+      "end": 13.34,
+      "probability": 0.9975795447826385
+    },
+    {
+      "text": "de",
+      "start": 13.34,
+      "end": 13.5,
+      "probability": 0.9985927939414978
+    },
+    {
+      "text": "la",
+      "start": 13.5,
+      "end": 13.6,
+      "probability": 0.9975143671035767
+    },
+    {
+      "text": "parte",
+      "start": 13.6,
+      "end": 13.86,
+      "probability": 0.9981471300125122
+    },
+    {
+      "text": "sur",
+      "start": 13.86,
+      "end": 14.16,
+      "probability": 0.9852741956710815
+    },
+    {
+      "text": "de",
+      "start": 14.16,
+      "end": 14.3,
+      "probability": 0.9924172163009644
+    },
+    {
+      "text": "Noruega",
+      "start": 14.3,
+      "end": 14.78,
+      "probability": 0.9947551488876343
+    },
+    {
+      "text": "que",
+      "start": 14.78,
+      "end": 15.14,
+      "probability": 0.7387039065361023
+    },
+    {
+      "text": "solemos",
+      "start": 15.14,
+      "end": 15.6,
+      "probability": 0.9910590648651123
+    },
+    {
+      "text": "reconocer.",
+      "start": 15.6,
+      "end": 16.18,
+      "probability": 0.9963667392730713
+    },
+    {
+      "text": "La",
+      "start": 16.92,
+      "end": 17.1,
+      "probability": 0.9924163818359375
+    },
+    {
+      "text": "frontera",
+      "start": 17.1,
+      "end": 17.56,
+      "probability": 0.9966583251953125
+    },
+    {
+      "text": "mide",
+      "start": 17.56,
+      "end": 17.84,
+      "probability": 0.997345894575119
+    },
+    {
+      "text": "unos",
+      "start": 17.84,
+      "end": 18.02,
+      "probability": 0.9935402274131775
+    },
+    {
+      "text": "198",
+      "start": 18.02,
+      "end": 18.84,
+      "probability": 0.9645068049430847
+    },
+    {
+      "text": "kilómetros.",
+      "start": 18.84,
+      "end": 19.64,
+      "probability": 0.8821369409561157
+    },
+    {
+      "text": "Un",
+      "start": 20.5,
+      "end": 20.68,
+      "probability": 0.9891920685768127
+    },
+    {
+      "text": "mapa",
+      "start": 20.68,
+      "end": 20.9,
+      "probability": 0.9806323647499084
+    },
+    {
+      "text": "centrado",
+      "start": 20.9,
+      "end": 21.42,
+      "probability": 0.92560875415802
+    },
+    {
+      "text": "en",
+      "start": 21.42,
+      "end": 21.58,
+      "probability": 0.9979103207588196
+    },
+    {
+      "text": "Europa",
+      "start": 21.58,
+      "end": 21.8,
+      "probability": 0.9979019165039062
+    },
+    {
+      "text": "Central",
+      "start": 21.8,
+      "end": 22.26,
+      "probability": 0.5936518907546997
+    },
+    {
+      "text": "puede",
+      "start": 22.26,
+      "end": 22.96,
+      "probability": 0.8862708210945129
+    },
+    {
+      "text": "ocultar",
+      "start": 22.96,
+      "end": 23.48,
+      "probability": 0.9973532557487488
+    },
+    {
+      "text": "por",
+      "start": 23.48,
+      "end": 23.64,
+      "probability": 0.9989632368087769
+    },
+    {
+      "text": "completo",
+      "start": 23.64,
+      "end": 24.16,
+      "probability": 0.9992031455039978
+    },
+    {
+      "text": "esa",
+      "start": 24.16,
+      "end": 24.54,
+      "probability": 0.9956606030464172
+    },
+    {
+      "text": "conexión.",
+      "start": 24.54,
+      "end": 25.12,
+      "probability": 0.9982047975063324
+    },
+    {
+      "text": "Enviálo",
+      "start": 25.8,
+      "end": 26.44,
+      "probability": 0.80245041847229
+    },
+    {
+      "text": "a",
+      "start": 26.44,
+      "end": 26.68,
+      "probability": 0.9905857443809509
+    },
+    {
+      "text": "tu",
+      "start": 26.68,
+      "end": 26.8,
+      "probability": 0.9912821054458618
+    },
+    {
+      "text": "rival",
+      "start": 26.8,
+      "end": 27.02,
+      "probability": 0.9970008730888367
+    },
+    {
+      "text": "de",
+      "start": 27.02,
+      "end": 27.22,
+      "probability": 0.9969893097877502
+    },
+    {
+      "text": "geografía.",
+      "start": 27.22,
+      "end": 27.76,
+      "probability": 0.9834477504094442
+    },
+    {
+      "text": "¡Suscríbete!",
+      "start": 27.76,
+      "end": 28.08,
+      "probability": 0.6150540426994363
+    }
+  ],
+  "captions": [
+    {
+      "text": "Sí,",
+      "startMs": 0.0,
+      "endMs": 900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " son",
+      "startMs": 900.0,
+      "endMs": 1260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " vecinos.",
+      "startMs": 1260.0,
+      "endMs": 2540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Noruega",
+      "startMs": 2540.0,
+      "endMs": 3120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " comparte",
+      "startMs": 3120.0,
+      "endMs": 3600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " frontera",
+      "startMs": 3600.0,
+      "endMs": 4120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " terrestre",
+      "startMs": 4120.0,
+      "endMs": 4680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " con",
+      "startMs": 4680.0,
+      "endMs": 4880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Rusia,",
+      "startMs": 4880.0,
+      "endMs": 5160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " o",
+      "startMs": 5160.0,
+      "endMs": 5880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Finlandia",
+      "startMs": 5880.0,
+      "endMs": 6440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " siempre",
+      "startMs": 6440.0,
+      "endMs": 6740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " queda",
+      "startMs": 6740.0,
+      "endMs": 7080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 7080.0,
+      "endMs": 7180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " medio?",
+      "startMs": 7180.0,
+      "endMs": 8180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Noruega",
+      "startMs": 8180.0,
+      "endMs": 8780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 8780.0,
+      "endMs": 8900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Rusia",
+      "startMs": 8900.0,
+      "endMs": 9280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sí",
+      "startMs": 9280.0,
+      "endMs": 9780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " se",
+      "startMs": 9780.0,
+      "endMs": 9960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tocan.",
+      "startMs": 9960.0,
+      "endMs": 11000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Hay",
+      "startMs": 11000.0,
+      "endMs": 11220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " que",
+      "startMs": 11220.0,
+      "endMs": 11360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " mirar",
+      "startMs": 11360.0,
+      "endMs": 11680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " muy",
+      "startMs": 11680.0,
+      "endMs": 11880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " al",
+      "startMs": 11880.0,
+      "endMs": 12060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " noreste,",
+      "startMs": 12060.0,
+      "endMs": 12980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " lejos",
+      "startMs": 12980.0,
+      "endMs": 13340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 13340.0,
+      "endMs": 13500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 13500.0,
+      "endMs": 13600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " parte",
+      "startMs": 13600.0,
+      "endMs": 13860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sur",
+      "startMs": 13860.0,
+      "endMs": 14160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 14160.0,
+      "endMs": 14300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Noruega",
+      "startMs": 14300.0,
+      "endMs": 14780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " que",
+      "startMs": 14780.0,
+      "endMs": 15140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " solemos",
+      "startMs": 15140.0,
+      "endMs": 15600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " reconocer.",
+      "startMs": 15600.0,
+      "endMs": 16920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " La",
+      "startMs": 16920.0,
+      "endMs": 17100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " frontera",
+      "startMs": 17100.0,
+      "endMs": 17560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " mide",
+      "startMs": 17560.0,
+      "endMs": 17840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " unos",
+      "startMs": 17840.0,
+      "endMs": 18020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ciento",
+      "startMs": 18020.0,
+      "endMs": 18225.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " noventa",
+      "startMs": 18225.0,
+      "endMs": 18430.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 18430.0,
+      "endMs": 18634.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ocho",
+      "startMs": 18634.999999999996,
+      "endMs": 18840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " kilómetros.",
+      "startMs": 18840.0,
+      "endMs": 20500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Un",
+      "startMs": 20500.0,
+      "endMs": 20680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " mapa",
+      "startMs": 20680.0,
+      "endMs": 20900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " centrado",
+      "startMs": 20900.0,
+      "endMs": 21420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 21420.0,
+      "endMs": 21580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Europa",
+      "startMs": 21580.0,
+      "endMs": 21800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " central",
+      "startMs": 21800.0,
+      "endMs": 22260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " puede",
+      "startMs": 22260.0,
+      "endMs": 22960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ocultar",
+      "startMs": 22960.0,
+      "endMs": 23480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " por",
+      "startMs": 23480.0,
+      "endMs": 23640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " completo",
+      "startMs": 23640.0,
+      "endMs": 24160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " esa",
+      "startMs": 24160.0,
+      "endMs": 24540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " conexión.",
+      "startMs": 24540.0,
+      "endMs": 25800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Envíalo",
+      "startMs": 25800.0,
+      "endMs": 26440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 26440.0,
+      "endMs": 26680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tu",
+      "startMs": 26680.0,
+      "endMs": 26800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " rival",
+      "startMs": 26800.0,
+      "endMs": 27020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 27020.0,
+      "endMs": 27220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " geografía.",
+      "startMs": 27220.0,
+      "endMs": 28100.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 28.1,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

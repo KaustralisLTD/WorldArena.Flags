@@ -1,0 +1,610 @@
+{
+  "id": "DecemberBalticOrderRU",
+  "source_text": "Три названия. Один порядок. Расставь страны Балтии с севера на юг: Латвия, Литва, Эстония. Начинай сверху. Эстония, Латвия, Литва. Таллин — Эстония, Рига — Латвия, Вильнюс — Литва. Двигайся по карте с севера на юг. Так три отдельные столицы превращаются в один маршрут. А теперь повторишь в обратную сторону?",
+  "transcript": "Три названия. Один порядок. Расставь страны Балтии с севера на юг. Латвия, Литва, Эстония. Начинай сверху. Эстония, Латвия, Литва. Таллин, Эстония, Рига, Латвия. Вильнис, Литва. Двигайся по карте с севера на юг. Так три отдельные столицы превращаются в один маршрут. А теперь повторишь в обратную сторону.",
+  "word_similarity": 0.978,
+  "recognized_words": [
+    {
+      "text": "Три",
+      "start": 0.0,
+      "end": 0.76,
+      "probability": 0.6002829596400261
+    },
+    {
+      "text": "названия.",
+      "start": 0.76,
+      "end": 1.38,
+      "probability": 0.9970743060112
+    },
+    {
+      "text": "Один",
+      "start": 1.66,
+      "end": 2.08,
+      "probability": 0.9868215620517731
+    },
+    {
+      "text": "порядок.",
+      "start": 2.08,
+      "end": 2.98,
+      "probability": 0.9990816712379456
+    },
+    {
+      "text": "Расставь",
+      "start": 3.24,
+      "end": 3.84,
+      "probability": 0.8738353103399277
+    },
+    {
+      "text": "страны",
+      "start": 3.84,
+      "end": 4.28,
+      "probability": 0.7845136821269989
+    },
+    {
+      "text": "Балтии",
+      "start": 4.28,
+      "end": 4.94,
+      "probability": 0.9342623054981232
+    },
+    {
+      "text": "с",
+      "start": 4.94,
+      "end": 5.16,
+      "probability": 0.9708634614944458
+    },
+    {
+      "text": "севера",
+      "start": 5.16,
+      "end": 5.46,
+      "probability": 0.875590980052948
+    },
+    {
+      "text": "на",
+      "start": 5.46,
+      "end": 5.62,
+      "probability": 0.9921046495437622
+    },
+    {
+      "text": "юг.",
+      "start": 5.62,
+      "end": 5.88,
+      "probability": 0.9591840207576752
+    },
+    {
+      "text": "Латвия,",
+      "start": 6.28,
+      "end": 6.78,
+      "probability": 0.8152555525302887
+    },
+    {
+      "text": "Литва,",
+      "start": 7.08,
+      "end": 7.46,
+      "probability": 0.9650100866953532
+    },
+    {
+      "text": "Эстония.",
+      "start": 7.7,
+      "end": 8.26,
+      "probability": 0.9763592630624771
+    },
+    {
+      "text": "Начинай",
+      "start": 8.66,
+      "end": 9.1,
+      "probability": 0.9847044547398885
+    },
+    {
+      "text": "сверху.",
+      "start": 9.1,
+      "end": 9.6,
+      "probability": 0.9402731657028198
+    },
+    {
+      "text": "Эстония,",
+      "start": 10.0,
+      "end": 10.58,
+      "probability": 0.988043338060379
+    },
+    {
+      "text": "Латвия,",
+      "start": 10.9,
+      "end": 11.3,
+      "probability": 0.974267914891243
+    },
+    {
+      "text": "Литва.",
+      "start": 11.52,
+      "end": 11.86,
+      "probability": 0.995938777923584
+    },
+    {
+      "text": "Таллин,",
+      "start": 12.42,
+      "end": 12.72,
+      "probability": 0.8583531379699707
+    },
+    {
+      "text": "Эстония,",
+      "start": 12.84,
+      "end": 13.4,
+      "probability": 0.9947967082262039
+    },
+    {
+      "text": "Рига,",
+      "start": 13.82,
+      "end": 14.16,
+      "probability": 0.8473290205001831
+    },
+    {
+      "text": "Латвия.",
+      "start": 14.34,
+      "end": 14.78,
+      "probability": 0.9715144038200378
+    },
+    {
+      "text": "Вильнис,",
+      "start": 15.24,
+      "end": 15.66,
+      "probability": 0.5720330849289894
+    },
+    {
+      "text": "Литва.",
+      "start": 15.78,
+      "end": 16.16,
+      "probability": 0.9968130985895792
+    },
+    {
+      "text": "Двигайся",
+      "start": 16.72,
+      "end": 17.14,
+      "probability": 0.995584636926651
+    },
+    {
+      "text": "по",
+      "start": 17.14,
+      "end": 17.3,
+      "probability": 0.9968613386154175
+    },
+    {
+      "text": "карте",
+      "start": 17.3,
+      "end": 17.68,
+      "probability": 0.9913979172706604
+    },
+    {
+      "text": "с",
+      "start": 17.68,
+      "end": 18.04,
+      "probability": 0.9482243657112122
+    },
+    {
+      "text": "севера",
+      "start": 18.04,
+      "end": 18.3,
+      "probability": 0.9930981596310934
+    },
+    {
+      "text": "на",
+      "start": 18.3,
+      "end": 18.46,
+      "probability": 0.9989977478981018
+    },
+    {
+      "text": "юг.",
+      "start": 18.46,
+      "end": 18.74,
+      "probability": 0.9959533214569092
+    },
+    {
+      "text": "Так",
+      "start": 19.18,
+      "end": 19.38,
+      "probability": 0.9773513078689575
+    },
+    {
+      "text": "три",
+      "start": 19.38,
+      "end": 19.92,
+      "probability": 0.5669035315513611
+    },
+    {
+      "text": "отдельные",
+      "start": 19.92,
+      "end": 20.42,
+      "probability": 0.9782625436782837
+    },
+    {
+      "text": "столицы",
+      "start": 20.42,
+      "end": 20.96,
+      "probability": 0.9978309273719788
+    },
+    {
+      "text": "превращаются",
+      "start": 20.96,
+      "end": 21.94,
+      "probability": 0.9974758625030518
+    },
+    {
+      "text": "в",
+      "start": 21.94,
+      "end": 22.1,
+      "probability": 0.9986217021942139
+    },
+    {
+      "text": "один",
+      "start": 22.1,
+      "end": 22.3,
+      "probability": 0.9865071773529053
+    },
+    {
+      "text": "маршрут.",
+      "start": 22.3,
+      "end": 22.76,
+      "probability": 0.973614513874054
+    },
+    {
+      "text": "А",
+      "start": 23.32,
+      "end": 23.5,
+      "probability": 0.9928500652313232
+    },
+    {
+      "text": "теперь",
+      "start": 23.5,
+      "end": 23.82,
+      "probability": 0.9974445104598999
+    },
+    {
+      "text": "повторишь",
+      "start": 23.82,
+      "end": 24.52,
+      "probability": 0.863481730222702
+    },
+    {
+      "text": "в",
+      "start": 24.52,
+      "end": 24.82,
+      "probability": 0.9382592439651489
+    },
+    {
+      "text": "обратную",
+      "start": 24.82,
+      "end": 25.2,
+      "probability": 0.9990706145763397
+    },
+    {
+      "text": "сторону.",
+      "start": 25.2,
+      "end": 25.56,
+      "probability": 0.9980635046958923
+    }
+  ],
+  "captions": [
+    {
+      "text": "Три",
+      "startMs": 0.0,
+      "endMs": 760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " названия.",
+      "startMs": 760.0,
+      "endMs": 1660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Один",
+      "startMs": 1660.0,
+      "endMs": 2080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " порядок.",
+      "startMs": 2080.0,
+      "endMs": 3240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Расставь",
+      "startMs": 3240.0,
+      "endMs": 3840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " страны",
+      "startMs": 3840.0,
+      "endMs": 4280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Балтии",
+      "startMs": 4280.0,
+      "endMs": 4940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " с",
+      "startMs": 4940.0,
+      "endMs": 5160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " севера",
+      "startMs": 5160.0,
+      "endMs": 5460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 5460.0,
+      "endMs": 5620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " юг:",
+      "startMs": 5620.0,
+      "endMs": 6280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Латвия,",
+      "startMs": 6280.0,
+      "endMs": 7080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Литва,",
+      "startMs": 7080.0,
+      "endMs": 7700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Эстония.",
+      "startMs": 7700.0,
+      "endMs": 8660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Начинай",
+      "startMs": 8660.0,
+      "endMs": 9100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сверху.",
+      "startMs": 9100.0,
+      "endMs": 10000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Эстония,",
+      "startMs": 10000.0,
+      "endMs": 10900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Латвия,",
+      "startMs": 10900.0,
+      "endMs": 11520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Литва.",
+      "startMs": 11520.0,
+      "endMs": 12420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Таллин",
+      "startMs": 12420.0,
+      "endMs": 12840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Эстония,",
+      "startMs": 12840.0,
+      "endMs": 13820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Рига",
+      "startMs": 13820.0,
+      "endMs": 14340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Латвия,",
+      "startMs": 14340.0,
+      "endMs": 15240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Вильнюс",
+      "startMs": 15240.0,
+      "endMs": 15780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Литва.",
+      "startMs": 15780.0,
+      "endMs": 16720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Двигайся",
+      "startMs": 16720.0,
+      "endMs": 17140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " по",
+      "startMs": 17140.0,
+      "endMs": 17300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " карте",
+      "startMs": 17300.0,
+      "endMs": 17680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " с",
+      "startMs": 17680.0,
+      "endMs": 18040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " севера",
+      "startMs": 18040.0,
+      "endMs": 18300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 18300.0,
+      "endMs": 18460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " юг.",
+      "startMs": 18460.0,
+      "endMs": 19180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Так",
+      "startMs": 19180.0,
+      "endMs": 19380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " три",
+      "startMs": 19380.0,
+      "endMs": 19920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " отдельные",
+      "startMs": 19920.0,
+      "endMs": 20420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столицы",
+      "startMs": 20420.0,
+      "endMs": 20960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " превращаются",
+      "startMs": 20960.0,
+      "endMs": 21940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 21940.0,
+      "endMs": 22100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " один",
+      "startMs": 22100.0,
+      "endMs": 22300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " маршрут.",
+      "startMs": 22300.0,
+      "endMs": 23320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " А",
+      "startMs": 23320.0,
+      "endMs": 23500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " теперь",
+      "startMs": 23500.0,
+      "endMs": 23820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " повторишь",
+      "startMs": 23820.0,
+      "endMs": 24520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 24520.0,
+      "endMs": 24820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " обратную",
+      "startMs": 24820.0,
+      "endMs": 25200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сторону?",
+      "startMs": 25200.0,
+      "endMs": 25800.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 25.8,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

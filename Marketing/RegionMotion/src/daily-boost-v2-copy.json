@@ -1,0 +1,154 @@
+{
+  "en": {
+    "island": {
+      "title": "One country.\nAll island.",
+      "hint": "Which one is an island nation?",
+      "choices": [
+        "Poland",
+        "Iceland",
+        "Hungary"
+      ],
+      "answer": "B · ICELAND",
+      "explain": "Iceland lies in the North Atlantic.\nPoland and Hungary are on the mainland."
+    },
+    "south": {
+      "title": "South of\nthe equator?",
+      "hint": "Only one of these capitals is.",
+      "choices": [
+        "Lisbon",
+        "Rome",
+        "Wellington"
+      ],
+      "answer": "C · WELLINGTON",
+      "explain": "Wellington is in New Zealand.\nLisbon and Rome lie north of the equator."
+    },
+    "route": {
+      "title": "Two borders.\nOne route.",
+      "hint": "Every arrow must cross a shared border.",
+      "choices": [
+        "Portugal → Spain\n→ France",
+        "Portugal → Italy\n→ France",
+        "Portugal → Austria\n→ France"
+      ],
+      "answer": "A · VIA SPAIN",
+      "explain": "Portugal borders Spain.\nSpain borders France. Both links work."
+    },
+    "pick": "Choose before the reveal",
+    "answer": "THE ANSWER",
+    "cta": "Play more — links on our channel"
+  },
+  "ru": {
+    "island": {
+      "title": "Найди страну\nна острове.",
+      "hint": "Только одно островное государство.",
+      "choices": [
+        "Польша",
+        "Исландия",
+        "Венгрия"
+      ],
+      "answer": "Б · ИСЛАНДИЯ",
+      "explain": "Исландия — в Северной Атлантике.\nПольша и Венгрия — на материке."
+    },
+    "south": {
+      "title": "Южнее\nэкватора?",
+      "hint": "Только одна из этих столиц.",
+      "choices": [
+        "Лиссабон",
+        "Рим",
+        "Веллингтон"
+      ],
+      "answer": "В · ВЕЛЛИНГТОН",
+      "explain": "Веллингтон — в Новой Зеландии.\nЛиссабон и Рим — севернее экватора."
+    },
+    "route": {
+      "title": "Две границы.\nОдин путь.",
+      "hint": "Каждая стрелка — общая граница.",
+      "choices": [
+        "Португалия → Испания\n→ Франция",
+        "Португалия → Италия\n→ Франция",
+        "Португалия → Австрия\n→ Франция"
+      ],
+      "answer": "А · ЧЕРЕЗ ИСПАНИЮ",
+      "explain": "Португалия граничит с Испанией.\nА Испания — с Францией."
+    },
+    "pick": "Выбери до раскрытия",
+    "answer": "ПРАВИЛЬНЫЙ ОТВЕТ",
+    "cta": "Играть дальше — ссылки на канале"
+  },
+  "uk": {
+    "island": {
+      "title": "Знайди країну\nна острові.",
+      "hint": "Лише одна острівна держава.",
+      "choices": [
+        "Польща",
+        "Ісландія",
+        "Угорщина"
+      ],
+      "answer": "Б · ІСЛАНДІЯ",
+      "explain": "Ісландія — у Північній Атлантиці.\nПольща й Угорщина — на материку."
+    },
+    "south": {
+      "title": "Південніше\nекватора?",
+      "hint": "Лише одна з цих столиць.",
+      "choices": [
+        "Лісабон",
+        "Рим",
+        "Веллінгтон"
+      ],
+      "answer": "В · ВЕЛЛІНГТОН",
+      "explain": "Веллінгтон — у Новій Зеландії.\nЛісабон і Рим — північніше екватора."
+    },
+    "route": {
+      "title": "Два кордони.\nОдин шлях.",
+      "hint": "Кожна стрілка — спільний кордон.",
+      "choices": [
+        "Португалія → Іспанія\n→ Франція",
+        "Португалія → Італія\n→ Франція",
+        "Португалія → Австрія\n→ Франція"
+      ],
+      "answer": "А · ЧЕРЕЗ ІСПАНІЮ",
+      "explain": "Португалія межує з Іспанією.\nА Іспанія — з Францією."
+    },
+    "pick": "Обери до розкриття",
+    "answer": "ПРАВИЛЬНА ВІДПОВІДЬ",
+    "cta": "Грати далі — посилання на каналі"
+  },
+  "es": {
+    "island": {
+      "title": "Un país.\nUna isla.",
+      "hint": "¿Cuál es un país insular?",
+      "choices": [
+        "Polonia",
+        "Islandia",
+        "Hungría"
+      ],
+      "answer": "B · ISLANDIA",
+      "explain": "Islandia está en el Atlántico Norte.\nPolonia y Hungría están en el continente."
+    },
+    "south": {
+      "title": "¿Al sur\ndel ecuador?",
+      "hint": "Solo una de estas capitales lo está.",
+      "choices": [
+        "Lisboa",
+        "Roma",
+        "Wellington"
+      ],
+      "answer": "C · WELLINGTON",
+      "explain": "Wellington está en Nueva Zelanda.\nLisboa y Roma están al norte del ecuador."
+    },
+    "route": {
+      "title": "Dos fronteras.\nUna ruta.",
+      "hint": "Cada flecha cruza una frontera común.",
+      "choices": [
+        "Portugal → España\n→ Francia",
+        "Portugal → Italia\n→ Francia",
+        "Portugal → Austria\n→ Francia"
+      ],
+      "answer": "A · POR ESPAÑA",
+      "explain": "Portugal limita con España.\nEspaña limita con Francia."
+    },
+    "pick": "Elige antes de la respuesta",
+    "answer": "LA RESPUESTA",
+    "cta": "Juega más — enlaces en el canal"
+  }
+}

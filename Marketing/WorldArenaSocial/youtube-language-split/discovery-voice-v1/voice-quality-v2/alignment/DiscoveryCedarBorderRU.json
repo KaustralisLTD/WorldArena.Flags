@@ -1,0 +1,629 @@
+{
+  "id": "DiscoveryCedarBorderRU",
+  "source_text": "Франция — сосед Бразилии?! Между ними океан. Где же проходит общая граница? Во Французской Гвиане, в Южной Америке. Это часть Франции. Поэтому Бразилия — её сухопутный сосед. Более того: это самая длинная сухопутная граница Франции. Карта одной Европы скрывает разгадку. Кто бы с этим поспорил? Покажи ему эту карту.",
+  "transcript": "Франция, сосед в Бразилии? Между ними, Атиан. Где же проходит общая граница? Во французской Гвиане, в Южной Америке. Это часть Франции. Поэтому Бразилия её сухопутный сосед. Более того, это самая длинная сухопутная граница Франции. Карта одной Европы скрывает разгадку. Кто бы с этим поспорил? Покажи ему эту карту.",
+  "word_similarity": 0.968,
+  "recognized_words": [
+    {
+      "text": "Франция,",
+      "start": 0.0,
+      "end": 1.2,
+      "probability": 0.9237744212150574
+    },
+    {
+      "text": "сосед",
+      "start": 1.52,
+      "end": 1.9,
+      "probability": 0.9931052625179291
+    },
+    {
+      "text": "в",
+      "start": 1.9,
+      "end": 2.04,
+      "probability": 0.526578426361084
+    },
+    {
+      "text": "Бразилии?",
+      "start": 2.04,
+      "end": 3.04,
+      "probability": 0.9639671891927719
+    },
+    {
+      "text": "Между",
+      "start": 3.14,
+      "end": 3.62,
+      "probability": 0.8946150839328766
+    },
+    {
+      "text": "ними,",
+      "start": 3.62,
+      "end": 3.9,
+      "probability": 0.9652684926986694
+    },
+    {
+      "text": "Атиан.",
+      "start": 4.14,
+      "end": 4.62,
+      "probability": 0.5467277467250824
+    },
+    {
+      "text": "Где",
+      "start": 5.28,
+      "end": 5.52,
+      "probability": 0.9750475287437439
+    },
+    {
+      "text": "же",
+      "start": 5.52,
+      "end": 5.7,
+      "probability": 0.9972320199012756
+    },
+    {
+      "text": "проходит",
+      "start": 5.7,
+      "end": 6.18,
+      "probability": 0.9861651360988617
+    },
+    {
+      "text": "общая",
+      "start": 6.18,
+      "end": 6.7,
+      "probability": 0.9922748506069183
+    },
+    {
+      "text": "граница?",
+      "start": 6.7,
+      "end": 7.18,
+      "probability": 0.9881668289502462
+    },
+    {
+      "text": "Во",
+      "start": 7.94,
+      "end": 8.12,
+      "probability": 0.8602441549301147
+    },
+    {
+      "text": "французской",
+      "start": 8.12,
+      "end": 8.74,
+      "probability": 0.969517457485199
+    },
+    {
+      "text": "Гвиане,",
+      "start": 8.74,
+      "end": 9.2,
+      "probability": 0.7229195634524027
+    },
+    {
+      "text": "в",
+      "start": 9.62,
+      "end": 9.72,
+      "probability": 0.9890299439430237
+    },
+    {
+      "text": "Южной",
+      "start": 9.72,
+      "end": 10.06,
+      "probability": 0.9752390384674072
+    },
+    {
+      "text": "Америке.",
+      "start": 10.06,
+      "end": 10.66,
+      "probability": 0.9639184276262919
+    },
+    {
+      "text": "Это",
+      "start": 11.32,
+      "end": 11.6,
+      "probability": 0.9027324914932251
+    },
+    {
+      "text": "часть",
+      "start": 11.6,
+      "end": 11.94,
+      "probability": 0.9915246367454529
+    },
+    {
+      "text": "Франции.",
+      "start": 11.94,
+      "end": 12.5,
+      "probability": 0.988950769106547
+    },
+    {
+      "text": "Поэтому",
+      "start": 13.1,
+      "end": 13.5,
+      "probability": 0.983361542224884
+    },
+    {
+      "text": "Бразилия",
+      "start": 13.5,
+      "end": 14.2,
+      "probability": 0.9518070816993713
+    },
+    {
+      "text": "её",
+      "start": 14.56,
+      "end": 14.8,
+      "probability": 0.7589497566223145
+    },
+    {
+      "text": "сухопутный",
+      "start": 14.8,
+      "end": 15.58,
+      "probability": 0.9911301612854004
+    },
+    {
+      "text": "сосед.",
+      "start": 15.58,
+      "end": 16.0,
+      "probability": 0.9982281029224396
+    },
+    {
+      "text": "Более",
+      "start": 16.78,
+      "end": 17.16,
+      "probability": 0.9818427761395773
+    },
+    {
+      "text": "того,",
+      "start": 17.16,
+      "end": 17.4,
+      "probability": 0.9967340230941772
+    },
+    {
+      "text": "это",
+      "start": 18.1,
+      "end": 18.26,
+      "probability": 0.9504908919334412
+    },
+    {
+      "text": "самая",
+      "start": 18.26,
+      "end": 18.76,
+      "probability": 0.9908501505851746
+    },
+    {
+      "text": "длинная",
+      "start": 18.76,
+      "end": 19.2,
+      "probability": 0.9971686204274496
+    },
+    {
+      "text": "сухопутная",
+      "start": 19.2,
+      "end": 19.88,
+      "probability": 0.9971226930618287
+    },
+    {
+      "text": "граница",
+      "start": 19.88,
+      "end": 20.36,
+      "probability": 0.9941583871841431
+    },
+    {
+      "text": "Франции.",
+      "start": 20.36,
+      "end": 20.82,
+      "probability": 0.9956150849660238
+    },
+    {
+      "text": "Карта",
+      "start": 21.64,
+      "end": 22.06,
+      "probability": 0.9232675731182098
+    },
+    {
+      "text": "одной",
+      "start": 22.06,
+      "end": 22.36,
+      "probability": 0.9721173644065857
+    },
+    {
+      "text": "Европы",
+      "start": 22.36,
+      "end": 23.1,
+      "probability": 0.9975238045056661
+    },
+    {
+      "text": "скрывает",
+      "start": 23.1,
+      "end": 23.86,
+      "probability": 0.9955916007359823
+    },
+    {
+      "text": "разгадку.",
+      "start": 23.86,
+      "end": 24.46,
+      "probability": 0.9961642821629842
+    },
+    {
+      "text": "Кто",
+      "start": 25.16,
+      "end": 25.52,
+      "probability": 0.9569811820983887
+    },
+    {
+      "text": "бы",
+      "start": 25.52,
+      "end": 25.68,
+      "probability": 0.992746889591217
+    },
+    {
+      "text": "с",
+      "start": 25.68,
+      "end": 25.84,
+      "probability": 0.9912812113761902
+    },
+    {
+      "text": "этим",
+      "start": 25.84,
+      "end": 25.98,
+      "probability": 0.9995455145835876
+    },
+    {
+      "text": "поспорил?",
+      "start": 25.98,
+      "end": 26.56,
+      "probability": 0.9820622950792313
+    },
+    {
+      "text": "Покажи",
+      "start": 26.86,
+      "end": 27.28,
+      "probability": 0.9947044849395752
+    },
+    {
+      "text": "ему",
+      "start": 27.28,
+      "end": 27.7,
+      "probability": 0.9973316192626953
+    },
+    {
+      "text": "эту",
+      "start": 27.7,
+      "end": 28.12,
+      "probability": 0.9972866773605347
+    },
+    {
+      "text": "карту.",
+      "start": 28.12,
+      "end": 28.58,
+      "probability": 0.9897430539131165
+    }
+  ],
+  "captions": [
+    {
+      "text": "Франция",
+      "startMs": 0.0,
+      "endMs": 1520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сосед",
+      "startMs": 1520.0,
+      "endMs": 2040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Бразилии?!",
+      "startMs": 2040.0,
+      "endMs": 3140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Между",
+      "startMs": 3140.0,
+      "endMs": 3620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ними",
+      "startMs": 3620.0,
+      "endMs": 4140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " океан.",
+      "startMs": 4140.0,
+      "endMs": 5280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Где",
+      "startMs": 5280.0,
+      "endMs": 5520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " же",
+      "startMs": 5520.0,
+      "endMs": 5700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " проходит",
+      "startMs": 5700.0,
+      "endMs": 6180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " общая",
+      "startMs": 6180.0,
+      "endMs": 6700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " граница?",
+      "startMs": 6700.0,
+      "endMs": 7940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Во",
+      "startMs": 7940.0,
+      "endMs": 8119.999999999999,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Французской",
+      "startMs": 8119.999999999999,
+      "endMs": 8740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Гвиане,",
+      "startMs": 8740.0,
+      "endMs": 9620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 9620.0,
+      "endMs": 9720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Южной",
+      "startMs": 9720.0,
+      "endMs": 10060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Америке.",
+      "startMs": 10060.0,
+      "endMs": 11320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Это",
+      "startMs": 11320.0,
+      "endMs": 11600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " часть",
+      "startMs": 11600.0,
+      "endMs": 11940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Франции.",
+      "startMs": 11940.0,
+      "endMs": 13100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Поэтому",
+      "startMs": 13100.0,
+      "endMs": 13500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Бразилия",
+      "startMs": 13500.0,
+      "endMs": 14560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " её",
+      "startMs": 14560.0,
+      "endMs": 14800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сухопутный",
+      "startMs": 14800.0,
+      "endMs": 15580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сосед.",
+      "startMs": 15580.0,
+      "endMs": 16780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Более",
+      "startMs": 16780.0,
+      "endMs": 17160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " того:",
+      "startMs": 17160.0,
+      "endMs": 18100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " это",
+      "startMs": 18100.0,
+      "endMs": 18260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " самая",
+      "startMs": 18260.0,
+      "endMs": 18760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " длинная",
+      "startMs": 18760.0,
+      "endMs": 19200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сухопутная",
+      "startMs": 19200.0,
+      "endMs": 19880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " граница",
+      "startMs": 19880.0,
+      "endMs": 20360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Франции.",
+      "startMs": 20360.0,
+      "endMs": 21640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Карта",
+      "startMs": 21640.0,
+      "endMs": 22060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " одной",
+      "startMs": 22060.0,
+      "endMs": 22360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Европы",
+      "startMs": 22360.0,
+      "endMs": 23100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " скрывает",
+      "startMs": 23100.0,
+      "endMs": 23860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " разгадку.",
+      "startMs": 23860.0,
+      "endMs": 25160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Кто",
+      "startMs": 25160.0,
+      "endMs": 25520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " бы",
+      "startMs": 25520.0,
+      "endMs": 25680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " с",
+      "startMs": 25680.0,
+      "endMs": 25840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " этим",
+      "startMs": 25840.0,
+      "endMs": 25980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " поспорил?",
+      "startMs": 25980.0,
+      "endMs": 26860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Покажи",
+      "startMs": 26860.0,
+      "endMs": 27280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ему",
+      "startMs": 27280.0,
+      "endMs": 27700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " эту",
+      "startMs": 27700.0,
+      "endMs": 28120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " карту.",
+      "startMs": 28120.0,
+      "endMs": 28729.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 29.05,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

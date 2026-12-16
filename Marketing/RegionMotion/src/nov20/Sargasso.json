@@ -1,0 +1,56 @@
+{
+  "en": {
+    "pick": "CHOOSE ONE",
+    "answer": "THE ANSWER",
+    "cta": "Play more — links on the channel",
+    "pair": {
+      "title": "A sea\nwithout a coast?",
+      "hint": "Which is bounded by currents, not land?",
+      "choices": [
+        "Red Sea",
+        "Sargasso Sea",
+        "Baltic Sea"
+      ],
+      "correct": 1,
+      "answer": "B · SARGASSO SEA",
+      "explain": "The Sargasso Sea lies in the Atlantic.\nOcean currents define its boundaries.",
+      "label": "OCEAN CURRENTS"
+    }
+  },
+  "ru": {
+    "pick": "ВЫБЕРИ ОТВЕТ",
+    "answer": "ПРАВИЛЬНЫЙ ОТВЕТ",
+    "cta": "Играть дальше — ссылки на канале",
+    "pair": {
+      "title": "Море\nбез берегов?",
+      "hint": "Какое море ограничено течениями?",
+      "choices": [
+        "Красное",
+        "Саргассово",
+        "Балтийское"
+      ],
+      "correct": 1,
+      "answer": "Б · САРГАССОВО",
+      "explain": "Саргассово море — в Атлантике.\nЕго границы задают течения.",
+      "label": "ОКЕАНСКИЕ ТЕЧЕНИЯ"
+    }
+  },
+  "uk": {
+    "pick": "ОБЕРИ ВІДПОВІДЬ",
+    "answer": "ПРАВИЛЬНА ВІДПОВІДЬ",
+    "cta": "Грати далі — посилання на каналі",
+    "pair": {
+      "title": "Море\nбез берегів?",
+      "hint": "Яке море обмежене течіями?",
+      "choices": [
+        "Червоне",
+        "Саргасове",
+        "Балтійське"
+      ],
+      "correct": 1,
+      "answer": "Б · САРГАСОВЕ",
+      "explain": "Саргасове море — в Атлантиці.\nЙого межі визначають течії.",
+      "label": "ОКЕАНІЧНІ ТЕЧІЇ"
+    }
+  }
+}

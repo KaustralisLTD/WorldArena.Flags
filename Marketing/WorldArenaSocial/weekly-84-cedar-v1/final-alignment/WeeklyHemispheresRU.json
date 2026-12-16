@@ -1,0 +1,665 @@
+{
+  "id": "WeeklyHemispheresRU",
+  "source_text": "Сразу в четырёх. Какая страна находится во всех четырёх полушариях Земли? Кирибати, островное государство в Тихом океане. Его острова лежат по обе стороны экватора и сто восьмидесятого меридиана. Это две разные линии деления. Пересекаешь обе — получаешь четыре полушария. Огромный материк не нужен. Сохрани для следующего географического спора.",
+  "transcript": "Сразу! В четырех! Какая страна находится во всех четырех полушариях Земли? Кирибате, островное государство в Тихом океане. Его острова лежат по обе стороны экватора и 180 -го Меридиана. Это две разные линии деления. Пересекаешь обе, получаешь четыре полушария. Огромный материк не нужен. Сохрани для следующего географического спора. Субтитры субтитров А .Синецкая Корректор А .Егорова",
+  "word_similarity": 0.871,
+  "recognized_words": [
+    {
+      "text": "Сразу!",
+      "start": 0.0,
+      "end": 0.48,
+      "probability": 0.8014176487922668
+    },
+    {
+      "text": "В",
+      "start": 0.9,
+      "end": 0.96,
+      "probability": 0.9519573450088501
+    },
+    {
+      "text": "четырех!",
+      "start": 0.96,
+      "end": 1.52,
+      "probability": 0.8543691635131836
+    },
+    {
+      "text": "Какая",
+      "start": 1.92,
+      "end": 2.5,
+      "probability": 0.9821408987045288
+    },
+    {
+      "text": "страна",
+      "start": 2.5,
+      "end": 3.06,
+      "probability": 0.9970701932907104
+    },
+    {
+      "text": "находится",
+      "start": 3.06,
+      "end": 3.66,
+      "probability": 0.9736353754997253
+    },
+    {
+      "text": "во",
+      "start": 3.66,
+      "end": 3.94,
+      "probability": 0.9919541478157043
+    },
+    {
+      "text": "всех",
+      "start": 3.94,
+      "end": 4.24,
+      "probability": 0.9955248832702637
+    },
+    {
+      "text": "четырех",
+      "start": 4.24,
+      "end": 4.84,
+      "probability": 0.9814218680063883
+    },
+    {
+      "text": "полушариях",
+      "start": 4.84,
+      "end": 5.5,
+      "probability": 0.9454827010631561
+    },
+    {
+      "text": "Земли?",
+      "start": 5.5,
+      "end": 5.96,
+      "probability": 0.7544538676738739
+    },
+    {
+      "text": "Кирибате,",
+      "start": 6.58,
+      "end": 7.36,
+      "probability": 0.7831438779830933
+    },
+    {
+      "text": "островное",
+      "start": 7.84,
+      "end": 8.46,
+      "probability": 0.9782251318295797
+    },
+    {
+      "text": "государство",
+      "start": 8.46,
+      "end": 9.2,
+      "probability": 0.9977854192256927
+    },
+    {
+      "text": "в",
+      "start": 9.2,
+      "end": 9.48,
+      "probability": 0.9013692140579224
+    },
+    {
+      "text": "Тихом",
+      "start": 9.48,
+      "end": 9.84,
+      "probability": 0.98033074537913
+    },
+    {
+      "text": "океане.",
+      "start": 9.84,
+      "end": 10.26,
+      "probability": 0.9509578943252563
+    },
+    {
+      "text": "Его",
+      "start": 10.94,
+      "end": 11.14,
+      "probability": 0.9937279224395752
+    },
+    {
+      "text": "острова",
+      "start": 11.14,
+      "end": 11.76,
+      "probability": 0.995475560426712
+    },
+    {
+      "text": "лежат",
+      "start": 11.76,
+      "end": 12.36,
+      "probability": 0.9916916489601135
+    },
+    {
+      "text": "по",
+      "start": 12.36,
+      "end": 12.54,
+      "probability": 0.9989283680915833
+    },
+    {
+      "text": "обе",
+      "start": 12.54,
+      "end": 12.8,
+      "probability": 0.9949276745319366
+    },
+    {
+      "text": "стороны",
+      "start": 12.8,
+      "end": 13.16,
+      "probability": 0.9944181442260742
+    },
+    {
+      "text": "экватора",
+      "start": 13.16,
+      "end": 13.86,
+      "probability": 0.9044847885767618
+    },
+    {
+      "text": "и",
+      "start": 13.86,
+      "end": 14.54,
+      "probability": 0.8201970458030701
+    },
+    {
+      "text": "180",
+      "start": 14.54,
+      "end": 14.92,
+      "probability": 0.8458031415939331
+    },
+    {
+      "text": "-го",
+      "start": 14.92,
+      "end": 15.6,
+      "probability": 0.8314154148101807
+    },
+    {
+      "text": "Меридиана.",
+      "start": 15.6,
+      "end": 16.12,
+      "probability": 0.774612408876419
+    },
+    {
+      "text": "Это",
+      "start": 16.84,
+      "end": 17.2,
+      "probability": 0.9751268625259399
+    },
+    {
+      "text": "две",
+      "start": 17.2,
+      "end": 17.5,
+      "probability": 0.9423400163650513
+    },
+    {
+      "text": "разные",
+      "start": 17.5,
+      "end": 17.96,
+      "probability": 0.9967575669288635
+    },
+    {
+      "text": "линии",
+      "start": 17.96,
+      "end": 18.38,
+      "probability": 0.9774330854415894
+    },
+    {
+      "text": "деления.",
+      "start": 18.38,
+      "end": 18.86,
+      "probability": 0.9795816540718079
+    },
+    {
+      "text": "Пересекаешь",
+      "start": 19.56,
+      "end": 20.3,
+      "probability": 0.9923250675201416
+    },
+    {
+      "text": "обе,",
+      "start": 20.3,
+      "end": 20.74,
+      "probability": 0.9817464649677277
+    },
+    {
+      "text": "получаешь",
+      "start": 21.16,
+      "end": 21.74,
+      "probability": 0.9862311780452728
+    },
+    {
+      "text": "четыре",
+      "start": 21.74,
+      "end": 22.24,
+      "probability": 0.980036586523056
+    },
+    {
+      "text": "полушария.",
+      "start": 22.24,
+      "end": 22.86,
+      "probability": 0.970741868019104
+    },
+    {
+      "text": "Огромный",
+      "start": 23.5,
+      "end": 24.12,
+      "probability": 0.929997518658638
+    },
+    {
+      "text": "материк",
+      "start": 24.12,
+      "end": 24.56,
+      "probability": 0.9912564754486084
+    },
+    {
+      "text": "не",
+      "start": 24.56,
+      "end": 25.0,
+      "probability": 0.6502350568771362
+    },
+    {
+      "text": "нужен.",
+      "start": 25.0,
+      "end": 25.28,
+      "probability": 0.999536395072937
+    },
+    {
+      "text": "Сохрани",
+      "start": 25.88,
+      "end": 26.44,
+      "probability": 0.9632397592067719
+    },
+    {
+      "text": "для",
+      "start": 26.44,
+      "end": 26.76,
+      "probability": 0.9869267344474792
+    },
+    {
+      "text": "следующего",
+      "start": 26.76,
+      "end": 27.44,
+      "probability": 0.9969623386859894
+    },
+    {
+      "text": "географического",
+      "start": 27.44,
+      "end": 28.2,
+      "probability": 0.9939125031232834
+    },
+    {
+      "text": "спора.",
+      "start": 28.2,
+      "end": 28.64,
+      "probability": 0.9873723983764648
+    },
+    {
+      "text": "Субтитры",
+      "start": 28.64,
+      "end": 28.64,
+      "probability": 0.6129936069250107
+    },
+    {
+      "text": "субтитров",
+      "start": 28.64,
+      "end": 28.64,
+      "probability": 0.7341390073299408
+    },
+    {
+      "text": "А",
+      "start": 28.64,
+      "end": 28.64,
+      "probability": 0.10577347874641418
+    },
+    {
+      "text": ".Синецкая",
+      "start": 28.64,
+      "end": 28.68,
+      "probability": 0.6309722483158111
+    },
+    {
+      "text": "Корректор",
+      "start": 28.68,
+      "end": 28.8,
+      "probability": 0.8111689885457357
+    },
+    {
+      "text": "А",
+      "start": 28.8,
+      "end": 29.08,
+      "probability": 0.6150985956192017
+    },
+    {
+      "text": ".Егорова",
+      "start": 29.08,
+      "end": 29.08,
+      "probability": 0.9093042969703674
+    }
+  ],
+  "captions": [
+    {
+      "text": "Сразу",
+      "startMs": 0.0,
+      "endMs": 900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 900.0,
+      "endMs": 960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " четырёх.",
+      "startMs": 960.0,
+      "endMs": 1920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Какая",
+      "startMs": 1920.0,
+      "endMs": 2500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " страна",
+      "startMs": 2500.0,
+      "endMs": 3060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " находится",
+      "startMs": 3060.0,
+      "endMs": 3660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " во",
+      "startMs": 3660.0,
+      "endMs": 3940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " всех",
+      "startMs": 3940.0,
+      "endMs": 4240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " четырёх",
+      "startMs": 4240.0,
+      "endMs": 4840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " полушариях",
+      "startMs": 4840.0,
+      "endMs": 5500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Земли?",
+      "startMs": 5500.0,
+      "endMs": 6580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Кирибати,",
+      "startMs": 6580.0,
+      "endMs": 7840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " островное",
+      "startMs": 7840.0,
+      "endMs": 8460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " государство",
+      "startMs": 8460.0,
+      "endMs": 9200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 9200.0,
+      "endMs": 9480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Тихом",
+      "startMs": 9480.0,
+      "endMs": 9840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " океане.",
+      "startMs": 9840.0,
+      "endMs": 10940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Его",
+      "startMs": 10940.0,
+      "endMs": 11140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " острова",
+      "startMs": 11140.0,
+      "endMs": 11760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " лежат",
+      "startMs": 11760.0,
+      "endMs": 12360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " по",
+      "startMs": 12360.0,
+      "endMs": 12540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " обе",
+      "startMs": 12540.0,
+      "endMs": 12800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " стороны",
+      "startMs": 12800.0,
+      "endMs": 13160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " экватора",
+      "startMs": 13160.0,
+      "endMs": 13860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 13860.0,
+      "endMs": 14540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сто",
+      "startMs": 14540.0,
+      "endMs": 15070.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " восьмидесятого",
+      "startMs": 15070.0,
+      "endMs": 15600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " меридиана.",
+      "startMs": 15600.0,
+      "endMs": 16840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Это",
+      "startMs": 16840.0,
+      "endMs": 17200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " две",
+      "startMs": 17200.0,
+      "endMs": 17500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " разные",
+      "startMs": 17500.0,
+      "endMs": 17960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " линии",
+      "startMs": 17960.0,
+      "endMs": 18380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " деления.",
+      "startMs": 18380.0,
+      "endMs": 19560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Пересекаешь",
+      "startMs": 19560.0,
+      "endMs": 20300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " обе",
+      "startMs": 20300.0,
+      "endMs": 21160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " получаешь",
+      "startMs": 21160.0,
+      "endMs": 21740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " четыре",
+      "startMs": 21740.0,
+      "endMs": 22240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " полушария.",
+      "startMs": 22240.0,
+      "endMs": 23500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Огромный",
+      "startMs": 23500.0,
+      "endMs": 24120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " материк",
+      "startMs": 24120.0,
+      "endMs": 24560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 24560.0,
+      "endMs": 25000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " нужен.",
+      "startMs": 25000.0,
+      "endMs": 25880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Сохрани",
+      "startMs": 25880.0,
+      "endMs": 26440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " для",
+      "startMs": 26440.0,
+      "endMs": 26760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " следующего",
+      "startMs": 26760.0,
+      "endMs": 27440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " географического",
+      "startMs": 27440.0,
+      "endMs": 28200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " спора.",
+      "startMs": 28200.0,
+      "endMs": 29100.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 29.1,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

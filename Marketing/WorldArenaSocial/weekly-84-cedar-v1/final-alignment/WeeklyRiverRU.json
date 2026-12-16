@@ -1,0 +1,610 @@
+{
+  "id": "WeeklyRiverRU",
+  "source_text": "Дважды через ноль. Эта река пересекает экватор один раз или два? Дважды. Это речная система Конго. Большая дуга уходит из южного полушария в северное, затем возвращается на юг перед Атлантикой. Экватор — линия широты, а не преграда для воды. Река спокойно пересекает его повторно. Нашёл оба пересечения?",
+  "transcript": "Дважды через ноль. Эта река пересекает экватор один раз или два. Дважды. Эта речная система конга. Большая дуга уходит из южного полушария в северное, затем возвращается на юг перед Атлантикой. Экватор линия широты, а не преграда для воды. Река спокойно пересекает его повторно. Нашел оба пересечения.",
+  "word_similarity": 0.957,
+  "recognized_words": [
+    {
+      "text": "Дважды",
+      "start": 0.0,
+      "end": 0.74,
+      "probability": 0.8658979535102844
+    },
+    {
+      "text": "через",
+      "start": 0.74,
+      "end": 1.08,
+      "probability": 0.7453737854957581
+    },
+    {
+      "text": "ноль.",
+      "start": 1.08,
+      "end": 1.58,
+      "probability": 0.9505721926689148
+    },
+    {
+      "text": "Эта",
+      "start": 2.26,
+      "end": 2.52,
+      "probability": 0.9376343786716461
+    },
+    {
+      "text": "река",
+      "start": 2.52,
+      "end": 2.9,
+      "probability": 0.987860381603241
+    },
+    {
+      "text": "пересекает",
+      "start": 2.9,
+      "end": 3.62,
+      "probability": 0.9945672452449799
+    },
+    {
+      "text": "экватор",
+      "start": 3.62,
+      "end": 4.14,
+      "probability": 0.9107812643051147
+    },
+    {
+      "text": "один",
+      "start": 4.14,
+      "end": 4.52,
+      "probability": 0.9888217449188232
+    },
+    {
+      "text": "раз",
+      "start": 4.52,
+      "end": 4.84,
+      "probability": 0.9984925985336304
+    },
+    {
+      "text": "или",
+      "start": 4.84,
+      "end": 5.1,
+      "probability": 0.9857248067855835
+    },
+    {
+      "text": "два.",
+      "start": 5.1,
+      "end": 5.4,
+      "probability": 0.9969872832298279
+    },
+    {
+      "text": "Дважды.",
+      "start": 6.04,
+      "end": 6.6,
+      "probability": 0.9872100204229355
+    },
+    {
+      "text": "Эта",
+      "start": 7.22,
+      "end": 7.54,
+      "probability": 0.8771879971027374
+    },
+    {
+      "text": "речная",
+      "start": 7.54,
+      "end": 7.94,
+      "probability": 0.9719179471333822
+    },
+    {
+      "text": "система",
+      "start": 7.94,
+      "end": 8.28,
+      "probability": 0.9986112117767334
+    },
+    {
+      "text": "конга.",
+      "start": 8.28,
+      "end": 8.92,
+      "probability": 0.6263781189918518
+    },
+    {
+      "text": "Большая",
+      "start": 9.66,
+      "end": 10.22,
+      "probability": 0.9916115800539652
+    },
+    {
+      "text": "дуга",
+      "start": 10.22,
+      "end": 10.58,
+      "probability": 0.9359080592791239
+    },
+    {
+      "text": "уходит",
+      "start": 10.58,
+      "end": 11.26,
+      "probability": 0.9977794885635376
+    },
+    {
+      "text": "из",
+      "start": 11.26,
+      "end": 11.5,
+      "probability": 0.9990311861038208
+    },
+    {
+      "text": "южного",
+      "start": 11.5,
+      "end": 11.88,
+      "probability": 0.9216269453366598
+    },
+    {
+      "text": "полушария",
+      "start": 11.88,
+      "end": 12.54,
+      "probability": 0.9669943153858185
+    },
+    {
+      "text": "в",
+      "start": 12.54,
+      "end": 12.66,
+      "probability": 0.9892709255218506
+    },
+    {
+      "text": "северное,",
+      "start": 12.66,
+      "end": 13.16,
+      "probability": 0.9112961739301682
+    },
+    {
+      "text": "затем",
+      "start": 13.6,
+      "end": 13.94,
+      "probability": 0.994921863079071
+    },
+    {
+      "text": "возвращается",
+      "start": 13.94,
+      "end": 14.78,
+      "probability": 0.9984751343727112
+    },
+    {
+      "text": "на",
+      "start": 14.78,
+      "end": 14.96,
+      "probability": 0.9987756609916687
+    },
+    {
+      "text": "юг",
+      "start": 14.96,
+      "end": 15.22,
+      "probability": 0.9817714095115662
+    },
+    {
+      "text": "перед",
+      "start": 15.22,
+      "end": 15.62,
+      "probability": 0.9964815378189087
+    },
+    {
+      "text": "Атлантикой.",
+      "start": 15.62,
+      "end": 16.26,
+      "probability": 0.9081355333328247
+    },
+    {
+      "text": "Экватор",
+      "start": 16.8,
+      "end": 17.42,
+      "probability": 0.9684463143348694
+    },
+    {
+      "text": "линия",
+      "start": 17.72,
+      "end": 17.96,
+      "probability": 0.9838144977887472
+    },
+    {
+      "text": "широты,",
+      "start": 17.96,
+      "end": 18.42,
+      "probability": 0.9357542395591736
+    },
+    {
+      "text": "а",
+      "start": 18.86,
+      "end": 18.9,
+      "probability": 0.992953360080719
+    },
+    {
+      "text": "не",
+      "start": 18.9,
+      "end": 18.98,
+      "probability": 0.9964025020599365
+    },
+    {
+      "text": "преграда",
+      "start": 18.98,
+      "end": 19.44,
+      "probability": 0.9684636145830154
+    },
+    {
+      "text": "для",
+      "start": 19.44,
+      "end": 19.58,
+      "probability": 0.9891069531440735
+    },
+    {
+      "text": "воды.",
+      "start": 19.58,
+      "end": 19.82,
+      "probability": 0.9995680451393127
+    },
+    {
+      "text": "Река",
+      "start": 20.54,
+      "end": 20.88,
+      "probability": 0.9741663038730621
+    },
+    {
+      "text": "спокойно",
+      "start": 20.88,
+      "end": 21.52,
+      "probability": 0.996619313955307
+    },
+    {
+      "text": "пересекает",
+      "start": 21.52,
+      "end": 22.1,
+      "probability": 0.9989664703607559
+    },
+    {
+      "text": "его",
+      "start": 22.1,
+      "end": 22.34,
+      "probability": 0.9984747767448425
+    },
+    {
+      "text": "повторно.",
+      "start": 22.34,
+      "end": 23.16,
+      "probability": 0.9642140865325928
+    },
+    {
+      "text": "Нашел",
+      "start": 23.86,
+      "end": 24.32,
+      "probability": 0.9292782545089722
+    },
+    {
+      "text": "оба",
+      "start": 24.32,
+      "end": 24.64,
+      "probability": 0.9402544796466827
+    },
+    {
+      "text": "пересечения.",
+      "start": 24.64,
+      "end": 25.24,
+      "probability": 0.9854622185230255
+    }
+  ],
+  "captions": [
+    {
+      "text": "Дважды",
+      "startMs": 0.0,
+      "endMs": 740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " через",
+      "startMs": 740.0,
+      "endMs": 1080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ноль.",
+      "startMs": 1080.0,
+      "endMs": 2260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Эта",
+      "startMs": 2260.0,
+      "endMs": 2520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " река",
+      "startMs": 2520.0,
+      "endMs": 2900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " пересекает",
+      "startMs": 2900.0,
+      "endMs": 3620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " экватор",
+      "startMs": 3620.0,
+      "endMs": 4140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " один",
+      "startMs": 4140.0,
+      "endMs": 4520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " раз",
+      "startMs": 4520.0,
+      "endMs": 4840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " или",
+      "startMs": 4840.0,
+      "endMs": 5100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " два?",
+      "startMs": 5100.0,
+      "endMs": 6040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Дважды.",
+      "startMs": 6040.0,
+      "endMs": 7220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Это",
+      "startMs": 7220.0,
+      "endMs": 7540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " речная",
+      "startMs": 7540.0,
+      "endMs": 7940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " система",
+      "startMs": 7940.0,
+      "endMs": 8280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Конго.",
+      "startMs": 8280.0,
+      "endMs": 9660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Большая",
+      "startMs": 9660.0,
+      "endMs": 10220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " дуга",
+      "startMs": 10220.0,
+      "endMs": 10580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " уходит",
+      "startMs": 10580.0,
+      "endMs": 11260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " из",
+      "startMs": 11260.0,
+      "endMs": 11500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " южного",
+      "startMs": 11500.0,
+      "endMs": 11880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " полушария",
+      "startMs": 11880.0,
+      "endMs": 12540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 12540.0,
+      "endMs": 12660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " северное,",
+      "startMs": 12660.0,
+      "endMs": 13600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " затем",
+      "startMs": 13600.0,
+      "endMs": 13940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " возвращается",
+      "startMs": 13940.0,
+      "endMs": 14780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 14780.0,
+      "endMs": 14960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " юг",
+      "startMs": 14960.0,
+      "endMs": 15220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " перед",
+      "startMs": 15220.0,
+      "endMs": 15620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Атлантикой.",
+      "startMs": 15620.0,
+      "endMs": 16800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Экватор",
+      "startMs": 16800.0,
+      "endMs": 17720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " линия",
+      "startMs": 17720.0,
+      "endMs": 17960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " широты,",
+      "startMs": 17960.0,
+      "endMs": 18860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " а",
+      "startMs": 18860.0,
+      "endMs": 18900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 18900.0,
+      "endMs": 18980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " преграда",
+      "startMs": 18980.0,
+      "endMs": 19440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " для",
+      "startMs": 19440.0,
+      "endMs": 19580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " воды.",
+      "startMs": 19580.0,
+      "endMs": 20540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Река",
+      "startMs": 20540.0,
+      "endMs": 20880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " спокойно",
+      "startMs": 20880.0,
+      "endMs": 21520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " пересекает",
+      "startMs": 21520.0,
+      "endMs": 22100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " его",
+      "startMs": 22100.0,
+      "endMs": 22340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " повторно.",
+      "startMs": 22340.0,
+      "endMs": 23860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Нашёл",
+      "startMs": 23860.0,
+      "endMs": 24320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " оба",
+      "startMs": 24320.0,
+      "endMs": 24640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " пересечения?",
+      "startMs": 24640.0,
+      "endMs": 25500.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 25.5,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

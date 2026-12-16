@@ -1,0 +1,623 @@
+{
+  "id": "DecemberCaspianRU",
+  "source_text": "Название сбивает с толку. Что больше по площади: озеро Верхнее или Каспийское море? Здесь есть ловушка в категории. Каспий больше. Это крупнейший внутренний водоём мира. Его часто называют крупнейшим озером. Название «море» не означает прямую связь с океаном: проверь берега на карте. Какое название запутало бы друга?",
+  "transcript": "Название сбивает с толку. Что больше по площади? Озеро верхнее или Каспийское море? Здесь есть ловушка в категории. Каспий больше. Это крупнейший внутренний водоем мира. Его часто называют крупнейшим озером. Название море не означает прямую связь с океаном. Проверь берега на карте. Какое название запутало бы друга?",
+  "word_similarity": 1.0,
+  "recognized_words": [
+    {
+      "text": "Название",
+      "start": 0.0,
+      "end": 1.06,
+      "probability": 0.9511044919490814
+    },
+    {
+      "text": "сбивает",
+      "start": 1.06,
+      "end": 1.54,
+      "probability": 0.9840409755706787
+    },
+    {
+      "text": "с",
+      "start": 1.54,
+      "end": 1.78,
+      "probability": 0.5914883613586426
+    },
+    {
+      "text": "толку.",
+      "start": 1.78,
+      "end": 2.08,
+      "probability": 0.97646364569664
+    },
+    {
+      "text": "Что",
+      "start": 2.68,
+      "end": 3.02,
+      "probability": 0.9346854090690613
+    },
+    {
+      "text": "больше",
+      "start": 3.02,
+      "end": 3.34,
+      "probability": 0.9962546825408936
+    },
+    {
+      "text": "по",
+      "start": 3.34,
+      "end": 3.54,
+      "probability": 0.9899964332580566
+    },
+    {
+      "text": "площади?",
+      "start": 3.54,
+      "end": 4.04,
+      "probability": 0.9912453293800354
+    },
+    {
+      "text": "Озеро",
+      "start": 4.6,
+      "end": 4.96,
+      "probability": 0.9487767020861307
+    },
+    {
+      "text": "верхнее",
+      "start": 4.96,
+      "end": 5.5,
+      "probability": 0.6342198103666306
+    },
+    {
+      "text": "или",
+      "start": 5.5,
+      "end": 6.04,
+      "probability": 0.6417173743247986
+    },
+    {
+      "text": "Каспийское",
+      "start": 6.04,
+      "end": 6.7,
+      "probability": 0.9233381748199463
+    },
+    {
+      "text": "море?",
+      "start": 6.7,
+      "end": 7.06,
+      "probability": 0.9987618029117584
+    },
+    {
+      "text": "Здесь",
+      "start": 7.7,
+      "end": 8.02,
+      "probability": 0.9875707626342773
+    },
+    {
+      "text": "есть",
+      "start": 8.02,
+      "end": 8.38,
+      "probability": 0.9968718886375427
+    },
+    {
+      "text": "ловушка",
+      "start": 8.38,
+      "end": 8.84,
+      "probability": 0.979529062906901
+    },
+    {
+      "text": "в",
+      "start": 8.84,
+      "end": 8.94,
+      "probability": 0.9972729086875916
+    },
+    {
+      "text": "категории.",
+      "start": 8.94,
+      "end": 9.5,
+      "probability": 0.9887756407260895
+    },
+    {
+      "text": "Каспий",
+      "start": 10.02,
+      "end": 10.56,
+      "probability": 0.9692932516336441
+    },
+    {
+      "text": "больше.",
+      "start": 10.56,
+      "end": 10.96,
+      "probability": 0.8371295928955078
+    },
+    {
+      "text": "Это",
+      "start": 11.46,
+      "end": 11.76,
+      "probability": 0.9871676564216614
+    },
+    {
+      "text": "крупнейший",
+      "start": 11.76,
+      "end": 12.48,
+      "probability": 0.9871538877487183
+    },
+    {
+      "text": "внутренний",
+      "start": 12.48,
+      "end": 13.02,
+      "probability": 0.9949615001678467
+    },
+    {
+      "text": "водоем",
+      "start": 13.02,
+      "end": 13.46,
+      "probability": 0.7516569991906484
+    },
+    {
+      "text": "мира.",
+      "start": 13.46,
+      "end": 13.74,
+      "probability": 0.9813516736030579
+    },
+    {
+      "text": "Его",
+      "start": 14.58,
+      "end": 14.74,
+      "probability": 0.9931935667991638
+    },
+    {
+      "text": "часто",
+      "start": 14.74,
+      "end": 15.1,
+      "probability": 0.9985632300376892
+    },
+    {
+      "text": "называют",
+      "start": 15.1,
+      "end": 15.64,
+      "probability": 0.9991239011287689
+    },
+    {
+      "text": "крупнейшим",
+      "start": 15.64,
+      "end": 16.28,
+      "probability": 0.8144706264138222
+    },
+    {
+      "text": "озером.",
+      "start": 16.28,
+      "end": 16.72,
+      "probability": 0.9790869057178497
+    },
+    {
+      "text": "Название",
+      "start": 17.54,
+      "end": 17.98,
+      "probability": 0.9949115216732025
+    },
+    {
+      "text": "море",
+      "start": 17.98,
+      "end": 18.46,
+      "probability": 0.9087608158588409
+    },
+    {
+      "text": "не",
+      "start": 18.46,
+      "end": 18.96,
+      "probability": 0.9831280708312988
+    },
+    {
+      "text": "означает",
+      "start": 18.96,
+      "end": 19.46,
+      "probability": 0.9980630874633789
+    },
+    {
+      "text": "прямую",
+      "start": 19.46,
+      "end": 19.94,
+      "probability": 0.9848836660385132
+    },
+    {
+      "text": "связь",
+      "start": 19.94,
+      "end": 20.3,
+      "probability": 0.9795324206352234
+    },
+    {
+      "text": "с",
+      "start": 20.3,
+      "end": 20.4,
+      "probability": 0.9986271858215332
+    },
+    {
+      "text": "океаном.",
+      "start": 20.4,
+      "end": 20.86,
+      "probability": 0.9933652728796005
+    },
+    {
+      "text": "Проверь",
+      "start": 21.44,
+      "end": 21.84,
+      "probability": 0.9861311515172323
+    },
+    {
+      "text": "берега",
+      "start": 21.84,
+      "end": 22.28,
+      "probability": 0.9806033174196879
+    },
+    {
+      "text": "на",
+      "start": 22.28,
+      "end": 22.4,
+      "probability": 0.9961636066436768
+    },
+    {
+      "text": "карте.",
+      "start": 22.4,
+      "end": 22.78,
+      "probability": 0.9829503297805786
+    },
+    {
+      "text": "Какое",
+      "start": 23.6,
+      "end": 24.0,
+      "probability": 0.9944242537021637
+    },
+    {
+      "text": "название",
+      "start": 24.0,
+      "end": 24.54,
+      "probability": 0.9978813529014587
+    },
+    {
+      "text": "запутало",
+      "start": 24.54,
+      "end": 25.04,
+      "probability": 0.9693203369776408
+    },
+    {
+      "text": "бы",
+      "start": 25.04,
+      "end": 25.18,
+      "probability": 0.9574085474014282
+    },
+    {
+      "text": "друга?",
+      "start": 25.18,
+      "end": 25.4,
+      "probability": 0.9876542687416077
+    }
+  ],
+  "captions": [
+    {
+      "text": "Название",
+      "startMs": 0.0,
+      "endMs": 1060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сбивает",
+      "startMs": 1060.0,
+      "endMs": 1540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " с",
+      "startMs": 1540.0,
+      "endMs": 1780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " толку.",
+      "startMs": 1780.0,
+      "endMs": 2680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Что",
+      "startMs": 2680.0,
+      "endMs": 3020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " больше",
+      "startMs": 3020.0,
+      "endMs": 3340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " по",
+      "startMs": 3340.0,
+      "endMs": 3540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " площади:",
+      "startMs": 3540.0,
+      "endMs": 4600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " озеро",
+      "startMs": 4600.0,
+      "endMs": 4960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Верхнее",
+      "startMs": 4960.0,
+      "endMs": 5500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " или",
+      "startMs": 5500.0,
+      "endMs": 6040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Каспийское",
+      "startMs": 6040.0,
+      "endMs": 6700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " море?",
+      "startMs": 6700.0,
+      "endMs": 7700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Здесь",
+      "startMs": 7700.0,
+      "endMs": 8020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " есть",
+      "startMs": 8020.0,
+      "endMs": 8380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ловушка",
+      "startMs": 8380.0,
+      "endMs": 8840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 8840.0,
+      "endMs": 8940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " категории.",
+      "startMs": 8940.0,
+      "endMs": 10020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Каспий",
+      "startMs": 10020.0,
+      "endMs": 10560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " больше.",
+      "startMs": 10560.0,
+      "endMs": 11460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Это",
+      "startMs": 11460.0,
+      "endMs": 11760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " крупнейший",
+      "startMs": 11760.0,
+      "endMs": 12480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " внутренний",
+      "startMs": 12480.0,
+      "endMs": 13020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " водоём",
+      "startMs": 13020.0,
+      "endMs": 13460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " мира.",
+      "startMs": 13460.0,
+      "endMs": 14580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Его",
+      "startMs": 14580.0,
+      "endMs": 14740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " часто",
+      "startMs": 14740.0,
+      "endMs": 15100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " называют",
+      "startMs": 15100.0,
+      "endMs": 15640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " крупнейшим",
+      "startMs": 15640.0,
+      "endMs": 16280.000000000002,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " озером.",
+      "startMs": 16280.000000000002,
+      "endMs": 17540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Название",
+      "startMs": 17540.0,
+      "endMs": 17980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " «море»",
+      "startMs": 17980.0,
+      "endMs": 18460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 18460.0,
+      "endMs": 18960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " означает",
+      "startMs": 18960.0,
+      "endMs": 19460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " прямую",
+      "startMs": 19460.0,
+      "endMs": 19940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " связь",
+      "startMs": 19940.0,
+      "endMs": 20300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " с",
+      "startMs": 20300.0,
+      "endMs": 20400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " океаном:",
+      "startMs": 20400.0,
+      "endMs": 21440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " проверь",
+      "startMs": 21440.0,
+      "endMs": 21840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " берега",
+      "startMs": 21840.0,
+      "endMs": 22280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 22280.0,
+      "endMs": 22400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " карте.",
+      "startMs": 22400.0,
+      "endMs": 23600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Какое",
+      "startMs": 23600.0,
+      "endMs": 24000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " название",
+      "startMs": 24000.0,
+      "endMs": 24540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " запутало",
+      "startMs": 24540.0,
+      "endMs": 25040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " бы",
+      "startMs": 25040.0,
+      "endMs": 25180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " друга?",
+      "startMs": 25180.0,
+      "endMs": 26050.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 26.05,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

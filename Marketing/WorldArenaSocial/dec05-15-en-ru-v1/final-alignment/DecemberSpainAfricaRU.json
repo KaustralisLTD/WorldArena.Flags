@@ -1,0 +1,585 @@
+{
+  "id": "DecemberSpainAfricaRU",
+  "source_text": "У Испании есть граница в Африке. Какие два испанских города соприкасаются с Марокко? Канарские острова здесь не помогут. Сеута и Мелилья. Оба расположены на североафриканском побережье и имеют сухопутную границу с Марокко. В этом вопросе решает именно слово «сухопутная», а не расстояние на карте.",
+  "transcript": "У Испании есть граница в Африке. Какие два испанских города соприкасаются Сморокко? Канарские острова здесь не помогут. Сеута и Мелилья, оба расположены на северо -африканском побережье, и имеют сухопутную границу Сморокко. В этом вопросе решает именно слово «сухопутная», а не расстояние на карте.",
+  "word_similarity": 0.897,
+  "recognized_words": [
+    {
+      "text": "У",
+      "start": 0.0,
+      "end": 0.7,
+      "probability": 0.31803053617477417
+    },
+    {
+      "text": "Испании",
+      "start": 0.7,
+      "end": 1.22,
+      "probability": 0.9623973170916239
+    },
+    {
+      "text": "есть",
+      "start": 1.22,
+      "end": 1.62,
+      "probability": 0.9970805048942566
+    },
+    {
+      "text": "граница",
+      "start": 1.62,
+      "end": 2.22,
+      "probability": 0.9769626061121622
+    },
+    {
+      "text": "в",
+      "start": 2.22,
+      "end": 2.42,
+      "probability": 0.9825537800788879
+    },
+    {
+      "text": "Африке.",
+      "start": 2.42,
+      "end": 2.74,
+      "probability": 0.986374095082283
+    },
+    {
+      "text": "Какие",
+      "start": 3.8,
+      "end": 4.22,
+      "probability": 0.9593787491321564
+    },
+    {
+      "text": "два",
+      "start": 4.22,
+      "end": 4.54,
+      "probability": 0.964168906211853
+    },
+    {
+      "text": "испанских",
+      "start": 4.54,
+      "end": 5.12,
+      "probability": 0.9286282857259115
+    },
+    {
+      "text": "города",
+      "start": 5.12,
+      "end": 5.6,
+      "probability": 0.9974064230918884
+    },
+    {
+      "text": "соприкасаются",
+      "start": 5.6,
+      "end": 6.62,
+      "probability": 0.9868510484695434
+    },
+    {
+      "text": "Сморокко?",
+      "start": 6.62,
+      "end": 7.26,
+      "probability": 0.7563169062137604
+    },
+    {
+      "text": "Канарские",
+      "start": 8.0,
+      "end": 8.74,
+      "probability": 0.9358742088079453
+    },
+    {
+      "text": "острова",
+      "start": 8.74,
+      "end": 9.16,
+      "probability": 0.9969761073589325
+    },
+    {
+      "text": "здесь",
+      "start": 9.16,
+      "end": 9.46,
+      "probability": 0.9968666434288025
+    },
+    {
+      "text": "не",
+      "start": 9.46,
+      "end": 9.68,
+      "probability": 0.9949896931648254
+    },
+    {
+      "text": "помогут.",
+      "start": 9.68,
+      "end": 10.18,
+      "probability": 0.993157148361206
+    },
+    {
+      "text": "Сеута",
+      "start": 10.88,
+      "end": 11.5,
+      "probability": 0.8325518071651459
+    },
+    {
+      "text": "и",
+      "start": 11.5,
+      "end": 11.68,
+      "probability": 0.9939274787902832
+    },
+    {
+      "text": "Мелилья,",
+      "start": 11.68,
+      "end": 12.28,
+      "probability": 0.8672119975090027
+    },
+    {
+      "text": "оба",
+      "start": 12.84,
+      "end": 13.22,
+      "probability": 0.9857544302940369
+    },
+    {
+      "text": "расположены",
+      "start": 13.22,
+      "end": 13.86,
+      "probability": 0.9658553202946981
+    },
+    {
+      "text": "на",
+      "start": 13.86,
+      "end": 14.08,
+      "probability": 0.9976972937583923
+    },
+    {
+      "text": "северо",
+      "start": 14.08,
+      "end": 14.4,
+      "probability": 0.9530783295631409
+    },
+    {
+      "text": "-африканском",
+      "start": 14.4,
+      "end": 14.96,
+      "probability": 0.8463958203792572
+    },
+    {
+      "text": "побережье,",
+      "start": 14.96,
+      "end": 15.58,
+      "probability": 0.9964760988950729
+    },
+    {
+      "text": "и",
+      "start": 16.0,
+      "end": 16.32,
+      "probability": 0.8285898566246033
+    },
+    {
+      "text": "имеют",
+      "start": 16.32,
+      "end": 16.72,
+      "probability": 0.997279942035675
+    },
+    {
+      "text": "сухопутную",
+      "start": 16.72,
+      "end": 17.66,
+      "probability": 0.9607371091842651
+    },
+    {
+      "text": "границу",
+      "start": 17.66,
+      "end": 18.18,
+      "probability": 0.9949830770492554
+    },
+    {
+      "text": "Сморокко.",
+      "start": 18.18,
+      "end": 18.72,
+      "probability": 0.9617685794830322
+    },
+    {
+      "text": "В",
+      "start": 20.059999999999995,
+      "end": 20.479999999999997,
+      "probability": 0.9968658089637756
+    },
+    {
+      "text": "этом",
+      "start": 20.479999999999997,
+      "end": 20.639999999999993,
+      "probability": 0.9986347556114197
+    },
+    {
+      "text": "вопросе",
+      "start": 20.639999999999993,
+      "end": 21.299999999999994,
+      "probability": 0.9941752254962921
+    },
+    {
+      "text": "решает",
+      "start": 21.299999999999994,
+      "end": 21.979999999999997,
+      "probability": 0.9907682240009308
+    },
+    {
+      "text": "именно",
+      "start": 21.979999999999997,
+      "end": 22.299999999999994,
+      "probability": 0.9734557867050171
+    },
+    {
+      "text": "слово",
+      "start": 22.299999999999994,
+      "end": 22.699999999999996,
+      "probability": 0.965298056602478
+    },
+    {
+      "text": "«сухопутная»,",
+      "start": 22.699999999999996,
+      "end": 24.079999999999995,
+      "probability": 0.8186915048531124
+    },
+    {
+      "text": "а",
+      "start": 24.079999999999995,
+      "end": 24.219999999999995,
+      "probability": 0.781731128692627
+    },
+    {
+      "text": "не",
+      "start": 24.219999999999995,
+      "end": 24.379999999999995,
+      "probability": 0.9876739382743835
+    },
+    {
+      "text": "расстояние",
+      "start": 24.379999999999995,
+      "end": 25.099999999999994,
+      "probability": 0.9243026673793793
+    },
+    {
+      "text": "на",
+      "start": 25.099999999999994,
+      "end": 25.159999999999997,
+      "probability": 0.9920814037322998
+    },
+    {
+      "text": "карте.",
+      "start": 25.159999999999997,
+      "end": 25.559999999999995,
+      "probability": 0.9751766324043274
+    }
+  ],
+  "captions": [
+    {
+      "text": "У",
+      "startMs": 0.0,
+      "endMs": 700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Испании",
+      "startMs": 700.0,
+      "endMs": 1220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " есть",
+      "startMs": 1220.0,
+      "endMs": 1620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " граница",
+      "startMs": 1620.0,
+      "endMs": 2220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 2220.0,
+      "endMs": 2420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Африке.",
+      "startMs": 2420.0,
+      "endMs": 3800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Какие",
+      "startMs": 3800.0,
+      "endMs": 4220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " два",
+      "startMs": 4220.0,
+      "endMs": 4540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " испанских",
+      "startMs": 4540.0,
+      "endMs": 5120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " города",
+      "startMs": 5120.0,
+      "endMs": 5600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " соприкасаются",
+      "startMs": 5600.0,
+      "endMs": 6620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " с",
+      "startMs": 6620.0,
+      "endMs": 6939.999999999999,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Марокко?",
+      "startMs": 6939.999999999999,
+      "endMs": 8000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Канарские",
+      "startMs": 8000.0,
+      "endMs": 8740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " острова",
+      "startMs": 8740.0,
+      "endMs": 9160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " здесь",
+      "startMs": 9160.0,
+      "endMs": 9460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 9460.0,
+      "endMs": 9680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " помогут.",
+      "startMs": 9680.0,
+      "endMs": 10880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Сеута",
+      "startMs": 10880.0,
+      "endMs": 11500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 11500.0,
+      "endMs": 11680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Мелилья.",
+      "startMs": 11680.0,
+      "endMs": 12840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Оба",
+      "startMs": 12840.0,
+      "endMs": 13220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " расположены",
+      "startMs": 13220.0,
+      "endMs": 13860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 13860.0,
+      "endMs": 14080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " североафриканском",
+      "startMs": 14080.0,
+      "endMs": 14960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " побережье",
+      "startMs": 14960.0,
+      "endMs": 16000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 16000.0,
+      "endMs": 16320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " имеют",
+      "startMs": 16320.0,
+      "endMs": 16720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сухопутную",
+      "startMs": 16720.0,
+      "endMs": 17660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " границу",
+      "startMs": 17660.0,
+      "endMs": 18180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " с",
+      "startMs": 18180.0,
+      "endMs": 18450.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Марокко.",
+      "startMs": 18450.0,
+      "endMs": 20059.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " В",
+      "startMs": 20059.999999999996,
+      "endMs": 20479.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " этом",
+      "startMs": 20479.999999999996,
+      "endMs": 20639.999999999993,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вопросе",
+      "startMs": 20639.999999999993,
+      "endMs": 21299.999999999993,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " решает",
+      "startMs": 21299.999999999993,
+      "endMs": 21979.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " именно",
+      "startMs": 21979.999999999996,
+      "endMs": 22299.999999999993,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " слово",
+      "startMs": 22299.999999999993,
+      "endMs": 22699.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " «сухопутная»,",
+      "startMs": 22699.999999999996,
+      "endMs": 24079.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " а",
+      "startMs": 24079.999999999996,
+      "endMs": 24219.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 24219.999999999996,
+      "endMs": 24379.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " расстояние",
+      "startMs": 24379.999999999996,
+      "endMs": 25099.999999999993,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 25099.999999999993,
+      "endMs": 25159.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " карте.",
+      "startMs": 25159.999999999996,
+      "endMs": 25910.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 25.91,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening.",
+  "edit": {
+    "removed_sentence": "Близкий остров — уже другая подсказка: его отделяет вода.",
+    "cut_start": 19.439999999999998,
+    "cut_end": 24.380000000000003,
+    "match": 1.0,
+    "tempo": 1
+  }
+}

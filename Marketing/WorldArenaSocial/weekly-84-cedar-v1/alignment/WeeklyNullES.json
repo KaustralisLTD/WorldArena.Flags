@@ -1,0 +1,798 @@
+{
+  "id": "WeeklyNullES",
+  "source_text": "Esta isla es inventada. Latitud cero y longitud cero. ¿Qué hay justo en ese punto: tierra o agua? Agua. Lo llaman Isla Nula, pero allí no existe ninguna isla. Es el cruce del ecuador con el meridiano de Greenwich, en el Atlántico. Los errores al procesar ubicaciones pueden mandar direcciones a este punto por accidente. ¿El nombre te habría engañado?",
+  "transcript": "Esta isla es inventada. Latitud cero y longitud cero. ¿Qué hay justo en ese punto? Tierra o agua. Agua. Lo llaman isla nula, pero allí no existe ninguna isla. Es el cruce del ecuador con el meriviano de Greenwich, en el Atlántico. Los errores al procesar ubicaciones pueden de mandar direcciones a este punto por accidente. ¿El nombre te habría engañado?",
+  "word_similarity": 0.975,
+  "recognized_words": [
+    {
+      "text": "Esta",
+      "start": 0.0,
+      "end": 0.28,
+      "probability": 0.8693838119506836
+    },
+    {
+      "text": "isla",
+      "start": 0.28,
+      "end": 0.68,
+      "probability": 0.9368990361690521
+    },
+    {
+      "text": "es",
+      "start": 0.68,
+      "end": 1.02,
+      "probability": 0.945440411567688
+    },
+    {
+      "text": "inventada.",
+      "start": 1.02,
+      "end": 1.62,
+      "probability": 0.9964760541915894
+    },
+    {
+      "text": "Latitud",
+      "start": 2.26,
+      "end": 2.64,
+      "probability": 0.8634812235832214
+    },
+    {
+      "text": "cero",
+      "start": 2.64,
+      "end": 3.12,
+      "probability": 0.6476803123950958
+    },
+    {
+      "text": "y",
+      "start": 3.12,
+      "end": 3.38,
+      "probability": 0.9626801609992981
+    },
+    {
+      "text": "longitud",
+      "start": 3.38,
+      "end": 3.58,
+      "probability": 0.7543835043907166
+    },
+    {
+      "text": "cero.",
+      "start": 3.58,
+      "end": 4.24,
+      "probability": 0.9968425631523132
+    },
+    {
+      "text": "¿Qué",
+      "start": 4.74,
+      "end": 4.96,
+      "probability": 0.9617875516414642
+    },
+    {
+      "text": "hay",
+      "start": 4.96,
+      "end": 5.14,
+      "probability": 0.9980608820915222
+    },
+    {
+      "text": "justo",
+      "start": 5.14,
+      "end": 5.44,
+      "probability": 0.9985789060592651
+    },
+    {
+      "text": "en",
+      "start": 5.44,
+      "end": 5.64,
+      "probability": 0.9971373081207275
+    },
+    {
+      "text": "ese",
+      "start": 5.64,
+      "end": 5.78,
+      "probability": 0.9657882452011108
+    },
+    {
+      "text": "punto?",
+      "start": 5.78,
+      "end": 6.08,
+      "probability": 0.9991284012794495
+    },
+    {
+      "text": "Tierra",
+      "start": 6.7,
+      "end": 6.96,
+      "probability": 0.8551028966903687
+    },
+    {
+      "text": "o",
+      "start": 6.96,
+      "end": 7.46,
+      "probability": 0.8901125192642212
+    },
+    {
+      "text": "agua.",
+      "start": 7.46,
+      "end": 7.74,
+      "probability": 0.9584454894065857
+    },
+    {
+      "text": "Agua.",
+      "start": 8.38,
+      "end": 8.76,
+      "probability": 0.9361259937286377
+    },
+    {
+      "text": "Lo",
+      "start": 9.22,
+      "end": 9.42,
+      "probability": 0.918675422668457
+    },
+    {
+      "text": "llaman",
+      "start": 9.42,
+      "end": 9.72,
+      "probability": 0.9916904270648956
+    },
+    {
+      "text": "isla",
+      "start": 9.72,
+      "end": 10.2,
+      "probability": 0.8484590351581573
+    },
+    {
+      "text": "nula,",
+      "start": 10.2,
+      "end": 10.46,
+      "probability": 0.9762076735496521
+    },
+    {
+      "text": "pero",
+      "start": 10.92,
+      "end": 11.1,
+      "probability": 0.9946140646934509
+    },
+    {
+      "text": "allí",
+      "start": 11.1,
+      "end": 11.4,
+      "probability": 0.9922423362731934
+    },
+    {
+      "text": "no",
+      "start": 11.4,
+      "end": 11.74,
+      "probability": 0.9859781265258789
+    },
+    {
+      "text": "existe",
+      "start": 11.74,
+      "end": 12.12,
+      "probability": 0.9913160800933838
+    },
+    {
+      "text": "ninguna",
+      "start": 12.12,
+      "end": 12.48,
+      "probability": 0.9899139404296875
+    },
+    {
+      "text": "isla.",
+      "start": 12.48,
+      "end": 12.96,
+      "probability": 0.9991714656352997
+    },
+    {
+      "text": "Es",
+      "start": 13.5,
+      "end": 13.72,
+      "probability": 0.9817622900009155
+    },
+    {
+      "text": "el",
+      "start": 13.72,
+      "end": 13.86,
+      "probability": 0.9990684390068054
+    },
+    {
+      "text": "cruce",
+      "start": 13.86,
+      "end": 14.22,
+      "probability": 0.8763919770717621
+    },
+    {
+      "text": "del",
+      "start": 14.22,
+      "end": 14.38,
+      "probability": 0.9399234652519226
+    },
+    {
+      "text": "ecuador",
+      "start": 14.38,
+      "end": 14.76,
+      "probability": 0.8753782908121744
+    },
+    {
+      "text": "con",
+      "start": 14.76,
+      "end": 14.98,
+      "probability": 0.9948216676712036
+    },
+    {
+      "text": "el",
+      "start": 14.98,
+      "end": 15.12,
+      "probability": 0.9939841628074646
+    },
+    {
+      "text": "meriviano",
+      "start": 15.12,
+      "end": 15.6,
+      "probability": 0.8860652248064677
+    },
+    {
+      "text": "de",
+      "start": 15.6,
+      "end": 15.76,
+      "probability": 0.9941288232803345
+    },
+    {
+      "text": "Greenwich,",
+      "start": 15.76,
+      "end": 16.18,
+      "probability": 0.9663397967815399
+    },
+    {
+      "text": "en",
+      "start": 16.48,
+      "end": 16.62,
+      "probability": 0.9932509064674377
+    },
+    {
+      "text": "el",
+      "start": 16.62,
+      "end": 16.72,
+      "probability": 0.9499532580375671
+    },
+    {
+      "text": "Atlántico.",
+      "start": 16.72,
+      "end": 17.26,
+      "probability": 0.9873203635215759
+    },
+    {
+      "text": "Los",
+      "start": 17.92,
+      "end": 18.04,
+      "probability": 0.9903393387794495
+    },
+    {
+      "text": "errores",
+      "start": 18.04,
+      "end": 18.52,
+      "probability": 0.9986366331577301
+    },
+    {
+      "text": "al",
+      "start": 18.52,
+      "end": 18.64,
+      "probability": 0.9992191791534424
+    },
+    {
+      "text": "procesar",
+      "start": 18.64,
+      "end": 19.16,
+      "probability": 0.9957898557186127
+    },
+    {
+      "text": "ubicaciones",
+      "start": 19.16,
+      "end": 19.74,
+      "probability": 0.9990526835123698
+    },
+    {
+      "text": "pueden",
+      "start": 19.74,
+      "end": 20.4,
+      "probability": 0.834513247013092
+    },
+    {
+      "text": "de",
+      "start": 20.4,
+      "end": 20.52,
+      "probability": 0.2563881278038025
+    },
+    {
+      "text": "mandar",
+      "start": 20.52,
+      "end": 20.76,
+      "probability": 0.9807596802711487
+    },
+    {
+      "text": "direcciones",
+      "start": 20.76,
+      "end": 21.34,
+      "probability": 0.9942478537559509
+    },
+    {
+      "text": "a",
+      "start": 21.34,
+      "end": 21.56,
+      "probability": 0.9965393543243408
+    },
+    {
+      "text": "este",
+      "start": 21.56,
+      "end": 21.72,
+      "probability": 0.9910545945167542
+    },
+    {
+      "text": "punto",
+      "start": 21.72,
+      "end": 22.04,
+      "probability": 0.9983130693435669
+    },
+    {
+      "text": "por",
+      "start": 22.04,
+      "end": 22.28,
+      "probability": 0.9972192049026489
+    },
+    {
+      "text": "accidente.",
+      "start": 22.28,
+      "end": 22.84,
+      "probability": 0.9945220053195953
+    },
+    {
+      "text": "¿El",
+      "start": 23.28,
+      "end": 23.56,
+      "probability": 0.7755922079086304
+    },
+    {
+      "text": "nombre",
+      "start": 23.56,
+      "end": 23.86,
+      "probability": 0.9984210729598999
+    },
+    {
+      "text": "te",
+      "start": 23.86,
+      "end": 24.26,
+      "probability": 0.8756552934646606
+    },
+    {
+      "text": "habría",
+      "start": 24.26,
+      "end": 24.56,
+      "probability": 0.9977569878101349
+    },
+    {
+      "text": "engañado?",
+      "start": 24.56,
+      "end": 25.02,
+      "probability": 0.9934276739756266
+    }
+  ],
+  "captions": [
+    {
+      "text": "Esta",
+      "startMs": 0.0,
+      "endMs": 280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " isla",
+      "startMs": 280.0,
+      "endMs": 680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " es",
+      "startMs": 680.0,
+      "endMs": 1020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " inventada.",
+      "startMs": 1020.0,
+      "endMs": 2260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Latitud",
+      "startMs": 2260.0,
+      "endMs": 2640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cero",
+      "startMs": 2640.0,
+      "endMs": 3120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 3120.0,
+      "endMs": 3380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " longitud",
+      "startMs": 3380.0,
+      "endMs": 3580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cero.",
+      "startMs": 3580.0,
+      "endMs": 4740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Qué",
+      "startMs": 4740.0,
+      "endMs": 4960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " hay",
+      "startMs": 4960.0,
+      "endMs": 5140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " justo",
+      "startMs": 5140.0,
+      "endMs": 5440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 5440.0,
+      "endMs": 5640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ese",
+      "startMs": 5640.0,
+      "endMs": 5780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " punto:",
+      "startMs": 5780.0,
+      "endMs": 6700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tierra",
+      "startMs": 6700.0,
+      "endMs": 6960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " o",
+      "startMs": 6960.0,
+      "endMs": 7460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " agua?",
+      "startMs": 7460.0,
+      "endMs": 8380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Agua.",
+      "startMs": 8380.0,
+      "endMs": 9220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Lo",
+      "startMs": 9220.0,
+      "endMs": 9420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " llaman",
+      "startMs": 9420.0,
+      "endMs": 9720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Isla",
+      "startMs": 9720.0,
+      "endMs": 10200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Nula,",
+      "startMs": 10200.0,
+      "endMs": 10920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pero",
+      "startMs": 10920.0,
+      "endMs": 11100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " allí",
+      "startMs": 11100.0,
+      "endMs": 11400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " no",
+      "startMs": 11400.0,
+      "endMs": 11740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " existe",
+      "startMs": 11740.0,
+      "endMs": 12120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ninguna",
+      "startMs": 12120.0,
+      "endMs": 12480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " isla.",
+      "startMs": 12480.0,
+      "endMs": 13500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Es",
+      "startMs": 13500.0,
+      "endMs": 13720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 13720.0,
+      "endMs": 13860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cruce",
+      "startMs": 13860.0,
+      "endMs": 14220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " del",
+      "startMs": 14220.0,
+      "endMs": 14380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ecuador",
+      "startMs": 14380.0,
+      "endMs": 14760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " con",
+      "startMs": 14760.0,
+      "endMs": 14980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 14980.0,
+      "endMs": 15120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " meridiano",
+      "startMs": 15120.0,
+      "endMs": 15600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 15600.0,
+      "endMs": 15760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Greenwich,",
+      "startMs": 15760.0,
+      "endMs": 16480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 16480.0,
+      "endMs": 16620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 16620.0,
+      "endMs": 16720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Atlántico.",
+      "startMs": 16720.0,
+      "endMs": 17920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Los",
+      "startMs": 17920.0,
+      "endMs": 18040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " errores",
+      "startMs": 18040.0,
+      "endMs": 18520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " al",
+      "startMs": 18520.0,
+      "endMs": 18640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " procesar",
+      "startMs": 18640.0,
+      "endMs": 19160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ubicaciones",
+      "startMs": 19160.0,
+      "endMs": 19740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pueden",
+      "startMs": 19740.0,
+      "endMs": 20520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " mandar",
+      "startMs": 20520.0,
+      "endMs": 20760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " direcciones",
+      "startMs": 20760.0,
+      "endMs": 21340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 21340.0,
+      "endMs": 21560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " este",
+      "startMs": 21560.0,
+      "endMs": 21720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " punto",
+      "startMs": 21720.0,
+      "endMs": 22040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " por",
+      "startMs": 22040.0,
+      "endMs": 22280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " accidente.",
+      "startMs": 22280.0,
+      "endMs": 23280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿El",
+      "startMs": 23280.0,
+      "endMs": 23560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " nombre",
+      "startMs": 23560.0,
+      "endMs": 23860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " te",
+      "startMs": 23860.0,
+      "endMs": 24260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " habría",
+      "startMs": 24260.0,
+      "endMs": 24560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " engañado?",
+      "startMs": 24560.0,
+      "endMs": 25169.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 25.25,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

@@ -1,0 +1,908 @@
+{
+  "id": "WeeklyFederalEN",
+  "source_text": "Switzerland has a catch. Zurich, Geneva or Bern: where does the federal government sit? Pick carefully. Bern. The careful wording is federal city. It acts as Switzerland’s capital, but that special title matters. Zurich’s fame and Geneva’s international organisations can make both tempting answers. For the federal government and parliament, remember Bern. A famous city and a seat of government are different things. Which answer nearly caught you?",
+  "transcript": "Switzerland has a catch. Zurich, Geneva, or Bern? Where does the federal government sit? Pick carefully. Bern. The careful wording is federal city. It acts as Switzerland's capital, but that special title matters. Zurich's fame and Geneva's international organizations can make both tempting answers. For the federal government and parliament, remember Bern. A famous city and a seat of government are different things. Which answer nearly caught you? Thank you.",
+  "word_similarity": 0.971,
+  "recognized_words": [
+    {
+      "text": "Switzerland",
+      "start": 0.0,
+      "end": 0.44,
+      "probability": 0.9909153580665588
+    },
+    {
+      "text": "has",
+      "start": 0.44,
+      "end": 0.78,
+      "probability": 0.9787065386772156
+    },
+    {
+      "text": "a",
+      "start": 0.78,
+      "end": 0.92,
+      "probability": 0.9947346448898315
+    },
+    {
+      "text": "catch.",
+      "start": 0.92,
+      "end": 1.18,
+      "probability": 0.9910287261009216
+    },
+    {
+      "text": "Zurich,",
+      "start": 2.0,
+      "end": 2.44,
+      "probability": 0.964312344789505
+    },
+    {
+      "text": "Geneva,",
+      "start": 2.76,
+      "end": 2.94,
+      "probability": 0.999057948589325
+    },
+    {
+      "text": "or",
+      "start": 3.24,
+      "end": 3.28,
+      "probability": 0.9946069121360779
+    },
+    {
+      "text": "Bern?",
+      "start": 3.28,
+      "end": 3.52,
+      "probability": 0.9031223058700562
+    },
+    {
+      "text": "Where",
+      "start": 4.06,
+      "end": 4.2,
+      "probability": 0.9780521988868713
+    },
+    {
+      "text": "does",
+      "start": 4.2,
+      "end": 4.34,
+      "probability": 0.9958835244178772
+    },
+    {
+      "text": "the",
+      "start": 4.34,
+      "end": 4.48,
+      "probability": 0.9974514842033386
+    },
+    {
+      "text": "federal",
+      "start": 4.48,
+      "end": 4.66,
+      "probability": 0.9209303259849548
+    },
+    {
+      "text": "government",
+      "start": 4.66,
+      "end": 5.02,
+      "probability": 0.9978293776512146
+    },
+    {
+      "text": "sit?",
+      "start": 5.02,
+      "end": 5.28,
+      "probability": 0.9984599351882935
+    },
+    {
+      "text": "Pick",
+      "start": 6.06,
+      "end": 6.3,
+      "probability": 0.8788625597953796
+    },
+    {
+      "text": "carefully.",
+      "start": 6.3,
+      "end": 6.74,
+      "probability": 0.9955281615257263
+    },
+    {
+      "text": "Bern.",
+      "start": 7.4,
+      "end": 7.62,
+      "probability": 0.797991931438446
+    },
+    {
+      "text": "The",
+      "start": 8.28,
+      "end": 8.34,
+      "probability": 0.9947376847267151
+    },
+    {
+      "text": "careful",
+      "start": 8.34,
+      "end": 8.62,
+      "probability": 0.9928582906723022
+    },
+    {
+      "text": "wording",
+      "start": 8.62,
+      "end": 8.96,
+      "probability": 0.9856599569320679
+    },
+    {
+      "text": "is",
+      "start": 8.96,
+      "end": 9.18,
+      "probability": 0.9962785840034485
+    },
+    {
+      "text": "federal",
+      "start": 9.18,
+      "end": 9.48,
+      "probability": 0.4991046190261841
+    },
+    {
+      "text": "city.",
+      "start": 9.48,
+      "end": 9.84,
+      "probability": 0.934626042842865
+    },
+    {
+      "text": "It",
+      "start": 10.6,
+      "end": 10.72,
+      "probability": 0.9949607849121094
+    },
+    {
+      "text": "acts",
+      "start": 10.72,
+      "end": 10.94,
+      "probability": 0.9971711039543152
+    },
+    {
+      "text": "as",
+      "start": 10.94,
+      "end": 11.08,
+      "probability": 0.990790843963623
+    },
+    {
+      "text": "Switzerland's",
+      "start": 11.08,
+      "end": 11.62,
+      "probability": 0.9959255158901215
+    },
+    {
+      "text": "capital,",
+      "start": 11.62,
+      "end": 11.92,
+      "probability": 0.9722155332565308
+    },
+    {
+      "text": "but",
+      "start": 12.44,
+      "end": 12.58,
+      "probability": 0.99874347448349
+    },
+    {
+      "text": "that",
+      "start": 12.58,
+      "end": 12.7,
+      "probability": 0.9982461929321289
+    },
+    {
+      "text": "special",
+      "start": 12.7,
+      "end": 13.04,
+      "probability": 0.9682859778404236
+    },
+    {
+      "text": "title",
+      "start": 13.04,
+      "end": 13.42,
+      "probability": 0.9994663596153259
+    },
+    {
+      "text": "matters.",
+      "start": 13.42,
+      "end": 13.76,
+      "probability": 0.997412383556366
+    },
+    {
+      "text": "Zurich's",
+      "start": 14.54,
+      "end": 14.96,
+      "probability": 0.996730903784434
+    },
+    {
+      "text": "fame",
+      "start": 14.96,
+      "end": 15.22,
+      "probability": 0.9606770277023315
+    },
+    {
+      "text": "and",
+      "start": 15.22,
+      "end": 15.44,
+      "probability": 0.9274548292160034
+    },
+    {
+      "text": "Geneva's",
+      "start": 15.44,
+      "end": 15.9,
+      "probability": 0.9941123127937317
+    },
+    {
+      "text": "international",
+      "start": 15.9,
+      "end": 16.3,
+      "probability": 0.9929468035697937
+    },
+    {
+      "text": "organizations",
+      "start": 16.3,
+      "end": 16.98,
+      "probability": 0.9454232454299927
+    },
+    {
+      "text": "can",
+      "start": 16.98,
+      "end": 17.48,
+      "probability": 0.9887345433235168
+    },
+    {
+      "text": "make",
+      "start": 17.48,
+      "end": 17.64,
+      "probability": 0.9987706542015076
+    },
+    {
+      "text": "both",
+      "start": 17.64,
+      "end": 17.9,
+      "probability": 0.9983310103416443
+    },
+    {
+      "text": "tempting",
+      "start": 17.9,
+      "end": 18.32,
+      "probability": 0.9987911581993103
+    },
+    {
+      "text": "answers.",
+      "start": 18.32,
+      "end": 18.64,
+      "probability": 0.9988318085670471
+    },
+    {
+      "text": "For",
+      "start": 19.36,
+      "end": 19.54,
+      "probability": 0.9950697422027588
+    },
+    {
+      "text": "the",
+      "start": 19.54,
+      "end": 19.66,
+      "probability": 0.9974964261054993
+    },
+    {
+      "text": "federal",
+      "start": 19.66,
+      "end": 19.9,
+      "probability": 0.9894437789916992
+    },
+    {
+      "text": "government",
+      "start": 19.9,
+      "end": 20.34,
+      "probability": 0.9991165995597839
+    },
+    {
+      "text": "and",
+      "start": 20.34,
+      "end": 20.5,
+      "probability": 0.9948388934135437
+    },
+    {
+      "text": "parliament,",
+      "start": 20.5,
+      "end": 20.86,
+      "probability": 0.9254576563835144
+    },
+    {
+      "text": "remember",
+      "start": 21.38,
+      "end": 21.6,
+      "probability": 0.9957630634307861
+    },
+    {
+      "text": "Bern.",
+      "start": 21.6,
+      "end": 22.0,
+      "probability": 0.9872753620147705
+    },
+    {
+      "text": "A",
+      "start": 22.6,
+      "end": 22.7,
+      "probability": 0.993002712726593
+    },
+    {
+      "text": "famous",
+      "start": 22.7,
+      "end": 22.96,
+      "probability": 0.9986697435379028
+    },
+    {
+      "text": "city",
+      "start": 22.96,
+      "end": 23.28,
+      "probability": 0.9976919889450073
+    },
+    {
+      "text": "and",
+      "start": 23.28,
+      "end": 23.76,
+      "probability": 0.9403494000434875
+    },
+    {
+      "text": "a",
+      "start": 23.76,
+      "end": 23.88,
+      "probability": 0.9948760867118835
+    },
+    {
+      "text": "seat",
+      "start": 23.88,
+      "end": 24.02,
+      "probability": 0.984203577041626
+    },
+    {
+      "text": "of",
+      "start": 24.02,
+      "end": 24.12,
+      "probability": 0.9980035424232483
+    },
+    {
+      "text": "government",
+      "start": 24.12,
+      "end": 24.42,
+      "probability": 0.9986059069633484
+    },
+    {
+      "text": "are",
+      "start": 24.42,
+      "end": 24.84,
+      "probability": 0.9892348647117615
+    },
+    {
+      "text": "different",
+      "start": 24.84,
+      "end": 25.12,
+      "probability": 0.999173104763031
+    },
+    {
+      "text": "things.",
+      "start": 25.12,
+      "end": 25.44,
+      "probability": 0.9991191029548645
+    },
+    {
+      "text": "Which",
+      "start": 26.18,
+      "end": 26.34,
+      "probability": 0.9965919256210327
+    },
+    {
+      "text": "answer",
+      "start": 26.34,
+      "end": 26.6,
+      "probability": 0.9985746145248413
+    },
+    {
+      "text": "nearly",
+      "start": 26.6,
+      "end": 26.84,
+      "probability": 0.9942634701728821
+    },
+    {
+      "text": "caught",
+      "start": 26.84,
+      "end": 27.14,
+      "probability": 0.9975374937057495
+    },
+    {
+      "text": "you?",
+      "start": 27.14,
+      "end": 27.32,
+      "probability": 0.9981099367141724
+    },
+    {
+      "text": "Thank",
+      "start": 27.32,
+      "end": 27.32,
+      "probability": 0.25177136063575745
+    },
+    {
+      "text": "you.",
+      "start": 27.32,
+      "end": 27.38,
+      "probability": 0.9574141502380371
+    }
+  ],
+  "captions": [
+    {
+      "text": "Switzerland",
+      "startMs": 0.0,
+      "endMs": 440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " has",
+      "startMs": 440.0,
+      "endMs": 780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 780.0,
+      "endMs": 920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " catch.",
+      "startMs": 920.0,
+      "endMs": 2000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Zurich,",
+      "startMs": 2000.0,
+      "endMs": 2760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Geneva",
+      "startMs": 2760.0,
+      "endMs": 3240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " or",
+      "startMs": 3240.0,
+      "endMs": 3280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Bern:",
+      "startMs": 3280.0,
+      "endMs": 4059.9999999999995,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " where",
+      "startMs": 4059.9999999999995,
+      "endMs": 4200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " does",
+      "startMs": 4200.0,
+      "endMs": 4340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 4340.0,
+      "endMs": 4480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " federal",
+      "startMs": 4480.0,
+      "endMs": 4660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " government",
+      "startMs": 4660.0,
+      "endMs": 5020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sit?",
+      "startMs": 5020.0,
+      "endMs": 6060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Pick",
+      "startMs": 6060.0,
+      "endMs": 6300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " carefully.",
+      "startMs": 6300.0,
+      "endMs": 7400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Bern.",
+      "startMs": 7400.0,
+      "endMs": 8280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 8280.0,
+      "endMs": 8340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " careful",
+      "startMs": 8340.0,
+      "endMs": 8620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " wording",
+      "startMs": 8620.0,
+      "endMs": 8960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 8960.0,
+      "endMs": 9180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " federal",
+      "startMs": 9180.0,
+      "endMs": 9480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " city.",
+      "startMs": 9480.0,
+      "endMs": 10600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " It",
+      "startMs": 10600.0,
+      "endMs": 10720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " acts",
+      "startMs": 10720.0,
+      "endMs": 10940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " as",
+      "startMs": 10940.0,
+      "endMs": 11080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Switzerland’s",
+      "startMs": 11080.0,
+      "endMs": 11620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital,",
+      "startMs": 11620.0,
+      "endMs": 12440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " but",
+      "startMs": 12440.0,
+      "endMs": 12580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " that",
+      "startMs": 12580.0,
+      "endMs": 12700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " special",
+      "startMs": 12700.0,
+      "endMs": 13040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " title",
+      "startMs": 13040.0,
+      "endMs": 13420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " matters.",
+      "startMs": 13420.0,
+      "endMs": 14540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Zurich’s",
+      "startMs": 14540.0,
+      "endMs": 14960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " fame",
+      "startMs": 14960.0,
+      "endMs": 15220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 15220.0,
+      "endMs": 15440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Geneva’s",
+      "startMs": 15440.0,
+      "endMs": 15900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " international",
+      "startMs": 15900.0,
+      "endMs": 16300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " organisations",
+      "startMs": 16300.0,
+      "endMs": 16980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " can",
+      "startMs": 16980.0,
+      "endMs": 17480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " make",
+      "startMs": 17480.0,
+      "endMs": 17640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " both",
+      "startMs": 17640.0,
+      "endMs": 17900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tempting",
+      "startMs": 17900.0,
+      "endMs": 18320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " answers.",
+      "startMs": 18320.0,
+      "endMs": 19360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " For",
+      "startMs": 19360.0,
+      "endMs": 19540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 19540.0,
+      "endMs": 19660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " federal",
+      "startMs": 19660.0,
+      "endMs": 19900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " government",
+      "startMs": 19900.0,
+      "endMs": 20340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 20340.0,
+      "endMs": 20500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " parliament,",
+      "startMs": 20500.0,
+      "endMs": 21380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " remember",
+      "startMs": 21380.0,
+      "endMs": 21600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Bern.",
+      "startMs": 21600.0,
+      "endMs": 22600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " A",
+      "startMs": 22600.0,
+      "endMs": 22700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " famous",
+      "startMs": 22700.0,
+      "endMs": 22960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " city",
+      "startMs": 22960.0,
+      "endMs": 23280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 23280.0,
+      "endMs": 23760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 23760.0,
+      "endMs": 23880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " seat",
+      "startMs": 23880.0,
+      "endMs": 24020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 24020.0,
+      "endMs": 24120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " government",
+      "startMs": 24120.0,
+      "endMs": 24420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " are",
+      "startMs": 24420.0,
+      "endMs": 24840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " different",
+      "startMs": 24840.0,
+      "endMs": 25120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " things.",
+      "startMs": 25120.0,
+      "endMs": 26180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Which",
+      "startMs": 26180.0,
+      "endMs": 26340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " answer",
+      "startMs": 26340.0,
+      "endMs": 26600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " nearly",
+      "startMs": 26600.0,
+      "endMs": 26840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " caught",
+      "startMs": 26840.0,
+      "endMs": 27140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you?",
+      "startMs": 27140.0,
+      "endMs": 27550.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 27.55,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

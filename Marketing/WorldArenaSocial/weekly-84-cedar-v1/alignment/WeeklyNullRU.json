@@ -1,0 +1,571 @@
+{
+  "id": "WeeklyNullRU",
+  "source_text": "Этот остров выдумали. Ноль широты и ноль долготы. В этой точке суша или вода? Вода. Нулевого острова на самом деле нет. Это пересечение экватора и нулевого меридиана в Атлантике. Ошибки обработки географических данных иногда отправляют сюда совсем другие адреса. Тебя бы название обмануло?",
+  "transcript": "Этот остров, выдумали, ноль широты и ноль долготы. В этой точке суша или вода? Вода, нулевого острова на самом деле мед. Это пересечение экватора и нулевого меридиана в Атлантике. Ошибки обработки географических данных иногда отправляют сюда совсем другие адреса. Тебя бы название обмануло?",
+  "word_similarity": 0.977,
+  "recognized_words": [
+    {
+      "text": "Этот",
+      "start": 0.0,
+      "end": 0.32,
+      "probability": 0.6835930347442627
+    },
+    {
+      "text": "остров,",
+      "start": 0.32,
+      "end": 1.16,
+      "probability": 0.996100902557373
+    },
+    {
+      "text": "выдумали,",
+      "start": 1.16,
+      "end": 1.9,
+      "probability": 0.9869364500045776
+    },
+    {
+      "text": "ноль",
+      "start": 2.3,
+      "end": 2.72,
+      "probability": 0.790217399597168
+    },
+    {
+      "text": "широты",
+      "start": 2.72,
+      "end": 3.2,
+      "probability": 0.9850542843341827
+    },
+    {
+      "text": "и",
+      "start": 3.2,
+      "end": 3.6,
+      "probability": 0.9712280035018921
+    },
+    {
+      "text": "ноль",
+      "start": 3.6,
+      "end": 3.88,
+      "probability": 0.9950454533100128
+    },
+    {
+      "text": "долготы.",
+      "start": 3.88,
+      "end": 4.36,
+      "probability": 0.6646477182706197
+    },
+    {
+      "text": "В",
+      "start": 4.96,
+      "end": 5.22,
+      "probability": 0.9882882237434387
+    },
+    {
+      "text": "этой",
+      "start": 5.22,
+      "end": 5.42,
+      "probability": 0.9997175335884094
+    },
+    {
+      "text": "точке",
+      "start": 5.42,
+      "end": 5.84,
+      "probability": 0.9969679713249207
+    },
+    {
+      "text": "суша",
+      "start": 5.84,
+      "end": 6.64,
+      "probability": 0.8101284007231394
+    },
+    {
+      "text": "или",
+      "start": 6.64,
+      "end": 6.82,
+      "probability": 0.9440110921859741
+    },
+    {
+      "text": "вода?",
+      "start": 6.82,
+      "end": 7.4,
+      "probability": 0.9931485056877136
+    },
+    {
+      "text": "Вода,",
+      "start": 7.72,
+      "end": 8.14,
+      "probability": 0.9664324522018433
+    },
+    {
+      "text": "нулевого",
+      "start": 8.74,
+      "end": 9.3,
+      "probability": 0.9851797819137573
+    },
+    {
+      "text": "острова",
+      "start": 9.3,
+      "end": 9.82,
+      "probability": 0.992743730545044
+    },
+    {
+      "text": "на",
+      "start": 9.82,
+      "end": 10.24,
+      "probability": 0.8501425385475159
+    },
+    {
+      "text": "самом",
+      "start": 10.24,
+      "end": 10.6,
+      "probability": 0.9998289346694946
+    },
+    {
+      "text": "деле",
+      "start": 10.6,
+      "end": 10.9,
+      "probability": 0.9996143579483032
+    },
+    {
+      "text": "мед.",
+      "start": 10.9,
+      "end": 11.22,
+      "probability": 0.37265825271606445
+    },
+    {
+      "text": "Это",
+      "start": 11.8,
+      "end": 12.1,
+      "probability": 0.9909611344337463
+    },
+    {
+      "text": "пересечение",
+      "start": 12.1,
+      "end": 12.78,
+      "probability": 0.8210200766722361
+    },
+    {
+      "text": "экватора",
+      "start": 12.78,
+      "end": 13.6,
+      "probability": 0.9623202880223592
+    },
+    {
+      "text": "и",
+      "start": 13.6,
+      "end": 14.0,
+      "probability": 0.9894542694091797
+    },
+    {
+      "text": "нулевого",
+      "start": 14.0,
+      "end": 14.52,
+      "probability": 0.9974396377801895
+    },
+    {
+      "text": "меридиана",
+      "start": 14.52,
+      "end": 15.08,
+      "probability": 0.928928554058075
+    },
+    {
+      "text": "в",
+      "start": 15.08,
+      "end": 15.48,
+      "probability": 0.9895484447479248
+    },
+    {
+      "text": "Атлантике.",
+      "start": 15.48,
+      "end": 16.14,
+      "probability": 0.9315980553627015
+    },
+    {
+      "text": "Ошибки",
+      "start": 16.64,
+      "end": 17.12,
+      "probability": 0.9824285308519999
+    },
+    {
+      "text": "обработки",
+      "start": 17.12,
+      "end": 17.7,
+      "probability": 0.9840358098347982
+    },
+    {
+      "text": "географических",
+      "start": 17.7,
+      "end": 18.46,
+      "probability": 0.9942361265420914
+    },
+    {
+      "text": "данных",
+      "start": 18.46,
+      "end": 19.0,
+      "probability": 0.9974662959575653
+    },
+    {
+      "text": "иногда",
+      "start": 19.0,
+      "end": 19.54,
+      "probability": 0.9898552894592285
+    },
+    {
+      "text": "отправляют",
+      "start": 19.54,
+      "end": 20.7,
+      "probability": 0.9949508508046468
+    },
+    {
+      "text": "сюда",
+      "start": 20.7,
+      "end": 20.96,
+      "probability": 0.9957008957862854
+    },
+    {
+      "text": "совсем",
+      "start": 20.96,
+      "end": 21.58,
+      "probability": 0.9834328889846802
+    },
+    {
+      "text": "другие",
+      "start": 21.58,
+      "end": 22.1,
+      "probability": 0.9977237582206726
+    },
+    {
+      "text": "адреса.",
+      "start": 22.1,
+      "end": 22.72,
+      "probability": 0.9956498295068741
+    },
+    {
+      "text": "Тебя",
+      "start": 23.24,
+      "end": 23.66,
+      "probability": 0.9697728951772054
+    },
+    {
+      "text": "бы",
+      "start": 23.66,
+      "end": 23.76,
+      "probability": 0.9842945337295532
+    },
+    {
+      "text": "название",
+      "start": 23.76,
+      "end": 24.3,
+      "probability": 0.9900607168674469
+    },
+    {
+      "text": "обмануло?",
+      "start": 24.3,
+      "end": 24.92,
+      "probability": 0.9721597582101822
+    }
+  ],
+  "captions": [
+    {
+      "text": "Этот",
+      "startMs": 0.0,
+      "endMs": 320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " остров",
+      "startMs": 320.0,
+      "endMs": 1160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " выдумали.",
+      "startMs": 1160.0,
+      "endMs": 2300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ноль",
+      "startMs": 2300.0,
+      "endMs": 2720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " широты",
+      "startMs": 2720.0,
+      "endMs": 3200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 3200.0,
+      "endMs": 3600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ноль",
+      "startMs": 3600.0,
+      "endMs": 3880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " долготы.",
+      "startMs": 3880.0,
+      "endMs": 4960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " В",
+      "startMs": 4960.0,
+      "endMs": 5220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " этой",
+      "startMs": 5220.0,
+      "endMs": 5420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " точке",
+      "startMs": 5420.0,
+      "endMs": 5840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " суша",
+      "startMs": 5840.0,
+      "endMs": 6640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " или",
+      "startMs": 6640.0,
+      "endMs": 6820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вода?",
+      "startMs": 6820.0,
+      "endMs": 7720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Вода.",
+      "startMs": 7720.0,
+      "endMs": 8740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Нулевого",
+      "startMs": 8740.0,
+      "endMs": 9300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " острова",
+      "startMs": 9300.0,
+      "endMs": 9820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 9820.0,
+      "endMs": 10240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " самом",
+      "startMs": 10240.0,
+      "endMs": 10600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " деле",
+      "startMs": 10600.0,
+      "endMs": 10900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " нет.",
+      "startMs": 10900.0,
+      "endMs": 11800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Это",
+      "startMs": 11800.0,
+      "endMs": 12100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " пересечение",
+      "startMs": 12100.0,
+      "endMs": 12780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " экватора",
+      "startMs": 12780.0,
+      "endMs": 13600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 13600.0,
+      "endMs": 14000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " нулевого",
+      "startMs": 14000.0,
+      "endMs": 14520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " меридиана",
+      "startMs": 14520.0,
+      "endMs": 15080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 15080.0,
+      "endMs": 15480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Атлантике.",
+      "startMs": 15480.0,
+      "endMs": 16640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ошибки",
+      "startMs": 16640.0,
+      "endMs": 17120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " обработки",
+      "startMs": 17120.0,
+      "endMs": 17700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " географических",
+      "startMs": 17700.0,
+      "endMs": 18460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " данных",
+      "startMs": 18460.0,
+      "endMs": 19000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " иногда",
+      "startMs": 19000.0,
+      "endMs": 19540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " отправляют",
+      "startMs": 19540.0,
+      "endMs": 20700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сюда",
+      "startMs": 20700.0,
+      "endMs": 20960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " совсем",
+      "startMs": 20960.0,
+      "endMs": 21580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " другие",
+      "startMs": 21580.0,
+      "endMs": 22100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " адреса.",
+      "startMs": 22100.0,
+      "endMs": 23240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Тебя",
+      "startMs": 23240.0,
+      "endMs": 23660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " бы",
+      "startMs": 23660.0,
+      "endMs": 23760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " название",
+      "startMs": 23760.0,
+      "endMs": 24300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " обмануло?",
+      "startMs": 24300.0,
+      "endMs": 25070.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 25.15,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

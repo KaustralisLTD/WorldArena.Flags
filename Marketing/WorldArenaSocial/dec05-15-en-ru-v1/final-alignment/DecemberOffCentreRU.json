@@ -1,0 +1,533 @@
+{
+  "id": "DecemberOffCentreRU",
+  "source_text": "Этот круг не по центру. Флаг Бангладеш нарисовали неправильно? Или красный диск действительно должен быть чуть левее? Сдвиг предусмотрен рисунком. Центр круга сдвинут к древку: сорок пять процентов длины вместо пятидесяти. По высоте он ровно посередине. Эта асимметрия заложена в рисунок.",
+  "transcript": "Этот круг не по центру. Флаг Бангладеш нарисовали неправильно или красный диск действительно должен быть чуть лирее. Сдвиг предусмотрен рисунком. Центр круга сдвинут к тревку 45 длины вместо 50. По высоте он ровно посередине. Эта асимметрия заложена в рисунок.",
+  "word_similarity": 0.875,
+  "recognized_words": [
+    {
+      "text": "Этот",
+      "start": 0.0,
+      "end": 0.3,
+      "probability": 0.8725191950798035
+    },
+    {
+      "text": "круг",
+      "start": 0.3,
+      "end": 0.66,
+      "probability": 0.99318528175354
+    },
+    {
+      "text": "не",
+      "start": 0.66,
+      "end": 1.2,
+      "probability": 0.8862767815589905
+    },
+    {
+      "text": "по",
+      "start": 1.2,
+      "end": 1.36,
+      "probability": 0.9926549196243286
+    },
+    {
+      "text": "центру.",
+      "start": 1.36,
+      "end": 1.84,
+      "probability": 0.995069831609726
+    },
+    {
+      "text": "Флаг",
+      "start": 2.3,
+      "end": 2.72,
+      "probability": 0.9512647092342377
+    },
+    {
+      "text": "Бангладеш",
+      "start": 2.72,
+      "end": 3.46,
+      "probability": 0.7836085796356201
+    },
+    {
+      "text": "нарисовали",
+      "start": 3.46,
+      "end": 4.32,
+      "probability": 0.9818487366040548
+    },
+    {
+      "text": "неправильно",
+      "start": 4.32,
+      "end": 4.98,
+      "probability": 0.9419792095820109
+    },
+    {
+      "text": "или",
+      "start": 4.98,
+      "end": 5.66,
+      "probability": 0.37972474098205566
+    },
+    {
+      "text": "красный",
+      "start": 5.66,
+      "end": 6.32,
+      "probability": 0.9753471910953522
+    },
+    {
+      "text": "диск",
+      "start": 6.32,
+      "end": 6.9,
+      "probability": 0.9973389208316803
+    },
+    {
+      "text": "действительно",
+      "start": 6.9,
+      "end": 7.52,
+      "probability": 0.9872261881828308
+    },
+    {
+      "text": "должен",
+      "start": 7.52,
+      "end": 8.02,
+      "probability": 0.9969221949577332
+    },
+    {
+      "text": "быть",
+      "start": 8.02,
+      "end": 8.3,
+      "probability": 0.998570442199707
+    },
+    {
+      "text": "чуть",
+      "start": 8.3,
+      "end": 8.54,
+      "probability": 0.9982958436012268
+    },
+    {
+      "text": "лирее.",
+      "start": 8.54,
+      "end": 9.04,
+      "probability": 0.7196393410364786
+    },
+    {
+      "text": "Сдвиг",
+      "start": 9.7,
+      "end": 10.2,
+      "probability": 0.92253311475118
+    },
+    {
+      "text": "предусмотрен",
+      "start": 10.2,
+      "end": 11.26,
+      "probability": 0.9807330965995789
+    },
+    {
+      "text": "рисунком.",
+      "start": 11.26,
+      "end": 11.78,
+      "probability": 0.9650479753812155
+    },
+    {
+      "text": "Центр",
+      "start": 12.52,
+      "end": 13.0,
+      "probability": 0.9754255215326945
+    },
+    {
+      "text": "круга",
+      "start": 13.0,
+      "end": 13.54,
+      "probability": 0.9946669340133667
+    },
+    {
+      "text": "сдвинут",
+      "start": 13.54,
+      "end": 14.28,
+      "probability": 0.9831430117289225
+    },
+    {
+      "text": "к",
+      "start": 14.28,
+      "end": 14.4,
+      "probability": 0.9922134280204773
+    },
+    {
+      "text": "тревку",
+      "start": 14.4,
+      "end": 14.84,
+      "probability": 0.9406490524609884
+    },
+    {
+      "text": "45",
+      "start": 14.84,
+      "end": 15.72,
+      "probability": 0.37466636300086975
+    },
+    {
+      "text": "длины",
+      "start": 16.44,
+      "end": 17.12,
+      "probability": 0.9904772837956747
+    },
+    {
+      "text": "вместо",
+      "start": 17.12,
+      "end": 17.74,
+      "probability": 0.9326393604278564
+    },
+    {
+      "text": "50.",
+      "start": 17.74,
+      "end": 18.18,
+      "probability": 0.9564515352249146
+    },
+    {
+      "text": "По",
+      "start": 19.0,
+      "end": 19.24,
+      "probability": 0.979486882686615
+    },
+    {
+      "text": "высоте",
+      "start": 19.24,
+      "end": 19.92,
+      "probability": 0.9971435268719991
+    },
+    {
+      "text": "он",
+      "start": 19.92,
+      "end": 20.26,
+      "probability": 0.9567424654960632
+    },
+    {
+      "text": "ровно",
+      "start": 20.26,
+      "end": 20.7,
+      "probability": 0.9970992604891459
+    },
+    {
+      "text": "посередине.",
+      "start": 20.7,
+      "end": 21.36,
+      "probability": 0.9446422010660172
+    },
+    {
+      "text": "Эта",
+      "start": 21.9,
+      "end": 22.14,
+      "probability": 0.8470709025859833
+    },
+    {
+      "text": "асимметрия",
+      "start": 22.14,
+      "end": 23.1,
+      "probability": 0.860973040262858
+    },
+    {
+      "text": "заложена",
+      "start": 23.1,
+      "end": 23.7,
+      "probability": 0.9762677152951559
+    },
+    {
+      "text": "в",
+      "start": 23.7,
+      "end": 23.8,
+      "probability": 0.9987879395484924
+    },
+    {
+      "text": "рисунок.",
+      "start": 23.8,
+      "end": 24.28,
+      "probability": 0.9982139070828756
+    }
+  ],
+  "captions": [
+    {
+      "text": "Этот",
+      "startMs": 0.0,
+      "endMs": 300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " круг",
+      "startMs": 300.0,
+      "endMs": 660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 660.0,
+      "endMs": 1200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " по",
+      "startMs": 1200.0,
+      "endMs": 1360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " центру.",
+      "startMs": 1360.0,
+      "endMs": 2300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Флаг",
+      "startMs": 2300.0,
+      "endMs": 2720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Бангладеш",
+      "startMs": 2720.0,
+      "endMs": 3460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " нарисовали",
+      "startMs": 3460.0,
+      "endMs": 4320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " неправильно?",
+      "startMs": 4320.0,
+      "endMs": 4980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Или",
+      "startMs": 4980.0,
+      "endMs": 5660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " красный",
+      "startMs": 5660.0,
+      "endMs": 6320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " диск",
+      "startMs": 6320.0,
+      "endMs": 6900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " действительно",
+      "startMs": 6900.0,
+      "endMs": 7520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " должен",
+      "startMs": 7520.0,
+      "endMs": 8020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " быть",
+      "startMs": 8020.0,
+      "endMs": 8300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " чуть",
+      "startMs": 8300.0,
+      "endMs": 8540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " левее?",
+      "startMs": 8540.0,
+      "endMs": 9700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Сдвиг",
+      "startMs": 9700.0,
+      "endMs": 10200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " предусмотрен",
+      "startMs": 10200.0,
+      "endMs": 11260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " рисунком.",
+      "startMs": 11260.0,
+      "endMs": 12520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Центр",
+      "startMs": 12520.0,
+      "endMs": 13000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " круга",
+      "startMs": 13000.0,
+      "endMs": 13540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сдвинут",
+      "startMs": 13540.0,
+      "endMs": 14280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " к",
+      "startMs": 14280.0,
+      "endMs": 14400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " древку:",
+      "startMs": 14400.0,
+      "endMs": 14730.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сорок",
+      "startMs": 14730.0,
+      "endMs": 15060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " пять",
+      "startMs": 15060.0,
+      "endMs": 15390.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " процентов",
+      "startMs": 15390.0,
+      "endMs": 16440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " длины",
+      "startMs": 16440.0,
+      "endMs": 17120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вместо",
+      "startMs": 17120.0,
+      "endMs": 17740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " пятидесяти.",
+      "startMs": 17740.0,
+      "endMs": 19000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " По",
+      "startMs": 19000.0,
+      "endMs": 19240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " высоте",
+      "startMs": 19240.0,
+      "endMs": 19920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " он",
+      "startMs": 19920.0,
+      "endMs": 20260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ровно",
+      "startMs": 20260.0,
+      "endMs": 20700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " посередине.",
+      "startMs": 20700.0,
+      "endMs": 21900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Эта",
+      "startMs": 21900.0,
+      "endMs": 22140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " асимметрия",
+      "startMs": 22140.0,
+      "endMs": 23100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " заложена",
+      "startMs": 23100.0,
+      "endMs": 23700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 23700.0,
+      "endMs": 23800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " рисунок.",
+      "startMs": 23800.0,
+      "endMs": 24500.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 24.5,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

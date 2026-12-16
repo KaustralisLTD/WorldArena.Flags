@@ -1,0 +1,577 @@
+{
+  "id": "DecemberIndiaSeasRU",
+  "source_text": "Две подписи перепутали. С какой стороны Индии Аравийское море: с запада или с востока? Посмотри на берега перед ответом. С запада. Бенгальский залив — восточнее Индии, Индийский океан — южнее. Пройди взглядом вокруг полуострова: западный берег, южная оконечность, восточный берег. Исправишь карту по памяти?",
+  "transcript": "Две подписи перепутали. С какой стороны Индии, Аравийское море? С Запада или С Востока? Посмотри на берега перед ответом. С Запада. Бенгальский залив Восточнее Индии. Индийский океан Южнее. Пройди взглядом вокруг полуострова. Западный берег. Южная конечность. Восточный берег. Да. И справишь карту по памяти.",
+  "word_similarity": 0.93,
+  "recognized_words": [
+    {
+      "text": "Две",
+      "start": 0.0,
+      "end": 0.48,
+      "probability": 0.6175196766853333
+    },
+    {
+      "text": "подписи",
+      "start": 0.48,
+      "end": 1.24,
+      "probability": 0.9581924080848694
+    },
+    {
+      "text": "перепутали.",
+      "start": 1.24,
+      "end": 2.02,
+      "probability": 0.9952653447786967
+    },
+    {
+      "text": "С",
+      "start": 2.92,
+      "end": 2.98,
+      "probability": 0.7856868505477905
+    },
+    {
+      "text": "какой",
+      "start": 2.98,
+      "end": 3.3,
+      "probability": 0.9619845151901245
+    },
+    {
+      "text": "стороны",
+      "start": 3.3,
+      "end": 3.78,
+      "probability": 0.9834096431732178
+    },
+    {
+      "text": "Индии,",
+      "start": 3.78,
+      "end": 4.36,
+      "probability": 0.951951821645101
+    },
+    {
+      "text": "Аравийское",
+      "start": 4.62,
+      "end": 5.26,
+      "probability": 0.8260519504547119
+    },
+    {
+      "text": "море?",
+      "start": 5.26,
+      "end": 5.68,
+      "probability": 0.9959708154201508
+    },
+    {
+      "text": "С",
+      "start": 6.24,
+      "end": 6.44,
+      "probability": 0.4451373517513275
+    },
+    {
+      "text": "Запада",
+      "start": 6.44,
+      "end": 6.84,
+      "probability": 0.901494950056076
+    },
+    {
+      "text": "или",
+      "start": 6.84,
+      "end": 7.3,
+      "probability": 0.8907948732376099
+    },
+    {
+      "text": "С",
+      "start": 7.3,
+      "end": 7.48,
+      "probability": 0.5710682272911072
+    },
+    {
+      "text": "Востока?",
+      "start": 7.48,
+      "end": 7.92,
+      "probability": 0.9557545383771261
+    },
+    {
+      "text": "Посмотри",
+      "start": 8.56,
+      "end": 9.2,
+      "probability": 0.9938616454601288
+    },
+    {
+      "text": "на",
+      "start": 9.2,
+      "end": 9.36,
+      "probability": 0.9914565682411194
+    },
+    {
+      "text": "берега",
+      "start": 9.36,
+      "end": 9.8,
+      "probability": 0.9957789182662964
+    },
+    {
+      "text": "перед",
+      "start": 9.8,
+      "end": 10.22,
+      "probability": 0.9541019201278687
+    },
+    {
+      "text": "ответом.",
+      "start": 10.22,
+      "end": 10.76,
+      "probability": 0.9955418407917023
+    },
+    {
+      "text": "С",
+      "start": 11.38,
+      "end": 11.6,
+      "probability": 0.864001989364624
+    },
+    {
+      "text": "Запада.",
+      "start": 11.6,
+      "end": 12.0,
+      "probability": 0.9914369881153107
+    },
+    {
+      "text": "Бенгальский",
+      "start": 12.66,
+      "end": 13.24,
+      "probability": 0.9752821445465087
+    },
+    {
+      "text": "залив",
+      "start": 13.24,
+      "end": 13.64,
+      "probability": 0.9585513472557068
+    },
+    {
+      "text": "Восточнее",
+      "start": 13.64,
+      "end": 14.76,
+      "probability": 0.8688003271818161
+    },
+    {
+      "text": "Индии.",
+      "start": 14.76,
+      "end": 15.22,
+      "probability": 0.9843432704607645
+    },
+    {
+      "text": "Индийский",
+      "start": 15.62,
+      "end": 16.28,
+      "probability": 0.9899612665176392
+    },
+    {
+      "text": "океан",
+      "start": 16.28,
+      "end": 16.74,
+      "probability": 0.9926843841870626
+    },
+    {
+      "text": "Южнее.",
+      "start": 16.74,
+      "end": 17.5,
+      "probability": 0.8234738012154897
+    },
+    {
+      "text": "Пройди",
+      "start": 18.1,
+      "end": 18.56,
+      "probability": 0.9358383417129517
+    },
+    {
+      "text": "взглядом",
+      "start": 18.56,
+      "end": 19.2,
+      "probability": 0.9713271260261536
+    },
+    {
+      "text": "вокруг",
+      "start": 19.2,
+      "end": 19.52,
+      "probability": 0.990295946598053
+    },
+    {
+      "text": "полуострова.",
+      "start": 19.52,
+      "end": 20.36,
+      "probability": 0.94221932888031
+    },
+    {
+      "text": "Западный",
+      "start": 20.94,
+      "end": 21.6,
+      "probability": 0.9561455448468527
+    },
+    {
+      "text": "берег.",
+      "start": 21.6,
+      "end": 21.98,
+      "probability": 0.9948679208755493
+    },
+    {
+      "text": "Южная",
+      "start": 22.5,
+      "end": 22.86,
+      "probability": 0.9983599980672201
+    },
+    {
+      "text": "конечность.",
+      "start": 22.86,
+      "end": 23.68,
+      "probability": 0.7001480907201767
+    },
+    {
+      "text": "Восточный",
+      "start": 24.08,
+      "end": 24.66,
+      "probability": 0.997534766793251
+    },
+    {
+      "text": "берег.",
+      "start": 24.66,
+      "end": 25.08,
+      "probability": 0.9987840056419373
+    },
+    {
+      "text": "Да.",
+      "start": 25.639999999999997,
+      "end": 25.639999999999997,
+      "probability": 0.27570948004722595
+    },
+    {
+      "text": "И",
+      "start": 26.199999999999996,
+      "end": 26.499999999999996,
+      "probability": 0.970663845539093
+    },
+    {
+      "text": "справишь",
+      "start": 26.499999999999996,
+      "end": 27.039999999999996,
+      "probability": 0.9316019415855408
+    },
+    {
+      "text": "карту",
+      "start": 27.039999999999996,
+      "end": 27.459999999999997,
+      "probability": 0.9680538177490234
+    },
+    {
+      "text": "по",
+      "start": 27.459999999999997,
+      "end": 27.619999999999997,
+      "probability": 0.9781746864318848
+    },
+    {
+      "text": "памяти.",
+      "start": 27.619999999999997,
+      "end": 27.979999999999997,
+      "probability": 0.9658326208591461
+    }
+  ],
+  "captions": [
+    {
+      "text": "Две",
+      "startMs": 0.0,
+      "endMs": 480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " подписи",
+      "startMs": 480.0,
+      "endMs": 1240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " перепутали.",
+      "startMs": 1240.0,
+      "endMs": 2920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " С",
+      "startMs": 2920.0,
+      "endMs": 2980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " какой",
+      "startMs": 2980.0,
+      "endMs": 3300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " стороны",
+      "startMs": 3300.0,
+      "endMs": 3780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Индии",
+      "startMs": 3780.0,
+      "endMs": 4620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Аравийское",
+      "startMs": 4620.0,
+      "endMs": 5260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " море:",
+      "startMs": 5260.0,
+      "endMs": 6240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " с",
+      "startMs": 6240.0,
+      "endMs": 6440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " запада",
+      "startMs": 6440.0,
+      "endMs": 6840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " или",
+      "startMs": 6840.0,
+      "endMs": 7300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " с",
+      "startMs": 7300.0,
+      "endMs": 7480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " востока?",
+      "startMs": 7480.0,
+      "endMs": 8560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Посмотри",
+      "startMs": 8560.0,
+      "endMs": 9200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 9200.0,
+      "endMs": 9360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " берега",
+      "startMs": 9360.0,
+      "endMs": 9800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " перед",
+      "startMs": 9800.0,
+      "endMs": 10220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ответом.",
+      "startMs": 10220.0,
+      "endMs": 11380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " С",
+      "startMs": 11380.0,
+      "endMs": 11600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " запада.",
+      "startMs": 11600.0,
+      "endMs": 12660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Бенгальский",
+      "startMs": 12660.0,
+      "endMs": 13240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " залив",
+      "startMs": 13240.0,
+      "endMs": 13640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " восточнее",
+      "startMs": 13640.0,
+      "endMs": 14760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Индии,",
+      "startMs": 14760.0,
+      "endMs": 15620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Индийский",
+      "startMs": 15620.0,
+      "endMs": 16280.000000000002,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " океан",
+      "startMs": 16280.000000000002,
+      "endMs": 16740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " южнее.",
+      "startMs": 16740.0,
+      "endMs": 18100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Пройди",
+      "startMs": 18100.0,
+      "endMs": 18560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " взглядом",
+      "startMs": 18560.0,
+      "endMs": 19200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вокруг",
+      "startMs": 19200.0,
+      "endMs": 19520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " полуострова:",
+      "startMs": 19520.0,
+      "endMs": 20940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " западный",
+      "startMs": 20940.0,
+      "endMs": 21600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " берег,",
+      "startMs": 21600.0,
+      "endMs": 22500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " южная",
+      "startMs": 22500.0,
+      "endMs": 22860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " оконечность,",
+      "startMs": 22860.0,
+      "endMs": 24080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " восточный",
+      "startMs": 24080.0,
+      "endMs": 24660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " берег.",
+      "startMs": 24660.0,
+      "endMs": 25639.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Исправишь",
+      "startMs": 25639.999999999996,
+      "endMs": 27039.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " карту",
+      "startMs": 27039.999999999996,
+      "endMs": 27459.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " по",
+      "startMs": 27459.999999999996,
+      "endMs": 27619.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " памяти?",
+      "startMs": 27619.999999999996,
+      "endMs": 28320.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 28.32,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening.",
+  "edit": {
+    "removed_sentence": "Названия встанут на места.",
+    "cut_start": 25.639999999999997,
+    "cut_end": 27.32,
+    "match": 1.0,
+    "tempo": 1
+  }
+}

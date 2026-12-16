@@ -1,0 +1,23 @@
+{
+  "checked_at": "2026-11-19T11:52:14.847623+00:00",
+  "file": "Marketing/WorldArenaSocial/youtube-language-split/discovery-voice-v1/voice-quality-v2/DiscoveryCedarBorderUK.mp4",
+  "sha256": "9b19edbf9da2e2e64c6a4d993eb5245852727de8a86e1d964fd50c95bbfea548",
+  "duration_seconds": 24.405,
+  "width": 1080,
+  "height": 1920,
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "audio_sample_rate": "48000",
+  "decode_passed": true,
+  "audio_levels": {
+    "mean_volume": -19.4,
+    "max_volume": -4.3
+  },
+  "voice": "Cedar",
+  "speech_speed": 1,
+  "scene_timing": "Local word timestamps; manually grouped source-script captions",
+  "source_voice_seconds": 23.95,
+  "voice_not_truncated": true,
+  "user_review_pending": true,
+  "published": false
+}

@@ -1,0 +1,619 @@
+{
+  "id": "WeeklyIdealsRU",
+  "source_text": "Звёзды означают ценности. Пять звёзд Сингапура — это острова, районы или идеалы? Идеалы: демократия, мир, прогресс, справедливость и равенство. Полумесяц символизирует молодую развивающуюся нацию. Так что перед нами не карта территорий. В одном углу флага собраны стремление страны к развитию и её пять важных принципов. Какой принцип ты бы угадал?",
+  "transcript": "Звезды означают ценности. Пять звезд Сингапура это острова, районы или идеалы. Идеалы демократия, мир, прогресс, справедливость и равенство. Полумесяц символизирует молодую развивающуюся нацию. Так что перед нами не карта территории. В одном углу флага собраны стремления страны к развитию и ее пять важных принципов.",
+  "word_similarity": 0.903,
+  "recognized_words": [
+    {
+      "text": "Звезды",
+      "start": 0.0,
+      "end": 0.66,
+      "probability": 0.7940300032496452
+    },
+    {
+      "text": "означают",
+      "start": 0.66,
+      "end": 1.36,
+      "probability": 0.9868291616439819
+    },
+    {
+      "text": "ценности.",
+      "start": 1.36,
+      "end": 2.14,
+      "probability": 0.974193294843038
+    },
+    {
+      "text": "Пять",
+      "start": 3.02,
+      "end": 3.28,
+      "probability": 0.8607167899608612
+    },
+    {
+      "text": "звезд",
+      "start": 3.28,
+      "end": 3.66,
+      "probability": 0.9698907732963562
+    },
+    {
+      "text": "Сингапура",
+      "start": 3.66,
+      "end": 4.3,
+      "probability": 0.8988925367593765
+    },
+    {
+      "text": "это",
+      "start": 4.74,
+      "end": 4.96,
+      "probability": 0.9961829781532288
+    },
+    {
+      "text": "острова,",
+      "start": 4.96,
+      "end": 5.48,
+      "probability": 0.9877532720565796
+    },
+    {
+      "text": "районы",
+      "start": 5.84,
+      "end": 6.3,
+      "probability": 0.9942585825920105
+    },
+    {
+      "text": "или",
+      "start": 6.3,
+      "end": 6.66,
+      "probability": 0.9325623512268066
+    },
+    {
+      "text": "идеалы.",
+      "start": 6.66,
+      "end": 7.12,
+      "probability": 0.9940906763076782
+    },
+    {
+      "text": "Идеалы",
+      "start": 7.8,
+      "end": 8.26,
+      "probability": 0.9460204442342123
+    },
+    {
+      "text": "демократия,",
+      "start": 8.72,
+      "end": 9.36,
+      "probability": 0.9636754631996155
+    },
+    {
+      "text": "мир,",
+      "start": 9.58,
+      "end": 9.86,
+      "probability": 0.9989008903503418
+    },
+    {
+      "text": "прогресс,",
+      "start": 10.34,
+      "end": 10.7,
+      "probability": 0.9976263046264648
+    },
+    {
+      "text": "справедливость",
+      "start": 11.0,
+      "end": 11.74,
+      "probability": 0.9944121539592743
+    },
+    {
+      "text": "и",
+      "start": 11.74,
+      "end": 11.9,
+      "probability": 0.9868786931037903
+    },
+    {
+      "text": "равенство.",
+      "start": 11.9,
+      "end": 12.38,
+      "probability": 0.856640895207723
+    },
+    {
+      "text": "Полумесяц",
+      "start": 13.16,
+      "end": 13.88,
+      "probability": 0.8492936864495277
+    },
+    {
+      "text": "символизирует",
+      "start": 13.88,
+      "end": 14.84,
+      "probability": 0.968512761592865
+    },
+    {
+      "text": "молодую",
+      "start": 14.84,
+      "end": 15.3,
+      "probability": 0.9871031641960144
+    },
+    {
+      "text": "развивающуюся",
+      "start": 15.3,
+      "end": 16.24,
+      "probability": 0.9819977402687072
+    },
+    {
+      "text": "нацию.",
+      "start": 16.24,
+      "end": 16.62,
+      "probability": 0.9599734246730804
+    },
+    {
+      "text": "Так",
+      "start": 17.52,
+      "end": 17.88,
+      "probability": 0.9947555065155029
+    },
+    {
+      "text": "что",
+      "start": 17.88,
+      "end": 18.04,
+      "probability": 0.9820094108581543
+    },
+    {
+      "text": "перед",
+      "start": 18.04,
+      "end": 18.22,
+      "probability": 0.9407170414924622
+    },
+    {
+      "text": "нами",
+      "start": 18.22,
+      "end": 18.54,
+      "probability": 0.9991471767425537
+    },
+    {
+      "text": "не",
+      "start": 18.54,
+      "end": 18.76,
+      "probability": 0.8541905283927917
+    },
+    {
+      "text": "карта",
+      "start": 18.76,
+      "end": 19.12,
+      "probability": 0.9776777923107147
+    },
+    {
+      "text": "территории.",
+      "start": 19.12,
+      "end": 19.64,
+      "probability": 0.9805628657341003
+    },
+    {
+      "text": "В",
+      "start": 20.56,
+      "end": 20.64,
+      "probability": 0.997376561164856
+    },
+    {
+      "text": "одном",
+      "start": 20.64,
+      "end": 20.9,
+      "probability": 0.996760904788971
+    },
+    {
+      "text": "углу",
+      "start": 20.9,
+      "end": 21.2,
+      "probability": 0.9969567358493805
+    },
+    {
+      "text": "флага",
+      "start": 21.2,
+      "end": 21.74,
+      "probability": 0.9679864645004272
+    },
+    {
+      "text": "собраны",
+      "start": 21.74,
+      "end": 22.5,
+      "probability": 0.9752088983853658
+    },
+    {
+      "text": "стремления",
+      "start": 22.5,
+      "end": 23.02,
+      "probability": 0.9666374524434408
+    },
+    {
+      "text": "страны",
+      "start": 23.02,
+      "end": 23.5,
+      "probability": 0.9963126480579376
+    },
+    {
+      "text": "к",
+      "start": 23.5,
+      "end": 23.58,
+      "probability": 0.997718095779419
+    },
+    {
+      "text": "развитию",
+      "start": 23.58,
+      "end": 24.12,
+      "probability": 0.9833378493785858
+    },
+    {
+      "text": "и",
+      "start": 24.12,
+      "end": 24.58,
+      "probability": 0.9685772061347961
+    },
+    {
+      "text": "ее",
+      "start": 24.58,
+      "end": 24.78,
+      "probability": 0.7645828127861023
+    },
+    {
+      "text": "пять",
+      "start": 24.78,
+      "end": 25.04,
+      "probability": 0.59332275390625
+    },
+    {
+      "text": "важных",
+      "start": 25.04,
+      "end": 25.56,
+      "probability": 0.9974404871463776
+    },
+    {
+      "text": "принципов.",
+      "start": 25.56,
+      "end": 26.1,
+      "probability": 0.9963241517543793
+    }
+  ],
+  "captions": [
+    {
+      "text": "Звёзды",
+      "startMs": 0.0,
+      "endMs": 660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " означают",
+      "startMs": 660.0,
+      "endMs": 1360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ценности.",
+      "startMs": 1360.0,
+      "endMs": 3020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Пять",
+      "startMs": 3020.0,
+      "endMs": 3280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " звёзд",
+      "startMs": 3280.0,
+      "endMs": 3660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Сингапура",
+      "startMs": 3660.0,
+      "endMs": 4740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " это",
+      "startMs": 4740.0,
+      "endMs": 4960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " острова,",
+      "startMs": 4960.0,
+      "endMs": 5840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " районы",
+      "startMs": 5840.0,
+      "endMs": 6300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " или",
+      "startMs": 6300.0,
+      "endMs": 6660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " идеалы?",
+      "startMs": 6660.0,
+      "endMs": 7800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Идеалы:",
+      "startMs": 7800.0,
+      "endMs": 8720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " демократия,",
+      "startMs": 8720.0,
+      "endMs": 9580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " мир,",
+      "startMs": 9580.0,
+      "endMs": 10340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " прогресс,",
+      "startMs": 10340.0,
+      "endMs": 11000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " справедливость",
+      "startMs": 11000.0,
+      "endMs": 11740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 11740.0,
+      "endMs": 11900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " равенство.",
+      "startMs": 11900.0,
+      "endMs": 13160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Полумесяц",
+      "startMs": 13160.0,
+      "endMs": 13880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " символизирует",
+      "startMs": 13880.0,
+      "endMs": 14840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " молодую",
+      "startMs": 14840.0,
+      "endMs": 15300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " развивающуюся",
+      "startMs": 15300.0,
+      "endMs": 16239.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " нацию.",
+      "startMs": 16239.999999999998,
+      "endMs": 17520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Так",
+      "startMs": 17520.0,
+      "endMs": 17880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " что",
+      "startMs": 17880.0,
+      "endMs": 18040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " перед",
+      "startMs": 18040.0,
+      "endMs": 18220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " нами",
+      "startMs": 18220.0,
+      "endMs": 18540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 18540.0,
+      "endMs": 18760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " карта",
+      "startMs": 18760.0,
+      "endMs": 19120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " территорий.",
+      "startMs": 19120.0,
+      "endMs": 20560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " В",
+      "startMs": 20560.0,
+      "endMs": 20640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " одном",
+      "startMs": 20640.0,
+      "endMs": 20900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " углу",
+      "startMs": 20900.0,
+      "endMs": 21200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " флага",
+      "startMs": 21200.0,
+      "endMs": 21740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " собраны",
+      "startMs": 21740.0,
+      "endMs": 22500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " стремление",
+      "startMs": 22500.0,
+      "endMs": 23020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " страны",
+      "startMs": 23020.0,
+      "endMs": 23500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " к",
+      "startMs": 23500.0,
+      "endMs": 23580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " развитию",
+      "startMs": 23580.0,
+      "endMs": 24120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 24120.0,
+      "endMs": 24580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " её",
+      "startMs": 24580.0,
+      "endMs": 24780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " пять",
+      "startMs": 24780.0,
+      "endMs": 25040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " важных",
+      "startMs": 25040.0,
+      "endMs": 25560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " принципов.",
+      "startMs": 25560.0,
+      "endMs": 25733.333333333336,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Какой",
+      "startMs": 25733.333333333336,
+      "endMs": 25906.666666666668,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " принцип",
+      "startMs": 25906.666666666668,
+      "endMs": 26080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ты",
+      "startMs": 26080.0,
+      "endMs": 26253.333333333332,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " бы",
+      "startMs": 26253.333333333332,
+      "endMs": 26426.666666666668,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " угадал?",
+      "startMs": 26426.666666666668,
+      "endMs": 26250.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 26.6,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

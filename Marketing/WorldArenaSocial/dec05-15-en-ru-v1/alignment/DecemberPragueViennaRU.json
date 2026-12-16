@@ -1,0 +1,621 @@
+{
+  "id": "DecemberPragueViennaRU",
+  "source_text": "Южнее — ещё не значит западнее. Какая столица восточнее: Прага или Вена? Их положение с севера на юг отвлекает. Вена. Прага — примерно четырнадцать градусов восточной долготы, Вена — шестнадцать. Вена ещё и южнее. Это два разных сравнения: движение по диагонали меняет обе координаты. Нарисуешь направление между городами?",
+  "transcript": "Южнее ещё не значит западнее. Какая столица Восточнее Прага или Вена? Их положение с севера на юг отвлекает. Вена. Прага примерно 14 градусов Восточной долготы. Вена 16. Вена ещё и южнее. Это два разных сравнения. Движение по диагонали меняет обе координаты. Нарисуешь направление между берадами. Субтитры субтитров М .Лосева",
+  "word_similarity": 0.894,
+  "recognized_words": [
+    {
+      "text": "Южнее",
+      "start": 0.0,
+      "end": 0.54,
+      "probability": 0.8757017056147257
+    },
+    {
+      "text": "ещё",
+      "start": 0.54,
+      "end": 1.34,
+      "probability": 0.5255118012428284
+    },
+    {
+      "text": "не",
+      "start": 1.34,
+      "end": 1.56,
+      "probability": 0.9969114661216736
+    },
+    {
+      "text": "значит",
+      "start": 1.56,
+      "end": 2.0,
+      "probability": 0.9705284237861633
+    },
+    {
+      "text": "западнее.",
+      "start": 2.0,
+      "end": 2.66,
+      "probability": 0.8194169600804647
+    },
+    {
+      "text": "Какая",
+      "start": 3.24,
+      "end": 3.78,
+      "probability": 0.9877439141273499
+    },
+    {
+      "text": "столица",
+      "start": 3.78,
+      "end": 4.28,
+      "probability": 0.9839154283205668
+    },
+    {
+      "text": "Восточнее",
+      "start": 4.28,
+      "end": 4.92,
+      "probability": 0.824376180768013
+    },
+    {
+      "text": "Прага",
+      "start": 5.24,
+      "end": 5.66,
+      "probability": 0.8905868132909139
+    },
+    {
+      "text": "или",
+      "start": 5.66,
+      "end": 5.98,
+      "probability": 0.9652162194252014
+    },
+    {
+      "text": "Вена?",
+      "start": 5.98,
+      "end": 6.32,
+      "probability": 0.943361908197403
+    },
+    {
+      "text": "Их",
+      "start": 7.16,
+      "end": 7.34,
+      "probability": 0.9681940078735352
+    },
+    {
+      "text": "положение",
+      "start": 7.34,
+      "end": 7.94,
+      "probability": 0.9866287410259247
+    },
+    {
+      "text": "с",
+      "start": 7.94,
+      "end": 8.16,
+      "probability": 0.9828990697860718
+    },
+    {
+      "text": "севера",
+      "start": 8.16,
+      "end": 8.42,
+      "probability": 0.9220224817593893
+    },
+    {
+      "text": "на",
+      "start": 8.42,
+      "end": 8.6,
+      "probability": 0.9524050951004028
+    },
+    {
+      "text": "юг",
+      "start": 8.6,
+      "end": 8.88,
+      "probability": 0.9661198556423187
+    },
+    {
+      "text": "отвлекает.",
+      "start": 8.88,
+      "end": 9.62,
+      "probability": 0.9939282139142355
+    },
+    {
+      "text": "Вена.",
+      "start": 10.26,
+      "end": 10.74,
+      "probability": 0.9843483865261078
+    },
+    {
+      "text": "Прага",
+      "start": 11.32,
+      "end": 12.0,
+      "probability": 0.9961761434872946
+    },
+    {
+      "text": "примерно",
+      "start": 12.0,
+      "end": 12.5,
+      "probability": 0.9652225375175476
+    },
+    {
+      "text": "14",
+      "start": 12.5,
+      "end": 13.1,
+      "probability": 0.9748523235321045
+    },
+    {
+      "text": "градусов",
+      "start": 13.1,
+      "end": 13.82,
+      "probability": 0.959389328956604
+    },
+    {
+      "text": "Восточной",
+      "start": 13.82,
+      "end": 14.42,
+      "probability": 0.8956528753042221
+    },
+    {
+      "text": "долготы.",
+      "start": 14.42,
+      "end": 14.78,
+      "probability": 0.8125232855478922
+    },
+    {
+      "text": "Вена",
+      "start": 15.44,
+      "end": 15.88,
+      "probability": 0.9930227100849152
+    },
+    {
+      "text": "16.",
+      "start": 16.28,
+      "end": 16.52,
+      "probability": 0.9803966283798218
+    },
+    {
+      "text": "Вена",
+      "start": 17.44,
+      "end": 17.96,
+      "probability": 0.9932612478733063
+    },
+    {
+      "text": "ещё",
+      "start": 17.96,
+      "end": 18.24,
+      "probability": 0.8408287763595581
+    },
+    {
+      "text": "и",
+      "start": 18.24,
+      "end": 18.42,
+      "probability": 0.9941251277923584
+    },
+    {
+      "text": "южнее.",
+      "start": 18.42,
+      "end": 18.84,
+      "probability": 0.8498124082883199
+    },
+    {
+      "text": "Это",
+      "start": 19.56,
+      "end": 19.82,
+      "probability": 0.9788397550582886
+    },
+    {
+      "text": "два",
+      "start": 19.82,
+      "end": 20.06,
+      "probability": 0.9537280797958374
+    },
+    {
+      "text": "разных",
+      "start": 20.06,
+      "end": 20.44,
+      "probability": 0.9988875985145569
+    },
+    {
+      "text": "сравнения.",
+      "start": 20.44,
+      "end": 20.94,
+      "probability": 0.9769425094127655
+    },
+    {
+      "text": "Движение",
+      "start": 21.46,
+      "end": 21.94,
+      "probability": 0.9903063476085663
+    },
+    {
+      "text": "по",
+      "start": 21.94,
+      "end": 22.12,
+      "probability": 0.9868521094322205
+    },
+    {
+      "text": "диагонали",
+      "start": 22.12,
+      "end": 22.66,
+      "probability": 0.9916542023420334
+    },
+    {
+      "text": "меняет",
+      "start": 22.66,
+      "end": 23.48,
+      "probability": 0.9921013414859772
+    },
+    {
+      "text": "обе",
+      "start": 23.48,
+      "end": 23.86,
+      "probability": 0.9945062100887299
+    },
+    {
+      "text": "координаты.",
+      "start": 23.86,
+      "end": 24.48,
+      "probability": 0.9882131814956665
+    },
+    {
+      "text": "Нарисуешь",
+      "start": 25.1,
+      "end": 25.72,
+      "probability": 0.9757723450660706
+    },
+    {
+      "text": "направление",
+      "start": 25.72,
+      "end": 26.3,
+      "probability": 0.9671041071414948
+    },
+    {
+      "text": "между",
+      "start": 26.3,
+      "end": 26.56,
+      "probability": 0.9973205924034119
+    },
+    {
+      "text": "берадами.",
+      "start": 26.56,
+      "end": 27.06,
+      "probability": 0.6033944487571716
+    },
+    {
+      "text": "Субтитры",
+      "start": 27.06,
+      "end": 27.38,
+      "probability": 0.6078375075012445
+    },
+    {
+      "text": "субтитров",
+      "start": 27.38,
+      "end": 27.42,
+      "probability": 0.741926571726799
+    },
+    {
+      "text": "М",
+      "start": 27.42,
+      "end": 27.42,
+      "probability": 0.08080188184976578
+    },
+    {
+      "text": ".Лосева",
+      "start": 27.42,
+      "end": 27.42,
+      "probability": 0.5108741521835327
+    }
+  ],
+  "captions": [
+    {
+      "text": "Южнее",
+      "startMs": 0.0,
+      "endMs": 540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ещё",
+      "startMs": 540.0,
+      "endMs": 1340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 1340.0,
+      "endMs": 1560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " значит",
+      "startMs": 1560.0,
+      "endMs": 2000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " западнее.",
+      "startMs": 2000.0,
+      "endMs": 3240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Какая",
+      "startMs": 3240.0,
+      "endMs": 3780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столица",
+      "startMs": 3780.0,
+      "endMs": 4280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " восточнее:",
+      "startMs": 4280.0,
+      "endMs": 5240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Прага",
+      "startMs": 5240.0,
+      "endMs": 5660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " или",
+      "startMs": 5660.0,
+      "endMs": 5980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Вена?",
+      "startMs": 5980.0,
+      "endMs": 7160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Их",
+      "startMs": 7160.0,
+      "endMs": 7340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " положение",
+      "startMs": 7340.0,
+      "endMs": 7940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " с",
+      "startMs": 7940.0,
+      "endMs": 8160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " севера",
+      "startMs": 8160.0,
+      "endMs": 8420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 8420.0,
+      "endMs": 8600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " юг",
+      "startMs": 8600.0,
+      "endMs": 8880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " отвлекает.",
+      "startMs": 8880.0,
+      "endMs": 10260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Вена.",
+      "startMs": 10260.0,
+      "endMs": 11320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Прага",
+      "startMs": 11320.0,
+      "endMs": 12000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " примерно",
+      "startMs": 12000.0,
+      "endMs": 12500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " четырнадцать",
+      "startMs": 12500.0,
+      "endMs": 13100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " градусов",
+      "startMs": 13100.0,
+      "endMs": 13820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " восточной",
+      "startMs": 13820.0,
+      "endMs": 14420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " долготы,",
+      "startMs": 14420.0,
+      "endMs": 15440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Вена",
+      "startMs": 15440.0,
+      "endMs": 16280.000000000002,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " шестнадцать.",
+      "startMs": 16280.000000000002,
+      "endMs": 17440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Вена",
+      "startMs": 17440.0,
+      "endMs": 17960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ещё",
+      "startMs": 17960.0,
+      "endMs": 18240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 18240.0,
+      "endMs": 18420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " южнее.",
+      "startMs": 18420.0,
+      "endMs": 19560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Это",
+      "startMs": 19560.0,
+      "endMs": 19820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " два",
+      "startMs": 19820.0,
+      "endMs": 20060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " разных",
+      "startMs": 20060.0,
+      "endMs": 20440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сравнения:",
+      "startMs": 20440.0,
+      "endMs": 21460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " движение",
+      "startMs": 21460.0,
+      "endMs": 21940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " по",
+      "startMs": 21940.0,
+      "endMs": 22120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " диагонали",
+      "startMs": 22120.0,
+      "endMs": 22660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " меняет",
+      "startMs": 22660.0,
+      "endMs": 23480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " обе",
+      "startMs": 23480.0,
+      "endMs": 23860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " координаты.",
+      "startMs": 23860.0,
+      "endMs": 25100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Нарисуешь",
+      "startMs": 25100.0,
+      "endMs": 25720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " направление",
+      "startMs": 25720.0,
+      "endMs": 26300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " между",
+      "startMs": 26300.0,
+      "endMs": 26560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " городами?",
+      "startMs": 26560.0,
+      "endMs": 27450.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 27.45,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

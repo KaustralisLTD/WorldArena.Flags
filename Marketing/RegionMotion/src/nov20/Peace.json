@@ -1,0 +1,56 @@
+{
+  "en": {
+    "pick": "CHOOSE ONE",
+    "answer": "THE ANSWER",
+    "cta": "Play more — links on the channel",
+    "pair": {
+      "title": "No standing army.\nSince 1948.",
+      "hint": "Which country abolished its army?",
+      "choices": [
+        "Mexico",
+        "Costa Rica",
+        "Chile"
+      ],
+      "correct": 1,
+      "answer": "B · COSTA RICA",
+      "explain": "Costa Rica abolished it in 1948.\nThe 1949 constitution confirmed it.",
+      "label": "1948"
+    }
+  },
+  "ru": {
+    "pick": "ВЫБЕРИ ОТВЕТ",
+    "answer": "ПРАВИЛЬНЫЙ ОТВЕТ",
+    "cta": "Играть дальше — ссылки на канале",
+    "pair": {
+      "title": "Без постоянной\nармии с 1948.",
+      "hint": "Какая страна упразднила армию?",
+      "choices": [
+        "Мексика",
+        "Коста-Рика",
+        "Чили"
+      ],
+      "correct": 1,
+      "answer": "Б · КОСТА-РИКА",
+      "explain": "Коста-Рика сделала это в 1948 году.\nКонституция 1949 года закрепила это.",
+      "label": "1948"
+    }
+  },
+  "uk": {
+    "pick": "ОБЕРИ ВІДПОВІДЬ",
+    "answer": "ПРАВИЛЬНА ВІДПОВІДЬ",
+    "cta": "Грати далі — посилання на каналі",
+    "pair": {
+      "title": "Без постійної\nармії з 1948.",
+      "hint": "Яка країна скасувала армію?",
+      "choices": [
+        "Мексика",
+        "Коста-Рика",
+        "Чилі"
+      ],
+      "correct": 1,
+      "answer": "Б · КОСТА-РИКА",
+      "explain": "Коста-Рика зробила це 1948 року.\nКонституція 1949 року це закріпила.",
+      "label": "1948"
+    }
+  }
+}

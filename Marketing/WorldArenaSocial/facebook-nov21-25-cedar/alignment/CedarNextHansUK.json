@@ -1,0 +1,566 @@
+{
+  "id": "CedarNextHansUK",
+  "source_text": "Канада межує з Данією?! Де їхній сухопутний кордон, якщо між ними океан? На острові Ганс в Арктиці. Угода дві тисячі двадцять другого року розділила острів між Канадою та Королівством Данія, через Гренландію. Ось чому звична відповідь неповна. Ти б назвав Данію? Поділися цією знахідкою.",
+  "transcript": "Канада межує здання її, де їх місухопутний кордон, якщо між ними океан, на острові Ганс -Варктиці. Угода 2022 року розділила острів між Канадою та королістом Данія через Гренландію. Ось чому звична відповідь не повна. Ти б назвав Данію, поділися цією знахідкою.",
+  "word_similarity": 0.753,
+  "recognized_words": [
+    {
+      "text": "Канада",
+      "start": 0.0,
+      "end": 1.14,
+      "probability": 0.9486873547236124
+    },
+    {
+      "text": "межує",
+      "start": 1.14,
+      "end": 1.92,
+      "probability": 0.8707619905471802
+    },
+    {
+      "text": "здання",
+      "start": 1.92,
+      "end": 2.3,
+      "probability": 0.6887302398681641
+    },
+    {
+      "text": "її,",
+      "start": 2.3,
+      "end": 2.62,
+      "probability": 0.830636590719223
+    },
+    {
+      "text": "де",
+      "start": 3.18,
+      "end": 3.62,
+      "probability": 0.984669029712677
+    },
+    {
+      "text": "їх",
+      "start": 3.62,
+      "end": 3.94,
+      "probability": 0.8722391128540039
+    },
+    {
+      "text": "місухопутний",
+      "start": 3.94,
+      "end": 4.66,
+      "probability": 0.9170270264148712
+    },
+    {
+      "text": "кордон,",
+      "start": 4.66,
+      "end": 5.14,
+      "probability": 0.970886250336965
+    },
+    {
+      "text": "якщо",
+      "start": 5.4,
+      "end": 5.82,
+      "probability": 0.9921854138374329
+    },
+    {
+      "text": "між",
+      "start": 5.82,
+      "end": 6.04,
+      "probability": 0.99677574634552
+    },
+    {
+      "text": "ними",
+      "start": 6.04,
+      "end": 6.2,
+      "probability": 0.9266413450241089
+    },
+    {
+      "text": "океан,",
+      "start": 6.2,
+      "end": 6.86,
+      "probability": 0.9047672549883524
+    },
+    {
+      "text": "на",
+      "start": 7.54,
+      "end": 7.74,
+      "probability": 0.9890236854553223
+    },
+    {
+      "text": "острові",
+      "start": 7.74,
+      "end": 8.26,
+      "probability": 0.9608404239018759
+    },
+    {
+      "text": "Ганс",
+      "start": 8.26,
+      "end": 8.56,
+      "probability": 0.6528382450342178
+    },
+    {
+      "text": "-Варктиці.",
+      "start": 8.56,
+      "end": 9.42,
+      "probability": 0.8433392643928528
+    },
+    {
+      "text": "Угода",
+      "start": 10.22,
+      "end": 10.7,
+      "probability": 0.9560325145721436
+    },
+    {
+      "text": "2022",
+      "start": 10.7,
+      "end": 11.6,
+      "probability": 0.9122112393379211
+    },
+    {
+      "text": "року",
+      "start": 11.6,
+      "end": 12.74,
+      "probability": 0.9773134589195251
+    },
+    {
+      "text": "розділила",
+      "start": 12.74,
+      "end": 13.7,
+      "probability": 0.9347892045974732
+    },
+    {
+      "text": "острів",
+      "start": 13.7,
+      "end": 14.16,
+      "probability": 0.9514726102352142
+    },
+    {
+      "text": "між",
+      "start": 14.16,
+      "end": 14.4,
+      "probability": 0.9957254528999329
+    },
+    {
+      "text": "Канадою",
+      "start": 14.4,
+      "end": 14.98,
+      "probability": 0.9773318469524384
+    },
+    {
+      "text": "та",
+      "start": 14.98,
+      "end": 15.48,
+      "probability": 0.9965671300888062
+    },
+    {
+      "text": "королістом",
+      "start": 15.48,
+      "end": 16.08,
+      "probability": 0.8753502368927002
+    },
+    {
+      "text": "Данія",
+      "start": 16.08,
+      "end": 16.56,
+      "probability": 0.9528759717941284
+    },
+    {
+      "text": "через",
+      "start": 16.56,
+      "end": 17.22,
+      "probability": 0.578434944152832
+    },
+    {
+      "text": "Гренландію.",
+      "start": 17.22,
+      "end": 18.26,
+      "probability": 0.9152732888857523
+    },
+    {
+      "text": "Ось",
+      "start": 18.74,
+      "end": 19.08,
+      "probability": 0.9746415317058563
+    },
+    {
+      "text": "чому",
+      "start": 19.08,
+      "end": 19.38,
+      "probability": 0.9676353335380554
+    },
+    {
+      "text": "звична",
+      "start": 19.38,
+      "end": 19.9,
+      "probability": 0.8981553713480631
+    },
+    {
+      "text": "відповідь",
+      "start": 19.9,
+      "end": 20.5,
+      "probability": 0.9772818088531494
+    },
+    {
+      "text": "не",
+      "start": 20.5,
+      "end": 20.8,
+      "probability": 0.5562646389007568
+    },
+    {
+      "text": "повна.",
+      "start": 20.8,
+      "end": 21.22,
+      "probability": 0.9794407486915588
+    },
+    {
+      "text": "Ти",
+      "start": 21.82,
+      "end": 22.22,
+      "probability": 0.6791658103466034
+    },
+    {
+      "text": "б",
+      "start": 22.22,
+      "end": 22.28,
+      "probability": 0.9835379719734192
+    },
+    {
+      "text": "назвав",
+      "start": 22.28,
+      "end": 22.68,
+      "probability": 0.9784136712551117
+    },
+    {
+      "text": "Данію,",
+      "start": 22.68,
+      "end": 23.14,
+      "probability": 0.9378761947154999
+    },
+    {
+      "text": "поділися",
+      "start": 23.88,
+      "end": 24.48,
+      "probability": 0.9010506868362427
+    },
+    {
+      "text": "цією",
+      "start": 24.48,
+      "end": 24.92,
+      "probability": 0.9973095258076986
+    },
+    {
+      "text": "знахідкою.",
+      "start": 24.92,
+      "end": 25.56,
+      "probability": 0.949895441532135
+    }
+  ],
+  "captions": [
+    {
+      "text": "Канада",
+      "startMs": 0.0,
+      "endMs": 1140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " межує",
+      "startMs": 1140.0,
+      "endMs": 1920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " з",
+      "startMs": 1920.0,
+      "endMs": 2270.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Данією?!",
+      "startMs": 2270.0,
+      "endMs": 3180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Де",
+      "startMs": 3180.0,
+      "endMs": 3620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " їхній",
+      "startMs": 3620.0,
+      "endMs": 4140.000000000001,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сухопутний",
+      "startMs": 4140.000000000001,
+      "endMs": 4660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " кордон,",
+      "startMs": 4660.0,
+      "endMs": 5400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " якщо",
+      "startMs": 5400.0,
+      "endMs": 5820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " між",
+      "startMs": 5820.0,
+      "endMs": 6040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ними",
+      "startMs": 6040.0,
+      "endMs": 6200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " океан?",
+      "startMs": 6200.0,
+      "endMs": 7540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " На",
+      "startMs": 7540.0,
+      "endMs": 7740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " острові",
+      "startMs": 7740.0,
+      "endMs": 8260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ганс",
+      "startMs": 8260.0,
+      "endMs": 8560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 8560.0,
+      "endMs": 8990.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Арктиці.",
+      "startMs": 8990.0,
+      "endMs": 10220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Угода",
+      "startMs": 10220.0,
+      "endMs": 10700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " дві",
+      "startMs": 10700.0,
+      "endMs": 10924.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " тисячі",
+      "startMs": 10924.999999999998,
+      "endMs": 11149.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " двадцять",
+      "startMs": 11149.999999999998,
+      "endMs": 11375.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " другого",
+      "startMs": 11375.0,
+      "endMs": 11600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " року",
+      "startMs": 11600.0,
+      "endMs": 12740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " розділила",
+      "startMs": 12740.0,
+      "endMs": 13700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " острів",
+      "startMs": 13700.0,
+      "endMs": 14160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " між",
+      "startMs": 14160.0,
+      "endMs": 14400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Канадою",
+      "startMs": 14400.0,
+      "endMs": 14980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " та",
+      "startMs": 14980.0,
+      "endMs": 15480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Королівством",
+      "startMs": 15480.0,
+      "endMs": 16079.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Данія,",
+      "startMs": 16079.999999999998,
+      "endMs": 16560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " через",
+      "startMs": 16560.0,
+      "endMs": 17220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Гренландію.",
+      "startMs": 17220.0,
+      "endMs": 18740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ось",
+      "startMs": 18740.0,
+      "endMs": 19080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " чому",
+      "startMs": 19080.0,
+      "endMs": 19380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " звична",
+      "startMs": 19380.0,
+      "endMs": 19900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " відповідь",
+      "startMs": 19900.0,
+      "endMs": 20500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " неповна.",
+      "startMs": 20500.0,
+      "endMs": 21820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ти",
+      "startMs": 21820.0,
+      "endMs": 22220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " б",
+      "startMs": 22220.0,
+      "endMs": 22280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " назвав",
+      "startMs": 22280.0,
+      "endMs": 22680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Данію?",
+      "startMs": 22680.0,
+      "endMs": 23880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Поділися",
+      "startMs": 23880.0,
+      "endMs": 24480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " цією",
+      "startMs": 24480.0,
+      "endMs": 24920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " знахідкою.",
+      "startMs": 24920.0,
+      "endMs": 25700.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 25.7,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

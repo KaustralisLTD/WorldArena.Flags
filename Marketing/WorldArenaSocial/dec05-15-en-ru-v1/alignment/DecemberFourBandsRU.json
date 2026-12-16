@@ -1,0 +1,571 @@
+{
+  "id": "DecemberFourBandsRU",
+  "source_text": "Одна полоса пропала. На флаге Маврикия четыре горизонтальных цвета. Красный, синий, пропуск, зелёный. Чем заполнить пробел? Жёлтым. Сверху вниз: красный, синий, жёлтый, зелёный. Полосы одинаковой высоты. Знать набор цветов недостаточно: поменяй две полосы местами, и правильный флаг исчезнет. Закрой флаг и повтори порядок.",
+  "transcript": "Одна полоса пропала. На флаге Маврития четыре горизонтальных цвета красный, синий, пропуск, зеленый. Чем заполнить пробел желтым. Сверху вниз красный, синий, желтый, зеленый. Полосы одинаковые высоты. Знать набор цветов недостаточно. Поменяй две полосы местами и правильный флаг исчезнет. Закрой флаг и повтори порядок.",
+  "word_similarity": 0.953,
+  "recognized_words": [
+    {
+      "text": "Одна",
+      "start": 0.0,
+      "end": 0.56,
+      "probability": 0.859517365694046
+    },
+    {
+      "text": "полоса",
+      "start": 0.56,
+      "end": 1.44,
+      "probability": 0.9904365539550781
+    },
+    {
+      "text": "пропала.",
+      "start": 1.44,
+      "end": 2.1,
+      "probability": 0.9930562376976013
+    },
+    {
+      "text": "На",
+      "start": 2.9,
+      "end": 3.12,
+      "probability": 0.9884257316589355
+    },
+    {
+      "text": "флаге",
+      "start": 3.12,
+      "end": 3.52,
+      "probability": 0.9953711827596029
+    },
+    {
+      "text": "Маврития",
+      "start": 3.52,
+      "end": 4.06,
+      "probability": 0.7203001916408539
+    },
+    {
+      "text": "четыре",
+      "start": 4.06,
+      "end": 4.94,
+      "probability": 0.7749997675418854
+    },
+    {
+      "text": "горизонтальных",
+      "start": 4.94,
+      "end": 5.66,
+      "probability": 0.9859320402145386
+    },
+    {
+      "text": "цвета",
+      "start": 5.66,
+      "end": 6.16,
+      "probability": 0.9892624020576477
+    },
+    {
+      "text": "красный,",
+      "start": 6.74,
+      "end": 7.28,
+      "probability": 0.9840328097343445
+    },
+    {
+      "text": "синий,",
+      "start": 7.66,
+      "end": 8.02,
+      "probability": 0.9306564331054688
+    },
+    {
+      "text": "пропуск,",
+      "start": 8.28,
+      "end": 8.68,
+      "probability": 0.9952629506587982
+    },
+    {
+      "text": "зеленый.",
+      "start": 8.86,
+      "end": 9.36,
+      "probability": 0.9511446952819824
+    },
+    {
+      "text": "Чем",
+      "start": 9.82,
+      "end": 10.16,
+      "probability": 0.9928195178508759
+    },
+    {
+      "text": "заполнить",
+      "start": 10.16,
+      "end": 10.6,
+      "probability": 0.9857449928919474
+    },
+    {
+      "text": "пробел",
+      "start": 10.6,
+      "end": 11.0,
+      "probability": 0.9819148182868958
+    },
+    {
+      "text": "желтым.",
+      "start": 11.46,
+      "end": 12.0,
+      "probability": 0.7612592279911041
+    },
+    {
+      "text": "Сверху",
+      "start": 12.58,
+      "end": 13.04,
+      "probability": 0.994779035449028
+    },
+    {
+      "text": "вниз",
+      "start": 13.04,
+      "end": 13.22,
+      "probability": 0.9321503043174744
+    },
+    {
+      "text": "красный,",
+      "start": 13.78,
+      "end": 14.3,
+      "probability": 0.9983411133289337
+    },
+    {
+      "text": "синий,",
+      "start": 14.6,
+      "end": 15.02,
+      "probability": 0.9958849549293518
+    },
+    {
+      "text": "желтый,",
+      "start": 15.36,
+      "end": 15.84,
+      "probability": 0.9507873058319092
+    },
+    {
+      "text": "зеленый.",
+      "start": 16.08,
+      "end": 16.56,
+      "probability": 0.9914417664210001
+    },
+    {
+      "text": "Полосы",
+      "start": 17.28,
+      "end": 17.76,
+      "probability": 0.9940792123476664
+    },
+    {
+      "text": "одинаковые",
+      "start": 17.76,
+      "end": 18.4,
+      "probability": 0.8798099160194397
+    },
+    {
+      "text": "высоты.",
+      "start": 18.4,
+      "end": 18.76,
+      "probability": 0.9796339571475983
+    },
+    {
+      "text": "Знать",
+      "start": 19.5,
+      "end": 19.78,
+      "probability": 0.8874956965446472
+    },
+    {
+      "text": "набор",
+      "start": 19.78,
+      "end": 20.06,
+      "probability": 0.991330623626709
+    },
+    {
+      "text": "цветов",
+      "start": 20.06,
+      "end": 20.48,
+      "probability": 0.998601883649826
+    },
+    {
+      "text": "недостаточно.",
+      "start": 20.48,
+      "end": 21.2,
+      "probability": 0.9149165352185568
+    },
+    {
+      "text": "Поменяй",
+      "start": 21.8,
+      "end": 22.24,
+      "probability": 0.8464175462722778
+    },
+    {
+      "text": "две",
+      "start": 22.24,
+      "end": 22.44,
+      "probability": 0.8762800693511963
+    },
+    {
+      "text": "полосы",
+      "start": 22.44,
+      "end": 22.82,
+      "probability": 0.9901727437973022
+    },
+    {
+      "text": "местами",
+      "start": 22.82,
+      "end": 23.32,
+      "probability": 0.9505409002304077
+    },
+    {
+      "text": "и",
+      "start": 23.32,
+      "end": 23.92,
+      "probability": 0.6477833390235901
+    },
+    {
+      "text": "правильный",
+      "start": 23.92,
+      "end": 24.46,
+      "probability": 0.9974822004636129
+    },
+    {
+      "text": "флаг",
+      "start": 24.46,
+      "end": 24.72,
+      "probability": 0.9864658117294312
+    },
+    {
+      "text": "исчезнет.",
+      "start": 24.72,
+      "end": 25.44,
+      "probability": 0.9982777982950211
+    },
+    {
+      "text": "Закрой",
+      "start": 26.14,
+      "end": 26.66,
+      "probability": 0.9954412132501602
+    },
+    {
+      "text": "флаг",
+      "start": 26.66,
+      "end": 26.96,
+      "probability": 0.9906402826309204
+    },
+    {
+      "text": "и",
+      "start": 26.96,
+      "end": 27.48,
+      "probability": 0.9730960726737976
+    },
+    {
+      "text": "повтори",
+      "start": 27.48,
+      "end": 27.96,
+      "probability": 0.9890482425689697
+    },
+    {
+      "text": "порядок.",
+      "start": 27.96,
+      "end": 28.42,
+      "probability": 0.9990905523300171
+    }
+  ],
+  "captions": [
+    {
+      "text": "Одна",
+      "startMs": 0.0,
+      "endMs": 560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " полоса",
+      "startMs": 560.0,
+      "endMs": 1440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " пропала.",
+      "startMs": 1440.0,
+      "endMs": 2900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " На",
+      "startMs": 2900.0,
+      "endMs": 3120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " флаге",
+      "startMs": 3120.0,
+      "endMs": 3520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Маврикия",
+      "startMs": 3520.0,
+      "endMs": 4059.9999999999995,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " четыре",
+      "startMs": 4059.9999999999995,
+      "endMs": 4940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " горизонтальных",
+      "startMs": 4940.0,
+      "endMs": 5660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " цвета.",
+      "startMs": 5660.0,
+      "endMs": 6740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Красный,",
+      "startMs": 6740.0,
+      "endMs": 7660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " синий,",
+      "startMs": 7660.0,
+      "endMs": 8280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " пропуск,",
+      "startMs": 8280.0,
+      "endMs": 8860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " зелёный.",
+      "startMs": 8860.0,
+      "endMs": 9820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Чем",
+      "startMs": 9820.0,
+      "endMs": 10160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " заполнить",
+      "startMs": 10160.0,
+      "endMs": 10600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " пробел?",
+      "startMs": 10600.0,
+      "endMs": 11460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Жёлтым.",
+      "startMs": 11460.0,
+      "endMs": 12580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Сверху",
+      "startMs": 12580.0,
+      "endMs": 13040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вниз:",
+      "startMs": 13040.0,
+      "endMs": 13780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " красный,",
+      "startMs": 13780.0,
+      "endMs": 14600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " синий,",
+      "startMs": 14600.0,
+      "endMs": 15360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " жёлтый,",
+      "startMs": 15360.0,
+      "endMs": 16079.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " зелёный.",
+      "startMs": 16079.999999999998,
+      "endMs": 17280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Полосы",
+      "startMs": 17280.0,
+      "endMs": 17760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " одинаковой",
+      "startMs": 17760.0,
+      "endMs": 18400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " высоты.",
+      "startMs": 18400.0,
+      "endMs": 19500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Знать",
+      "startMs": 19500.0,
+      "endMs": 19780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " набор",
+      "startMs": 19780.0,
+      "endMs": 20060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " цветов",
+      "startMs": 20060.0,
+      "endMs": 20480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " недостаточно:",
+      "startMs": 20480.0,
+      "endMs": 21800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " поменяй",
+      "startMs": 21800.0,
+      "endMs": 22240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " две",
+      "startMs": 22240.0,
+      "endMs": 22440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " полосы",
+      "startMs": 22440.0,
+      "endMs": 22820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " местами,",
+      "startMs": 22820.0,
+      "endMs": 23320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 23320.0,
+      "endMs": 23920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " правильный",
+      "startMs": 23920.0,
+      "endMs": 24460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " флаг",
+      "startMs": 24460.0,
+      "endMs": 24720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " исчезнет.",
+      "startMs": 24720.0,
+      "endMs": 26140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Закрой",
+      "startMs": 26140.0,
+      "endMs": 26660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " флаг",
+      "startMs": 26660.0,
+      "endMs": 26960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 26960.0,
+      "endMs": 27480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " повтори",
+      "startMs": 27480.0,
+      "endMs": 27960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " порядок.",
+      "startMs": 27960.0,
+      "endMs": 28570.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 28.65,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

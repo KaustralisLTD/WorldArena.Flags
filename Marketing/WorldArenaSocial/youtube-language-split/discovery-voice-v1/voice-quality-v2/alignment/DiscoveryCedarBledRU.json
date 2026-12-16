@@ -1,0 +1,642 @@
+{
+  "id": "DiscoveryCedarBledRU",
+  "source_text": "Швейцария? Присмотрись. Церковь на острове — твоя подсказка. Швейцария, Словения или Австрия? Словения. Это озеро Блед. Церковь стоит на острове посреди озера. Одни горы могли бы сбить с толку. Здесь важна именно пара: маленький остров и церковь на нём. Какая деталь подсказала ответ? Ещё страны — по ссылкам на канале.",
+  "transcript": "Швей царя, присмотрись, церковь на острове, твоя подсказка. Швей царя, Словение или Австрия, Словение. Это озеро Блед. Церковь стоит на острове посреди озера. Одни горы могли бы сбить столку. Здесь важна именно пара. Маленький остров и церковь на нем. Какая деталь подсказала ответ. Еще страны по ссылкам на канале.",
+  "word_similarity": 0.866,
+  "recognized_words": [
+    {
+      "text": "Швей",
+      "start": 0.0,
+      "end": 0.34,
+      "probability": 0.7915501594543457
+    },
+    {
+      "text": "царя,",
+      "start": 0.34,
+      "end": 0.9,
+      "probability": 0.63933793703715
+    },
+    {
+      "text": "присмотрись,",
+      "start": 1.18,
+      "end": 2.0,
+      "probability": 0.8586040139198303
+    },
+    {
+      "text": "церковь",
+      "start": 2.5,
+      "end": 3.02,
+      "probability": 0.9328903406858444
+    },
+    {
+      "text": "на",
+      "start": 3.02,
+      "end": 3.12,
+      "probability": 0.9966431856155396
+    },
+    {
+      "text": "острове,",
+      "start": 3.12,
+      "end": 3.66,
+      "probability": 0.9974304437637329
+    },
+    {
+      "text": "твоя",
+      "start": 3.86,
+      "end": 4.24,
+      "probability": 0.9618887901306152
+    },
+    {
+      "text": "подсказка.",
+      "start": 4.24,
+      "end": 4.84,
+      "probability": 0.9926953464746475
+    },
+    {
+      "text": "Швей",
+      "start": 5.6,
+      "end": 5.86,
+      "probability": 0.9836790561676025
+    },
+    {
+      "text": "царя,",
+      "start": 5.86,
+      "end": 6.36,
+      "probability": 0.977055827776591
+    },
+    {
+      "text": "Словение",
+      "start": 6.66,
+      "end": 7.14,
+      "probability": 0.7888818581899008
+    },
+    {
+      "text": "или",
+      "start": 7.14,
+      "end": 7.64,
+      "probability": 0.7106069922447205
+    },
+    {
+      "text": "Австрия,",
+      "start": 7.64,
+      "end": 8.24,
+      "probability": 0.9156917184591293
+    },
+    {
+      "text": "Словение.",
+      "start": 8.64,
+      "end": 9.22,
+      "probability": 0.938749631245931
+    },
+    {
+      "text": "Это",
+      "start": 9.78,
+      "end": 10.0,
+      "probability": 0.9429938197135925
+    },
+    {
+      "text": "озеро",
+      "start": 10.0,
+      "end": 10.44,
+      "probability": 0.9602116346359253
+    },
+    {
+      "text": "Блед.",
+      "start": 10.44,
+      "end": 10.72,
+      "probability": 0.6730055212974548
+    },
+    {
+      "text": "Церковь",
+      "start": 11.32,
+      "end": 11.82,
+      "probability": 0.9924290925264359
+    },
+    {
+      "text": "стоит",
+      "start": 11.82,
+      "end": 12.04,
+      "probability": 0.9931932091712952
+    },
+    {
+      "text": "на",
+      "start": 12.04,
+      "end": 12.28,
+      "probability": 0.9976961016654968
+    },
+    {
+      "text": "острове",
+      "start": 12.28,
+      "end": 12.8,
+      "probability": 0.9981971780459086
+    },
+    {
+      "text": "посреди",
+      "start": 12.8,
+      "end": 13.42,
+      "probability": 0.8977824648221334
+    },
+    {
+      "text": "озера.",
+      "start": 13.42,
+      "end": 13.8,
+      "probability": 0.9522099494934082
+    },
+    {
+      "text": "Одни",
+      "start": 14.5,
+      "end": 14.82,
+      "probability": 0.9574414193630219
+    },
+    {
+      "text": "горы",
+      "start": 14.82,
+      "end": 15.2,
+      "probability": 0.9949108958244324
+    },
+    {
+      "text": "могли",
+      "start": 15.2,
+      "end": 15.42,
+      "probability": 0.9845283627510071
+    },
+    {
+      "text": "бы",
+      "start": 15.42,
+      "end": 15.64,
+      "probability": 0.9938247203826904
+    },
+    {
+      "text": "сбить",
+      "start": 15.64,
+      "end": 15.86,
+      "probability": 0.9949401915073395
+    },
+    {
+      "text": "столку.",
+      "start": 15.86,
+      "end": 16.36,
+      "probability": 0.8511250913143158
+    },
+    {
+      "text": "Здесь",
+      "start": 16.9,
+      "end": 17.24,
+      "probability": 0.9912440776824951
+    },
+    {
+      "text": "важна",
+      "start": 17.24,
+      "end": 17.78,
+      "probability": 0.9892456531524658
+    },
+    {
+      "text": "именно",
+      "start": 17.78,
+      "end": 18.08,
+      "probability": 0.990253746509552
+    },
+    {
+      "text": "пара.",
+      "start": 18.08,
+      "end": 18.66,
+      "probability": 0.9898899793624878
+    },
+    {
+      "text": "Маленький",
+      "start": 19.2,
+      "end": 19.64,
+      "probability": 0.9932312369346619
+    },
+    {
+      "text": "остров",
+      "start": 19.64,
+      "end": 20.1,
+      "probability": 0.8871395885944366
+    },
+    {
+      "text": "и",
+      "start": 20.1,
+      "end": 20.5,
+      "probability": 0.8577401638031006
+    },
+    {
+      "text": "церковь",
+      "start": 20.5,
+      "end": 20.96,
+      "probability": 0.9896077066659927
+    },
+    {
+      "text": "на",
+      "start": 20.96,
+      "end": 21.08,
+      "probability": 0.9878818988800049
+    },
+    {
+      "text": "нем.",
+      "start": 21.08,
+      "end": 21.2,
+      "probability": 0.7178024649620056
+    },
+    {
+      "text": "Какая",
+      "start": 21.76,
+      "end": 22.18,
+      "probability": 0.9942886531352997
+    },
+    {
+      "text": "деталь",
+      "start": 22.18,
+      "end": 22.52,
+      "probability": 0.9948710203170776
+    },
+    {
+      "text": "подсказала",
+      "start": 22.52,
+      "end": 23.06,
+      "probability": 0.9877622276544571
+    },
+    {
+      "text": "ответ.",
+      "start": 23.06,
+      "end": 23.38,
+      "probability": 0.9918069243431091
+    },
+    {
+      "text": "Еще",
+      "start": 23.92,
+      "end": 24.22,
+      "probability": 0.939204752445221
+    },
+    {
+      "text": "страны",
+      "start": 24.22,
+      "end": 24.8,
+      "probability": 0.960407942533493
+    },
+    {
+      "text": "по",
+      "start": 24.8,
+      "end": 25.1,
+      "probability": 0.4018068313598633
+    },
+    {
+      "text": "ссылкам",
+      "start": 25.1,
+      "end": 25.52,
+      "probability": 0.9940596222877502
+    },
+    {
+      "text": "на",
+      "start": 25.52,
+      "end": 25.64,
+      "probability": 0.9957595467567444
+    },
+    {
+      "text": "канале.",
+      "start": 25.64,
+      "end": 25.92,
+      "probability": 0.8624081611633301
+    }
+  ],
+  "captions": [
+    {
+      "text": "Швейцария?",
+      "startMs": 0.0,
+      "endMs": 1180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Присмотрись.",
+      "startMs": 1180.0,
+      "endMs": 2500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Церковь",
+      "startMs": 2500.0,
+      "endMs": 3020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 3020.0,
+      "endMs": 3120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " острове",
+      "startMs": 3120.0,
+      "endMs": 3860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " твоя",
+      "startMs": 3860.0,
+      "endMs": 4240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " подсказка.",
+      "startMs": 4240.0,
+      "endMs": 5600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Швейцария,",
+      "startMs": 5600.0,
+      "endMs": 6369.999999999999,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Словения",
+      "startMs": 6369.999999999999,
+      "endMs": 7140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " или",
+      "startMs": 7140.0,
+      "endMs": 7640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Австрия?",
+      "startMs": 7640.0,
+      "endMs": 8640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Словения.",
+      "startMs": 8640.0,
+      "endMs": 9780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Это",
+      "startMs": 9780.0,
+      "endMs": 10000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " озеро",
+      "startMs": 10000.0,
+      "endMs": 10440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Блед.",
+      "startMs": 10440.0,
+      "endMs": 11320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Церковь",
+      "startMs": 11320.0,
+      "endMs": 11820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " стоит",
+      "startMs": 11820.0,
+      "endMs": 12040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 12040.0,
+      "endMs": 12280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " острове",
+      "startMs": 12280.0,
+      "endMs": 12800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " посреди",
+      "startMs": 12800.0,
+      "endMs": 13420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " озера.",
+      "startMs": 13420.0,
+      "endMs": 14500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Одни",
+      "startMs": 14500.0,
+      "endMs": 14820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " горы",
+      "startMs": 14820.0,
+      "endMs": 15200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " могли",
+      "startMs": 15200.0,
+      "endMs": 15420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " бы",
+      "startMs": 15420.0,
+      "endMs": 15640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сбить",
+      "startMs": 15640.0,
+      "endMs": 15860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " с",
+      "startMs": 15860.0,
+      "endMs": 16110.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " толку.",
+      "startMs": 16110.0,
+      "endMs": 16900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Здесь",
+      "startMs": 16900.0,
+      "endMs": 17240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " важна",
+      "startMs": 17240.0,
+      "endMs": 17780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " именно",
+      "startMs": 17780.0,
+      "endMs": 18080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " пара:",
+      "startMs": 18080.0,
+      "endMs": 19200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " маленький",
+      "startMs": 19200.0,
+      "endMs": 19640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " остров",
+      "startMs": 19640.0,
+      "endMs": 20100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 20100.0,
+      "endMs": 20500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " церковь",
+      "startMs": 20500.0,
+      "endMs": 20960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 20960.0,
+      "endMs": 21080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " нём.",
+      "startMs": 21080.0,
+      "endMs": 21760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Какая",
+      "startMs": 21760.0,
+      "endMs": 22180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " деталь",
+      "startMs": 22180.0,
+      "endMs": 22520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " подсказала",
+      "startMs": 22520.0,
+      "endMs": 23060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ответ?",
+      "startMs": 23060.0,
+      "endMs": 23920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ещё",
+      "startMs": 23920.0,
+      "endMs": 24220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " страны",
+      "startMs": 24220.0,
+      "endMs": 24800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " по",
+      "startMs": 24800.0,
+      "endMs": 25100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ссылкам",
+      "startMs": 25100.0,
+      "endMs": 25520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 25520.0,
+      "endMs": 25640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " канале.",
+      "startMs": 25640.0,
+      "endMs": 26070.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 26.2,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

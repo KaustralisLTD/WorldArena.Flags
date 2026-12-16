@@ -1,0 +1,56 @@
+{
+  "en": {
+    "pick": "CHOOSE ONE",
+    "answer": "THE ANSWER",
+    "cta": "Play more — links on the channel",
+    "pair": {
+      "title": "The first\nnational park.",
+      "hint": "Which one opened the story in 1872?",
+      "choices": [
+        "Yellowstone",
+        "Kruger",
+        "Banff"
+      ],
+      "correct": 0,
+      "answer": "A · YELLOWSTONE",
+      "explain": "Yellowstone was established in 1872.\nThe first national park, in the USA.",
+      "label": "1872"
+    }
+  },
+  "ru": {
+    "pick": "ВЫБЕРИ ОТВЕТ",
+    "answer": "ПРАВИЛЬНЫЙ ОТВЕТ",
+    "cta": "Играть дальше — ссылки на канале",
+    "pair": {
+      "title": "Первый\nнациональный парк.",
+      "hint": "Какой парк создали в 1872 году?",
+      "choices": [
+        "Йеллоустон",
+        "Крюгер",
+        "Банф"
+      ],
+      "correct": 0,
+      "answer": "А · ЙЕЛЛОУСТОН",
+      "explain": "Йеллоустон основан в 1872 году в США.\nПервый национальный парк мира.",
+      "label": "1872"
+    }
+  },
+  "uk": {
+    "pick": "ОБЕРИ ВІДПОВІДЬ",
+    "answer": "ПРАВИЛЬНА ВІДПОВІДЬ",
+    "cta": "Грати далі — посилання на каналі",
+    "pair": {
+      "title": "Перший\nнаціональний парк.",
+      "hint": "Який парк створили 1872 року?",
+      "choices": [
+        "Єллоустон",
+        "Крюгер",
+        "Банф"
+      ],
+      "correct": 0,
+      "answer": "А · ЄЛЛОУСТОН",
+      "explain": "Єллоустон заснований 1872 року в США.\nПерший національний парк світу.",
+      "label": "1872"
+    }
+  }
+}

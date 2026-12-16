@@ -1,0 +1,56 @@
+{
+  "en": {
+    "pick": "CHOOSE ONE",
+    "answer": "THE ANSWER",
+    "cta": "Play more — links on the channel",
+    "pair": {
+      "title": "Atacama.\nFind the country.",
+      "hint": "A desert famous for clear night skies.",
+      "choices": [
+        "Chile",
+        "Mexico",
+        "Morocco"
+      ],
+      "correct": 0,
+      "answer": "A · CHILE",
+      "explain": "The Atacama lies in northern Chile.\nDry air makes it ideal for astronomy.",
+      "label": "ATACAMA"
+    }
+  },
+  "ru": {
+    "pick": "ВЫБЕРИ ОТВЕТ",
+    "answer": "ПРАВИЛЬНЫЙ ОТВЕТ",
+    "cta": "Играть дальше — ссылки на канале",
+    "pair": {
+      "title": "Атакама.\nВ какой стране?",
+      "hint": "Пустыня с ясным небом для астрономов.",
+      "choices": [
+        "Чили",
+        "Мексика",
+        "Марокко"
+      ],
+      "correct": 0,
+      "answer": "А · ЧИЛИ",
+      "explain": "Атакама расположена на севере Чили.\nСухой воздух помогает астрономам.",
+      "label": "АТАКАМА"
+    }
+  },
+  "uk": {
+    "pick": "ОБЕРИ ВІДПОВІДЬ",
+    "answer": "ПРАВИЛЬНА ВІДПОВІДЬ",
+    "cta": "Грати далі — посилання на каналі",
+    "pair": {
+      "title": "Атакама.\nУ якій країні?",
+      "hint": "Пустеля з ясним небом для астрономів.",
+      "choices": [
+        "Чилі",
+        "Мексика",
+        "Марокко"
+      ],
+      "correct": 0,
+      "answer": "А · ЧИЛІ",
+      "explain": "Атакама розташована на півночі Чилі.\nСухе повітря допомагає астрономам.",
+      "label": "АТАКАМА"
+    }
+  }
+}

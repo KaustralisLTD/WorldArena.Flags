@@ -1,0 +1,571 @@
+{
+  "id": "WeeklyTrigramsUK",
+  "source_text": "У смужках захований код. Чотири групи смуг на прапорі Південної Кореї однакові? Ні. Усі чотири триграми різні. Вони позначають небо, землю, воду й вогонь. Суцільні та переривчасті лінії утворюють різні поєднання навколо червоно-синього центру. Це не випадкова прикраса: кожна група має свій сенс.",
+  "transcript": "У смушках захований код. Чотири групи смух на прапорі Південної Кореї однакові? Ні. Усі чотири три грами різні. Вони позначають небо, землю, воду й вогонь. Суцільні та переривчості лінії утворюють різні поєбнання, навколо червоносийнього центру. Це невипадкова прикраса. Кожна група має свій сенс.",
+  "word_similarity": 0.814,
+  "recognized_words": [
+    {
+      "text": "У",
+      "start": 0.0,
+      "end": 0.1,
+      "probability": 0.4388327896595001
+    },
+    {
+      "text": "смушках",
+      "start": 0.1,
+      "end": 0.7,
+      "probability": 0.7631421287854513
+    },
+    {
+      "text": "захований",
+      "start": 1.02,
+      "end": 1.68,
+      "probability": 0.9632938901583353
+    },
+    {
+      "text": "код.",
+      "start": 1.68,
+      "end": 2.06,
+      "probability": 0.9930232465267181
+    },
+    {
+      "text": "Чотири",
+      "start": 2.72,
+      "end": 3.18,
+      "probability": 0.9701483249664307
+    },
+    {
+      "text": "групи",
+      "start": 3.18,
+      "end": 3.54,
+      "probability": 0.98552206158638
+    },
+    {
+      "text": "смух",
+      "start": 3.54,
+      "end": 3.9,
+      "probability": 0.910388708114624
+    },
+    {
+      "text": "на",
+      "start": 3.9,
+      "end": 4.34,
+      "probability": 0.862297534942627
+    },
+    {
+      "text": "прапорі",
+      "start": 4.34,
+      "end": 4.82,
+      "probability": 0.9619109630584717
+    },
+    {
+      "text": "Південної",
+      "start": 4.82,
+      "end": 5.38,
+      "probability": 0.8985013604164124
+    },
+    {
+      "text": "Кореї",
+      "start": 5.38,
+      "end": 5.86,
+      "probability": 0.8765129645665487
+    },
+    {
+      "text": "однакові?",
+      "start": 5.96,
+      "end": 6.78,
+      "probability": 0.9936961978673935
+    },
+    {
+      "text": "Ні.",
+      "start": 7.36,
+      "end": 7.78,
+      "probability": 0.9474191069602966
+    },
+    {
+      "text": "Усі",
+      "start": 8.28,
+      "end": 8.62,
+      "probability": 0.927842895189921
+    },
+    {
+      "text": "чотири",
+      "start": 8.62,
+      "end": 9.08,
+      "probability": 0.897207647562027
+    },
+    {
+      "text": "три",
+      "start": 9.08,
+      "end": 9.24,
+      "probability": 0.8754213452339172
+    },
+    {
+      "text": "грами",
+      "start": 9.24,
+      "end": 9.66,
+      "probability": 0.752395749092102
+    },
+    {
+      "text": "різні.",
+      "start": 10.04,
+      "end": 10.42,
+      "probability": 0.9945351282755533
+    },
+    {
+      "text": "Вони",
+      "start": 11.0,
+      "end": 11.26,
+      "probability": 0.9926090240478516
+    },
+    {
+      "text": "позначають",
+      "start": 11.26,
+      "end": 11.9,
+      "probability": 0.9223415851593018
+    },
+    {
+      "text": "небо,",
+      "start": 11.9,
+      "end": 12.7,
+      "probability": 0.9521657228469849
+    },
+    {
+      "text": "землю,",
+      "start": 13.04,
+      "end": 13.42,
+      "probability": 0.9862198531627655
+    },
+    {
+      "text": "воду",
+      "start": 13.8,
+      "end": 14.28,
+      "probability": 0.9946643710136414
+    },
+    {
+      "text": "й",
+      "start": 14.28,
+      "end": 14.54,
+      "probability": 0.3487788736820221
+    },
+    {
+      "text": "вогонь.",
+      "start": 14.54,
+      "end": 15.0,
+      "probability": 0.9338609178860983
+    },
+    {
+      "text": "Суцільні",
+      "start": 15.54,
+      "end": 16.28,
+      "probability": 0.969118070602417
+    },
+    {
+      "text": "та",
+      "start": 16.28,
+      "end": 16.58,
+      "probability": 0.996471643447876
+    },
+    {
+      "text": "переривчості",
+      "start": 16.58,
+      "end": 17.38,
+      "probability": 0.858696237206459
+    },
+    {
+      "text": "лінії",
+      "start": 17.38,
+      "end": 17.86,
+      "probability": 0.8700674474239349
+    },
+    {
+      "text": "утворюють",
+      "start": 17.86,
+      "end": 18.72,
+      "probability": 0.966217502951622
+    },
+    {
+      "text": "різні",
+      "start": 18.72,
+      "end": 19.2,
+      "probability": 0.9932754039764404
+    },
+    {
+      "text": "поєбнання,",
+      "start": 19.2,
+      "end": 19.88,
+      "probability": 0.9542953133583069
+    },
+    {
+      "text": "навколо",
+      "start": 20.06,
+      "end": 20.66,
+      "probability": 0.8293288946151733
+    },
+    {
+      "text": "червоносийнього",
+      "start": 20.66,
+      "end": 21.64,
+      "probability": 0.6237286478281021
+    },
+    {
+      "text": "центру.",
+      "start": 21.64,
+      "end": 22.1,
+      "probability": 0.9710315763950348
+    },
+    {
+      "text": "Це",
+      "start": 22.64,
+      "end": 22.96,
+      "probability": 0.9861213564872742
+    },
+    {
+      "text": "невипадкова",
+      "start": 22.96,
+      "end": 23.7,
+      "probability": 0.9452628135681153
+    },
+    {
+      "text": "прикраса.",
+      "start": 23.7,
+      "end": 24.28,
+      "probability": 0.7900172273317972
+    },
+    {
+      "text": "Кожна",
+      "start": 24.86,
+      "end": 25.24,
+      "probability": 0.9890385468800863
+    },
+    {
+      "text": "група",
+      "start": 25.24,
+      "end": 25.72,
+      "probability": 0.9925253391265869
+    },
+    {
+      "text": "має",
+      "start": 25.72,
+      "end": 26.26,
+      "probability": 0.9777868986129761
+    },
+    {
+      "text": "свій",
+      "start": 26.26,
+      "end": 26.6,
+      "probability": 0.9160324931144714
+    },
+    {
+      "text": "сенс.",
+      "start": 26.6,
+      "end": 26.92,
+      "probability": 0.9841536283493042
+    }
+  ],
+  "captions": [
+    {
+      "text": "У",
+      "startMs": 0.0,
+      "endMs": 100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " смужках",
+      "startMs": 100.0,
+      "endMs": 1020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " захований",
+      "startMs": 1020.0,
+      "endMs": 1680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " код.",
+      "startMs": 1680.0,
+      "endMs": 2720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Чотири",
+      "startMs": 2720.0,
+      "endMs": 3180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " групи",
+      "startMs": 3180.0,
+      "endMs": 3540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " смуг",
+      "startMs": 3540.0,
+      "endMs": 3900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 3900.0,
+      "endMs": 4340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " прапорі",
+      "startMs": 4340.0,
+      "endMs": 4820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Південної",
+      "startMs": 4820.0,
+      "endMs": 5380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Кореї",
+      "startMs": 5380.0,
+      "endMs": 5960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " однакові?",
+      "startMs": 5960.0,
+      "endMs": 7360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ні.",
+      "startMs": 7360.0,
+      "endMs": 8280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Усі",
+      "startMs": 8280.0,
+      "endMs": 8620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " чотири",
+      "startMs": 8620.0,
+      "endMs": 9080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " триграми",
+      "startMs": 9080.0,
+      "endMs": 10040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " різні.",
+      "startMs": 10040.0,
+      "endMs": 11000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Вони",
+      "startMs": 11000.0,
+      "endMs": 11260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " позначають",
+      "startMs": 11260.0,
+      "endMs": 11900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " небо,",
+      "startMs": 11900.0,
+      "endMs": 13040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " землю,",
+      "startMs": 13040.0,
+      "endMs": 13800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " воду",
+      "startMs": 13800.0,
+      "endMs": 14280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " й",
+      "startMs": 14280.0,
+      "endMs": 14540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вогонь.",
+      "startMs": 14540.0,
+      "endMs": 15540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Суцільні",
+      "startMs": 15540.0,
+      "endMs": 16280.000000000002,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " та",
+      "startMs": 16280.000000000002,
+      "endMs": 16580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " переривчасті",
+      "startMs": 16580.0,
+      "endMs": 17380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " лінії",
+      "startMs": 17380.0,
+      "endMs": 17860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " утворюють",
+      "startMs": 17860.0,
+      "endMs": 18720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " різні",
+      "startMs": 18720.0,
+      "endMs": 19200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " поєднання",
+      "startMs": 19200.0,
+      "endMs": 20060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " навколо",
+      "startMs": 20060.0,
+      "endMs": 20660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " червоно-синього",
+      "startMs": 20660.0,
+      "endMs": 21640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " центру.",
+      "startMs": 21640.0,
+      "endMs": 22640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Це",
+      "startMs": 22640.0,
+      "endMs": 22960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 22960.0,
+      "endMs": 23330.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " випадкова",
+      "startMs": 23330.0,
+      "endMs": 23700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " прикраса:",
+      "startMs": 23700.0,
+      "endMs": 24860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " кожна",
+      "startMs": 24860.0,
+      "endMs": 25240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " група",
+      "startMs": 25240.0,
+      "endMs": 25720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " має",
+      "startMs": 25720.0,
+      "endMs": 26260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " свій",
+      "startMs": 26260.0,
+      "endMs": 26600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сенс.",
+      "startMs": 26600.0,
+      "endMs": 27200.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 27.2,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

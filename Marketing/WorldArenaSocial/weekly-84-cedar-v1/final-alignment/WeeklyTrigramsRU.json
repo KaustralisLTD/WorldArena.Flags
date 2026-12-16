@@ -1,0 +1,683 @@
+{
+  "id": "WeeklyTrigramsRU",
+  "source_text": "В полосках скрыт код. Четыре группы полос на флаге Южной Кореи одинаковые? Нет. Все четыре триграммы разные. Они обозначают небо, землю, воду и огонь. Сплошные и прерывистые линии образуют разные сочетания вокруг красно-синего центра. Это не случайное украшение: каждая группа несёт свой смысл. Где три сплошные линии?",
+  "transcript": "В полосках скрыт код. Четыре группы полос на флаге Южной Кореи одинаковые? Нет. Все четыре триграммы разные. Они обозначают небо, землю, воду и огонь. Сплошные и прерывистые линии образуют разные сочетания вокруг красно -синего центра. Это не случайное украшение. Каждая группа несет свой смысл. Где три сплошные линии? Подписывайтесь на наш канал и подпишитесь на наш канал!",
+  "word_similarity": 0.885,
+  "recognized_words": [
+    {
+      "text": "В",
+      "start": 0.0,
+      "end": 0.12,
+      "probability": 0.8489087224006653
+    },
+    {
+      "text": "полосках",
+      "start": 0.12,
+      "end": 0.78,
+      "probability": 0.985044260819753
+    },
+    {
+      "text": "скрыт",
+      "start": 0.78,
+      "end": 1.34,
+      "probability": 0.8825084765752157
+    },
+    {
+      "text": "код.",
+      "start": 1.34,
+      "end": 1.68,
+      "probability": 0.7391895204782486
+    },
+    {
+      "text": "Четыре",
+      "start": 2.38,
+      "end": 2.86,
+      "probability": 0.9612703323364258
+    },
+    {
+      "text": "группы",
+      "start": 2.86,
+      "end": 3.22,
+      "probability": 0.9987097382545471
+    },
+    {
+      "text": "полос",
+      "start": 3.22,
+      "end": 3.58,
+      "probability": 0.9923331141471863
+    },
+    {
+      "text": "на",
+      "start": 3.58,
+      "end": 3.76,
+      "probability": 0.9851796627044678
+    },
+    {
+      "text": "флаге",
+      "start": 3.76,
+      "end": 4.14,
+      "probability": 0.9806001981099447
+    },
+    {
+      "text": "Южной",
+      "start": 4.14,
+      "end": 4.48,
+      "probability": 0.9685632387797037
+    },
+    {
+      "text": "Кореи",
+      "start": 4.48,
+      "end": 4.94,
+      "probability": 0.9879772663116455
+    },
+    {
+      "text": "одинаковые?",
+      "start": 4.94,
+      "end": 5.82,
+      "probability": 0.9793890913327535
+    },
+    {
+      "text": "Нет.",
+      "start": 6.58,
+      "end": 7.06,
+      "probability": 0.9716211557388306
+    },
+    {
+      "text": "Все",
+      "start": 7.66,
+      "end": 7.94,
+      "probability": 0.9904734492301941
+    },
+    {
+      "text": "четыре",
+      "start": 7.94,
+      "end": 8.4,
+      "probability": 0.895126461982727
+    },
+    {
+      "text": "триграммы",
+      "start": 8.4,
+      "end": 9.02,
+      "probability": 0.8975144475698471
+    },
+    {
+      "text": "разные.",
+      "start": 9.02,
+      "end": 9.52,
+      "probability": 0.9604357481002808
+    },
+    {
+      "text": "Они",
+      "start": 10.28,
+      "end": 10.54,
+      "probability": 0.9908745288848877
+    },
+    {
+      "text": "обозначают",
+      "start": 10.54,
+      "end": 11.22,
+      "probability": 0.9950552582740784
+    },
+    {
+      "text": "небо,",
+      "start": 11.22,
+      "end": 11.84,
+      "probability": 0.9804390072822571
+    },
+    {
+      "text": "землю,",
+      "start": 12.2,
+      "end": 12.6,
+      "probability": 0.9499893486499786
+    },
+    {
+      "text": "воду",
+      "start": 12.86,
+      "end": 13.28,
+      "probability": 0.9971584379673004
+    },
+    {
+      "text": "и",
+      "start": 13.28,
+      "end": 13.46,
+      "probability": 0.9627350568771362
+    },
+    {
+      "text": "огонь.",
+      "start": 13.46,
+      "end": 13.82,
+      "probability": 0.9974492192268372
+    },
+    {
+      "text": "Сплошные",
+      "start": 14.6,
+      "end": 15.26,
+      "probability": 0.9796581864356995
+    },
+    {
+      "text": "и",
+      "start": 15.26,
+      "end": 15.44,
+      "probability": 0.99824059009552
+    },
+    {
+      "text": "прерывистые",
+      "start": 15.44,
+      "end": 16.04,
+      "probability": 0.9562361240386963
+    },
+    {
+      "text": "линии",
+      "start": 16.04,
+      "end": 16.52,
+      "probability": 0.9914537270863851
+    },
+    {
+      "text": "образуют",
+      "start": 16.52,
+      "end": 17.14,
+      "probability": 0.9913990199565887
+    },
+    {
+      "text": "разные",
+      "start": 17.14,
+      "end": 17.46,
+      "probability": 0.9907597303390503
+    },
+    {
+      "text": "сочетания",
+      "start": 17.46,
+      "end": 18.24,
+      "probability": 0.9953008145093918
+    },
+    {
+      "text": "вокруг",
+      "start": 18.24,
+      "end": 18.84,
+      "probability": 0.9897109866142273
+    },
+    {
+      "text": "красно",
+      "start": 18.84,
+      "end": 19.4,
+      "probability": 0.7428385019302368
+    },
+    {
+      "text": "-синего",
+      "start": 19.4,
+      "end": 19.76,
+      "probability": 0.8334046453237534
+    },
+    {
+      "text": "центра.",
+      "start": 19.76,
+      "end": 20.2,
+      "probability": 0.995977133512497
+    },
+    {
+      "text": "Это",
+      "start": 20.92,
+      "end": 21.2,
+      "probability": 0.9837787747383118
+    },
+    {
+      "text": "не",
+      "start": 21.2,
+      "end": 21.36,
+      "probability": 0.9856891632080078
+    },
+    {
+      "text": "случайное",
+      "start": 21.36,
+      "end": 21.96,
+      "probability": 0.991614580154419
+    },
+    {
+      "text": "украшение.",
+      "start": 21.96,
+      "end": 22.52,
+      "probability": 0.9921087920665741
+    },
+    {
+      "text": "Каждая",
+      "start": 23.24,
+      "end": 23.72,
+      "probability": 0.9853964596986771
+    },
+    {
+      "text": "группа",
+      "start": 23.72,
+      "end": 24.18,
+      "probability": 0.9992088973522186
+    },
+    {
+      "text": "несет",
+      "start": 24.18,
+      "end": 24.68,
+      "probability": 0.802265852689743
+    },
+    {
+      "text": "свой",
+      "start": 24.68,
+      "end": 24.94,
+      "probability": 0.9995610117912292
+    },
+    {
+      "text": "смысл.",
+      "start": 24.94,
+      "end": 25.38,
+      "probability": 0.9979987939198812
+    },
+    {
+      "text": "Где",
+      "start": 26.04,
+      "end": 26.44,
+      "probability": 0.9844384789466858
+    },
+    {
+      "text": "три",
+      "start": 26.44,
+      "end": 26.74,
+      "probability": 0.9647693634033203
+    },
+    {
+      "text": "сплошные",
+      "start": 26.74,
+      "end": 27.24,
+      "probability": 0.9949420839548111
+    },
+    {
+      "text": "линии?",
+      "start": 27.24,
+      "end": 27.66,
+      "probability": 0.9897801876068115
+    },
+    {
+      "text": "Подписывайтесь",
+      "start": 27.66,
+      "end": 27.68,
+      "probability": 0.44906962957854074
+    },
+    {
+      "text": "на",
+      "start": 27.68,
+      "end": 27.68,
+      "probability": 0.8704609870910645
+    },
+    {
+      "text": "наш",
+      "start": 27.68,
+      "end": 27.68,
+      "probability": 0.4203589856624603
+    },
+    {
+      "text": "канал",
+      "start": 27.68,
+      "end": 27.68,
+      "probability": 0.8691816926002502
+    },
+    {
+      "text": "и",
+      "start": 27.68,
+      "end": 27.7,
+      "probability": 0.31557655334472656
+    },
+    {
+      "text": "подпишитесь",
+      "start": 27.7,
+      "end": 27.8,
+      "probability": 0.5447764620184898
+    },
+    {
+      "text": "на",
+      "start": 27.8,
+      "end": 27.8,
+      "probability": 0.8094836473464966
+    },
+    {
+      "text": "наш",
+      "start": 27.8,
+      "end": 27.8,
+      "probability": 0.12513262033462524
+    },
+    {
+      "text": "канал!",
+      "start": 27.8,
+      "end": 27.82,
+      "probability": 0.714295506477356
+    }
+  ],
+  "captions": [
+    {
+      "text": "В",
+      "startMs": 0.0,
+      "endMs": 120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " полосках",
+      "startMs": 120.0,
+      "endMs": 780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " скрыт",
+      "startMs": 780.0,
+      "endMs": 1340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " код.",
+      "startMs": 1340.0,
+      "endMs": 2380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Четыре",
+      "startMs": 2380.0,
+      "endMs": 2860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " группы",
+      "startMs": 2860.0,
+      "endMs": 3220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " полос",
+      "startMs": 3220.0,
+      "endMs": 3580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 3580.0,
+      "endMs": 3760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " флаге",
+      "startMs": 3760.0,
+      "endMs": 4140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Южной",
+      "startMs": 4140.0,
+      "endMs": 4480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Кореи",
+      "startMs": 4480.0,
+      "endMs": 4940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " одинаковые?",
+      "startMs": 4940.0,
+      "endMs": 6580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Нет.",
+      "startMs": 6580.0,
+      "endMs": 7660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Все",
+      "startMs": 7660.0,
+      "endMs": 7940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " четыре",
+      "startMs": 7940.0,
+      "endMs": 8400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " триграммы",
+      "startMs": 8400.0,
+      "endMs": 9020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " разные.",
+      "startMs": 9020.0,
+      "endMs": 10280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Они",
+      "startMs": 10280.0,
+      "endMs": 10540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " обозначают",
+      "startMs": 10540.0,
+      "endMs": 11220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " небо,",
+      "startMs": 11220.0,
+      "endMs": 12200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " землю,",
+      "startMs": 12200.0,
+      "endMs": 12860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " воду",
+      "startMs": 12860.0,
+      "endMs": 13280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 13280.0,
+      "endMs": 13460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " огонь.",
+      "startMs": 13460.0,
+      "endMs": 14600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Сплошные",
+      "startMs": 14600.0,
+      "endMs": 15260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 15260.0,
+      "endMs": 15440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " прерывистые",
+      "startMs": 15440.0,
+      "endMs": 16040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " линии",
+      "startMs": 16040.0,
+      "endMs": 16520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " образуют",
+      "startMs": 16520.0,
+      "endMs": 17140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " разные",
+      "startMs": 17140.0,
+      "endMs": 17460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сочетания",
+      "startMs": 17460.0,
+      "endMs": 18240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вокруг",
+      "startMs": 18240.0,
+      "endMs": 18840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " красно-синего",
+      "startMs": 18840.0,
+      "endMs": 19760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " центра.",
+      "startMs": 19760.0,
+      "endMs": 20920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Это",
+      "startMs": 20920.0,
+      "endMs": 21200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 21200.0,
+      "endMs": 21360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " случайное",
+      "startMs": 21360.0,
+      "endMs": 21960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " украшение:",
+      "startMs": 21960.0,
+      "endMs": 23240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " каждая",
+      "startMs": 23240.0,
+      "endMs": 23720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " группа",
+      "startMs": 23720.0,
+      "endMs": 24180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " несёт",
+      "startMs": 24180.0,
+      "endMs": 24680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " свой",
+      "startMs": 24680.0,
+      "endMs": 24940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " смысл.",
+      "startMs": 24940.0,
+      "endMs": 26040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Где",
+      "startMs": 26040.0,
+      "endMs": 26440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " три",
+      "startMs": 26440.0,
+      "endMs": 26740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сплошные",
+      "startMs": 26740.0,
+      "endMs": 27240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " линии?",
+      "startMs": 27240.0,
+      "endMs": 27850.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 27.85,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

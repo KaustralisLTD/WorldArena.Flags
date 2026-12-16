@@ -1,0 +1,792 @@
+{
+  "id": "DecemberBrazilBorderEN",
+  "source_text": "France borders Brazil. Not across an ocean. They share a land border. Where could that possibly happen? In South America. French Guiana is part of France, and Brazil lies alongside it. A map showing only mainland Europe hides this answer. Before ruling out a neighbour, check whether the country also has territory somewhere else. Who would argue with this map?",
+  "transcript": "France borders Brazil. Not across an ocean, they share a land border. Where could that possibly happen? In South America. French Guiana is part of France, and Brazil lies alongside it. A map showing only mainland Europe hides this answer. Before ruling out a neighbor, check whether the country also has territory somewhere else. Who would argue with this map?",
+  "word_similarity": 0.983,
+  "recognized_words": [
+    {
+      "text": "France",
+      "start": 0.0,
+      "end": 0.42,
+      "probability": 0.9770330190658569
+    },
+    {
+      "text": "borders",
+      "start": 0.42,
+      "end": 0.9,
+      "probability": 0.9907047152519226
+    },
+    {
+      "text": "Brazil.",
+      "start": 0.9,
+      "end": 1.36,
+      "probability": 0.9935365319252014
+    },
+    {
+      "text": "Not",
+      "start": 1.96,
+      "end": 2.18,
+      "probability": 0.9935818910598755
+    },
+    {
+      "text": "across",
+      "start": 2.18,
+      "end": 2.42,
+      "probability": 0.9966498017311096
+    },
+    {
+      "text": "an",
+      "start": 2.42,
+      "end": 2.64,
+      "probability": 0.978404700756073
+    },
+    {
+      "text": "ocean,",
+      "start": 2.64,
+      "end": 2.84,
+      "probability": 0.9885051846504211
+    },
+    {
+      "text": "they",
+      "start": 3.48,
+      "end": 3.62,
+      "probability": 0.9895203113555908
+    },
+    {
+      "text": "share",
+      "start": 3.62,
+      "end": 3.94,
+      "probability": 0.9984906911849976
+    },
+    {
+      "text": "a",
+      "start": 3.94,
+      "end": 4.16,
+      "probability": 0.9967126846313477
+    },
+    {
+      "text": "land",
+      "start": 4.16,
+      "end": 4.46,
+      "probability": 0.9596385955810547
+    },
+    {
+      "text": "border.",
+      "start": 4.46,
+      "end": 4.8,
+      "probability": 0.9853329062461853
+    },
+    {
+      "text": "Where",
+      "start": 5.46,
+      "end": 5.6,
+      "probability": 0.9910051822662354
+    },
+    {
+      "text": "could",
+      "start": 5.6,
+      "end": 5.76,
+      "probability": 0.9945928454399109
+    },
+    {
+      "text": "that",
+      "start": 5.76,
+      "end": 5.92,
+      "probability": 0.9964703321456909
+    },
+    {
+      "text": "possibly",
+      "start": 5.92,
+      "end": 6.36,
+      "probability": 0.9935852885246277
+    },
+    {
+      "text": "happen?",
+      "start": 6.36,
+      "end": 6.74,
+      "probability": 0.9960851669311523
+    },
+    {
+      "text": "In",
+      "start": 7.42,
+      "end": 7.48,
+      "probability": 0.9654732346534729
+    },
+    {
+      "text": "South",
+      "start": 7.48,
+      "end": 7.76,
+      "probability": 0.9782100319862366
+    },
+    {
+      "text": "America.",
+      "start": 7.76,
+      "end": 8.14,
+      "probability": 0.9929405450820923
+    },
+    {
+      "text": "French",
+      "start": 8.96,
+      "end": 9.24,
+      "probability": 0.9912397265434265
+    },
+    {
+      "text": "Guiana",
+      "start": 9.24,
+      "end": 9.64,
+      "probability": 0.8837969899177551
+    },
+    {
+      "text": "is",
+      "start": 9.64,
+      "end": 10.0,
+      "probability": 0.9925290942192078
+    },
+    {
+      "text": "part",
+      "start": 10.0,
+      "end": 10.24,
+      "probability": 0.9889364838600159
+    },
+    {
+      "text": "of",
+      "start": 10.24,
+      "end": 10.36,
+      "probability": 0.9991883635520935
+    },
+    {
+      "text": "France,",
+      "start": 10.36,
+      "end": 10.6,
+      "probability": 0.9993219375610352
+    },
+    {
+      "text": "and",
+      "start": 10.98,
+      "end": 11.2,
+      "probability": 0.9970748424530029
+    },
+    {
+      "text": "Brazil",
+      "start": 11.2,
+      "end": 11.52,
+      "probability": 0.996298611164093
+    },
+    {
+      "text": "lies",
+      "start": 11.52,
+      "end": 12.06,
+      "probability": 0.9790935516357422
+    },
+    {
+      "text": "alongside",
+      "start": 12.06,
+      "end": 12.52,
+      "probability": 0.9699540734291077
+    },
+    {
+      "text": "it.",
+      "start": 12.52,
+      "end": 12.78,
+      "probability": 0.9942113757133484
+    },
+    {
+      "text": "A",
+      "start": 13.4,
+      "end": 13.48,
+      "probability": 0.9932125806808472
+    },
+    {
+      "text": "map",
+      "start": 13.48,
+      "end": 13.7,
+      "probability": 0.9985803365707397
+    },
+    {
+      "text": "showing",
+      "start": 13.7,
+      "end": 14.02,
+      "probability": 0.9955294728279114
+    },
+    {
+      "text": "only",
+      "start": 14.02,
+      "end": 14.4,
+      "probability": 0.9903333783149719
+    },
+    {
+      "text": "mainland",
+      "start": 14.4,
+      "end": 14.72,
+      "probability": 0.981875479221344
+    },
+    {
+      "text": "Europe",
+      "start": 14.72,
+      "end": 15.16,
+      "probability": 0.9944248199462891
+    },
+    {
+      "text": "hides",
+      "start": 15.16,
+      "end": 15.7,
+      "probability": 0.9865259528160095
+    },
+    {
+      "text": "this",
+      "start": 15.7,
+      "end": 15.98,
+      "probability": 0.9893669486045837
+    },
+    {
+      "text": "answer.",
+      "start": 15.98,
+      "end": 16.28,
+      "probability": 0.9970610737800598
+    },
+    {
+      "text": "Before",
+      "start": 16.94,
+      "end": 17.16,
+      "probability": 0.997383177280426
+    },
+    {
+      "text": "ruling",
+      "start": 17.16,
+      "end": 17.52,
+      "probability": 0.9805923700332642
+    },
+    {
+      "text": "out",
+      "start": 17.52,
+      "end": 17.74,
+      "probability": 0.9986536502838135
+    },
+    {
+      "text": "a",
+      "start": 17.74,
+      "end": 17.84,
+      "probability": 0.9966384172439575
+    },
+    {
+      "text": "neighbor,",
+      "start": 17.84,
+      "end": 18.04,
+      "probability": 0.9036895036697388
+    },
+    {
+      "text": "check",
+      "start": 18.58,
+      "end": 18.82,
+      "probability": 0.995733916759491
+    },
+    {
+      "text": "whether",
+      "start": 18.82,
+      "end": 19.04,
+      "probability": 0.9979556798934937
+    },
+    {
+      "text": "the",
+      "start": 19.04,
+      "end": 19.2,
+      "probability": 0.9975637197494507
+    },
+    {
+      "text": "country",
+      "start": 19.2,
+      "end": 19.52,
+      "probability": 0.9977405071258545
+    },
+    {
+      "text": "also",
+      "start": 19.52,
+      "end": 19.96,
+      "probability": 0.9925797581672668
+    },
+    {
+      "text": "has",
+      "start": 19.96,
+      "end": 20.22,
+      "probability": 0.9987086057662964
+    },
+    {
+      "text": "territory",
+      "start": 20.22,
+      "end": 20.68,
+      "probability": 0.8623066544532776
+    },
+    {
+      "text": "somewhere",
+      "start": 20.68,
+      "end": 21.12,
+      "probability": 0.9973692893981934
+    },
+    {
+      "text": "else.",
+      "start": 21.12,
+      "end": 21.42,
+      "probability": 0.9981308579444885
+    },
+    {
+      "text": "Who",
+      "start": 21.92,
+      "end": 22.1,
+      "probability": 0.9964214563369751
+    },
+    {
+      "text": "would",
+      "start": 22.1,
+      "end": 22.22,
+      "probability": 0.9956102967262268
+    },
+    {
+      "text": "argue",
+      "start": 22.22,
+      "end": 22.48,
+      "probability": 0.9986746311187744
+    },
+    {
+      "text": "with",
+      "start": 22.48,
+      "end": 22.7,
+      "probability": 0.9981967806816101
+    },
+    {
+      "text": "this",
+      "start": 22.7,
+      "end": 22.92,
+      "probability": 0.9960914254188538
+    },
+    {
+      "text": "map?",
+      "start": 22.92,
+      "end": 23.14,
+      "probability": 0.9993688464164734
+    }
+  ],
+  "captions": [
+    {
+      "text": "France",
+      "startMs": 0.0,
+      "endMs": 420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " borders",
+      "startMs": 420.0,
+      "endMs": 900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Brazil.",
+      "startMs": 900.0,
+      "endMs": 1960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Not",
+      "startMs": 1960.0,
+      "endMs": 2180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " across",
+      "startMs": 2180.0,
+      "endMs": 2420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " an",
+      "startMs": 2420.0,
+      "endMs": 2640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ocean.",
+      "startMs": 2640.0,
+      "endMs": 3480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " They",
+      "startMs": 3480.0,
+      "endMs": 3620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " share",
+      "startMs": 3620.0,
+      "endMs": 3940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 3940.0,
+      "endMs": 4160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " land",
+      "startMs": 4160.0,
+      "endMs": 4460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " border.",
+      "startMs": 4460.0,
+      "endMs": 5460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Where",
+      "startMs": 5460.0,
+      "endMs": 5600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " could",
+      "startMs": 5600.0,
+      "endMs": 5760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " that",
+      "startMs": 5760.0,
+      "endMs": 5920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " possibly",
+      "startMs": 5920.0,
+      "endMs": 6360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " happen?",
+      "startMs": 6360.0,
+      "endMs": 7420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " In",
+      "startMs": 7420.0,
+      "endMs": 7480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " South",
+      "startMs": 7480.0,
+      "endMs": 7760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " America.",
+      "startMs": 7760.0,
+      "endMs": 8960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " French",
+      "startMs": 8960.0,
+      "endMs": 9240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Guiana",
+      "startMs": 9240.0,
+      "endMs": 9640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 9640.0,
+      "endMs": 10000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " part",
+      "startMs": 10000.0,
+      "endMs": 10240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 10240.0,
+      "endMs": 10360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " France,",
+      "startMs": 10360.0,
+      "endMs": 10980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 10980.0,
+      "endMs": 11200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Brazil",
+      "startMs": 11200.0,
+      "endMs": 11520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " lies",
+      "startMs": 11520.0,
+      "endMs": 12060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " alongside",
+      "startMs": 12060.0,
+      "endMs": 12520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " it.",
+      "startMs": 12520.0,
+      "endMs": 13400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " A",
+      "startMs": 13400.0,
+      "endMs": 13480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " map",
+      "startMs": 13480.0,
+      "endMs": 13700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " showing",
+      "startMs": 13700.0,
+      "endMs": 14020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " only",
+      "startMs": 14020.0,
+      "endMs": 14400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " mainland",
+      "startMs": 14400.0,
+      "endMs": 14720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Europe",
+      "startMs": 14720.0,
+      "endMs": 15160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " hides",
+      "startMs": 15160.0,
+      "endMs": 15700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " this",
+      "startMs": 15700.0,
+      "endMs": 15980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " answer.",
+      "startMs": 15980.0,
+      "endMs": 16940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Before",
+      "startMs": 16940.0,
+      "endMs": 17160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ruling",
+      "startMs": 17160.0,
+      "endMs": 17520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " out",
+      "startMs": 17520.0,
+      "endMs": 17740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 17740.0,
+      "endMs": 17840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " neighbour,",
+      "startMs": 17840.0,
+      "endMs": 18580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " check",
+      "startMs": 18580.0,
+      "endMs": 18820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " whether",
+      "startMs": 18820.0,
+      "endMs": 19040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 19040.0,
+      "endMs": 19200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " country",
+      "startMs": 19200.0,
+      "endMs": 19520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " also",
+      "startMs": 19520.0,
+      "endMs": 19960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " has",
+      "startMs": 19960.0,
+      "endMs": 20220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " territory",
+      "startMs": 20220.0,
+      "endMs": 20680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " somewhere",
+      "startMs": 20680.0,
+      "endMs": 21120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " else.",
+      "startMs": 21120.0,
+      "endMs": 21920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Who",
+      "startMs": 21920.0,
+      "endMs": 22100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " would",
+      "startMs": 22100.0,
+      "endMs": 22220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " argue",
+      "startMs": 22220.0,
+      "endMs": 22480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " with",
+      "startMs": 22480.0,
+      "endMs": 22700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " this",
+      "startMs": 22700.0,
+      "endMs": 22920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " map?",
+      "startMs": 22920.0,
+      "endMs": 23290.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 23.4,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

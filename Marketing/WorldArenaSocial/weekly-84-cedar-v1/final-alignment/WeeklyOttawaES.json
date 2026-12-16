@@ -1,0 +1,870 @@
+{
+  "id": "WeeklyOttawaES",
+  "source_text": "Toronto es la trampa. ¿La capital de Canadá es Toronto, Ottawa o Montreal? No elijas solo la ciudad más conocida. La capital nacional es Ottawa. Está en Ontario, junto al río Ottawa, frente a Quebec. Toronto es la capital de la provincia de Ontario. Ahí está el truco: una ciudad puede ser capital de una región sin serlo de todo el país. ¿Confundiste los dos niveles?",
+  "transcript": "Toronto es la trampa. La capital de Canadá es Toronto, Ottawa o Montreal. No elija sólo la ciudad más conocida. La capital nacional es Ottawa. Está en Ontario, junto al Río Ottawa, frente a Quebec. Toronto es la capital de la provincia de Ontario. Ahí está el truco. Una ciudad puede ser capital de una región sin serlo de todo el país. ¿Confundiste los dos niveles?",
+  "word_similarity": 0.97,
+  "recognized_words": [
+    {
+      "text": "Toronto",
+      "start": 0.0,
+      "end": 0.78,
+      "probability": 0.7163283824920654
+    },
+    {
+      "text": "es",
+      "start": 0.78,
+      "end": 1.36,
+      "probability": 0.968749463558197
+    },
+    {
+      "text": "la",
+      "start": 1.36,
+      "end": 1.54,
+      "probability": 0.9713761210441589
+    },
+    {
+      "text": "trampa.",
+      "start": 1.54,
+      "end": 1.86,
+      "probability": 0.9185550808906555
+    },
+    {
+      "text": "La",
+      "start": 2.56,
+      "end": 2.86,
+      "probability": 0.9844954609870911
+    },
+    {
+      "text": "capital",
+      "start": 2.86,
+      "end": 3.2,
+      "probability": 0.978230357170105
+    },
+    {
+      "text": "de",
+      "start": 3.2,
+      "end": 3.46,
+      "probability": 0.9940692186355591
+    },
+    {
+      "text": "Canadá",
+      "start": 3.46,
+      "end": 3.96,
+      "probability": 0.99578657746315
+    },
+    {
+      "text": "es",
+      "start": 3.96,
+      "end": 4.18,
+      "probability": 0.9910233020782471
+    },
+    {
+      "text": "Toronto,",
+      "start": 4.18,
+      "end": 4.48,
+      "probability": 0.9788859486579895
+    },
+    {
+      "text": "Ottawa",
+      "start": 5.04,
+      "end": 5.28,
+      "probability": 0.8003629446029663
+    },
+    {
+      "text": "o",
+      "start": 5.28,
+      "end": 5.86,
+      "probability": 0.7508847117424011
+    },
+    {
+      "text": "Montreal.",
+      "start": 5.86,
+      "end": 6.16,
+      "probability": 0.6640229225158691
+    },
+    {
+      "text": "No",
+      "start": 6.94,
+      "end": 7.42,
+      "probability": 0.9852360486984253
+    },
+    {
+      "text": "elija",
+      "start": 7.42,
+      "end": 7.74,
+      "probability": 0.9085750579833984
+    },
+    {
+      "text": "sólo",
+      "start": 7.74,
+      "end": 8.06,
+      "probability": 0.5269170999526978
+    },
+    {
+      "text": "la",
+      "start": 8.06,
+      "end": 8.24,
+      "probability": 0.9967306852340698
+    },
+    {
+      "text": "ciudad",
+      "start": 8.24,
+      "end": 8.46,
+      "probability": 0.9976358413696289
+    },
+    {
+      "text": "más",
+      "start": 8.46,
+      "end": 8.8,
+      "probability": 0.997047483921051
+    },
+    {
+      "text": "conocida.",
+      "start": 8.8,
+      "end": 9.26,
+      "probability": 0.9989456832408905
+    },
+    {
+      "text": "La",
+      "start": 10.06,
+      "end": 10.3,
+      "probability": 0.9761791229248047
+    },
+    {
+      "text": "capital",
+      "start": 10.3,
+      "end": 10.62,
+      "probability": 0.9292764067649841
+    },
+    {
+      "text": "nacional",
+      "start": 10.62,
+      "end": 11.16,
+      "probability": 0.9856352806091309
+    },
+    {
+      "text": "es",
+      "start": 11.16,
+      "end": 11.66,
+      "probability": 0.9951919317245483
+    },
+    {
+      "text": "Ottawa.",
+      "start": 11.66,
+      "end": 11.9,
+      "probability": 0.7128949761390686
+    },
+    {
+      "text": "Está",
+      "start": 12.7,
+      "end": 12.98,
+      "probability": 0.965904712677002
+    },
+    {
+      "text": "en",
+      "start": 12.98,
+      "end": 13.12,
+      "probability": 0.9981365203857422
+    },
+    {
+      "text": "Ontario,",
+      "start": 13.12,
+      "end": 13.44,
+      "probability": 0.9653366208076477
+    },
+    {
+      "text": "junto",
+      "start": 14.0,
+      "end": 14.2,
+      "probability": 0.9969243407249451
+    },
+    {
+      "text": "al",
+      "start": 14.2,
+      "end": 14.4,
+      "probability": 0.992577850818634
+    },
+    {
+      "text": "Río",
+      "start": 14.4,
+      "end": 14.58,
+      "probability": 0.7942550778388977
+    },
+    {
+      "text": "Ottawa,",
+      "start": 14.58,
+      "end": 15.0,
+      "probability": 0.9276004433631897
+    },
+    {
+      "text": "frente",
+      "start": 15.4,
+      "end": 15.6,
+      "probability": 0.99529629945755
+    },
+    {
+      "text": "a",
+      "start": 15.6,
+      "end": 15.78,
+      "probability": 0.9953328967094421
+    },
+    {
+      "text": "Quebec.",
+      "start": 15.78,
+      "end": 15.96,
+      "probability": 0.8001802563667297
+    },
+    {
+      "text": "Toronto",
+      "start": 16.82,
+      "end": 17.2,
+      "probability": 0.9931849837303162
+    },
+    {
+      "text": "es",
+      "start": 17.2,
+      "end": 17.64,
+      "probability": 0.9967849254608154
+    },
+    {
+      "text": "la",
+      "start": 17.64,
+      "end": 17.76,
+      "probability": 0.9990173578262329
+    },
+    {
+      "text": "capital",
+      "start": 17.76,
+      "end": 18.08,
+      "probability": 0.9970539808273315
+    },
+    {
+      "text": "de",
+      "start": 18.08,
+      "end": 18.32,
+      "probability": 0.9993315935134888
+    },
+    {
+      "text": "la",
+      "start": 18.32,
+      "end": 18.4,
+      "probability": 0.9965528249740601
+    },
+    {
+      "text": "provincia",
+      "start": 18.4,
+      "end": 18.86,
+      "probability": 0.9598185420036316
+    },
+    {
+      "text": "de",
+      "start": 18.86,
+      "end": 18.96,
+      "probability": 0.9987471103668213
+    },
+    {
+      "text": "Ontario.",
+      "start": 18.96,
+      "end": 19.28,
+      "probability": 0.9952535629272461
+    },
+    {
+      "text": "Ahí",
+      "start": 20.08,
+      "end": 20.3,
+      "probability": 0.9309850335121155
+    },
+    {
+      "text": "está",
+      "start": 20.3,
+      "end": 20.52,
+      "probability": 0.9948681592941284
+    },
+    {
+      "text": "el",
+      "start": 20.52,
+      "end": 20.64,
+      "probability": 0.998646080493927
+    },
+    {
+      "text": "truco.",
+      "start": 20.64,
+      "end": 20.9,
+      "probability": 0.9948198397954305
+    },
+    {
+      "text": "Una",
+      "start": 21.64,
+      "end": 21.84,
+      "probability": 0.9769879579544067
+    },
+    {
+      "text": "ciudad",
+      "start": 21.84,
+      "end": 22.12,
+      "probability": 0.999103844165802
+    },
+    {
+      "text": "puede",
+      "start": 22.12,
+      "end": 22.44,
+      "probability": 0.9973450303077698
+    },
+    {
+      "text": "ser",
+      "start": 22.44,
+      "end": 22.68,
+      "probability": 0.9991216063499451
+    },
+    {
+      "text": "capital",
+      "start": 22.68,
+      "end": 23.04,
+      "probability": 0.9970139265060425
+    },
+    {
+      "text": "de",
+      "start": 23.04,
+      "end": 23.24,
+      "probability": 0.9991382360458374
+    },
+    {
+      "text": "una",
+      "start": 23.24,
+      "end": 23.36,
+      "probability": 0.9986705780029297
+    },
+    {
+      "text": "región",
+      "start": 23.36,
+      "end": 23.72,
+      "probability": 0.9978495836257935
+    },
+    {
+      "text": "sin",
+      "start": 23.72,
+      "end": 24.38,
+      "probability": 0.6880611777305603
+    },
+    {
+      "text": "serlo",
+      "start": 24.38,
+      "end": 24.78,
+      "probability": 0.7860158383846283
+    },
+    {
+      "text": "de",
+      "start": 24.78,
+      "end": 24.92,
+      "probability": 0.9949135780334473
+    },
+    {
+      "text": "todo",
+      "start": 24.92,
+      "end": 25.1,
+      "probability": 0.9977537989616394
+    },
+    {
+      "text": "el",
+      "start": 25.1,
+      "end": 25.28,
+      "probability": 0.9987868666648865
+    },
+    {
+      "text": "país.",
+      "start": 25.28,
+      "end": 25.5,
+      "probability": 0.9982287287712097
+    },
+    {
+      "text": "¿Confundiste",
+      "start": 26.5,
+      "end": 26.82,
+      "probability": 0.6288992427289486
+    },
+    {
+      "text": "los",
+      "start": 26.82,
+      "end": 26.98,
+      "probability": 0.9934303164482117
+    },
+    {
+      "text": "dos",
+      "start": 26.98,
+      "end": 27.14,
+      "probability": 0.9547680020332336
+    },
+    {
+      "text": "niveles?",
+      "start": 27.14,
+      "end": 27.62,
+      "probability": 0.9982494413852692
+    }
+  ],
+  "captions": [
+    {
+      "text": "Toronto",
+      "startMs": 0.0,
+      "endMs": 780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " es",
+      "startMs": 780.0,
+      "endMs": 1360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 1360.0,
+      "endMs": 1540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " trampa.",
+      "startMs": 1540.0,
+      "endMs": 2560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿La",
+      "startMs": 2560.0,
+      "endMs": 2860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital",
+      "startMs": 2860.0,
+      "endMs": 3200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 3200.0,
+      "endMs": 3460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Canadá",
+      "startMs": 3460.0,
+      "endMs": 3960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " es",
+      "startMs": 3960.0,
+      "endMs": 4180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Toronto,",
+      "startMs": 4180.0,
+      "endMs": 5040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ottawa",
+      "startMs": 5040.0,
+      "endMs": 5280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " o",
+      "startMs": 5280.0,
+      "endMs": 5860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Montreal?",
+      "startMs": 5860.0,
+      "endMs": 6940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " No",
+      "startMs": 6940.0,
+      "endMs": 7420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " elijas",
+      "startMs": 7420.0,
+      "endMs": 7740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " solo",
+      "startMs": 7740.0,
+      "endMs": 8060.000000000001,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 8060.000000000001,
+      "endMs": 8240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ciudad",
+      "startMs": 8240.0,
+      "endMs": 8460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " más",
+      "startMs": 8460.0,
+      "endMs": 8800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " conocida.",
+      "startMs": 8800.0,
+      "endMs": 10060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " La",
+      "startMs": 10060.0,
+      "endMs": 10300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital",
+      "startMs": 10300.0,
+      "endMs": 10620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " nacional",
+      "startMs": 10620.0,
+      "endMs": 11160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " es",
+      "startMs": 11160.0,
+      "endMs": 11660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ottawa.",
+      "startMs": 11660.0,
+      "endMs": 12700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Está",
+      "startMs": 12700.0,
+      "endMs": 12980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 12980.0,
+      "endMs": 13120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ontario,",
+      "startMs": 13120.0,
+      "endMs": 14000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " junto",
+      "startMs": 14000.0,
+      "endMs": 14200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " al",
+      "startMs": 14200.0,
+      "endMs": 14400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " río",
+      "startMs": 14400.0,
+      "endMs": 14580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ottawa,",
+      "startMs": 14580.0,
+      "endMs": 15400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " frente",
+      "startMs": 15400.0,
+      "endMs": 15600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 15600.0,
+      "endMs": 15780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Quebec.",
+      "startMs": 15780.0,
+      "endMs": 16820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Toronto",
+      "startMs": 16820.0,
+      "endMs": 17200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " es",
+      "startMs": 17200.0,
+      "endMs": 17640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 17640.0,
+      "endMs": 17760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital",
+      "startMs": 17760.0,
+      "endMs": 18080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 18080.0,
+      "endMs": 18320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 18320.0,
+      "endMs": 18400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " provincia",
+      "startMs": 18400.0,
+      "endMs": 18860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 18860.0,
+      "endMs": 18960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ontario.",
+      "startMs": 18960.0,
+      "endMs": 20080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ahí",
+      "startMs": 20080.0,
+      "endMs": 20300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " está",
+      "startMs": 20300.0,
+      "endMs": 20520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 20520.0,
+      "endMs": 20640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " truco:",
+      "startMs": 20640.0,
+      "endMs": 21640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " una",
+      "startMs": 21640.0,
+      "endMs": 21840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ciudad",
+      "startMs": 21840.0,
+      "endMs": 22120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " puede",
+      "startMs": 22120.0,
+      "endMs": 22440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ser",
+      "startMs": 22440.0,
+      "endMs": 22680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital",
+      "startMs": 22680.0,
+      "endMs": 23040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 23040.0,
+      "endMs": 23240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " una",
+      "startMs": 23240.0,
+      "endMs": 23360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " región",
+      "startMs": 23360.0,
+      "endMs": 23720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sin",
+      "startMs": 23720.0,
+      "endMs": 24380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " serlo",
+      "startMs": 24380.0,
+      "endMs": 24780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 24780.0,
+      "endMs": 24920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " todo",
+      "startMs": 24920.0,
+      "endMs": 25100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 25100.0,
+      "endMs": 25280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " país.",
+      "startMs": 25280.0,
+      "endMs": 26500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Confundiste",
+      "startMs": 26500.0,
+      "endMs": 26820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " los",
+      "startMs": 26820.0,
+      "endMs": 26980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " dos",
+      "startMs": 26980.0,
+      "endMs": 27140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " niveles?",
+      "startMs": 27140.0,
+      "endMs": 27750.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 27.75,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

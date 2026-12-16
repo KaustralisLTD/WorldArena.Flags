@@ -1,0 +1,467 @@
+{
+  "id": "DiscoveryCedarJamaicaUK",
+  "source_text": "Прапор без червоного й білого? І синього теж немає. Вгадаєш країну? Ямайка. Зелений, чорний і золотий. Золотий діагональний хрест. Зелені трикутники вгорі й унизу, чорні — з боків. Який колір допоміг першим? Ще квізи — на каналі.",
+  "transcript": "Прапор без червоного і білого і синего теж не має. Вгадаєш країну? Ямайка, зелений, шорний і золотий. Золотий діагональний хрест, зелені трикутники вгорі й унизу, шорний з боків. Який колір допоміг першим? Щеквізи на каналі.",
+  "word_similarity": 0.8,
+  "recognized_words": [
+    {
+      "text": "Прапор",
+      "start": 0.0,
+      "end": 0.5,
+      "probability": 0.9503292242685953
+    },
+    {
+      "text": "без",
+      "start": 0.5,
+      "end": 0.82,
+      "probability": 0.9549460411071777
+    },
+    {
+      "text": "червоного",
+      "start": 0.82,
+      "end": 1.68,
+      "probability": 0.93523242076238
+    },
+    {
+      "text": "і",
+      "start": 1.68,
+      "end": 1.78,
+      "probability": 0.9474278688430786
+    },
+    {
+      "text": "білого",
+      "start": 1.78,
+      "end": 2.28,
+      "probability": 0.9721626242001852
+    },
+    {
+      "text": "і",
+      "start": 2.28,
+      "end": 3.04,
+      "probability": 0.6829239130020142
+    },
+    {
+      "text": "синего",
+      "start": 3.04,
+      "end": 3.56,
+      "probability": 0.6222023516893387
+    },
+    {
+      "text": "теж",
+      "start": 3.56,
+      "end": 3.94,
+      "probability": 0.9801648855209351
+    },
+    {
+      "text": "не",
+      "start": 3.94,
+      "end": 4.06,
+      "probability": 0.20387819409370422
+    },
+    {
+      "text": "має.",
+      "start": 4.06,
+      "end": 4.38,
+      "probability": 0.9945550262928009
+    },
+    {
+      "text": "Вгадаєш",
+      "start": 4.76,
+      "end": 5.38,
+      "probability": 0.9412685871124268
+    },
+    {
+      "text": "країну?",
+      "start": 5.38,
+      "end": 5.84,
+      "probability": 0.9939789175987244
+    },
+    {
+      "text": "Ямайка,",
+      "start": 6.3,
+      "end": 7.0,
+      "probability": 0.6927544549107552
+    },
+    {
+      "text": "зелений,",
+      "start": 7.46,
+      "end": 8.14,
+      "probability": 0.8202640215555826
+    },
+    {
+      "text": "шорний",
+      "start": 8.5,
+      "end": 8.94,
+      "probability": 0.7805693745613098
+    },
+    {
+      "text": "і",
+      "start": 8.94,
+      "end": 9.18,
+      "probability": 0.9210581183433533
+    },
+    {
+      "text": "золотий.",
+      "start": 9.18,
+      "end": 9.68,
+      "probability": 0.9817416866620382
+    },
+    {
+      "text": "Золотий",
+      "start": 10.24,
+      "end": 10.98,
+      "probability": 0.9909224907557169
+    },
+    {
+      "text": "діагональний",
+      "start": 10.98,
+      "end": 11.7,
+      "probability": 0.8747611840566
+    },
+    {
+      "text": "хрест,",
+      "start": 11.7,
+      "end": 12.12,
+      "probability": 0.9784828623135885
+    },
+    {
+      "text": "зелені",
+      "start": 12.6,
+      "end": 13.22,
+      "probability": 0.8027852922677994
+    },
+    {
+      "text": "трикутники",
+      "start": 13.22,
+      "end": 13.82,
+      "probability": 0.9188296347856522
+    },
+    {
+      "text": "вгорі",
+      "start": 13.82,
+      "end": 14.22,
+      "probability": 0.7998102108637491
+    },
+    {
+      "text": "й",
+      "start": 14.22,
+      "end": 14.32,
+      "probability": 0.5157833695411682
+    },
+    {
+      "text": "унизу,",
+      "start": 14.32,
+      "end": 14.86,
+      "probability": 0.9206383426984152
+    },
+    {
+      "text": "шорний",
+      "start": 15.26,
+      "end": 15.74,
+      "probability": 0.7952124079068502
+    },
+    {
+      "text": "з",
+      "start": 15.74,
+      "end": 15.98,
+      "probability": 0.8055709004402161
+    },
+    {
+      "text": "боків.",
+      "start": 15.98,
+      "end": 16.36,
+      "probability": 0.9957882463932037
+    },
+    {
+      "text": "Який",
+      "start": 17.1,
+      "end": 17.54,
+      "probability": 0.9438234865665436
+    },
+    {
+      "text": "колір",
+      "start": 17.54,
+      "end": 18.0,
+      "probability": 0.8029049038887024
+    },
+    {
+      "text": "допоміг",
+      "start": 18.0,
+      "end": 18.46,
+      "probability": 0.9266525954008102
+    },
+    {
+      "text": "першим?",
+      "start": 18.46,
+      "end": 18.88,
+      "probability": 0.9848205049832662
+    },
+    {
+      "text": "Щеквізи",
+      "start": 19.44,
+      "end": 20.2,
+      "probability": 0.7856423556804657
+    },
+    {
+      "text": "на",
+      "start": 20.2,
+      "end": 20.62,
+      "probability": 0.9859899282455444
+    },
+    {
+      "text": "каналі.",
+      "start": 20.62,
+      "end": 21.1,
+      "probability": 0.7925442457199097
+    }
+  ],
+  "captions": [
+    {
+      "text": "Прапор",
+      "startMs": 0.0,
+      "endMs": 500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " без",
+      "startMs": 500.0,
+      "endMs": 820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " червоного",
+      "startMs": 820.0,
+      "endMs": 1680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " й",
+      "startMs": 1680.0,
+      "endMs": 1780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " білого?",
+      "startMs": 1780.0,
+      "endMs": 2280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " І",
+      "startMs": 2280.0,
+      "endMs": 3040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " синього",
+      "startMs": 3040.0,
+      "endMs": 3560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " теж",
+      "startMs": 3560.0,
+      "endMs": 3940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " немає.",
+      "startMs": 3940.0,
+      "endMs": 4760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Вгадаєш",
+      "startMs": 4760.0,
+      "endMs": 5380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " країну?",
+      "startMs": 5380.0,
+      "endMs": 6300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ямайка.",
+      "startMs": 6300.0,
+      "endMs": 7460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Зелений,",
+      "startMs": 7460.0,
+      "endMs": 8500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " чорний",
+      "startMs": 8500.0,
+      "endMs": 8940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " і",
+      "startMs": 8940.0,
+      "endMs": 9180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " золотий.",
+      "startMs": 9180.0,
+      "endMs": 10240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Золотий",
+      "startMs": 10240.0,
+      "endMs": 10980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " діагональний",
+      "startMs": 10980.0,
+      "endMs": 11700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " хрест.",
+      "startMs": 11700.0,
+      "endMs": 12600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Зелені",
+      "startMs": 12600.0,
+      "endMs": 13220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " трикутники",
+      "startMs": 13220.0,
+      "endMs": 13820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вгорі",
+      "startMs": 13820.0,
+      "endMs": 14220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " й",
+      "startMs": 14220.0,
+      "endMs": 14320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " унизу,",
+      "startMs": 14320.0,
+      "endMs": 15260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " чорні",
+      "startMs": 15260.0,
+      "endMs": 15740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " з",
+      "startMs": 15740.0,
+      "endMs": 15980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " боків.",
+      "startMs": 15980.0,
+      "endMs": 17100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Який",
+      "startMs": 17100.0,
+      "endMs": 17540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " колір",
+      "startMs": 17540.0,
+      "endMs": 18000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " допоміг",
+      "startMs": 18000.0,
+      "endMs": 18460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " першим?",
+      "startMs": 18460.0,
+      "endMs": 19440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ще",
+      "startMs": 19440.0,
+      "endMs": 19820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " квізи",
+      "startMs": 19820.0,
+      "endMs": 20200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 20200.0,
+      "endMs": 20620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " каналі.",
+      "startMs": 20620.0,
+      "endMs": 21250.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 21.3,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

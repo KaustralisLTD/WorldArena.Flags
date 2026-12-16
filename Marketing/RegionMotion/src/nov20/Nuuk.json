@@ -1,0 +1,56 @@
+{
+  "en": {
+    "pick": "CHOOSE ONE",
+    "answer": "THE ANSWER",
+    "cta": "Play more — links on the channel",
+    "pair": {
+      "title": "Greenland.\nName the capital.",
+      "hint": "Three northern names. Only one fits.",
+      "choices": [
+        "Reykjavík",
+        "Nuuk",
+        "Tórshavn"
+      ],
+      "correct": 1,
+      "answer": "B · NUUK",
+      "explain": "Nuuk is Greenland's capital.\nIt lies on the southwest coast.",
+      "label": "GREENLAND"
+    }
+  },
+  "ru": {
+    "pick": "ВЫБЕРИ ОТВЕТ",
+    "answer": "ПРАВИЛЬНЫЙ ОТВЕТ",
+    "cta": "Играть дальше — ссылки на канале",
+    "pair": {
+      "title": "Гренландия.\nНазови столицу.",
+      "hint": "Три северных города. Подходит один.",
+      "choices": [
+        "Рейкьявик",
+        "Нуук",
+        "Торсхавн"
+      ],
+      "correct": 1,
+      "answer": "Б · НУУК",
+      "explain": "Нуук — столица Гренландии.\nОн стоит на юго-западном побережье.",
+      "label": "ГРЕНЛАНДИЯ"
+    }
+  },
+  "uk": {
+    "pick": "ОБЕРИ ВІДПОВІДЬ",
+    "answer": "ПРАВИЛЬНА ВІДПОВІДЬ",
+    "cta": "Грати далі — посилання на каналі",
+    "pair": {
+      "title": "Гренландія.\nНазви столицю.",
+      "hint": "Три північні міста. Підходить одне.",
+      "choices": [
+        "Рейк’явік",
+        "Нуук",
+        "Торсгавн"
+      ],
+      "correct": 1,
+      "answer": "Б · НУУК",
+      "explain": "Нуук — столиця Гренландії.\nВін стоїть на південно-західному березі.",
+      "label": "ГРЕНЛАНДІЯ"
+    }
+  }
+}

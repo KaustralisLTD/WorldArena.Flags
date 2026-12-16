@@ -1,0 +1,766 @@
+{
+  "id": "DiscoveryCedarNameES",
+  "source_text": "Conoces este país. ¿Pero reconoces su nombre local? ¿Hungría, Finlandia o Polonia? Es Hungría. Así se llama el país en húngaro. El nombre local puede ser muy diferente del que usamos en español. Su capital es Budapest. La trampa era la palabra desconocida, no un país desconocido. ¿Lo reconociste? Escribe cómo se llama tu país en su idioma.",
+  "transcript": "¿Conoces este país? ¿Pero reconoces su nombre local? ¿Ungría, Finlandia o Polonia? ¿Es umbría? Así se llama el país en húngaro. El nombre local puede ser muy diferente del que usamos el español. Su capital es Budapest. La trampa era la palabra desconocida, no un país desconocido. ¿Lo reconociste? Escribe cómo se llama tu país en su idioma.",
+  "word_similarity": 0.948,
+  "recognized_words": [
+    {
+      "text": "¿Conoces",
+      "start": 0.0,
+      "end": 0.52,
+      "probability": 0.7812540978193283
+    },
+    {
+      "text": "este",
+      "start": 0.52,
+      "end": 0.96,
+      "probability": 0.9514116644859314
+    },
+    {
+      "text": "país?",
+      "start": 0.96,
+      "end": 1.24,
+      "probability": 0.9918180704116821
+    },
+    {
+      "text": "¿Pero",
+      "start": 1.98,
+      "end": 2.2,
+      "probability": 0.8990376989046732
+    },
+    {
+      "text": "reconoces",
+      "start": 2.2,
+      "end": 2.76,
+      "probability": 0.9321532448132833
+    },
+    {
+      "text": "su",
+      "start": 2.76,
+      "end": 2.92,
+      "probability": 0.8382714986801147
+    },
+    {
+      "text": "nombre",
+      "start": 2.92,
+      "end": 3.1,
+      "probability": 0.9997598528862
+    },
+    {
+      "text": "local?",
+      "start": 3.1,
+      "end": 3.36,
+      "probability": 0.9937549829483032
+    },
+    {
+      "text": "¿Ungría,",
+      "start": 4.08,
+      "end": 4.54,
+      "probability": 0.7406655251979828
+    },
+    {
+      "text": "Finlandia",
+      "start": 4.92,
+      "end": 5.44,
+      "probability": 0.9317046105861664
+    },
+    {
+      "text": "o",
+      "start": 5.44,
+      "end": 5.64,
+      "probability": 0.901153028011322
+    },
+    {
+      "text": "Polonia?",
+      "start": 5.64,
+      "end": 6.0,
+      "probability": 0.964847594499588
+    },
+    {
+      "text": "¿Es",
+      "start": 6.54,
+      "end": 6.84,
+      "probability": 0.6973436772823334
+    },
+    {
+      "text": "umbría?",
+      "start": 6.84,
+      "end": 7.24,
+      "probability": 0.5532097021738688
+    },
+    {
+      "text": "Así",
+      "start": 7.78,
+      "end": 8.06,
+      "probability": 0.9474202990531921
+    },
+    {
+      "text": "se",
+      "start": 8.06,
+      "end": 8.22,
+      "probability": 0.9986957907676697
+    },
+    {
+      "text": "llama",
+      "start": 8.22,
+      "end": 8.44,
+      "probability": 0.9981244206428528
+    },
+    {
+      "text": "el",
+      "start": 8.44,
+      "end": 8.58,
+      "probability": 0.9934999346733093
+    },
+    {
+      "text": "país",
+      "start": 8.58,
+      "end": 8.8,
+      "probability": 0.9785733819007874
+    },
+    {
+      "text": "en",
+      "start": 8.8,
+      "end": 9.16,
+      "probability": 0.9587496519088745
+    },
+    {
+      "text": "húngaro.",
+      "start": 9.16,
+      "end": 9.52,
+      "probability": 0.7006325225035349
+    },
+    {
+      "text": "El",
+      "start": 10.22,
+      "end": 10.34,
+      "probability": 0.9843456149101257
+    },
+    {
+      "text": "nombre",
+      "start": 10.34,
+      "end": 10.6,
+      "probability": 0.9991206526756287
+    },
+    {
+      "text": "local",
+      "start": 10.6,
+      "end": 10.94,
+      "probability": 0.9974725842475891
+    },
+    {
+      "text": "puede",
+      "start": 10.94,
+      "end": 11.24,
+      "probability": 0.996971845626831
+    },
+    {
+      "text": "ser",
+      "start": 11.24,
+      "end": 11.48,
+      "probability": 0.9977062940597534
+    },
+    {
+      "text": "muy",
+      "start": 11.48,
+      "end": 11.74,
+      "probability": 0.9977570176124573
+    },
+    {
+      "text": "diferente",
+      "start": 11.74,
+      "end": 12.14,
+      "probability": 0.9992629885673523
+    },
+    {
+      "text": "del",
+      "start": 12.14,
+      "end": 12.52,
+      "probability": 0.955204427242279
+    },
+    {
+      "text": "que",
+      "start": 12.52,
+      "end": 12.66,
+      "probability": 0.9991206526756287
+    },
+    {
+      "text": "usamos",
+      "start": 12.66,
+      "end": 13.0,
+      "probability": 0.9975414276123047
+    },
+    {
+      "text": "el",
+      "start": 13.0,
+      "end": 13.14,
+      "probability": 0.9089096188545227
+    },
+    {
+      "text": "español.",
+      "start": 13.14,
+      "end": 13.46,
+      "probability": 0.9957486987113953
+    },
+    {
+      "text": "Su",
+      "start": 14.18,
+      "end": 14.36,
+      "probability": 0.9719346761703491
+    },
+    {
+      "text": "capital",
+      "start": 14.36,
+      "end": 14.74,
+      "probability": 0.9934480786323547
+    },
+    {
+      "text": "es",
+      "start": 14.74,
+      "end": 15.18,
+      "probability": 0.9977479577064514
+    },
+    {
+      "text": "Budapest.",
+      "start": 15.18,
+      "end": 15.78,
+      "probability": 0.9959138433138529
+    },
+    {
+      "text": "La",
+      "start": 16.4,
+      "end": 16.56,
+      "probability": 0.9548279047012329
+    },
+    {
+      "text": "trampa",
+      "start": 16.56,
+      "end": 16.94,
+      "probability": 0.9781712591648102
+    },
+    {
+      "text": "era",
+      "start": 16.94,
+      "end": 17.26,
+      "probability": 0.994899570941925
+    },
+    {
+      "text": "la",
+      "start": 17.26,
+      "end": 17.4,
+      "probability": 0.9924278855323792
+    },
+    {
+      "text": "palabra",
+      "start": 17.4,
+      "end": 17.72,
+      "probability": 0.9798112511634827
+    },
+    {
+      "text": "desconocida,",
+      "start": 17.72,
+      "end": 18.4,
+      "probability": 0.9800289670626322
+    },
+    {
+      "text": "no",
+      "start": 18.88,
+      "end": 19.12,
+      "probability": 0.9875841736793518
+    },
+    {
+      "text": "un",
+      "start": 19.12,
+      "end": 19.28,
+      "probability": 0.9976776242256165
+    },
+    {
+      "text": "país",
+      "start": 19.28,
+      "end": 19.5,
+      "probability": 0.9980239868164062
+    },
+    {
+      "text": "desconocido.",
+      "start": 19.5,
+      "end": 20.24,
+      "probability": 0.9979173143704733
+    },
+    {
+      "text": "¿Lo",
+      "start": 20.86,
+      "end": 20.98,
+      "probability": 0.9791340529918671
+    },
+    {
+      "text": "reconociste?",
+      "start": 20.98,
+      "end": 21.62,
+      "probability": 0.6837284713983536
+    },
+    {
+      "text": "Escribe",
+      "start": 22.3,
+      "end": 22.74,
+      "probability": 0.9436334371566772
+    },
+    {
+      "text": "cómo",
+      "start": 22.74,
+      "end": 23.12,
+      "probability": 0.8836436867713928
+    },
+    {
+      "text": "se",
+      "start": 23.12,
+      "end": 23.3,
+      "probability": 0.9984161853790283
+    },
+    {
+      "text": "llama",
+      "start": 23.3,
+      "end": 23.5,
+      "probability": 0.9984458088874817
+    },
+    {
+      "text": "tu",
+      "start": 23.5,
+      "end": 23.66,
+      "probability": 0.9958620071411133
+    },
+    {
+      "text": "país",
+      "start": 23.66,
+      "end": 23.94,
+      "probability": 0.9992536902427673
+    },
+    {
+      "text": "en",
+      "start": 23.94,
+      "end": 24.26,
+      "probability": 0.9940341114997864
+    },
+    {
+      "text": "su",
+      "start": 24.26,
+      "end": 24.4,
+      "probability": 0.9976276755332947
+    },
+    {
+      "text": "idioma.",
+      "start": 24.4,
+      "end": 24.72,
+      "probability": 0.9992298781871796
+    }
+  ],
+  "captions": [
+    {
+      "text": "Conoces",
+      "startMs": 0.0,
+      "endMs": 520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " este",
+      "startMs": 520.0,
+      "endMs": 960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " país.",
+      "startMs": 960.0,
+      "endMs": 1980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Pero",
+      "startMs": 1980.0,
+      "endMs": 2200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " reconoces",
+      "startMs": 2200.0,
+      "endMs": 2760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " su",
+      "startMs": 2760.0,
+      "endMs": 2920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " nombre",
+      "startMs": 2920.0,
+      "endMs": 3100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " local?",
+      "startMs": 3100.0,
+      "endMs": 4080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Hungría,",
+      "startMs": 4080.0,
+      "endMs": 4920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Finlandia",
+      "startMs": 4920.0,
+      "endMs": 5440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " o",
+      "startMs": 5440.0,
+      "endMs": 5640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Polonia?",
+      "startMs": 5640.0,
+      "endMs": 6540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Es",
+      "startMs": 6540.0,
+      "endMs": 6840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Hungría.",
+      "startMs": 6840.0,
+      "endMs": 7780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Así",
+      "startMs": 7780.0,
+      "endMs": 8060.000000000001,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " se",
+      "startMs": 8060.000000000001,
+      "endMs": 8220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " llama",
+      "startMs": 8220.0,
+      "endMs": 8440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 8440.0,
+      "endMs": 8580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " país",
+      "startMs": 8580.0,
+      "endMs": 8800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 8800.0,
+      "endMs": 9160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " húngaro.",
+      "startMs": 9160.0,
+      "endMs": 10220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " El",
+      "startMs": 10220.0,
+      "endMs": 10340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " nombre",
+      "startMs": 10340.0,
+      "endMs": 10600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " local",
+      "startMs": 10600.0,
+      "endMs": 10940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " puede",
+      "startMs": 10940.0,
+      "endMs": 11240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ser",
+      "startMs": 11240.0,
+      "endMs": 11480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " muy",
+      "startMs": 11480.0,
+      "endMs": 11740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " diferente",
+      "startMs": 11740.0,
+      "endMs": 12140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " del",
+      "startMs": 12140.0,
+      "endMs": 12520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " que",
+      "startMs": 12520.0,
+      "endMs": 12660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " usamos",
+      "startMs": 12660.0,
+      "endMs": 13000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 13000.0,
+      "endMs": 13140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " español.",
+      "startMs": 13140.0,
+      "endMs": 14180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Su",
+      "startMs": 14180.0,
+      "endMs": 14360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital",
+      "startMs": 14360.0,
+      "endMs": 14740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " es",
+      "startMs": 14740.0,
+      "endMs": 15180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Budapest.",
+      "startMs": 15180.0,
+      "endMs": 16400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " La",
+      "startMs": 16400.0,
+      "endMs": 16560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " trampa",
+      "startMs": 16560.0,
+      "endMs": 16940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " era",
+      "startMs": 16940.0,
+      "endMs": 17260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 17260.0,
+      "endMs": 17400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " palabra",
+      "startMs": 17400.0,
+      "endMs": 17720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " desconocida,",
+      "startMs": 17720.0,
+      "endMs": 18880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " no",
+      "startMs": 18880.0,
+      "endMs": 19120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " un",
+      "startMs": 19120.0,
+      "endMs": 19280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " país",
+      "startMs": 19280.0,
+      "endMs": 19500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " desconocido.",
+      "startMs": 19500.0,
+      "endMs": 20860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Lo",
+      "startMs": 20860.0,
+      "endMs": 20980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " reconociste?",
+      "startMs": 20980.0,
+      "endMs": 22300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Escribe",
+      "startMs": 22300.0,
+      "endMs": 22740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cómo",
+      "startMs": 22740.0,
+      "endMs": 23120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " se",
+      "startMs": 23120.0,
+      "endMs": 23300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " llama",
+      "startMs": 23300.0,
+      "endMs": 23500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tu",
+      "startMs": 23500.0,
+      "endMs": 23660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " país",
+      "startMs": 23660.0,
+      "endMs": 23940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 23940.0,
+      "endMs": 24260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " su",
+      "startMs": 24260.0,
+      "endMs": 24400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " idioma.",
+      "startMs": 24400.0,
+      "endMs": 24869.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 25.35,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

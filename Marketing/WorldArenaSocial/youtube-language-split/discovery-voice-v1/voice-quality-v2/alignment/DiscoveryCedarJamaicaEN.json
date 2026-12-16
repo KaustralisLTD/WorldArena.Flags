@@ -1,0 +1,753 @@
+{
+  "id": "DiscoveryCedarJamaicaEN",
+  "source_text": "No red. White. Or blue. Can you name this national flag from the three remaining colours? Jamaica. Green, black, and gold. Look at the pattern: a gold diagonal cross, green triangles above and below, and black triangles on the sides. The colour combination was the clue. Which colour helped you first? More flag quizzes on our channel.",
+  "transcript": "No red, white, or blue. Can you name this national flag from the three remaining colors? Jamaica, green, black, and gold. Look at the pattern, a gold diagonal cross, green triangles above and below, and black triangles on the sides. The color combination was the clue. Which color helped you first? More flag quizzes on our channel.",
+  "word_similarity": 0.947,
+  "recognized_words": [
+    {
+      "text": "No",
+      "start": 0.0,
+      "end": 0.28,
+      "probability": 0.6062114834785461
+    },
+    {
+      "text": "red,",
+      "start": 0.28,
+      "end": 0.66,
+      "probability": 0.7964930534362793
+    },
+    {
+      "text": "white,",
+      "start": 1.02,
+      "end": 1.4,
+      "probability": 0.9657121300697327
+    },
+    {
+      "text": "or",
+      "start": 1.94,
+      "end": 2.0,
+      "probability": 0.9952817559242249
+    },
+    {
+      "text": "blue.",
+      "start": 2.0,
+      "end": 2.32,
+      "probability": 0.9967915415763855
+    },
+    {
+      "text": "Can",
+      "start": 2.96,
+      "end": 3.06,
+      "probability": 0.9901331663131714
+    },
+    {
+      "text": "you",
+      "start": 3.06,
+      "end": 3.18,
+      "probability": 0.9969282746315002
+    },
+    {
+      "text": "name",
+      "start": 3.18,
+      "end": 3.36,
+      "probability": 0.9990395903587341
+    },
+    {
+      "text": "this",
+      "start": 3.36,
+      "end": 3.58,
+      "probability": 0.9960149526596069
+    },
+    {
+      "text": "national",
+      "start": 3.58,
+      "end": 3.9,
+      "probability": 0.9642091393470764
+    },
+    {
+      "text": "flag",
+      "start": 3.9,
+      "end": 4.28,
+      "probability": 0.9995447993278503
+    },
+    {
+      "text": "from",
+      "start": 4.28,
+      "end": 4.54,
+      "probability": 0.9897453188896179
+    },
+    {
+      "text": "the",
+      "start": 4.54,
+      "end": 4.66,
+      "probability": 0.9969745874404907
+    },
+    {
+      "text": "three",
+      "start": 4.66,
+      "end": 4.86,
+      "probability": 0.9520828723907471
+    },
+    {
+      "text": "remaining",
+      "start": 4.86,
+      "end": 5.16,
+      "probability": 0.9978304505348206
+    },
+    {
+      "text": "colors?",
+      "start": 5.16,
+      "end": 5.52,
+      "probability": 0.9570177793502808
+    },
+    {
+      "text": "Jamaica,",
+      "start": 6.18,
+      "end": 6.6,
+      "probability": 0.9424228072166443
+    },
+    {
+      "text": "green,",
+      "start": 7.18,
+      "end": 7.5,
+      "probability": 0.8868350386619568
+    },
+    {
+      "text": "black,",
+      "start": 7.86,
+      "end": 8.16,
+      "probability": 0.9974042773246765
+    },
+    {
+      "text": "and",
+      "start": 8.52,
+      "end": 8.6,
+      "probability": 0.998866081237793
+    },
+    {
+      "text": "gold.",
+      "start": 8.6,
+      "end": 8.86,
+      "probability": 0.9978141784667969
+    },
+    {
+      "text": "Look",
+      "start": 9.6,
+      "end": 9.78,
+      "probability": 0.9939979314804077
+    },
+    {
+      "text": "at",
+      "start": 9.78,
+      "end": 9.9,
+      "probability": 0.9994357228279114
+    },
+    {
+      "text": "the",
+      "start": 9.9,
+      "end": 9.96,
+      "probability": 0.9991809725761414
+    },
+    {
+      "text": "pattern,",
+      "start": 9.96,
+      "end": 10.28,
+      "probability": 0.9992063641548157
+    },
+    {
+      "text": "a",
+      "start": 10.68,
+      "end": 10.8,
+      "probability": 0.9872761368751526
+    },
+    {
+      "text": "gold",
+      "start": 10.8,
+      "end": 11.04,
+      "probability": 0.9852606654167175
+    },
+    {
+      "text": "diagonal",
+      "start": 11.04,
+      "end": 11.48,
+      "probability": 0.9815570116043091
+    },
+    {
+      "text": "cross,",
+      "start": 11.48,
+      "end": 11.94,
+      "probability": 0.9968838095664978
+    },
+    {
+      "text": "green",
+      "start": 12.32,
+      "end": 12.62,
+      "probability": 0.9975653886795044
+    },
+    {
+      "text": "triangles",
+      "start": 12.62,
+      "end": 13.1,
+      "probability": 0.9978960752487183
+    },
+    {
+      "text": "above",
+      "start": 13.1,
+      "end": 13.42,
+      "probability": 0.9987868666648865
+    },
+    {
+      "text": "and",
+      "start": 13.42,
+      "end": 13.58,
+      "probability": 0.9973205924034119
+    },
+    {
+      "text": "below,",
+      "start": 13.58,
+      "end": 13.9,
+      "probability": 0.9993693232536316
+    },
+    {
+      "text": "and",
+      "start": 14.36,
+      "end": 14.42,
+      "probability": 0.9982956051826477
+    },
+    {
+      "text": "black",
+      "start": 14.42,
+      "end": 14.66,
+      "probability": 0.9981825351715088
+    },
+    {
+      "text": "triangles",
+      "start": 14.66,
+      "end": 15.1,
+      "probability": 0.9976502060890198
+    },
+    {
+      "text": "on",
+      "start": 15.1,
+      "end": 15.32,
+      "probability": 0.9993782043457031
+    },
+    {
+      "text": "the",
+      "start": 15.32,
+      "end": 15.42,
+      "probability": 0.9996805191040039
+    },
+    {
+      "text": "sides.",
+      "start": 15.42,
+      "end": 15.72,
+      "probability": 0.9989818930625916
+    },
+    {
+      "text": "The",
+      "start": 16.58,
+      "end": 16.68,
+      "probability": 0.9965282082557678
+    },
+    {
+      "text": "color",
+      "start": 16.68,
+      "end": 16.92,
+      "probability": 0.9909902811050415
+    },
+    {
+      "text": "combination",
+      "start": 16.92,
+      "end": 17.34,
+      "probability": 0.99842369556427
+    },
+    {
+      "text": "was",
+      "start": 17.34,
+      "end": 17.74,
+      "probability": 0.9990150928497314
+    },
+    {
+      "text": "the",
+      "start": 17.74,
+      "end": 17.88,
+      "probability": 0.9981021285057068
+    },
+    {
+      "text": "clue.",
+      "start": 17.88,
+      "end": 18.08,
+      "probability": 0.9920735955238342
+    },
+    {
+      "text": "Which",
+      "start": 18.78,
+      "end": 18.94,
+      "probability": 0.9964634776115417
+    },
+    {
+      "text": "color",
+      "start": 18.94,
+      "end": 19.2,
+      "probability": 0.9983398914337158
+    },
+    {
+      "text": "helped",
+      "start": 19.2,
+      "end": 19.44,
+      "probability": 0.9948487281799316
+    },
+    {
+      "text": "you",
+      "start": 19.44,
+      "end": 19.58,
+      "probability": 0.9989299178123474
+    },
+    {
+      "text": "first?",
+      "start": 19.58,
+      "end": 19.8,
+      "probability": 0.993608832359314
+    },
+    {
+      "text": "More",
+      "start": 20.38,
+      "end": 20.62,
+      "probability": 0.9942922592163086
+    },
+    {
+      "text": "flag",
+      "start": 20.62,
+      "end": 20.88,
+      "probability": 0.9593359231948853
+    },
+    {
+      "text": "quizzes",
+      "start": 20.88,
+      "end": 21.2,
+      "probability": 0.9961044788360596
+    },
+    {
+      "text": "on",
+      "start": 21.2,
+      "end": 21.4,
+      "probability": 0.99915611743927
+    },
+    {
+      "text": "our",
+      "start": 21.4,
+      "end": 21.5,
+      "probability": 0.9991426467895508
+    },
+    {
+      "text": "channel.",
+      "start": 21.5,
+      "end": 21.78,
+      "probability": 0.6554844379425049
+    }
+  ],
+  "captions": [
+    {
+      "text": "No",
+      "startMs": 0.0,
+      "endMs": 280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " red.",
+      "startMs": 280.0,
+      "endMs": 1020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " White.",
+      "startMs": 1020.0,
+      "endMs": 1940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Or",
+      "startMs": 1940.0,
+      "endMs": 2000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " blue.",
+      "startMs": 2000.0,
+      "endMs": 2960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Can",
+      "startMs": 2960.0,
+      "endMs": 3060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 3060.0,
+      "endMs": 3180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " name",
+      "startMs": 3180.0,
+      "endMs": 3360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " this",
+      "startMs": 3360.0,
+      "endMs": 3580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " national",
+      "startMs": 3580.0,
+      "endMs": 3900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " flag",
+      "startMs": 3900.0,
+      "endMs": 4280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " from",
+      "startMs": 4280.0,
+      "endMs": 4540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 4540.0,
+      "endMs": 4660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " three",
+      "startMs": 4660.0,
+      "endMs": 4860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " remaining",
+      "startMs": 4860.0,
+      "endMs": 5160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " colours?",
+      "startMs": 5160.0,
+      "endMs": 6180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Jamaica.",
+      "startMs": 6180.0,
+      "endMs": 7180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Green,",
+      "startMs": 7180.0,
+      "endMs": 7860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " black,",
+      "startMs": 7860.0,
+      "endMs": 8520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 8520.0,
+      "endMs": 8600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " gold.",
+      "startMs": 8600.0,
+      "endMs": 9600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Look",
+      "startMs": 9600.0,
+      "endMs": 9780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " at",
+      "startMs": 9780.0,
+      "endMs": 9900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 9900.0,
+      "endMs": 9960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pattern:",
+      "startMs": 9960.0,
+      "endMs": 10680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 10680.0,
+      "endMs": 10800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " gold",
+      "startMs": 10800.0,
+      "endMs": 11040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " diagonal",
+      "startMs": 11040.0,
+      "endMs": 11480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cross,",
+      "startMs": 11480.0,
+      "endMs": 12320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " green",
+      "startMs": 12320.0,
+      "endMs": 12620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " triangles",
+      "startMs": 12620.0,
+      "endMs": 13100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " above",
+      "startMs": 13100.0,
+      "endMs": 13420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 13420.0,
+      "endMs": 13580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " below,",
+      "startMs": 13580.0,
+      "endMs": 14360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 14360.0,
+      "endMs": 14420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " black",
+      "startMs": 14420.0,
+      "endMs": 14660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " triangles",
+      "startMs": 14660.0,
+      "endMs": 15100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 15100.0,
+      "endMs": 15320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 15320.0,
+      "endMs": 15420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sides.",
+      "startMs": 15420.0,
+      "endMs": 16580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 16580.0,
+      "endMs": 16680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " colour",
+      "startMs": 16680.0,
+      "endMs": 16920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " combination",
+      "startMs": 16920.0,
+      "endMs": 17340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " was",
+      "startMs": 17340.0,
+      "endMs": 17740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 17740.0,
+      "endMs": 17880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " clue.",
+      "startMs": 17880.0,
+      "endMs": 18780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Which",
+      "startMs": 18780.0,
+      "endMs": 18940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " colour",
+      "startMs": 18940.0,
+      "endMs": 19200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " helped",
+      "startMs": 19200.0,
+      "endMs": 19440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 19440.0,
+      "endMs": 19580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " first?",
+      "startMs": 19580.0,
+      "endMs": 20380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " More",
+      "startMs": 20380.0,
+      "endMs": 20620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " flag",
+      "startMs": 20620.0,
+      "endMs": 20880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " quizzes",
+      "startMs": 20880.0,
+      "endMs": 21200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 21200.0,
+      "endMs": 21400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " our",
+      "startMs": 21400.0,
+      "endMs": 21500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " channel.",
+      "startMs": 21500.0,
+      "endMs": 21930.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 22.1,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

@@ -1,0 +1,852 @@
+{
+  "id": "WeeklyFederalES",
+  "source_text": "Suiza tiene una trampa. Zúrich, Ginebra o Berna: ¿dónde está el Gobierno federal? Elige con cuidado. Berna. El término preciso es ciudad federal. Funciona como capital de Suiza, pero ese nombre especial importa. La fama de Zúrich y las organizaciones internacionales de Ginebra despistan. Para el Gobierno y el Parlamento federales, recuerda Berna. Ser famoso no convierte a un lugar en capital. ¿Cuál casi te engaña?",
+  "transcript": "Suiza tiene una trampa. Zurich, Ginebra o Berna. ¿Dónde está el gobierno federal? Él dice con cuidado. Berna. El término preciso es ciudad federal. Funciona como capital de Suiza, pero ese nombre especial importa. La fama de Zurich y las organizaciones internacionales de Ginebra despistan. Para el gobierno y el Parlamento federales, recuerda, Berna. Ser famoso no convierte a un lugar en capital.",
+  "word_similarity": 0.915,
+  "recognized_words": [
+    {
+      "text": "Suiza",
+      "start": 0.0,
+      "end": 0.36,
+      "probability": 0.91756671667099
+    },
+    {
+      "text": "tiene",
+      "start": 0.36,
+      "end": 0.76,
+      "probability": 0.9941841959953308
+    },
+    {
+      "text": "una",
+      "start": 0.76,
+      "end": 0.98,
+      "probability": 0.996204674243927
+    },
+    {
+      "text": "trampa.",
+      "start": 0.98,
+      "end": 1.32,
+      "probability": 0.985299289226532
+    },
+    {
+      "text": "Zurich,",
+      "start": 1.88,
+      "end": 2.24,
+      "probability": 0.8522884845733643
+    },
+    {
+      "text": "Ginebra",
+      "start": 2.48,
+      "end": 2.84,
+      "probability": 0.7846366266409556
+    },
+    {
+      "text": "o",
+      "start": 2.84,
+      "end": 3.24,
+      "probability": 0.7944639921188354
+    },
+    {
+      "text": "Berna.",
+      "start": 3.24,
+      "end": 3.54,
+      "probability": 0.8827619552612305
+    },
+    {
+      "text": "¿Dónde",
+      "start": 4.06,
+      "end": 4.32,
+      "probability": 0.9722339659929276
+    },
+    {
+      "text": "está",
+      "start": 4.32,
+      "end": 4.58,
+      "probability": 0.9951942563056946
+    },
+    {
+      "text": "el",
+      "start": 4.58,
+      "end": 4.68,
+      "probability": 0.9971989393234253
+    },
+    {
+      "text": "gobierno",
+      "start": 4.68,
+      "end": 4.86,
+      "probability": 0.603752613067627
+    },
+    {
+      "text": "federal?",
+      "start": 4.86,
+      "end": 5.28,
+      "probability": 0.9815230369567871
+    },
+    {
+      "text": "Él",
+      "start": 6.02,
+      "end": 6.22,
+      "probability": 0.4797810912132263
+    },
+    {
+      "text": "dice",
+      "start": 6.22,
+      "end": 6.36,
+      "probability": 0.7681694626808167
+    },
+    {
+      "text": "con",
+      "start": 6.36,
+      "end": 6.56,
+      "probability": 0.9669313430786133
+    },
+    {
+      "text": "cuidado.",
+      "start": 6.56,
+      "end": 6.78,
+      "probability": 0.9986090064048767
+    },
+    {
+      "text": "Berna.",
+      "start": 7.58,
+      "end": 7.9,
+      "probability": 0.8874567449092865
+    },
+    {
+      "text": "El",
+      "start": 8.52,
+      "end": 8.64,
+      "probability": 0.9897555708885193
+    },
+    {
+      "text": "término",
+      "start": 8.64,
+      "end": 9.02,
+      "probability": 0.9955707788467407
+    },
+    {
+      "text": "preciso",
+      "start": 9.02,
+      "end": 9.38,
+      "probability": 0.9610245227813721
+    },
+    {
+      "text": "es",
+      "start": 9.38,
+      "end": 9.86,
+      "probability": 0.9887364506721497
+    },
+    {
+      "text": "ciudad",
+      "start": 9.86,
+      "end": 10.24,
+      "probability": 0.5070170760154724
+    },
+    {
+      "text": "federal.",
+      "start": 10.24,
+      "end": 10.62,
+      "probability": 0.9647872447967529
+    },
+    {
+      "text": "Funciona",
+      "start": 11.26,
+      "end": 11.74,
+      "probability": 0.9919475317001343
+    },
+    {
+      "text": "como",
+      "start": 11.74,
+      "end": 11.94,
+      "probability": 0.9989240765571594
+    },
+    {
+      "text": "capital",
+      "start": 11.94,
+      "end": 12.22,
+      "probability": 0.9802876710891724
+    },
+    {
+      "text": "de",
+      "start": 12.22,
+      "end": 12.46,
+      "probability": 0.9992018342018127
+    },
+    {
+      "text": "Suiza,",
+      "start": 12.46,
+      "end": 12.78,
+      "probability": 0.9618317782878876
+    },
+    {
+      "text": "pero",
+      "start": 13.28,
+      "end": 13.5,
+      "probability": 0.992352306842804
+    },
+    {
+      "text": "ese",
+      "start": 13.5,
+      "end": 13.66,
+      "probability": 0.9961269497871399
+    },
+    {
+      "text": "nombre",
+      "start": 13.66,
+      "end": 13.88,
+      "probability": 0.9993002414703369
+    },
+    {
+      "text": "especial",
+      "start": 13.88,
+      "end": 14.3,
+      "probability": 0.9920514822006226
+    },
+    {
+      "text": "importa.",
+      "start": 14.3,
+      "end": 14.9,
+      "probability": 0.9545602798461914
+    },
+    {
+      "text": "La",
+      "start": 16.04,
+      "end": 16.44,
+      "probability": 0.9822882413864136
+    },
+    {
+      "text": "fama",
+      "start": 16.44,
+      "end": 16.7,
+      "probability": 0.9921794831752777
+    },
+    {
+      "text": "de",
+      "start": 16.7,
+      "end": 16.8,
+      "probability": 0.9986752867698669
+    },
+    {
+      "text": "Zurich",
+      "start": 16.8,
+      "end": 17.18,
+      "probability": 0.998049795627594
+    },
+    {
+      "text": "y",
+      "start": 17.18,
+      "end": 17.48,
+      "probability": 0.9807234406471252
+    },
+    {
+      "text": "las",
+      "start": 17.48,
+      "end": 17.62,
+      "probability": 0.9980741739273071
+    },
+    {
+      "text": "organizaciones",
+      "start": 17.62,
+      "end": 18.2,
+      "probability": 0.9904342889785767
+    },
+    {
+      "text": "internacionales",
+      "start": 18.2,
+      "end": 19.04,
+      "probability": 0.9970535337924957
+    },
+    {
+      "text": "de",
+      "start": 19.04,
+      "end": 19.12,
+      "probability": 0.9967063069343567
+    },
+    {
+      "text": "Ginebra",
+      "start": 19.12,
+      "end": 19.5,
+      "probability": 0.9645803372065226
+    },
+    {
+      "text": "despistan.",
+      "start": 19.5,
+      "end": 20.36,
+      "probability": 0.8562028408050537
+    },
+    {
+      "text": "Para",
+      "start": 21.1,
+      "end": 21.3,
+      "probability": 0.9917653203010559
+    },
+    {
+      "text": "el",
+      "start": 21.3,
+      "end": 21.42,
+      "probability": 0.9951632022857666
+    },
+    {
+      "text": "gobierno",
+      "start": 21.42,
+      "end": 21.66,
+      "probability": 0.8670695424079895
+    },
+    {
+      "text": "y",
+      "start": 21.66,
+      "end": 21.92,
+      "probability": 0.9984824061393738
+    },
+    {
+      "text": "el",
+      "start": 21.92,
+      "end": 22.0,
+      "probability": 0.9921064376831055
+    },
+    {
+      "text": "Parlamento",
+      "start": 22.0,
+      "end": 22.44,
+      "probability": 0.8127786815166473
+    },
+    {
+      "text": "federales,",
+      "start": 22.44,
+      "end": 23.12,
+      "probability": 0.7521879971027374
+    },
+    {
+      "text": "recuerda,",
+      "start": 23.26,
+      "end": 23.84,
+      "probability": 0.9812270104885101
+    },
+    {
+      "text": "Berna.",
+      "start": 24.24,
+      "end": 24.66,
+      "probability": 0.9831909835338593
+    },
+    {
+      "text": "Ser",
+      "start": 24.66,
+      "end": 25.58,
+      "probability": 0.7042247653007507
+    },
+    {
+      "text": "famoso",
+      "start": 25.58,
+      "end": 25.94,
+      "probability": 0.986739993095398
+    },
+    {
+      "text": "no",
+      "start": 25.94,
+      "end": 26.5,
+      "probability": 0.945723295211792
+    },
+    {
+      "text": "convierte",
+      "start": 26.5,
+      "end": 26.94,
+      "probability": 0.9941774606704712
+    },
+    {
+      "text": "a",
+      "start": 26.94,
+      "end": 27.04,
+      "probability": 0.9964219331741333
+    },
+    {
+      "text": "un",
+      "start": 27.04,
+      "end": 27.12,
+      "probability": 0.9988406300544739
+    },
+    {
+      "text": "lugar",
+      "start": 27.12,
+      "end": 27.38,
+      "probability": 0.9991958737373352
+    },
+    {
+      "text": "en",
+      "start": 27.38,
+      "end": 27.7,
+      "probability": 0.9940746426582336
+    },
+    {
+      "text": "capital.",
+      "start": 27.7,
+      "end": 28.0,
+      "probability": 0.9755027890205383
+    }
+  ],
+  "captions": [
+    {
+      "text": "Suiza",
+      "startMs": 0.0,
+      "endMs": 360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tiene",
+      "startMs": 360.0,
+      "endMs": 760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " una",
+      "startMs": 760.0,
+      "endMs": 980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " trampa.",
+      "startMs": 980.0,
+      "endMs": 1880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Zúrich,",
+      "startMs": 1880.0,
+      "endMs": 2480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ginebra",
+      "startMs": 2480.0,
+      "endMs": 2840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " o",
+      "startMs": 2840.0,
+      "endMs": 3240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Berna:",
+      "startMs": 3240.0,
+      "endMs": 4059.9999999999995,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿dónde",
+      "startMs": 4059.9999999999995,
+      "endMs": 4320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " está",
+      "startMs": 4320.0,
+      "endMs": 4580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 4580.0,
+      "endMs": 4680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Gobierno",
+      "startMs": 4680.0,
+      "endMs": 4860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " federal?",
+      "startMs": 4860.0,
+      "endMs": 6020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Elige",
+      "startMs": 6020.0,
+      "endMs": 6360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " con",
+      "startMs": 6360.0,
+      "endMs": 6560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cuidado.",
+      "startMs": 6560.0,
+      "endMs": 7580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Berna.",
+      "startMs": 7580.0,
+      "endMs": 8520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " El",
+      "startMs": 8520.0,
+      "endMs": 8640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " término",
+      "startMs": 8640.0,
+      "endMs": 9020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " preciso",
+      "startMs": 9020.0,
+      "endMs": 9380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " es",
+      "startMs": 9380.0,
+      "endMs": 9860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ciudad",
+      "startMs": 9860.0,
+      "endMs": 10240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " federal.",
+      "startMs": 10240.0,
+      "endMs": 11260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Funciona",
+      "startMs": 11260.0,
+      "endMs": 11740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " como",
+      "startMs": 11740.0,
+      "endMs": 11940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital",
+      "startMs": 11940.0,
+      "endMs": 12220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 12220.0,
+      "endMs": 12460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Suiza,",
+      "startMs": 12460.0,
+      "endMs": 13280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pero",
+      "startMs": 13280.0,
+      "endMs": 13500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ese",
+      "startMs": 13500.0,
+      "endMs": 13660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " nombre",
+      "startMs": 13660.0,
+      "endMs": 13880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " especial",
+      "startMs": 13880.0,
+      "endMs": 14300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " importa.",
+      "startMs": 14300.0,
+      "endMs": 16040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " La",
+      "startMs": 16040.0,
+      "endMs": 16440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " fama",
+      "startMs": 16440.0,
+      "endMs": 16700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 16700.0,
+      "endMs": 16800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Zúrich",
+      "startMs": 16800.0,
+      "endMs": 17180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 17180.0,
+      "endMs": 17480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " las",
+      "startMs": 17480.0,
+      "endMs": 17620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " organizaciones",
+      "startMs": 17620.0,
+      "endMs": 18200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " internacionales",
+      "startMs": 18200.0,
+      "endMs": 19040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 19040.0,
+      "endMs": 19120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ginebra",
+      "startMs": 19120.0,
+      "endMs": 19500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " despistan.",
+      "startMs": 19500.0,
+      "endMs": 21100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Para",
+      "startMs": 21100.0,
+      "endMs": 21300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 21300.0,
+      "endMs": 21420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Gobierno",
+      "startMs": 21420.0,
+      "endMs": 21660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 21660.0,
+      "endMs": 21920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 21920.0,
+      "endMs": 22000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Parlamento",
+      "startMs": 22000.0,
+      "endMs": 22440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " federales,",
+      "startMs": 22440.0,
+      "endMs": 23260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " recuerda",
+      "startMs": 23260.0,
+      "endMs": 24240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Berna.",
+      "startMs": 24240.0,
+      "endMs": 24660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ser",
+      "startMs": 24660.0,
+      "endMs": 25580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " famoso",
+      "startMs": 25580.0,
+      "endMs": 25940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " no",
+      "startMs": 25940.0,
+      "endMs": 26500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " convierte",
+      "startMs": 26500.0,
+      "endMs": 26940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 26940.0,
+      "endMs": 27040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " un",
+      "startMs": 27040.0,
+      "endMs": 27120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " lugar",
+      "startMs": 27120.0,
+      "endMs": 27380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 27380.0,
+      "endMs": 27700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital.",
+      "startMs": 27700.0,
+      "endMs": 27900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Cuál",
+      "startMs": 27900.0,
+      "endMs": 28099.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " casi",
+      "startMs": 28099.999999999996,
+      "endMs": 28300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " te",
+      "startMs": 28300.0,
+      "endMs": 28500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " engaña?",
+      "startMs": 28500.0,
+      "endMs": 28150.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 28.7,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

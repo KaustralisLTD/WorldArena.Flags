@@ -1,0 +1,29 @@
+{
+  "updated_at": "2026-11-12",
+  "scope": "New Instagram Reels and Facebook publications only",
+  "instagram_cta": {
+    "ru": "Играть — ссылка в профиле",
+    "en": "Play — link in bio",
+    "es": "Juega — enlace en el perfil",
+    "uk": "Грати — посилання в профілі"
+  },
+  "facebook_first_line": {
+    "ru": "Играть: {game_url}",
+    "en": "Play: {game_url}",
+    "es": "Juega: {game_url}",
+    "uk": "Грати: {game_url}"
+  },
+  "game_urls": {
+    "flags": "https://flags.worldarena.games/",
+    "capitals": "https://capital.worldarena.games/"
+  },
+  "rules": [
+    "Select the game URL from the video metadata and topic.",
+    "Use only the language of the individual video.",
+    "Facebook: put the correct game URL on the first line, before the quiz description and hashtags.",
+    "Instagram: include the localized CTA in the caption and in the end card of newly rendered videos. A visual CTA is not a clickable button.",
+    "Keep required attribution, music and duplicate checks.",
+    "Do not retroactively edit or re-upload confirmed publications under this instruction.",
+    "No subscriptions or purchases. Stories remain excluded."
+  ]
+}

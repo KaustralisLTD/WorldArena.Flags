@@ -1,0 +1,635 @@
+{
+  "id": "WeeklyWashingtonRU",
+  "source_text": "Название одно. Берег другой. Столица США находится в штате Вашингтон? Нет. Вашингтон — отдельный федеральный округ. Штат расположен на северо-западе страны, а столица — в восточной части, рядом с Мэрилендом и Виргинией. Буквы «ди-си» означают округ Колумбия. Одинаковое имя не означает одинаковое место. Покажи тому, кто собирается в Америку.",
+  "transcript": "Название одно, берег другой. Столица США находится в штате Вашингтон? Нет. В Вашингтон отдельный федеральный округ. Штат расположен на северо -западе страны, а столица в восточной части, рядом с Мэрилиндом и Вергинией. Буквы DC означают округ Колумбия. Одинаковое имя не означает одинаковое место. Покажи тому, кто собирается в Америку.",
+  "word_similarity": 0.896,
+  "recognized_words": [
+    {
+      "text": "Название",
+      "start": 0.0,
+      "end": 0.52,
+      "probability": 0.956032395362854
+    },
+    {
+      "text": "одно,",
+      "start": 0.52,
+      "end": 0.9,
+      "probability": 0.9200618863105774
+    },
+    {
+      "text": "берег",
+      "start": 1.48,
+      "end": 1.74,
+      "probability": 0.947121262550354
+    },
+    {
+      "text": "другой.",
+      "start": 1.74,
+      "end": 1.98,
+      "probability": 0.9332082271575928
+    },
+    {
+      "text": "Столица",
+      "start": 2.74,
+      "end": 3.3,
+      "probability": 0.9085205793380737
+    },
+    {
+      "text": "США",
+      "start": 3.3,
+      "end": 3.58,
+      "probability": 0.9934631586074829
+    },
+    {
+      "text": "находится",
+      "start": 3.58,
+      "end": 4.2,
+      "probability": 0.8691660761833191
+    },
+    {
+      "text": "в",
+      "start": 4.2,
+      "end": 4.44,
+      "probability": 0.9985502362251282
+    },
+    {
+      "text": "штате",
+      "start": 4.44,
+      "end": 4.7,
+      "probability": 0.9665623009204865
+    },
+    {
+      "text": "Вашингтон?",
+      "start": 4.7,
+      "end": 5.3,
+      "probability": 0.9884501218795776
+    },
+    {
+      "text": "Нет.",
+      "start": 5.82,
+      "end": 6.1,
+      "probability": 0.8878740072250366
+    },
+    {
+      "text": "В",
+      "start": 6.72,
+      "end": 6.96,
+      "probability": 0.9957435727119446
+    },
+    {
+      "text": "Вашингтон",
+      "start": 6.96,
+      "end": 7.5,
+      "probability": 0.8773543834686279
+    },
+    {
+      "text": "отдельный",
+      "start": 7.76,
+      "end": 8.34,
+      "probability": 0.9972342550754547
+    },
+    {
+      "text": "федеральный",
+      "start": 8.34,
+      "end": 8.82,
+      "probability": 0.922765389084816
+    },
+    {
+      "text": "округ.",
+      "start": 8.82,
+      "end": 9.2,
+      "probability": 0.9732038974761963
+    },
+    {
+      "text": "Штат",
+      "start": 9.76,
+      "end": 10.24,
+      "probability": 0.9414804577827454
+    },
+    {
+      "text": "расположен",
+      "start": 10.24,
+      "end": 10.98,
+      "probability": 0.9926586548487345
+    },
+    {
+      "text": "на",
+      "start": 10.98,
+      "end": 11.18,
+      "probability": 0.9962945580482483
+    },
+    {
+      "text": "северо",
+      "start": 11.18,
+      "end": 11.58,
+      "probability": 0.9177637894948324
+    },
+    {
+      "text": "-западе",
+      "start": 11.58,
+      "end": 12.0,
+      "probability": 0.984732449054718
+    },
+    {
+      "text": "страны,",
+      "start": 12.0,
+      "end": 12.44,
+      "probability": 0.9942454397678375
+    },
+    {
+      "text": "а",
+      "start": 13.06,
+      "end": 13.18,
+      "probability": 0.9803564548492432
+    },
+    {
+      "text": "столица",
+      "start": 13.18,
+      "end": 13.7,
+      "probability": 0.991437574227651
+    },
+    {
+      "text": "в",
+      "start": 14.04,
+      "end": 14.14,
+      "probability": 0.9957020878791809
+    },
+    {
+      "text": "восточной",
+      "start": 14.14,
+      "end": 14.64,
+      "probability": 0.8956147879362106
+    },
+    {
+      "text": "части,",
+      "start": 14.64,
+      "end": 15.0,
+      "probability": 0.9976644515991211
+    },
+    {
+      "text": "рядом",
+      "start": 15.38,
+      "end": 15.68,
+      "probability": 0.9979521632194519
+    },
+    {
+      "text": "с",
+      "start": 15.68,
+      "end": 15.88,
+      "probability": 0.9974179267883301
+    },
+    {
+      "text": "Мэрилиндом",
+      "start": 15.88,
+      "end": 16.4,
+      "probability": 0.7108798076709112
+    },
+    {
+      "text": "и",
+      "start": 16.4,
+      "end": 16.72,
+      "probability": 0.9876640439033508
+    },
+    {
+      "text": "Вергинией.",
+      "start": 16.72,
+      "end": 17.28,
+      "probability": 0.741958923637867
+    },
+    {
+      "text": "Буквы",
+      "start": 17.86,
+      "end": 18.38,
+      "probability": 0.9638386964797974
+    },
+    {
+      "text": "DC",
+      "start": 18.38,
+      "end": 18.8,
+      "probability": 0.431306391954422
+    },
+    {
+      "text": "означают",
+      "start": 18.8,
+      "end": 19.84,
+      "probability": 0.9829079210758209
+    },
+    {
+      "text": "округ",
+      "start": 19.84,
+      "end": 20.28,
+      "probability": 0.6643687635660172
+    },
+    {
+      "text": "Колумбия.",
+      "start": 20.28,
+      "end": 20.86,
+      "probability": 0.9572359621524811
+    },
+    {
+      "text": "Одинаковое",
+      "start": 21.44,
+      "end": 22.08,
+      "probability": 0.9348678886890411
+    },
+    {
+      "text": "имя",
+      "start": 22.08,
+      "end": 22.48,
+      "probability": 0.9935760200023651
+    },
+    {
+      "text": "не",
+      "start": 22.48,
+      "end": 22.92,
+      "probability": 0.9898109436035156
+    },
+    {
+      "text": "означает",
+      "start": 22.92,
+      "end": 23.54,
+      "probability": 0.9980718791484833
+    },
+    {
+      "text": "одинаковое",
+      "start": 23.54,
+      "end": 24.22,
+      "probability": 0.9126582344373068
+    },
+    {
+      "text": "место.",
+      "start": 24.22,
+      "end": 24.52,
+      "probability": 0.9959915280342102
+    },
+    {
+      "text": "Покажи",
+      "start": 25.18,
+      "end": 25.56,
+      "probability": 0.9949140747388204
+    },
+    {
+      "text": "тому,",
+      "start": 25.56,
+      "end": 25.84,
+      "probability": 0.9838870167732239
+    },
+    {
+      "text": "кто",
+      "start": 26.22,
+      "end": 26.4,
+      "probability": 0.9973418116569519
+    },
+    {
+      "text": "собирается",
+      "start": 26.4,
+      "end": 26.94,
+      "probability": 0.9949800074100494
+    },
+    {
+      "text": "в",
+      "start": 26.94,
+      "end": 27.12,
+      "probability": 0.9957259893417358
+    },
+    {
+      "text": "Америку.",
+      "start": 27.12,
+      "end": 27.54,
+      "probability": 0.990903377532959
+    }
+  ],
+  "captions": [
+    {
+      "text": "Название",
+      "startMs": 0.0,
+      "endMs": 520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " одно.",
+      "startMs": 520.0,
+      "endMs": 1480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Берег",
+      "startMs": 1480.0,
+      "endMs": 1740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " другой.",
+      "startMs": 1740.0,
+      "endMs": 2740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Столица",
+      "startMs": 2740.0,
+      "endMs": 3300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " США",
+      "startMs": 3300.0,
+      "endMs": 3580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " находится",
+      "startMs": 3580.0,
+      "endMs": 4200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 4200.0,
+      "endMs": 4440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " штате",
+      "startMs": 4440.0,
+      "endMs": 4700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Вашингтон?",
+      "startMs": 4700.0,
+      "endMs": 5820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Нет.",
+      "startMs": 5820.0,
+      "endMs": 6960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Вашингтон",
+      "startMs": 6960.0,
+      "endMs": 7760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " отдельный",
+      "startMs": 7760.0,
+      "endMs": 8340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " федеральный",
+      "startMs": 8340.0,
+      "endMs": 8820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " округ.",
+      "startMs": 8820.0,
+      "endMs": 9760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Штат",
+      "startMs": 9760.0,
+      "endMs": 10240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " расположен",
+      "startMs": 10240.0,
+      "endMs": 10980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 10980.0,
+      "endMs": 11180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " северо-западе",
+      "startMs": 11180.0,
+      "endMs": 12000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " страны,",
+      "startMs": 12000.0,
+      "endMs": 13060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " а",
+      "startMs": 13060.0,
+      "endMs": 13180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столица",
+      "startMs": 13180.0,
+      "endMs": 14040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 14040.0,
+      "endMs": 14140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " восточной",
+      "startMs": 14140.0,
+      "endMs": 14640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " части,",
+      "startMs": 14640.0,
+      "endMs": 15380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " рядом",
+      "startMs": 15380.0,
+      "endMs": 15680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " с",
+      "startMs": 15680.0,
+      "endMs": 15880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Мэрилендом",
+      "startMs": 15880.0,
+      "endMs": 16400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 16400.0,
+      "endMs": 16720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Виргинией.",
+      "startMs": 16720.0,
+      "endMs": 17860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Буквы",
+      "startMs": 17860.0,
+      "endMs": 18380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " «ди-си»",
+      "startMs": 18380.0,
+      "endMs": 18800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " означают",
+      "startMs": 18800.0,
+      "endMs": 19840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " округ",
+      "startMs": 19840.0,
+      "endMs": 20280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Колумбия.",
+      "startMs": 20280.0,
+      "endMs": 21440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Одинаковое",
+      "startMs": 21440.0,
+      "endMs": 22080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " имя",
+      "startMs": 22080.0,
+      "endMs": 22480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 22480.0,
+      "endMs": 22920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " означает",
+      "startMs": 22920.0,
+      "endMs": 23540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " одинаковое",
+      "startMs": 23540.0,
+      "endMs": 24220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " место.",
+      "startMs": 24220.0,
+      "endMs": 25180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Покажи",
+      "startMs": 25180.0,
+      "endMs": 25560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " тому,",
+      "startMs": 25560.0,
+      "endMs": 26220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " кто",
+      "startMs": 26220.0,
+      "endMs": 26400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " собирается",
+      "startMs": 26400.0,
+      "endMs": 26940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 26940.0,
+      "endMs": 27120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Америку.",
+      "startMs": 27120.0,
+      "endMs": 27689.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 28.0,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

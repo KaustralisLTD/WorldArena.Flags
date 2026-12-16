@@ -1,0 +1,851 @@
+{
+  "id": "WeeklyNeighboursEN",
+  "source_text": "These two are neighbours. Does Norway share a land border with Russia, or is Finland always between them? Norway and Russia really do meet. Look far to the northeast, beyond the familiar shape of southern Norway. Their border is about one hundred ninety-eight kilometres long. A zoomed-in map of central Europe can hide that northern connection completely. Send the map to your favourite geography rival.",
+  "transcript": "These two are neighbors. Does Norway share a land border with Russia? Or is Finland always between them? Norway and Russia really do meet. Look far to the northeast, beyond the familiar shape of southern Norway. Their border is about 198 kilometers long. A zoomed -in map of central Europe can hide that northern connection completely. SEND THE MAP TO YOUR FAVORITE GEOGRAPHY RIVAL",
+  "word_similarity": 0.899,
+  "recognized_words": [
+    {
+      "text": "These",
+      "start": 0.0,
+      "end": 0.26,
+      "probability": 0.9015805125236511
+    },
+    {
+      "text": "two",
+      "start": 0.26,
+      "end": 0.6,
+      "probability": 0.9207179546356201
+    },
+    {
+      "text": "are",
+      "start": 0.6,
+      "end": 0.88,
+      "probability": 0.9945182204246521
+    },
+    {
+      "text": "neighbors.",
+      "start": 0.88,
+      "end": 1.18,
+      "probability": 0.9250246286392212
+    },
+    {
+      "text": "Does",
+      "start": 2.1,
+      "end": 2.18,
+      "probability": 0.9829361438751221
+    },
+    {
+      "text": "Norway",
+      "start": 2.18,
+      "end": 2.54,
+      "probability": 0.9980407357215881
+    },
+    {
+      "text": "share",
+      "start": 2.54,
+      "end": 2.86,
+      "probability": 0.995984673500061
+    },
+    {
+      "text": "a",
+      "start": 2.86,
+      "end": 3.0,
+      "probability": 0.9987918734550476
+    },
+    {
+      "text": "land",
+      "start": 3.0,
+      "end": 3.2,
+      "probability": 0.9784983992576599
+    },
+    {
+      "text": "border",
+      "start": 3.2,
+      "end": 3.44,
+      "probability": 0.9880189299583435
+    },
+    {
+      "text": "with",
+      "start": 3.44,
+      "end": 3.7,
+      "probability": 0.9992768168449402
+    },
+    {
+      "text": "Russia?",
+      "start": 3.7,
+      "end": 3.96,
+      "probability": 0.9978765249252319
+    },
+    {
+      "text": "Or",
+      "start": 4.78,
+      "end": 4.98,
+      "probability": 0.9755393266677856
+    },
+    {
+      "text": "is",
+      "start": 4.98,
+      "end": 5.1,
+      "probability": 0.9890708923339844
+    },
+    {
+      "text": "Finland",
+      "start": 5.1,
+      "end": 5.36,
+      "probability": 0.9996005892753601
+    },
+    {
+      "text": "always",
+      "start": 5.36,
+      "end": 5.82,
+      "probability": 0.9939516186714172
+    },
+    {
+      "text": "between",
+      "start": 5.82,
+      "end": 6.18,
+      "probability": 0.9969468712806702
+    },
+    {
+      "text": "them?",
+      "start": 6.18,
+      "end": 6.44,
+      "probability": 0.9985483288764954
+    },
+    {
+      "text": "Norway",
+      "start": 7.28,
+      "end": 7.74,
+      "probability": 0.9962426424026489
+    },
+    {
+      "text": "and",
+      "start": 7.74,
+      "end": 8.02,
+      "probability": 0.9969692826271057
+    },
+    {
+      "text": "Russia",
+      "start": 8.02,
+      "end": 8.3,
+      "probability": 0.9989790916442871
+    },
+    {
+      "text": "really",
+      "start": 8.3,
+      "end": 8.82,
+      "probability": 0.9953702092170715
+    },
+    {
+      "text": "do",
+      "start": 8.82,
+      "end": 9.04,
+      "probability": 0.9978668093681335
+    },
+    {
+      "text": "meet.",
+      "start": 9.04,
+      "end": 9.26,
+      "probability": 0.9959277510643005
+    },
+    {
+      "text": "Look",
+      "start": 10.12,
+      "end": 10.34,
+      "probability": 0.997393012046814
+    },
+    {
+      "text": "far",
+      "start": 10.34,
+      "end": 10.66,
+      "probability": 0.9818121790885925
+    },
+    {
+      "text": "to",
+      "start": 10.66,
+      "end": 10.82,
+      "probability": 0.9959956407546997
+    },
+    {
+      "text": "the",
+      "start": 10.82,
+      "end": 10.92,
+      "probability": 0.9984464049339294
+    },
+    {
+      "text": "northeast,",
+      "start": 10.92,
+      "end": 11.22,
+      "probability": 0.7475681304931641
+    },
+    {
+      "text": "beyond",
+      "start": 12.02,
+      "end": 12.3,
+      "probability": 0.9952642917633057
+    },
+    {
+      "text": "the",
+      "start": 12.3,
+      "end": 12.54,
+      "probability": 0.9992513060569763
+    },
+    {
+      "text": "familiar",
+      "start": 12.54,
+      "end": 12.84,
+      "probability": 0.9988760352134705
+    },
+    {
+      "text": "shape",
+      "start": 12.84,
+      "end": 13.2,
+      "probability": 0.9989342093467712
+    },
+    {
+      "text": "of",
+      "start": 13.2,
+      "end": 13.34,
+      "probability": 0.9995365142822266
+    },
+    {
+      "text": "southern",
+      "start": 13.34,
+      "end": 13.62,
+      "probability": 0.9017958641052246
+    },
+    {
+      "text": "Norway.",
+      "start": 13.62,
+      "end": 13.96,
+      "probability": 0.9996309280395508
+    },
+    {
+      "text": "Their",
+      "start": 14.92,
+      "end": 15.08,
+      "probability": 0.9941307902336121
+    },
+    {
+      "text": "border",
+      "start": 15.08,
+      "end": 15.4,
+      "probability": 0.9995149374008179
+    },
+    {
+      "text": "is",
+      "start": 15.4,
+      "end": 15.66,
+      "probability": 0.999193012714386
+    },
+    {
+      "text": "about",
+      "start": 15.66,
+      "end": 15.86,
+      "probability": 0.9985935091972351
+    },
+    {
+      "text": "198",
+      "start": 15.86,
+      "end": 16.68,
+      "probability": 0.9827426671981812
+    },
+    {
+      "text": "kilometers",
+      "start": 16.68,
+      "end": 17.18,
+      "probability": 0.5521258115768433
+    },
+    {
+      "text": "long.",
+      "start": 17.18,
+      "end": 17.66,
+      "probability": 0.99410480260849
+    },
+    {
+      "text": "A",
+      "start": 18.4,
+      "end": 18.48,
+      "probability": 0.9965747594833374
+    },
+    {
+      "text": "zoomed",
+      "start": 18.48,
+      "end": 18.92,
+      "probability": 0.9529439508914948
+    },
+    {
+      "text": "-in",
+      "start": 18.92,
+      "end": 18.98,
+      "probability": 0.7238802164793015
+    },
+    {
+      "text": "map",
+      "start": 18.98,
+      "end": 19.22,
+      "probability": 0.9994232654571533
+    },
+    {
+      "text": "of",
+      "start": 19.22,
+      "end": 19.4,
+      "probability": 0.9988125562667847
+    },
+    {
+      "text": "central",
+      "start": 19.4,
+      "end": 19.62,
+      "probability": 0.7000090479850769
+    },
+    {
+      "text": "Europe",
+      "start": 19.62,
+      "end": 20.02,
+      "probability": 0.9944970011711121
+    },
+    {
+      "text": "can",
+      "start": 20.02,
+      "end": 20.44,
+      "probability": 0.9829851984977722
+    },
+    {
+      "text": "hide",
+      "start": 20.44,
+      "end": 20.74,
+      "probability": 0.9984198808670044
+    },
+    {
+      "text": "that",
+      "start": 20.74,
+      "end": 20.96,
+      "probability": 0.998284637928009
+    },
+    {
+      "text": "northern",
+      "start": 20.96,
+      "end": 21.2,
+      "probability": 0.9089275002479553
+    },
+    {
+      "text": "connection",
+      "start": 21.2,
+      "end": 21.66,
+      "probability": 0.9977055191993713
+    },
+    {
+      "text": "completely.",
+      "start": 21.66,
+      "end": 22.18,
+      "probability": 0.9880797266960144
+    },
+    {
+      "text": "SEND",
+      "start": 22.92,
+      "end": 23.46,
+      "probability": 0.3392765801399946
+    },
+    {
+      "text": "THE",
+      "start": 23.46,
+      "end": 23.58,
+      "probability": 0.9528558254241943
+    },
+    {
+      "text": "MAP",
+      "start": 23.58,
+      "end": 23.8,
+      "probability": 0.9270192682743073
+    },
+    {
+      "text": "TO",
+      "start": 23.8,
+      "end": 23.94,
+      "probability": 0.9292174577713013
+    },
+    {
+      "text": "YOUR",
+      "start": 23.94,
+      "end": 24.02,
+      "probability": 0.9922009706497192
+    },
+    {
+      "text": "FAVORITE",
+      "start": 24.02,
+      "end": 24.4,
+      "probability": 0.9188738912343979
+    },
+    {
+      "text": "GEOGRAPHY",
+      "start": 24.4,
+      "end": 24.9,
+      "probability": 0.8014530122280121
+    },
+    {
+      "text": "RIVAL",
+      "start": 24.9,
+      "end": 25.22,
+      "probability": 0.9291385213534037
+    }
+  ],
+  "captions": [
+    {
+      "text": "These",
+      "startMs": 0.0,
+      "endMs": 260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " two",
+      "startMs": 260.0,
+      "endMs": 600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " are",
+      "startMs": 600.0,
+      "endMs": 880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " neighbours.",
+      "startMs": 880.0,
+      "endMs": 2100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Does",
+      "startMs": 2100.0,
+      "endMs": 2180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Norway",
+      "startMs": 2180.0,
+      "endMs": 2540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " share",
+      "startMs": 2540.0,
+      "endMs": 2860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 2860.0,
+      "endMs": 3000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " land",
+      "startMs": 3000.0,
+      "endMs": 3200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " border",
+      "startMs": 3200.0,
+      "endMs": 3440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " with",
+      "startMs": 3440.0,
+      "endMs": 3700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Russia,",
+      "startMs": 3700.0,
+      "endMs": 4780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " or",
+      "startMs": 4780.0,
+      "endMs": 4980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 4980.0,
+      "endMs": 5100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Finland",
+      "startMs": 5100.0,
+      "endMs": 5360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " always",
+      "startMs": 5360.0,
+      "endMs": 5820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " between",
+      "startMs": 5820.0,
+      "endMs": 6180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " them?",
+      "startMs": 6180.0,
+      "endMs": 7280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Norway",
+      "startMs": 7280.0,
+      "endMs": 7740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 7740.0,
+      "endMs": 8020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Russia",
+      "startMs": 8020.0,
+      "endMs": 8300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " really",
+      "startMs": 8300.0,
+      "endMs": 8820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " do",
+      "startMs": 8820.0,
+      "endMs": 9040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " meet.",
+      "startMs": 9040.0,
+      "endMs": 10120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Look",
+      "startMs": 10120.0,
+      "endMs": 10340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " far",
+      "startMs": 10340.0,
+      "endMs": 10660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 10660.0,
+      "endMs": 10820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 10820.0,
+      "endMs": 10920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " northeast,",
+      "startMs": 10920.0,
+      "endMs": 12020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " beyond",
+      "startMs": 12020.0,
+      "endMs": 12300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 12300.0,
+      "endMs": 12540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " familiar",
+      "startMs": 12540.0,
+      "endMs": 12840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " shape",
+      "startMs": 12840.0,
+      "endMs": 13200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 13200.0,
+      "endMs": 13340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " southern",
+      "startMs": 13340.0,
+      "endMs": 13620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Norway.",
+      "startMs": 13620.0,
+      "endMs": 14920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Their",
+      "startMs": 14920.0,
+      "endMs": 15080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " border",
+      "startMs": 15080.0,
+      "endMs": 15400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 15400.0,
+      "endMs": 15660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " about",
+      "startMs": 15660.0,
+      "endMs": 15860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " one",
+      "startMs": 15860.0,
+      "endMs": 16189.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " hundred",
+      "startMs": 16189.999999999998,
+      "endMs": 16520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ninety-eight",
+      "startMs": 16520.0,
+      "endMs": 16850.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " kilometres",
+      "startMs": 16850.0,
+      "endMs": 17180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " long.",
+      "startMs": 17180.0,
+      "endMs": 18400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " A",
+      "startMs": 18400.0,
+      "endMs": 18480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " zoomed-in",
+      "startMs": 18480.0,
+      "endMs": 18980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " map",
+      "startMs": 18980.0,
+      "endMs": 19220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 19220.0,
+      "endMs": 19400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " central",
+      "startMs": 19400.0,
+      "endMs": 19620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Europe",
+      "startMs": 19620.0,
+      "endMs": 20020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " can",
+      "startMs": 20020.0,
+      "endMs": 20440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " hide",
+      "startMs": 20440.0,
+      "endMs": 20740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " that",
+      "startMs": 20740.0,
+      "endMs": 20960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " northern",
+      "startMs": 20960.0,
+      "endMs": 21200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " connection",
+      "startMs": 21200.0,
+      "endMs": 21660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " completely.",
+      "startMs": 21660.0,
+      "endMs": 22920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Send",
+      "startMs": 22920.0,
+      "endMs": 23460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 23460.0,
+      "endMs": 23580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " map",
+      "startMs": 23580.0,
+      "endMs": 23800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 23800.0,
+      "endMs": 23940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " your",
+      "startMs": 23940.0,
+      "endMs": 24020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " favourite",
+      "startMs": 24020.0,
+      "endMs": 24400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " geography",
+      "startMs": 24400.0,
+      "endMs": 24900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " rival.",
+      "startMs": 24900.0,
+      "endMs": 25300.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 25.3,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

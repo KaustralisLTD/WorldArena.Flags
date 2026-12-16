@@ -1,0 +1,863 @@
+{
+  "id": "WeeklyRaysEN",
+  "source_text": "Follow the colour rays. These five bands spread from one corner. Is this a festival logo or a real national flag? A real flag: Seychelles. Blue, yellow, red, white and green fan out from the lower corner beside the pole. That arrangement makes it recognisable even before you remember the country. Watch the direction, not just the palette. Could you draw it from memory now?",
+  "transcript": "follow the color rays. These five bands spread from one corner. Is this a festival logo or a real national flag? A real flag, say shells, blue, yellow, red, white and green, fan out from the lower corner beside the pole. That arrangement makes it recognizable even before you remember the country. Watch the direction, not just the palette. Could you draw it from memory now?",
+  "word_similarity": 0.947,
+  "recognized_words": [
+    {
+      "text": "follow",
+      "start": 0.0,
+      "end": 0.38,
+      "probability": 0.16195128858089447
+    },
+    {
+      "text": "the",
+      "start": 0.38,
+      "end": 0.6,
+      "probability": 0.9902729392051697
+    },
+    {
+      "text": "color",
+      "start": 0.6,
+      "end": 0.88,
+      "probability": 0.8918980360031128
+    },
+    {
+      "text": "rays.",
+      "start": 0.88,
+      "end": 1.24,
+      "probability": 0.9256143569946289
+    },
+    {
+      "text": "These",
+      "start": 2.06,
+      "end": 2.26,
+      "probability": 0.8541594743728638
+    },
+    {
+      "text": "five",
+      "start": 2.26,
+      "end": 2.6,
+      "probability": 0.6805629730224609
+    },
+    {
+      "text": "bands",
+      "start": 2.6,
+      "end": 3.02,
+      "probability": 0.9850956797599792
+    },
+    {
+      "text": "spread",
+      "start": 3.02,
+      "end": 3.6,
+      "probability": 0.9308015704154968
+    },
+    {
+      "text": "from",
+      "start": 3.6,
+      "end": 3.88,
+      "probability": 0.9985877275466919
+    },
+    {
+      "text": "one",
+      "start": 3.88,
+      "end": 4.12,
+      "probability": 0.9918609857559204
+    },
+    {
+      "text": "corner.",
+      "start": 4.12,
+      "end": 4.5,
+      "probability": 0.9982079267501831
+    },
+    {
+      "text": "Is",
+      "start": 5.48,
+      "end": 5.54,
+      "probability": 0.9380279779434204
+    },
+    {
+      "text": "this",
+      "start": 5.54,
+      "end": 5.68,
+      "probability": 0.9981443881988525
+    },
+    {
+      "text": "a",
+      "start": 5.68,
+      "end": 5.8,
+      "probability": 0.9952406883239746
+    },
+    {
+      "text": "festival",
+      "start": 5.8,
+      "end": 6.1,
+      "probability": 0.9377158284187317
+    },
+    {
+      "text": "logo",
+      "start": 6.1,
+      "end": 6.44,
+      "probability": 0.9992375373840332
+    },
+    {
+      "text": "or",
+      "start": 6.44,
+      "end": 6.72,
+      "probability": 0.9874301552772522
+    },
+    {
+      "text": "a",
+      "start": 6.72,
+      "end": 6.84,
+      "probability": 0.9928975105285645
+    },
+    {
+      "text": "real",
+      "start": 6.84,
+      "end": 7.06,
+      "probability": 0.9842504262924194
+    },
+    {
+      "text": "national",
+      "start": 7.06,
+      "end": 7.42,
+      "probability": 0.988125205039978
+    },
+    {
+      "text": "flag?",
+      "start": 7.42,
+      "end": 7.76,
+      "probability": 0.9994434714317322
+    },
+    {
+      "text": "A",
+      "start": 8.48,
+      "end": 8.6,
+      "probability": 0.9317501187324524
+    },
+    {
+      "text": "real",
+      "start": 8.6,
+      "end": 8.82,
+      "probability": 0.9742342829704285
+    },
+    {
+      "text": "flag,",
+      "start": 8.82,
+      "end": 9.2,
+      "probability": 0.9979238510131836
+    },
+    {
+      "text": "say",
+      "start": 9.64,
+      "end": 9.8,
+      "probability": 0.7042506337165833
+    },
+    {
+      "text": "shells,",
+      "start": 9.8,
+      "end": 10.12,
+      "probability": 0.8733654618263245
+    },
+    {
+      "text": "blue,",
+      "start": 10.6,
+      "end": 10.86,
+      "probability": 0.968055009841919
+    },
+    {
+      "text": "yellow,",
+      "start": 10.96,
+      "end": 11.22,
+      "probability": 0.9977242350578308
+    },
+    {
+      "text": "red,",
+      "start": 11.32,
+      "end": 11.5,
+      "probability": 0.9985766410827637
+    },
+    {
+      "text": "white",
+      "start": 11.58,
+      "end": 11.76,
+      "probability": 0.9947955012321472
+    },
+    {
+      "text": "and",
+      "start": 11.76,
+      "end": 11.94,
+      "probability": 0.7488623261451721
+    },
+    {
+      "text": "green,",
+      "start": 11.94,
+      "end": 12.16,
+      "probability": 0.9988003969192505
+    },
+    {
+      "text": "fan",
+      "start": 12.62,
+      "end": 12.78,
+      "probability": 0.977961003780365
+    },
+    {
+      "text": "out",
+      "start": 12.78,
+      "end": 12.98,
+      "probability": 0.9934693574905396
+    },
+    {
+      "text": "from",
+      "start": 12.98,
+      "end": 13.16,
+      "probability": 0.9983587861061096
+    },
+    {
+      "text": "the",
+      "start": 13.16,
+      "end": 13.26,
+      "probability": 0.9993670582771301
+    },
+    {
+      "text": "lower",
+      "start": 13.26,
+      "end": 13.44,
+      "probability": 0.9991866946220398
+    },
+    {
+      "text": "corner",
+      "start": 13.44,
+      "end": 13.82,
+      "probability": 0.996777355670929
+    },
+    {
+      "text": "beside",
+      "start": 13.82,
+      "end": 14.18,
+      "probability": 0.7558718323707581
+    },
+    {
+      "text": "the",
+      "start": 14.18,
+      "end": 14.42,
+      "probability": 0.9991263747215271
+    },
+    {
+      "text": "pole.",
+      "start": 14.42,
+      "end": 14.64,
+      "probability": 0.9640320539474487
+    },
+    {
+      "text": "That",
+      "start": 15.22,
+      "end": 15.4,
+      "probability": 0.9916236996650696
+    },
+    {
+      "text": "arrangement",
+      "start": 15.4,
+      "end": 15.72,
+      "probability": 0.9978651404380798
+    },
+    {
+      "text": "makes",
+      "start": 15.72,
+      "end": 16.02,
+      "probability": 0.9990171194076538
+    },
+    {
+      "text": "it",
+      "start": 16.02,
+      "end": 16.16,
+      "probability": 0.9936955571174622
+    },
+    {
+      "text": "recognizable",
+      "start": 16.16,
+      "end": 16.66,
+      "probability": 0.9729573726654053
+    },
+    {
+      "text": "even",
+      "start": 16.66,
+      "end": 17.38,
+      "probability": 0.9306753873825073
+    },
+    {
+      "text": "before",
+      "start": 17.38,
+      "end": 17.66,
+      "probability": 0.9992837309837341
+    },
+    {
+      "text": "you",
+      "start": 17.66,
+      "end": 17.82,
+      "probability": 0.999396562576294
+    },
+    {
+      "text": "remember",
+      "start": 17.82,
+      "end": 18.04,
+      "probability": 0.9981862902641296
+    },
+    {
+      "text": "the",
+      "start": 18.04,
+      "end": 18.2,
+      "probability": 0.9992330074310303
+    },
+    {
+      "text": "country.",
+      "start": 18.2,
+      "end": 18.5,
+      "probability": 0.9983927607536316
+    },
+    {
+      "text": "Watch",
+      "start": 19.1,
+      "end": 19.32,
+      "probability": 0.9895959496498108
+    },
+    {
+      "text": "the",
+      "start": 19.32,
+      "end": 19.5,
+      "probability": 0.9980157613754272
+    },
+    {
+      "text": "direction,",
+      "start": 19.5,
+      "end": 19.84,
+      "probability": 0.9952437281608582
+    },
+    {
+      "text": "not",
+      "start": 20.26,
+      "end": 20.52,
+      "probability": 0.9970158338546753
+    },
+    {
+      "text": "just",
+      "start": 20.52,
+      "end": 20.7,
+      "probability": 0.9991022348403931
+    },
+    {
+      "text": "the",
+      "start": 20.7,
+      "end": 20.84,
+      "probability": 0.9954694509506226
+    },
+    {
+      "text": "palette.",
+      "start": 20.84,
+      "end": 21.08,
+      "probability": 0.7160816788673401
+    },
+    {
+      "text": "Could",
+      "start": 21.6,
+      "end": 21.74,
+      "probability": 0.9851425290107727
+    },
+    {
+      "text": "you",
+      "start": 21.74,
+      "end": 21.88,
+      "probability": 0.9990422129631042
+    },
+    {
+      "text": "draw",
+      "start": 21.88,
+      "end": 22.06,
+      "probability": 0.9987502098083496
+    },
+    {
+      "text": "it",
+      "start": 22.06,
+      "end": 22.12,
+      "probability": 0.9936006665229797
+    },
+    {
+      "text": "from",
+      "start": 22.12,
+      "end": 22.26,
+      "probability": 0.7158663868904114
+    },
+    {
+      "text": "memory",
+      "start": 22.26,
+      "end": 22.5,
+      "probability": 0.9980227947235107
+    },
+    {
+      "text": "now?",
+      "start": 22.5,
+      "end": 22.74,
+      "probability": 0.9887712597846985
+    }
+  ],
+  "captions": [
+    {
+      "text": "Follow",
+      "startMs": 0.0,
+      "endMs": 380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 380.0,
+      "endMs": 600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " colour",
+      "startMs": 600.0,
+      "endMs": 880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " rays.",
+      "startMs": 880.0,
+      "endMs": 2060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " These",
+      "startMs": 2060.0,
+      "endMs": 2260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " five",
+      "startMs": 2260.0,
+      "endMs": 2600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " bands",
+      "startMs": 2600.0,
+      "endMs": 3020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " spread",
+      "startMs": 3020.0,
+      "endMs": 3600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " from",
+      "startMs": 3600.0,
+      "endMs": 3880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " one",
+      "startMs": 3880.0,
+      "endMs": 4120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " corner.",
+      "startMs": 4120.0,
+      "endMs": 5480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Is",
+      "startMs": 5480.0,
+      "endMs": 5540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " this",
+      "startMs": 5540.0,
+      "endMs": 5680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 5680.0,
+      "endMs": 5800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " festival",
+      "startMs": 5800.0,
+      "endMs": 6100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " logo",
+      "startMs": 6100.0,
+      "endMs": 6440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " or",
+      "startMs": 6440.0,
+      "endMs": 6720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 6720.0,
+      "endMs": 6840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " real",
+      "startMs": 6840.0,
+      "endMs": 7060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " national",
+      "startMs": 7060.0,
+      "endMs": 7420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " flag?",
+      "startMs": 7420.0,
+      "endMs": 8480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " A",
+      "startMs": 8480.0,
+      "endMs": 8600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " real",
+      "startMs": 8600.0,
+      "endMs": 8820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " flag:",
+      "startMs": 8820.0,
+      "endMs": 9640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Seychelles.",
+      "startMs": 9640.0,
+      "endMs": 10600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Blue,",
+      "startMs": 10600.0,
+      "endMs": 10960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " yellow,",
+      "startMs": 10960.0,
+      "endMs": 11320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " red,",
+      "startMs": 11320.0,
+      "endMs": 11580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " white",
+      "startMs": 11580.0,
+      "endMs": 11760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 11760.0,
+      "endMs": 11940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " green",
+      "startMs": 11940.0,
+      "endMs": 12620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " fan",
+      "startMs": 12620.0,
+      "endMs": 12780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " out",
+      "startMs": 12780.0,
+      "endMs": 12980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " from",
+      "startMs": 12980.0,
+      "endMs": 13160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 13160.0,
+      "endMs": 13260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " lower",
+      "startMs": 13260.0,
+      "endMs": 13440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " corner",
+      "startMs": 13440.0,
+      "endMs": 13820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " beside",
+      "startMs": 13820.0,
+      "endMs": 14180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 14180.0,
+      "endMs": 14420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pole.",
+      "startMs": 14420.0,
+      "endMs": 15220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " That",
+      "startMs": 15220.0,
+      "endMs": 15400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " arrangement",
+      "startMs": 15400.0,
+      "endMs": 15720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " makes",
+      "startMs": 15720.0,
+      "endMs": 16020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 16020.0,
+      "endMs": 16160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " recognisable",
+      "startMs": 16160.0,
+      "endMs": 16660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " even",
+      "startMs": 16660.0,
+      "endMs": 17380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " before",
+      "startMs": 17380.0,
+      "endMs": 17660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 17660.0,
+      "endMs": 17820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " remember",
+      "startMs": 17820.0,
+      "endMs": 18040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 18040.0,
+      "endMs": 18200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " country.",
+      "startMs": 18200.0,
+      "endMs": 19100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Watch",
+      "startMs": 19100.0,
+      "endMs": 19320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 19320.0,
+      "endMs": 19500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " direction,",
+      "startMs": 19500.0,
+      "endMs": 20260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " not",
+      "startMs": 20260.0,
+      "endMs": 20520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " just",
+      "startMs": 20520.0,
+      "endMs": 20700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 20700.0,
+      "endMs": 20840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " palette.",
+      "startMs": 20840.0,
+      "endMs": 21600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Could",
+      "startMs": 21600.0,
+      "endMs": 21740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 21740.0,
+      "endMs": 21880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " draw",
+      "startMs": 21880.0,
+      "endMs": 22060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 22060.0,
+      "endMs": 22120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " from",
+      "startMs": 22120.0,
+      "endMs": 22260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " memory",
+      "startMs": 22260.0,
+      "endMs": 22500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " now?",
+      "startMs": 22500.0,
+      "endMs": 22889.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 22.95,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

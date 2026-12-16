@@ -1,0 +1,668 @@
+{
+  "id": "CedarNextSummitRU",
+  "source_text": "Эверест здесь проигрывает. Какая вершина дальше всего от центра Земли? Не спеши с привычным ответом. Чимборасо в Эквадоре. Не Эверест. Земля немного выпуклее у экватора. Это даёт Чимборасо преимущество. А над уровнем моря выше всё-таки Эверест. Меняем точку отсчёта — меняется победитель. Откуда ты начал измерять? Задай другу тот же вопрос.",
+  "transcript": "Эверест здесь проигрывает. Какая вершина дальше всего от центра Земли? Не спеши с привычным ответом. Чимбараса в Эквадоре. Не Эверест. Земля немного выпуклея у Экватора. Это даёт Чимбараса преимущества. А над уровнем моря выше всё -таки Эверест. Меняем точку отсчёта, меняется победитель. Откуда ты начал измерять? Задай другу тот же вопрос.",
+  "word_similarity": 0.891,
+  "recognized_words": [
+    {
+      "text": "Эверест",
+      "start": 0.0,
+      "end": 0.98,
+      "probability": 0.7930768132209778
+    },
+    {
+      "text": "здесь",
+      "start": 0.98,
+      "end": 1.5,
+      "probability": 0.9754310846328735
+    },
+    {
+      "text": "проигрывает.",
+      "start": 1.5,
+      "end": 2.28,
+      "probability": 0.9960922400156657
+    },
+    {
+      "text": "Какая",
+      "start": 2.98,
+      "end": 3.36,
+      "probability": 0.9696859121322632
+    },
+    {
+      "text": "вершина",
+      "start": 3.36,
+      "end": 3.9,
+      "probability": 0.9914250373840332
+    },
+    {
+      "text": "дальше",
+      "start": 3.9,
+      "end": 4.4,
+      "probability": 0.7293688058853149
+    },
+    {
+      "text": "всего",
+      "start": 4.4,
+      "end": 4.84,
+      "probability": 0.9992089867591858
+    },
+    {
+      "text": "от",
+      "start": 4.84,
+      "end": 5.14,
+      "probability": 0.9928508996963501
+    },
+    {
+      "text": "центра",
+      "start": 5.14,
+      "end": 5.48,
+      "probability": 0.9928650557994843
+    },
+    {
+      "text": "Земли?",
+      "start": 5.48,
+      "end": 5.84,
+      "probability": 0.842807799577713
+    },
+    {
+      "text": "Не",
+      "start": 6.54,
+      "end": 6.76,
+      "probability": 0.982824444770813
+    },
+    {
+      "text": "спеши",
+      "start": 6.76,
+      "end": 7.2,
+      "probability": 0.9838311076164246
+    },
+    {
+      "text": "с",
+      "start": 7.2,
+      "end": 7.3,
+      "probability": 0.994716227054596
+    },
+    {
+      "text": "привычным",
+      "start": 7.3,
+      "end": 7.74,
+      "probability": 0.9982142249743143
+    },
+    {
+      "text": "ответом.",
+      "start": 7.74,
+      "end": 8.2,
+      "probability": 0.9948358535766602
+    },
+    {
+      "text": "Чимбараса",
+      "start": 8.76,
+      "end": 9.48,
+      "probability": 0.9382103284200033
+    },
+    {
+      "text": "в",
+      "start": 9.48,
+      "end": 9.68,
+      "probability": 0.9488013386726379
+    },
+    {
+      "text": "Эквадоре.",
+      "start": 9.68,
+      "end": 10.14,
+      "probability": 0.881472110748291
+    },
+    {
+      "text": "Не",
+      "start": 10.7,
+      "end": 10.92,
+      "probability": 0.9894780516624451
+    },
+    {
+      "text": "Эверест.",
+      "start": 10.92,
+      "end": 11.36,
+      "probability": 0.9730204741160074
+    },
+    {
+      "text": "Земля",
+      "start": 12.02,
+      "end": 12.34,
+      "probability": 0.9956153929233551
+    },
+    {
+      "text": "немного",
+      "start": 12.34,
+      "end": 12.7,
+      "probability": 0.956849217414856
+    },
+    {
+      "text": "выпуклея",
+      "start": 12.7,
+      "end": 13.48,
+      "probability": 0.8909297585487366
+    },
+    {
+      "text": "у",
+      "start": 13.48,
+      "end": 13.62,
+      "probability": 0.9975672960281372
+    },
+    {
+      "text": "Экватора.",
+      "start": 13.62,
+      "end": 14.1,
+      "probability": 0.8257019892334938
+    },
+    {
+      "text": "Это",
+      "start": 14.7,
+      "end": 14.96,
+      "probability": 0.9726318120956421
+    },
+    {
+      "text": "даёт",
+      "start": 14.96,
+      "end": 15.34,
+      "probability": 0.7617187201976776
+    },
+    {
+      "text": "Чимбараса",
+      "start": 15.34,
+      "end": 16.02,
+      "probability": 0.9366795420646667
+    },
+    {
+      "text": "преимущества.",
+      "start": 16.02,
+      "end": 16.7,
+      "probability": 0.9124799847602845
+    },
+    {
+      "text": "А",
+      "start": 17.38,
+      "end": 17.58,
+      "probability": 0.9870676398277283
+    },
+    {
+      "text": "над",
+      "start": 17.58,
+      "end": 17.76,
+      "probability": 0.9214932918548584
+    },
+    {
+      "text": "уровнем",
+      "start": 17.76,
+      "end": 18.12,
+      "probability": 0.993357390165329
+    },
+    {
+      "text": "моря",
+      "start": 18.12,
+      "end": 18.58,
+      "probability": 0.9932197034358978
+    },
+    {
+      "text": "выше",
+      "start": 18.58,
+      "end": 19.2,
+      "probability": 0.9150927662849426
+    },
+    {
+      "text": "всё",
+      "start": 19.2,
+      "end": 19.48,
+      "probability": 0.9376457333564758
+    },
+    {
+      "text": "-таки",
+      "start": 19.48,
+      "end": 19.68,
+      "probability": 0.9689804315567017
+    },
+    {
+      "text": "Эверест.",
+      "start": 19.68,
+      "end": 20.3,
+      "probability": 0.981452743212382
+    },
+    {
+      "text": "Меняем",
+      "start": 20.88,
+      "end": 21.42,
+      "probability": 0.8016320466995239
+    },
+    {
+      "text": "точку",
+      "start": 21.42,
+      "end": 21.8,
+      "probability": 0.991755872964859
+    },
+    {
+      "text": "отсчёта,",
+      "start": 21.8,
+      "end": 22.3,
+      "probability": 0.8481743633747101
+    },
+    {
+      "text": "меняется",
+      "start": 22.72,
+      "end": 23.36,
+      "probability": 0.9942829608917236
+    },
+    {
+      "text": "победитель.",
+      "start": 23.36,
+      "end": 23.92,
+      "probability": 0.9885527789592743
+    },
+    {
+      "text": "Откуда",
+      "start": 24.5,
+      "end": 25.06,
+      "probability": 0.9939254323641459
+    },
+    {
+      "text": "ты",
+      "start": 25.06,
+      "end": 25.22,
+      "probability": 0.9992471933364868
+    },
+    {
+      "text": "начал",
+      "start": 25.22,
+      "end": 25.5,
+      "probability": 0.9950202703475952
+    },
+    {
+      "text": "измерять?",
+      "start": 25.5,
+      "end": 25.98,
+      "probability": 0.993454118569692
+    },
+    {
+      "text": "Задай",
+      "start": 26.6,
+      "end": 26.94,
+      "probability": 0.9906280438105265
+    },
+    {
+      "text": "другу",
+      "start": 26.94,
+      "end": 27.36,
+      "probability": 0.8143012821674347
+    },
+    {
+      "text": "тот",
+      "start": 27.36,
+      "end": 27.54,
+      "probability": 0.9716899394989014
+    },
+    {
+      "text": "же",
+      "start": 27.54,
+      "end": 27.7,
+      "probability": 0.9994133710861206
+    },
+    {
+      "text": "вопрос.",
+      "start": 27.7,
+      "end": 27.94,
+      "probability": 0.9977965354919434
+    }
+  ],
+  "captions": [
+    {
+      "text": "Эверест",
+      "startMs": 0.0,
+      "endMs": 980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " здесь",
+      "startMs": 980.0,
+      "endMs": 1500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " проигрывает.",
+      "startMs": 1500.0,
+      "endMs": 2980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Какая",
+      "startMs": 2980.0,
+      "endMs": 3360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вершина",
+      "startMs": 3360.0,
+      "endMs": 3900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " дальше",
+      "startMs": 3900.0,
+      "endMs": 4400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " всего",
+      "startMs": 4400.0,
+      "endMs": 4840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " от",
+      "startMs": 4840.0,
+      "endMs": 5140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " центра",
+      "startMs": 5140.0,
+      "endMs": 5480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Земли?",
+      "startMs": 5480.0,
+      "endMs": 6540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Не",
+      "startMs": 6540.0,
+      "endMs": 6760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " спеши",
+      "startMs": 6760.0,
+      "endMs": 7200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " с",
+      "startMs": 7200.0,
+      "endMs": 7300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " привычным",
+      "startMs": 7300.0,
+      "endMs": 7740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ответом.",
+      "startMs": 7740.0,
+      "endMs": 8760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Чимборасо",
+      "startMs": 8760.0,
+      "endMs": 9480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 9480.0,
+      "endMs": 9680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Эквадоре.",
+      "startMs": 9680.0,
+      "endMs": 10700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Не",
+      "startMs": 10700.0,
+      "endMs": 10920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Эверест.",
+      "startMs": 10920.0,
+      "endMs": 12020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Земля",
+      "startMs": 12020.0,
+      "endMs": 12340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " немного",
+      "startMs": 12340.0,
+      "endMs": 12700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " выпуклее",
+      "startMs": 12700.0,
+      "endMs": 13480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " у",
+      "startMs": 13480.0,
+      "endMs": 13620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " экватора.",
+      "startMs": 13620.0,
+      "endMs": 14700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Это",
+      "startMs": 14700.0,
+      "endMs": 14960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " даёт",
+      "startMs": 14960.0,
+      "endMs": 15340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Чимборасо",
+      "startMs": 15340.0,
+      "endMs": 16020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " преимущество.",
+      "startMs": 16020.0,
+      "endMs": 17380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " А",
+      "startMs": 17380.0,
+      "endMs": 17580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " над",
+      "startMs": 17580.0,
+      "endMs": 17760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " уровнем",
+      "startMs": 17760.0,
+      "endMs": 18120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " моря",
+      "startMs": 18120.0,
+      "endMs": 18580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " выше",
+      "startMs": 18580.0,
+      "endMs": 19200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " всё-таки",
+      "startMs": 19200.0,
+      "endMs": 19680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Эверест.",
+      "startMs": 19680.0,
+      "endMs": 20880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Меняем",
+      "startMs": 20880.0,
+      "endMs": 21420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " точку",
+      "startMs": 21420.0,
+      "endMs": 21800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " отсчёта",
+      "startMs": 21800.0,
+      "endMs": 22720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " меняется",
+      "startMs": 22720.0,
+      "endMs": 23360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " победитель.",
+      "startMs": 23360.0,
+      "endMs": 24500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Откуда",
+      "startMs": 24500.0,
+      "endMs": 25060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ты",
+      "startMs": 25060.0,
+      "endMs": 25220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " начал",
+      "startMs": 25220.0,
+      "endMs": 25500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " измерять?",
+      "startMs": 25500.0,
+      "endMs": 26600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Задай",
+      "startMs": 26600.0,
+      "endMs": 26940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " другу",
+      "startMs": 26940.0,
+      "endMs": 27360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " тот",
+      "startMs": 27360.0,
+      "endMs": 27540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " же",
+      "startMs": 27540.0,
+      "endMs": 27700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вопрос.",
+      "startMs": 27700.0,
+      "endMs": 28090.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 28.4,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

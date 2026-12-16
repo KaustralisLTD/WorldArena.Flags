@@ -1,0 +1,4100 @@
+[
+  {
+    "id": "CedarNextFlagEN",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextFlagEN",
+    "topic": "Flag",
+    "lang": "en",
+    "title": "Upside down. Different message. | World Arena",
+    "segments": [
+      "Upside down. Different message.",
+      "Which country changes its flag’s meaning by turning it over? Watch the two colours.",
+      "The Philippines. Blue above red means peace.",
+      "Red above blue signals wartime. That rule applies when the flag flies horizontally from a pole. It is not just a printing mistake.",
+      "Look again: which version did you recognise?"
+    ],
+    "voiceover": "Upside down. Different message. Which country changes its flag’s meaning by turning it over? Watch the two colours. The Philippines. Blue above red means peace. Red above blue signals wartime. That rule applies when the flag flies horizontally from a pole. It is not just a printing mistake. Look again: which version did you recognise?",
+    "answer": "PHILIPPINES",
+    "labels": [
+      "PEACE",
+      "WARTIME"
+    ],
+    "sources": [
+      "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/4626"
+    ],
+    "game_url": "https://flags.worldarena.games",
+    "description": "https://flags.worldarena.games\n\nUpside down. Different message. Which country changes its flag’s meaning by turning it over? Watch the two colours. The Philippines. Blue above red means peace. Red above blue signals wartime. That rule applies when the flag flies horizontally from a pole. It is not just a printing mistake. Look again: which version did you recognise? Try another flag through the link.\n\n#WorldArena #GeographyQuiz #Reels\n\nAI narration: OpenAI Cedar. Original script, animation and music: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true,
+      "speed": 1
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": "61596587076381",
+    "business_asset_id": "1472633925929678",
+    "proposed_at": "2026-11-21T18:00:00+01:00",
+    "planned_at": "2026-11-21T18:00:00+01:00",
+    "status": "export_verified",
+    "ready_to_publish": true,
+    "native_audit_required": true,
+    "file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/mp4/CedarNextFlagEN.mp4",
+    "sha256": "00f68359ed3cf3dca7441ebba480a015579108483b553ee6598de78edea73052",
+    "publication_status": "scheduled_verified",
+    "requested_voiceover": "Upside down. Different message. Which country changes its flag’s meaning by turning it over? Watch the two colours. The Philippines. Blue above red means peace. Red above blue signals wartime. That rule applies when the flag flies horizontally from a pole. It is not just a printing mistake. Look again: which version did you recognise? Try another flag through the link.",
+    "caption_tail_correction": "Independent full and padded-tail ASR confirmed final optional sentence not spoken; retained complete preceding question/share CTA and on-screen game link.",
+    "source_id": "CedarNextFlagEN",
+    "voice_model": "gpt-4o-mini-tts",
+    "voice_revision": 3,
+    "voice_tempo": 1,
+    "beats": [
+      {
+        "index": 0,
+        "text": "Upside down. Different message.",
+        "from_frame": 0,
+        "duration_frames": 77,
+        "captions": [
+          {
+            "text": "Upside down. Different message.",
+            "startMs": 0.0,
+            "endMs": 2566.666666666667,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 0,
+            "to_frame": 77
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "text": "Which country changes its flag’s meaning by turning it over? Watch the two colours.",
+        "from_frame": 77,
+        "duration_frames": 135,
+        "captions": [
+          {
+            "text": "Which country changes its flag’s meaning",
+            "startMs": 2566.666666666667,
+            "endMs": 4166.666666666667,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 77,
+            "to_frame": 125
+          },
+          {
+            "text": "by turning it over? Watch the",
+            "startMs": 4166.666666666667,
+            "endMs": 5966.666666666667,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 125,
+            "to_frame": 179
+          },
+          {
+            "text": "two colours.",
+            "startMs": 5966.666666666667,
+            "endMs": 7066.666666666666,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 179,
+            "to_frame": 212
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "text": "The Philippines. Blue above red means peace.",
+        "from_frame": 212,
+        "duration_frames": 98,
+        "captions": [
+          {
+            "text": "The Philippines. Blue above red means",
+            "startMs": 7066.666666666666,
+            "endMs": 9433.333333333334,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 212,
+            "to_frame": 283
+          },
+          {
+            "text": "peace.",
+            "startMs": 9433.333333333334,
+            "endMs": 10333.333333333334,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 283,
+            "to_frame": 310
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "text": "Red above blue signals wartime. That rule applies when the flag flies horizontally from a pole. It is not just a printing mistake.",
+        "from_frame": 310,
+        "duration_frames": 230,
+        "captions": [
+          {
+            "text": "Red above blue signals wartime. That",
+            "startMs": 10333.333333333334,
+            "endMs": 12866.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 310,
+            "to_frame": 386
+          },
+          {
+            "text": "rule applies when the flag flies",
+            "startMs": 12866.666666666668,
+            "endMs": 14266.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 386,
+            "to_frame": 428
+          },
+          {
+            "text": "horizontally from a pole. It is",
+            "startMs": 14266.666666666668,
+            "endMs": 16433.333333333332,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 428,
+            "to_frame": 493
+          },
+          {
+            "text": "not just a printing mistake.",
+            "startMs": 16433.333333333332,
+            "endMs": 18000.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 493,
+            "to_frame": 540
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "text": "Look again: which version did you recognise?",
+        "from_frame": 540,
+        "duration_frames": 90,
+        "captions": [
+          {
+            "text": "Look again: which version did you",
+            "startMs": 18000.0,
+            "endMs": 19900.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 540,
+            "to_frame": 597
+          },
+          {
+            "text": "recognise?",
+            "startMs": 19900.0,
+            "endMs": 21000.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 597,
+            "to_frame": 630
+          }
+        ]
+      }
+    ],
+    "duration_frames": 630,
+    "duration_seconds": 21.0,
+    "mixed_audio": "facebook-next/CedarNextFlagEN-mix.wav",
+    "attribution": "Synthetic narration: OpenAI Cedar. Script and original music: World Arena.",
+    "speech_qa": {
+      "word_similarity": 0.889,
+      "alignment_file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/alignment/CedarNextFlagEN.json",
+      "human_listening": false
+    },
+    "url": "https://www.facebook.com/reel/1612588373385698/"
+  },
+  {
+    "id": "CedarNextFlagRU",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextFlagRU",
+    "topic": "Flag",
+    "lang": "ru",
+    "title": "Перевернули — смысл изменился. | World Arena",
+    "segments": [
+      "Перевернули — смысл изменился.",
+      "У какой страны это не ошибка флага?",
+      "У Филиппин. Синяя полоса сверху — мирное время.",
+      "Красная сверху — военное. Это правило для горизонтального флага на флагштоке. Порядок двух цветов меняет сообщение.",
+      "Какой вариант ты узнал? Покажи другу оба флага."
+    ],
+    "voiceover": "Перевернули — смысл изменился. У какой страны это не ошибка флага? У Филиппин. Синяя полоса сверху — мирное время. Красная сверху — военное. Это правило для горизонтального флага на флагштоке. Порядок двух цветов меняет сообщение. Какой вариант ты узнал? Покажи другу оба флага.",
+    "answer": "ФИЛИППИНЫ",
+    "labels": [
+      "МИРНОЕ ВРЕМЯ",
+      "ВОЕННОЕ ВРЕМЯ"
+    ],
+    "sources": [
+      "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/4626"
+    ],
+    "game_url": "https://flags.worldarena.games",
+    "description": "https://flags.worldarena.games\n\nПеревернули — смысл изменился. У какой страны это не ошибка флага? У Филиппин. Синяя полоса сверху — мирное время. Красная сверху — военное. Это правило для горизонтального флага на флагштоке. Порядок двух цветов меняет сообщение. Какой вариант ты узнал? Покажи другу оба флага.\n\n#WorldArena #GeographyQuiz #Reels\n\nСинтетическая озвучка: OpenAI Cedar. Сценарий, анимация и оригинальная музыка: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true,
+      "speed": 1
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": "61596600096081",
+    "business_asset_id": "1442623565602767",
+    "proposed_at": "2026-11-21T18:00:00+01:00",
+    "planned_at": "2026-11-21T18:00:00+01:00",
+    "status": "export_verified",
+    "ready_to_publish": true,
+    "native_audit_required": true,
+    "file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/mp4/CedarNextFlagRU.mp4",
+    "sha256": "8f64f41495064e9c8656259bf8bdd9776a3875ae5a7bbc409b2c1c3a4328aae7",
+    "publication_status": "scheduled_verified",
+    "source_id": "CedarNextFlagRU",
+    "voice_model": "gpt-4o-mini-tts",
+    "voice_revision": 3,
+    "voice_tempo": 1,
+    "beats": [
+      {
+        "index": 0,
+        "text": "Перевернули — смысл изменился.",
+        "from_frame": 0,
+        "duration_frames": 98,
+        "captions": [
+          {
+            "text": "Перевернули смысл изменился.",
+            "startMs": 0.0,
+            "endMs": 3266.6666666666665,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 0,
+            "to_frame": 98
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "text": "У какой страны это не ошибка флага?",
+        "from_frame": 98,
+        "duration_frames": 81,
+        "captions": [
+          {
+            "text": "У какой страны это не ошибка",
+            "startMs": 3266.6666666666665,
+            "endMs": 5066.666666666666,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 98,
+            "to_frame": 152
+          },
+          {
+            "text": "флага?",
+            "startMs": 5066.666666666666,
+            "endMs": 5966.666666666667,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 152,
+            "to_frame": 179
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "text": "У Филиппин. Синяя полоса сверху — мирное время.",
+        "from_frame": 179,
+        "duration_frames": 123,
+        "captions": [
+          {
+            "text": "У Филиппин. Синяя полоса сверху мирное",
+            "startMs": 5966.666666666667,
+            "endMs": 9200.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 179,
+            "to_frame": 276
+          },
+          {
+            "text": "время.",
+            "startMs": 9200.0,
+            "endMs": 10066.666666666666,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 276,
+            "to_frame": 302
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "text": "Красная сверху — военное. Это правило для горизонтального флага на флагштоке. Порядок двух цветов меняет сообщение.",
+        "from_frame": 302,
+        "duration_frames": 267,
+        "captions": [
+          {
+            "text": "Красная сверху военное. Это правило для",
+            "startMs": 10066.666666666666,
+            "endMs": 13333.333333333334,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 302,
+            "to_frame": 400
+          },
+          {
+            "text": "горизонтального флага на флагштоке. Порядок двух",
+            "startMs": 13333.333333333334,
+            "endMs": 16666.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 400,
+            "to_frame": 500
+          },
+          {
+            "text": "цветов меняет сообщение.",
+            "startMs": 16666.666666666668,
+            "endMs": 18966.666666666664,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 500,
+            "to_frame": 569
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "text": "Какой вариант ты узнал? Покажи другу оба флага.",
+        "from_frame": 569,
+        "duration_frames": 109,
+        "captions": [
+          {
+            "text": "Какой вариант ты узнал? Покажи другу",
+            "startMs": 18966.666666666664,
+            "endMs": 21366.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 569,
+            "to_frame": 641
+          },
+          {
+            "text": "оба флага.",
+            "startMs": 21366.666666666668,
+            "endMs": 22600.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 641,
+            "to_frame": 678
+          }
+        ]
+      }
+    ],
+    "duration_frames": 678,
+    "duration_seconds": 22.6,
+    "mixed_audio": "facebook-next/CedarNextFlagRU-mix.wav",
+    "attribution": "Синтетическая озвучка: OpenAI Cedar. Сценарий и оригинальная музыка: World Arena.",
+    "speech_qa": {
+      "word_similarity": 0.95,
+      "alignment_file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/alignment/CedarNextFlagRU.json",
+      "human_listening": false
+    },
+    "url": "https://www.facebook.com/reel/1025771293885540/"
+  },
+  {
+    "id": "CedarNextFlagUK",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextFlagUK",
+    "topic": "Flag",
+    "lang": "uk",
+    "title": "Перевернули — зміст змінився. | World Arena",
+    "segments": [
+      "Перевернули — зміст змінився.",
+      "Для якої країни це не помилка?",
+      "Для Філіппін. Синя смуга зверху — мирний час.",
+      "Червона зверху — воєнний. Це правило для горизонтального прапора на флагштоку. Порядок двох кольорів змінює повідомлення.",
+      "Який варіант ти впізнав? Покажи другу обидва прапори."
+    ],
+    "voiceover": "Перевернули — зміст змінився. Для якої країни це не помилка? Для Філіппін. Синя смуга зверху — мирний час. Червона зверху — воєнний. Це правило для горизонтального прапора на флагштоку. Порядок двох кольорів змінює повідомлення. Який варіант ти впізнав? Покажи другу обидва прапори.",
+    "answer": "ФІЛІППІНИ",
+    "labels": [
+      "МИРНИЙ ЧАС",
+      "ВОЄННИЙ ЧАС"
+    ],
+    "sources": [
+      "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/4626"
+    ],
+    "game_url": "https://flags.worldarena.games",
+    "description": "https://flags.worldarena.games\n\nПеревернули — зміст змінився. Для якої країни це не помилка? Для Філіппін. Синя смуга зверху — мирний час. Червона зверху — воєнний. Це правило для горизонтального прапора на флагштоку. Порядок двох кольорів змінює повідомлення. Який варіант ти впізнав? Покажи другу обидва прапори.\n\n#WorldArena #GeographyQuiz #Reels\n\nСинтетична озвучка: OpenAI Cedar. Сценарій, анімація й оригінальна музика: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true,
+      "speed": 1
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": "61596655443558",
+    "business_asset_id": "1413281858542183",
+    "proposed_at": "2026-11-21T18:00:00+01:00",
+    "planned_at": "2026-11-21T18:00:00+01:00",
+    "status": "export_verified",
+    "ready_to_publish": true,
+    "native_audit_required": true,
+    "file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/mp4/CedarNextFlagUK.mp4",
+    "sha256": "488c37b5bc6f345ef883124003b2f95e27f2d842ddadea7392422962a8f4c18e",
+    "publication_status": "scheduled_verified",
+    "source_id": "CedarNextFlagUK",
+    "voice_model": "gpt-4o-mini-tts",
+    "voice_revision": 3,
+    "voice_tempo": 1,
+    "beats": [
+      {
+        "index": 0,
+        "text": "Перевернули — зміст змінився.",
+        "from_frame": 0,
+        "duration_frames": 100,
+        "captions": [
+          {
+            "text": "Перевернули зміст змінився.",
+            "startMs": 0.0,
+            "endMs": 3333.3333333333335,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 0,
+            "to_frame": 100
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "text": "Для якої країни це не помилка?",
+        "from_frame": 100,
+        "duration_frames": 75,
+        "captions": [
+          {
+            "text": "Для якої країни це не помилка?",
+            "startMs": 3333.3333333333335,
+            "endMs": 5833.333333333333,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 100,
+            "to_frame": 175
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "text": "Для Філіппін. Синя смуга зверху — мирний час.",
+        "from_frame": 175,
+        "duration_frames": 151,
+        "captions": [
+          {
+            "text": "Для Філіппін. Синя смуга зверху мирний",
+            "startMs": 5833.333333333333,
+            "endMs": 9800.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 175,
+            "to_frame": 294
+          },
+          {
+            "text": "час.",
+            "startMs": 9800.0,
+            "endMs": 10866.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 294,
+            "to_frame": 326
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "text": "Червона зверху — воєнний. Це правило для горизонтального прапора на флагштоку. Порядок двох кольорів змінює повідомлення.",
+        "from_frame": 326,
+        "duration_frames": 303,
+        "captions": [
+          {
+            "text": "Червона зверху воєнний. Це правило для",
+            "startMs": 10866.666666666668,
+            "endMs": 14533.333333333334,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 326,
+            "to_frame": 436
+          },
+          {
+            "text": "горизонтального прапора на флагштоку. Порядок двох",
+            "startMs": 14533.333333333334,
+            "endMs": 18166.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 436,
+            "to_frame": 545
+          },
+          {
+            "text": "кольорів змінює повідомлення.",
+            "startMs": 18166.666666666668,
+            "endMs": 20966.666666666664,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 545,
+            "to_frame": 629
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "text": "Який варіант ти впізнав? Покажи другу обидва прапори.",
+        "from_frame": 629,
+        "duration_frames": 150,
+        "captions": [
+          {
+            "text": "Який варіант ти впізнав? Покажи другу",
+            "startMs": 20966.666666666664,
+            "endMs": 24233.333333333336,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 629,
+            "to_frame": 727
+          },
+          {
+            "text": "обидва прапори.",
+            "startMs": 24233.333333333336,
+            "endMs": 25966.666666666664,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 727,
+            "to_frame": 779
+          }
+        ]
+      }
+    ],
+    "duration_frames": 779,
+    "duration_seconds": 25.966666666666665,
+    "mixed_audio": "facebook-next/CedarNextFlagUK-mix.wav",
+    "attribution": "Синтетична озвучка: OpenAI Cedar. Сценарій і оригінальна музика: World Arena.",
+    "speech_qa": {
+      "word_similarity": 0.897,
+      "alignment_file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/alignment/CedarNextFlagUK.json",
+      "human_listening": false
+    },
+    "url": "https://www.facebook.com/reel/1674921487637567/"
+  },
+  {
+    "id": "CedarNextFlagES",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextFlagES",
+    "topic": "Flag",
+    "lang": "es",
+    "title": "Al revés, cambia el mensaje. | World Arena",
+    "segments": [
+      "Al revés, cambia el mensaje.",
+      "¿Qué país cambia el significado de su bandera al darle la vuelta? Mira los colores.",
+      "Filipinas. Azul arriba significa tiempo de paz.",
+      "Rojo arriba indica tiempo de guerra. Así se coloca la bandera horizontal en un mástil. No tiene por qué ser un error de impresión.",
+      "Mírala otra vez: ¿cuál reconociste? Prueba otras banderas en el enlace."
+    ],
+    "voiceover": "Al revés, cambia el mensaje. ¿Qué país cambia el significado de su bandera al darle la vuelta? Mira los colores. Filipinas. Azul arriba significa tiempo de paz. Rojo arriba indica tiempo de guerra. Así se coloca la bandera horizontal en un mástil. No tiene por qué ser un error de impresión. Mírala otra vez: ¿cuál reconociste? Prueba otras banderas en el enlace.",
+    "answer": "FILIPINAS",
+    "labels": [
+      "PAZ",
+      "GUERRA"
+    ],
+    "sources": [
+      "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/4626"
+    ],
+    "game_url": "https://flags.worldarena.games",
+    "description": "https://flags.worldarena.games\n\nAl revés, cambia el mensaje. ¿Qué país cambia el significado de su bandera al darle la vuelta? Mira los colores. Filipinas. Azul arriba significa tiempo de paz. Rojo arriba indica tiempo de guerra. Así se coloca la bandera horizontal en un mástil. No tiene por qué ser un error de impresión. Mírala otra vez: ¿cuál reconociste? Prueba otras banderas en el enlace.\n\n#WorldArena #GeographyQuiz #Reels\n\nNarración sintética: OpenAI Cedar. Guion, animación y música original: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true,
+      "speed": 1
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": "61595750334521",
+    "business_asset_id": "1385454061316219",
+    "proposed_at": "2026-11-21T18:00:00+01:00",
+    "planned_at": "2026-11-21T18:00:00+01:00",
+    "status": "export_verified",
+    "ready_to_publish": true,
+    "native_audit_required": true,
+    "file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/mp4/CedarNextFlagES.mp4",
+    "sha256": "085f6121f6d4b688c1c73d6494d8b112f8ea1c58746516c163adc5b472f95523",
+    "publication_status": "scheduled_verified",
+    "source_id": "CedarNextFlagES",
+    "voice_model": "gpt-4o-mini-tts",
+    "voice_revision": 3,
+    "voice_tempo": 1,
+    "beats": [
+      {
+        "index": 0,
+        "text": "Al revés, cambia el mensaje.",
+        "from_frame": 0,
+        "duration_frames": 72,
+        "captions": [
+          {
+            "text": "Al revés, cambia el mensaje.",
+            "startMs": 0.0,
+            "endMs": 2400.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 0,
+            "to_frame": 72
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "text": "¿Qué país cambia el significado de su bandera al darle la vuelta? Mira los colores.",
+        "from_frame": 72,
+        "duration_frames": 140,
+        "captions": [
+          {
+            "text": "¿Qué país cambia el significado de",
+            "startMs": 2400.0,
+            "endMs": 3966.666666666667,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 72,
+            "to_frame": 119
+          },
+          {
+            "text": "su bandera al darle la vuelta?",
+            "startMs": 3966.666666666667,
+            "endMs": 5833.333333333333,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 119,
+            "to_frame": 175
+          },
+          {
+            "text": "Mira los colores.",
+            "startMs": 5833.333333333333,
+            "endMs": 7066.666666666666,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 175,
+            "to_frame": 212
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "text": "Filipinas. Azul arriba significa tiempo de paz.",
+        "from_frame": 212,
+        "duration_frames": 104,
+        "captions": [
+          {
+            "text": "Filipinas. Azul arriba significa tiempo de",
+            "startMs": 7066.666666666666,
+            "endMs": 9800.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 212,
+            "to_frame": 294
+          },
+          {
+            "text": "paz.",
+            "startMs": 9800.0,
+            "endMs": 10533.333333333334,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 294,
+            "to_frame": 316
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "text": "Rojo arriba indica tiempo de guerra. Así se coloca la bandera horizontal en un mástil. No tiene por qué ser un error de impresión.",
+        "from_frame": 316,
+        "duration_frames": 246,
+        "captions": [
+          {
+            "text": "Rojo arriba indica tiempo de guerra.",
+            "startMs": 10533.333333333334,
+            "endMs": 13133.333333333332,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 316,
+            "to_frame": 394
+          },
+          {
+            "text": "Así se coloca la bandera horizontal",
+            "startMs": 13133.333333333332,
+            "endMs": 14933.333333333334,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 394,
+            "to_frame": 448
+          },
+          {
+            "text": "en un mástil. No tiene por",
+            "startMs": 14933.333333333334,
+            "endMs": 16866.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 448,
+            "to_frame": 506
+          },
+          {
+            "text": "qué ser un error de impresión.",
+            "startMs": 16866.666666666668,
+            "endMs": 18733.333333333336,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 506,
+            "to_frame": 562
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "text": "Mírala otra vez: ¿cuál reconociste? Prueba otras banderas en el enlace.",
+        "from_frame": 562,
+        "duration_frames": 149,
+        "captions": [
+          {
+            "text": "Mírala otra vez: ¿cuál reconociste? Prueba",
+            "startMs": 18733.333333333336,
+            "endMs": 21666.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 562,
+            "to_frame": 650
+          },
+          {
+            "text": "otras banderas en el enlace.",
+            "startMs": 21666.666666666668,
+            "endMs": 23700.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 650,
+            "to_frame": 711
+          }
+        ]
+      }
+    ],
+    "duration_frames": 711,
+    "duration_seconds": 23.7,
+    "mixed_audio": "facebook-next/CedarNextFlagES-mix.wav",
+    "attribution": "Narración sintética: OpenAI Cedar. Guion y música original: World Arena.",
+    "speech_qa": {
+      "word_similarity": 0.944,
+      "alignment_file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/alignment/CedarNextFlagES.json",
+      "human_listening": false
+    },
+    "url": "https://www.facebook.com/reel/1419984460124523/"
+  },
+  {
+    "id": "CedarNextScaleEN",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextScaleEN",
+    "topic": "Scale",
+    "lang": "en",
+    "title": "The map tricks your eyes. | World Arena",
+    "segments": [
+      "The map tricks your eyes.",
+      "Africa and Greenland can look almost equal on a Mercator map. Are they?",
+      "No. Africa is about fourteen times larger.",
+      "That projection stretches areas near the poles. Greenland looks huge because it sits far north. Compare areas, not just shapes on a flat map.",
+      "Did your first guess change? Send this to your map expert and try another quiz."
+    ],
+    "voiceover": "The map tricks your eyes. Africa and Greenland can look almost equal on a Mercator map. Are they? No. Africa is about fourteen times larger. That projection stretches areas near the poles. Greenland looks huge because it sits far north. Compare areas, not just shapes on a flat map. Did your first guess change? Send this to your map expert and try another quiz.",
+    "answer": "ABOUT 14×",
+    "labels": [
+      "AFRICA",
+      "GREENLAND"
+    ],
+    "sources": [
+      "https://news.harvard.edu/gazette/story/2026/10/correcting-the-world-map/"
+    ],
+    "game_url": "https://flags.worldarena.games",
+    "description": "https://flags.worldarena.games\n\nThe map tricks your eyes. Africa and Greenland can look almost equal on a Mercator map. Are they? No. Africa is about fourteen times larger. That projection stretches areas near the poles. Greenland looks huge because it sits far north. Compare areas, not just shapes on a flat map. Did your first guess change? Send this to your map expert and try another quiz.\n\n#WorldArena #GeographyQuiz #Reels\n\nAI narration: OpenAI Cedar. Original script, animation and music: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true,
+      "speed": 1
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": "61596587076381",
+    "business_asset_id": "1472633925929678",
+    "proposed_at": "2026-11-22T18:00:00+01:00",
+    "planned_at": "2026-11-22T18:00:00+01:00",
+    "status": "export_verified",
+    "ready_to_publish": true,
+    "native_audit_required": true,
+    "file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/mp4/CedarNextScaleEN.mp4",
+    "sha256": "aa0c6280b035fa3711aa783e8cc0399b2032fa250c495ea3bee131eb591df34f",
+    "publication_status": "scheduled_verified",
+    "source_id": "CedarNextScaleEN",
+    "voice_model": "gpt-4o-mini-tts",
+    "voice_revision": 3,
+    "voice_tempo": 1,
+    "beats": [
+      {
+        "index": 0,
+        "text": "The map tricks your eyes.",
+        "from_frame": 0,
+        "duration_frames": 53,
+        "captions": [
+          {
+            "text": "The map tricks your eyes.",
+            "startMs": 0.0,
+            "endMs": 1766.6666666666665,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 0,
+            "to_frame": 53
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "text": "Africa and Greenland can look almost equal on a Mercator map. Are they?",
+        "from_frame": 53,
+        "duration_frames": 122,
+        "captions": [
+          {
+            "text": "Africa and Greenland can look almost",
+            "startMs": 1766.6666666666665,
+            "endMs": 3333.3333333333335,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 53,
+            "to_frame": 100
+          },
+          {
+            "text": "equal on a Mercator map. Are",
+            "startMs": 3333.3333333333335,
+            "endMs": 5166.666666666667,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 100,
+            "to_frame": 155
+          },
+          {
+            "text": "they?",
+            "startMs": 5166.666666666667,
+            "endMs": 5833.333333333333,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 155,
+            "to_frame": 175
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "text": "No. Africa is about fourteen times larger.",
+        "from_frame": 175,
+        "duration_frames": 88,
+        "captions": [
+          {
+            "text": "No. Africa is about fourteen times",
+            "startMs": 5833.333333333333,
+            "endMs": 8000.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 175,
+            "to_frame": 240
+          },
+          {
+            "text": "larger.",
+            "startMs": 8000.0,
+            "endMs": 8766.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 240,
+            "to_frame": 263
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "text": "That projection stretches areas near the poles. Greenland looks huge because it sits far north. Compare areas, not just shapes on a flat map.",
+        "from_frame": 263,
+        "duration_frames": 246,
+        "captions": [
+          {
+            "text": "That projection stretches areas near the",
+            "startMs": 8766.666666666668,
+            "endMs": 10366.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 263,
+            "to_frame": 311
+          },
+          {
+            "text": "poles. Greenland looks huge because it",
+            "startMs": 10366.666666666668,
+            "endMs": 12633.333333333332,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 311,
+            "to_frame": 379
+          },
+          {
+            "text": "sits far north. Compare areas, not",
+            "startMs": 12633.333333333332,
+            "endMs": 15266.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 379,
+            "to_frame": 458
+          },
+          {
+            "text": "just shapes on a flat map.",
+            "startMs": 15266.666666666668,
+            "endMs": 16966.666666666664,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 458,
+            "to_frame": 509
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "text": "Did your first guess change? Send this to your map expert and try another quiz.",
+        "from_frame": 509,
+        "duration_frames": 135,
+        "captions": [
+          {
+            "text": "Did your first guess change? Send",
+            "startMs": 16966.666666666664,
+            "endMs": 18933.333333333332,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 509,
+            "to_frame": 568
+          },
+          {
+            "text": "this to your map expert and",
+            "startMs": 18933.333333333332,
+            "endMs": 20100.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 568,
+            "to_frame": 603
+          },
+          {
+            "text": "try another quiz.",
+            "startMs": 20100.0,
+            "endMs": 21466.666666666664,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 603,
+            "to_frame": 644
+          }
+        ]
+      }
+    ],
+    "duration_frames": 644,
+    "duration_seconds": 21.466666666666665,
+    "mixed_audio": "facebook-next/CedarNextScaleEN-mix.wav",
+    "attribution": "Synthetic narration: OpenAI Cedar. Script and original music: World Arena.",
+    "speech_qa": {
+      "word_similarity": 0.984,
+      "alignment_file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/alignment/CedarNextScaleEN.json",
+      "human_listening": false
+    },
+    "url": "https://www.facebook.com/reel/4763142933921996/"
+  },
+  {
+    "id": "CedarNextScaleRU",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextScaleRU",
+    "topic": "Scale",
+    "lang": "ru",
+    "title": "Карта обманывает глаза. | World Arena",
+    "segments": [
+      "Карта обманывает глаза.",
+      "Африка и Гренландия выглядят одинаковыми. Они равны?",
+      "Нет. Африка примерно в четырнадцать раз больше.",
+      "Карта Меркатора растягивает территории у полюсов. Поэтому северная Гренландия кажется огромной. Размер на такой карте не равен настоящей площади.",
+      "Твой первый ответ изменился? Покажи это знатоку географии."
+    ],
+    "voiceover": "Карта обманывает глаза. Африка и Гренландия выглядят одинаковыми. Они равны? Нет. Африка примерно в четырнадцать раз больше. Карта Меркатора растягивает территории у полюсов. Поэтому северная Гренландия кажется огромной. Размер на такой карте не равен настоящей площади. Твой первый ответ изменился? Покажи это знатоку географии.",
+    "answer": "ПРИМЕРНО 14×",
+    "labels": [
+      "АФРИКА",
+      "ГРЕНЛАНДИЯ"
+    ],
+    "sources": [
+      "https://news.harvard.edu/gazette/story/2026/10/correcting-the-world-map/"
+    ],
+    "game_url": "https://flags.worldarena.games",
+    "description": "https://flags.worldarena.games\n\nКарта обманывает глаза. Африка и Гренландия выглядят одинаковыми. Они равны? Нет. Африка примерно в четырнадцать раз больше. Карта Меркатора растягивает территории у полюсов. Поэтому северная Гренландия кажется огромной. Размер на такой карте не равен настоящей площади. Твой первый ответ изменился? Покажи это знатоку географии.\n\n#WorldArena #GeographyQuiz #Reels\n\nСинтетическая озвучка: OpenAI Cedar. Сценарий, анимация и оригинальная музыка: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true,
+      "speed": 1
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": "61596600096081",
+    "business_asset_id": "1442623565602767",
+    "proposed_at": "2026-11-22T18:00:00+01:00",
+    "planned_at": "2026-11-22T18:00:00+01:00",
+    "status": "export_verified",
+    "ready_to_publish": true,
+    "native_audit_required": true,
+    "file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/mp4/CedarNextScaleRU.mp4",
+    "sha256": "1366089675b0e84762e39d134d574f5e4e824dca149cb43cef52aaee59e27524",
+    "publication_status": "scheduled_verified",
+    "source_id": "CedarNextScaleRU",
+    "voice_model": "gpt-4o-mini-tts",
+    "voice_revision": 3,
+    "voice_tempo": 1,
+    "beats": [
+      {
+        "index": 0,
+        "text": "Карта обманывает глаза.",
+        "from_frame": 0,
+        "duration_frames": 66,
+        "captions": [
+          {
+            "text": "Карта обманывает глаза.",
+            "startMs": 0.0,
+            "endMs": 2200.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 0,
+            "to_frame": 66
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "text": "Африка и Гренландия выглядят одинаковыми. Они равны?",
+        "from_frame": 66,
+        "duration_frames": 136,
+        "captions": [
+          {
+            "text": "Африка и Гренландия выглядят одинаковыми. Они",
+            "startMs": 2200.0,
+            "endMs": 5733.333333333333,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 66,
+            "to_frame": 172
+          },
+          {
+            "text": "равны?",
+            "startMs": 5733.333333333333,
+            "endMs": 6733.333333333333,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 172,
+            "to_frame": 202
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "text": "Нет. Африка примерно в четырнадцать раз больше.",
+        "from_frame": 202,
+        "duration_frames": 118,
+        "captions": [
+          {
+            "text": "Нет. Африка примерно в четырнадцать раз",
+            "startMs": 6733.333333333333,
+            "endMs": 9533.333333333334,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 202,
+            "to_frame": 286
+          },
+          {
+            "text": "больше.",
+            "startMs": 9533.333333333334,
+            "endMs": 10666.666666666666,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 286,
+            "to_frame": 320
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "text": "Карта Меркатора растягивает территории у полюсов. Поэтому северная Гренландия кажется огромной. Размер на такой карте не равен настоящей площади.",
+        "from_frame": 320,
+        "duration_frames": 357,
+        "captions": [
+          {
+            "text": "Карта Меркатора растягивает территории у полюсов.",
+            "startMs": 10666.666666666666,
+            "endMs": 14600.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 320,
+            "to_frame": 438
+          },
+          {
+            "text": "Поэтому северная Гренландия кажется огромной. Размер",
+            "startMs": 14600.0,
+            "endMs": 18733.333333333336,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 438,
+            "to_frame": 562
+          },
+          {
+            "text": "на такой карте не равен настоящей",
+            "startMs": 18733.333333333336,
+            "endMs": 21066.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 562,
+            "to_frame": 632
+          },
+          {
+            "text": "площади.",
+            "startMs": 21066.666666666668,
+            "endMs": 22566.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 632,
+            "to_frame": 677
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "text": "Твой первый ответ изменился? Покажи это знатоку географии.",
+        "from_frame": 677,
+        "duration_frames": 146,
+        "captions": [
+          {
+            "text": "Твой первый ответ изменился? Покажи это",
+            "startMs": 22566.666666666668,
+            "endMs": 25466.666666666664,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 677,
+            "to_frame": 764
+          },
+          {
+            "text": "знатоку географии.",
+            "startMs": 25466.666666666664,
+            "endMs": 27433.333333333332,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 764,
+            "to_frame": 823
+          }
+        ]
+      }
+    ],
+    "duration_frames": 823,
+    "duration_seconds": 27.433333333333334,
+    "mixed_audio": "facebook-next/CedarNextScaleRU-mix.wav",
+    "attribution": "Синтетическая озвучка: OpenAI Cedar. Сценарий и оригинальная музыка: World Arena.",
+    "speech_qa": {
+      "word_similarity": 0.864,
+      "alignment_file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/alignment/CedarNextScaleRU.json",
+      "human_listening": false
+    },
+    "url": "https://www.facebook.com/reel/1765222387885812/"
+  },
+  {
+    "id": "CedarNextScaleUK",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextScaleUK",
+    "topic": "Scale",
+    "lang": "uk",
+    "title": "Карта обманює очі. | World Arena",
+    "segments": [
+      "Карта обманює очі.",
+      "Африка й Гренландія здаються однаковими. Вони рівні?",
+      "Ні. Африка приблизно в чотирнадцять разів більша.",
+      "Карта Меркатора розтягує території біля полюсів. Тому північна Гренландія здається величезною. Розмір на карті не дорівнює справжній площі.",
+      "Твоя перша відповідь змінилася? Покажи це знавцю географії."
+    ],
+    "voiceover": "Карта обманює очі. Африка й Гренландія здаються однаковими. Вони рівні? Ні. Африка приблизно в чотирнадцять разів більша. Карта Меркатора розтягує території біля полюсів. Тому північна Гренландія здається величезною. Розмір на карті не дорівнює справжній площі. Твоя перша відповідь змінилася? Покажи це знавцю географії.",
+    "answer": "ПРИБЛИЗНО 14×",
+    "labels": [
+      "АФРИКА",
+      "ГРЕНЛАНДІЯ"
+    ],
+    "sources": [
+      "https://news.harvard.edu/gazette/story/2026/10/correcting-the-world-map/"
+    ],
+    "game_url": "https://flags.worldarena.games",
+    "description": "https://flags.worldarena.games\n\nКарта обманює очі. Африка й Гренландія здаються однаковими. Вони рівні? Ні. Африка приблизно в чотирнадцять разів більша. Карта Меркатора розтягує території біля полюсів. Тому північна Гренландія здається величезною. Розмір на карті не дорівнює справжній площі. Твоя перша відповідь змінилася? Покажи це знавцю географії.\n\n#WorldArena #GeographyQuiz #Reels\n\nСинтетична озвучка: OpenAI Cedar. Сценарій, анімація й оригінальна музика: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true,
+      "speed": 1
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": "61596655443558",
+    "business_asset_id": "1413281858542183",
+    "proposed_at": "2026-11-22T18:00:00+01:00",
+    "planned_at": "2026-11-22T18:00:00+01:00",
+    "status": "export_verified",
+    "ready_to_publish": true,
+    "native_audit_required": true,
+    "file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/mp4/CedarNextScaleUK.mp4",
+    "sha256": "17d584da3b1db1ca80e141cba75fd41e3b8ae49af6c1fe4931b48e9e50c7fd9d",
+    "publication_status": "scheduled_verified",
+    "source_id": "CedarNextScaleUK",
+    "voice_model": "gpt-4o-mini-tts",
+    "voice_revision": 3,
+    "voice_tempo": 1,
+    "beats": [
+      {
+        "index": 0,
+        "text": "Карта обманює очі.",
+        "from_frame": 0,
+        "duration_frames": 75,
+        "captions": [
+          {
+            "text": "Карта обманює очі.",
+            "startMs": 0.0,
+            "endMs": 2500.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 0,
+            "to_frame": 75
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "text": "Африка й Гренландія здаються однаковими. Вони рівні?",
+        "from_frame": 75,
+        "duration_frames": 137,
+        "captions": [
+          {
+            "text": "Африка й Гренландія здаються однаковими. Вони",
+            "startMs": 2500.0,
+            "endMs": 6066.666666666666,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 75,
+            "to_frame": 182
+          },
+          {
+            "text": "рівні?",
+            "startMs": 6066.666666666666,
+            "endMs": 7066.666666666666,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 182,
+            "to_frame": 212
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "text": "Ні. Африка приблизно в чотирнадцять разів більша.",
+        "from_frame": 212,
+        "duration_frames": 135,
+        "captions": [
+          {
+            "text": "Ні. Африка приблизно в чотирнадцять разів",
+            "startMs": 7066.666666666666,
+            "endMs": 10433.333333333334,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 212,
+            "to_frame": 313
+          },
+          {
+            "text": "більша.",
+            "startMs": 10433.333333333334,
+            "endMs": 11566.666666666666,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 313,
+            "to_frame": 347
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "text": "Карта Меркатора розтягує території біля полюсів. Тому північна Гренландія здається величезною. Розмір на карті не дорівнює справжній площі.",
+        "from_frame": 347,
+        "duration_frames": 359,
+        "captions": [
+          {
+            "text": "Карта Меркатора розтягує території біля полюсів.",
+            "startMs": 11566.666666666666,
+            "endMs": 15566.666666666666,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 347,
+            "to_frame": 467
+          },
+          {
+            "text": "Тому північна Гренландія здається величезною. Розмір",
+            "startMs": 15566.666666666666,
+            "endMs": 20233.333333333336,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 467,
+            "to_frame": 607
+          },
+          {
+            "text": "на карті не дорівнює справжній площі.",
+            "startMs": 20233.333333333336,
+            "endMs": 23533.333333333336,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 607,
+            "to_frame": 706
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "text": "Твоя перша відповідь змінилася? Покажи це знавцю географії.",
+        "from_frame": 706,
+        "duration_frames": 158,
+        "captions": [
+          {
+            "text": "Твоя перша відповідь змінилася? Покажи це",
+            "startMs": 23533.333333333336,
+            "endMs": 26833.333333333332,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 706,
+            "to_frame": 805
+          },
+          {
+            "text": "знавцю географії.",
+            "startMs": 26833.333333333332,
+            "endMs": 28800.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 805,
+            "to_frame": 864
+          }
+        ]
+      }
+    ],
+    "duration_frames": 864,
+    "duration_seconds": 28.8,
+    "mixed_audio": "facebook-next/CedarNextScaleUK-mix.wav",
+    "attribution": "Синтетична озвучка: OpenAI Cedar. Сценарій і оригінальна музика: World Arena.",
+    "speech_qa": {
+      "word_similarity": 0.897,
+      "alignment_file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/alignment/CedarNextScaleUK.json",
+      "human_listening": false
+    },
+    "url": "https://www.facebook.com/reel/1449925016637718/"
+  },
+  {
+    "id": "CedarNextScaleES",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextScaleES",
+    "topic": "Scale",
+    "lang": "es",
+    "title": "El mapa engaña a tus ojos. | World Arena",
+    "segments": [
+      "El mapa engaña a tus ojos.",
+      "África y Groenlandia parecen casi iguales en un mapa de Mercator. ¿Lo son?",
+      "No. África es unas catorce veces más grande.",
+      "Esta proyección estira las zonas cercanas a los polos. Groenlandia parece enorme por estar tan al norte. Comparar siluetas aquí lleva a engaño.",
+      "¿Cambiaste de respuesta? Enséñaselo a quien más sabe de mapas y prueba otro reto."
+    ],
+    "voiceover": "El mapa engaña a tus ojos. África y Groenlandia parecen casi iguales en un mapa de Mercator. ¿Lo son? No. África es unas catorce veces más grande. Esta proyección estira las zonas cercanas a los polos. Groenlandia parece enorme por estar tan al norte. Comparar siluetas aquí lleva a engaño. ¿Cambiaste de respuesta? Enséñaselo a quien más sabe de mapas y prueba otro reto.",
+    "answer": "UNAS 14 VECES",
+    "labels": [
+      "ÁFRICA",
+      "GROENLANDIA"
+    ],
+    "sources": [
+      "https://news.harvard.edu/gazette/story/2026/10/correcting-the-world-map/"
+    ],
+    "game_url": "https://flags.worldarena.games",
+    "description": "https://flags.worldarena.games\n\nEl mapa engaña a tus ojos. África y Groenlandia parecen casi iguales en un mapa de Mercator. ¿Lo son? No. África es unas catorce veces más grande. Esta proyección estira las zonas cercanas a los polos. Groenlandia parece enorme por estar tan al norte. Comparar siluetas aquí lleva a engaño. ¿Cambiaste de respuesta? Enséñaselo a quien más sabe de mapas y prueba otro reto.\n\n#WorldArena #GeographyQuiz #Reels\n\nNarración sintética: OpenAI Cedar. Guion, animación y música original: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true,
+      "speed": 1
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": "61595750334521",
+    "business_asset_id": "1385454061316219",
+    "proposed_at": "2026-11-22T18:00:00+01:00",
+    "planned_at": "2026-11-22T18:00:00+01:00",
+    "status": "export_verified",
+    "ready_to_publish": true,
+    "native_audit_required": true,
+    "file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/mp4/CedarNextScaleES.mp4",
+    "sha256": "7b31238cdb3660c98d37a0a6d7605e4334fe73a1d974012ce7a882dabe5c46bc",
+    "publication_status": "scheduled_verified",
+    "source_id": "CedarNextScaleES",
+    "voice_model": "gpt-4o-mini-tts",
+    "voice_revision": 3,
+    "voice_tempo": 1,
+    "beats": [
+      {
+        "index": 0,
+        "text": "El mapa engaña a tus ojos.",
+        "from_frame": 0,
+        "duration_frames": 74,
+        "captions": [
+          {
+            "text": "El mapa engaña a tus ojos.",
+            "startMs": 0.0,
+            "endMs": 2466.666666666667,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 0,
+            "to_frame": 74
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "text": "África y Groenlandia parecen casi iguales en un mapa de Mercator. ¿Lo son?",
+        "from_frame": 74,
+        "duration_frames": 165,
+        "captions": [
+          {
+            "text": "África y Groenlandia parecen casi iguales",
+            "startMs": 2466.666666666667,
+            "endMs": 5300.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 74,
+            "to_frame": 159
+          },
+          {
+            "text": "en un mapa de Mercator. ¿Lo",
+            "startMs": 5300.0,
+            "endMs": 7200.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 159,
+            "to_frame": 216
+          },
+          {
+            "text": "son?",
+            "startMs": 7200.0,
+            "endMs": 7966.666666666667,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 216,
+            "to_frame": 239
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "text": "No. África es unas catorce veces más grande.",
+        "from_frame": 239,
+        "duration_frames": 118,
+        "captions": [
+          {
+            "text": "No. África es unas catorce veces",
+            "startMs": 7966.666666666667,
+            "endMs": 10366.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 239,
+            "to_frame": 311
+          },
+          {
+            "text": "más grande.",
+            "startMs": 10366.666666666668,
+            "endMs": 11900.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 311,
+            "to_frame": 357
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "text": "Esta proyección estira las zonas cercanas a los polos. Groenlandia parece enorme por estar tan al norte. Comparar siluetas aquí lleva a engaño.",
+        "from_frame": 357,
+        "duration_frames": 309,
+        "captions": [
+          {
+            "text": "Esta proyección estira las zonas cercanas",
+            "startMs": 11900.0,
+            "endMs": 14366.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 357,
+            "to_frame": 431
+          },
+          {
+            "text": "a los polos. Groenlandia parece enorme",
+            "startMs": 14366.666666666668,
+            "endMs": 17166.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 431,
+            "to_frame": 515
+          },
+          {
+            "text": "por estar tan al norte. Comparar",
+            "startMs": 17166.666666666668,
+            "endMs": 19866.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 515,
+            "to_frame": 596
+          },
+          {
+            "text": "siluetas aquí lleva a engaño.",
+            "startMs": 19866.666666666668,
+            "endMs": 22200.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 596,
+            "to_frame": 666
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "text": "¿Cambiaste de respuesta? Enséñaselo a quien más sabe de mapas y prueba otro reto.",
+        "from_frame": 666,
+        "duration_frames": 167,
+        "captions": [
+          {
+            "text": "¿Cambiaste de respuesta? Enséñaselo a quien",
+            "startMs": 22200.0,
+            "endMs": 25033.333333333336,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 666,
+            "to_frame": 751
+          },
+          {
+            "text": "más sabe de mapas y prueba",
+            "startMs": 25033.333333333336,
+            "endMs": 26666.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 751,
+            "to_frame": 800
+          },
+          {
+            "text": "otro reto.",
+            "startMs": 26666.666666666668,
+            "endMs": 27766.666666666664,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 800,
+            "to_frame": 833
+          }
+        ]
+      }
+    ],
+    "duration_frames": 833,
+    "duration_seconds": 27.766666666666666,
+    "mixed_audio": "facebook-next/CedarNextScaleES-mix.wav",
+    "attribution": "Narración sintética: OpenAI Cedar. Guion y música original: World Arena.",
+    "speech_qa": {
+      "word_similarity": 0.913,
+      "alignment_file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/alignment/CedarNextScaleES.json",
+      "human_listening": false
+    },
+    "url": "https://www.facebook.com/reel/2313339726128043/"
+  },
+  {
+    "id": "CedarNextHansEN",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextHansEN",
+    "topic": "Hans",
+    "lang": "en",
+    "title": "Canada borders Denmark?! | World Arena",
+    "segments": [
+      "Canada borders Denmark?!",
+      "There is an ocean between them. So where could they share a land border?",
+      "On Hans Island, also called Tartupaluk, in the Arctic.",
+      "A twenty twenty-two agreement divided the island between Canada and the Kingdom of Denmark, through Greenland. The tiny island is the missing piece of the map.",
+      "Would you have picked Denmark? Share the surprise, then try another country quiz."
+    ],
+    "voiceover": "Canada borders Denmark?! There is an ocean between them. So where could they share a land border? On Hans Island, also called Tartupaluk, in the Arctic. A twenty twenty-two agreement divided the island between Canada and the Kingdom of Denmark, through Greenland. The tiny island is the missing piece of the map. Would you have picked Denmark? Share the surprise, then try another country quiz.",
+    "answer": "HANS ISLAND",
+    "labels": [
+      "CANADA",
+      "DENMARK"
+    ],
+    "sources": [
+      "https://international.canada.ca/en/global-affairs/corporate/reports/arctic-policy-2024?lang=engv"
+    ],
+    "game_url": "https://flags.worldarena.games",
+    "description": "https://flags.worldarena.games\n\nCanada borders Denmark?! There is an ocean between them. So where could they share a land border? On Hans Island, also called Tartupaluk, in the Arctic. A twenty twenty-two agreement divided the island between Canada and the Kingdom of Denmark, through Greenland. The tiny island is the missing piece of the map. Would you have picked Denmark? Share the surprise, then try another country quiz.\n\n#WorldArena #GeographyQuiz #Reels\n\nAI narration: OpenAI Cedar. Original script, animation and music: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true,
+      "speed": 1
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": "61596587076381",
+    "business_asset_id": "1472633925929678",
+    "proposed_at": "2026-11-23T18:00:00+01:00",
+    "planned_at": "2026-11-23T18:00:00+01:00",
+    "status": "export_verified",
+    "ready_to_publish": true,
+    "native_audit_required": true,
+    "file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/mp4/CedarNextHansEN.mp4",
+    "sha256": "678f2db017074df07ac707f5588175fb30d8818f8931fce9a10f6e2330d88bc0",
+    "publication_status": "scheduled_verified",
+    "source_id": "CedarNextHansEN",
+    "voice_model": "gpt-4o-mini-tts",
+    "voice_revision": 3,
+    "voice_tempo": 1,
+    "beats": [
+      {
+        "index": 0,
+        "text": "Canada borders Denmark?!",
+        "from_frame": 0,
+        "duration_frames": 61,
+        "captions": [
+          {
+            "text": "Canada borders Denmark?!",
+            "startMs": 0.0,
+            "endMs": 2033.3333333333333,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 0,
+            "to_frame": 61
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "text": "There is an ocean between them. So where could they share a land border?",
+        "from_frame": 61,
+        "duration_frames": 111,
+        "captions": [
+          {
+            "text": "There is an ocean between them.",
+            "startMs": 2033.3333333333333,
+            "endMs": 3700.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 61,
+            "to_frame": 111
+          },
+          {
+            "text": "So where could they share a",
+            "startMs": 3700.0,
+            "endMs": 4766.666666666667,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 111,
+            "to_frame": 143
+          },
+          {
+            "text": "land border?",
+            "startMs": 4766.666666666667,
+            "endMs": 5733.333333333333,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 143,
+            "to_frame": 172
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "text": "On Hans Island, also called Tartupaluk, in the Arctic.",
+        "from_frame": 172,
+        "duration_frames": 129,
+        "captions": [
+          {
+            "text": "On Hans Island, also called Tartupaluk,",
+            "startMs": 5733.333333333333,
+            "endMs": 8466.666666666666,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 172,
+            "to_frame": 254
+          },
+          {
+            "text": "in the Arctic.",
+            "startMs": 8466.666666666666,
+            "endMs": 10033.333333333334,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 254,
+            "to_frame": 301
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "text": "A twenty twenty-two agreement divided the island between Canada and the Kingdom of Denmark, through Greenland. The tiny island is the missing piece of the map.",
+        "from_frame": 301,
+        "duration_frames": 262,
+        "captions": [
+          {
+            "text": "A twenty twenty-two agreement divided the",
+            "startMs": 10033.333333333334,
+            "endMs": 12066.666666666666,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 301,
+            "to_frame": 362
+          },
+          {
+            "text": "island between Canada and the Kingdom",
+            "startMs": 12066.666666666666,
+            "endMs": 13666.666666666666,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 362,
+            "to_frame": 410
+          },
+          {
+            "text": "of Denmark, through Greenland. The tiny",
+            "startMs": 13666.666666666666,
+            "endMs": 16466.666666666664,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 410,
+            "to_frame": 494
+          },
+          {
+            "text": "island is the missing piece of",
+            "startMs": 16466.666666666664,
+            "endMs": 17833.333333333332,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 494,
+            "to_frame": 535
+          },
+          {
+            "text": "the map.",
+            "startMs": 17833.333333333332,
+            "endMs": 18766.666666666664,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 535,
+            "to_frame": 563
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "text": "Would you have picked Denmark? Share the surprise, then try another country quiz.",
+        "from_frame": 563,
+        "duration_frames": 140,
+        "captions": [
+          {
+            "text": "Would you have picked Denmark? Share",
+            "startMs": 18766.666666666664,
+            "endMs": 20700.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 563,
+            "to_frame": 621
+          },
+          {
+            "text": "the surprise, then try another country",
+            "startMs": 20700.0,
+            "endMs": 22566.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 621,
+            "to_frame": 677
+          },
+          {
+            "text": "quiz.",
+            "startMs": 22566.666666666668,
+            "endMs": 23433.333333333332,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 677,
+            "to_frame": 703
+          }
+        ]
+      }
+    ],
+    "duration_frames": 703,
+    "duration_seconds": 23.433333333333334,
+    "mixed_audio": "facebook-next/CedarNextHansEN-mix.wav",
+    "attribution": "Synthetic narration: OpenAI Cedar. Script and original music: World Arena.",
+    "speech_qa": {
+      "word_similarity": 0.947,
+      "alignment_file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/alignment/CedarNextHansEN.json",
+      "human_listening": false
+    },
+    "url": "https://www.facebook.com/reel/1895076174813258/"
+  },
+  {
+    "id": "CedarNextHansRU",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextHansRU",
+    "topic": "Hans",
+    "lang": "ru",
+    "title": "Канада граничит с Данией?! | World Arena",
+    "segments": [
+      "Канада граничит с Данией?!",
+      "Между ними океан. Где же может проходить сухопутная граница этих стран?",
+      "На арктическом острове Ханс, который также называют Тартупалук.",
+      "Соглашение две тысячи двадцать второго года разделило остров между Канадой и Королевством Дания, через Гренландию. Маленький остров меняет привычный ответ.",
+      "Ты бы назвал Данию? Поделись этой находкой."
+    ],
+    "voiceover": "Канада граничит с Данией?! Между ними океан. Где же может проходить сухопутная граница этих стран? На арктическом острове Ханс, который также называют Тартупалук. Соглашение две тысячи двадцать второго года разделило остров между Канадой и Королевством Дания, через Гренландию. Маленький остров меняет привычный ответ. Ты бы назвал Данию? Поделись этой находкой.",
+    "answer": "ОСТРОВ ХАНС",
+    "labels": [
+      "КАНАДА",
+      "ДАНИЯ"
+    ],
+    "sources": [
+      "https://international.canada.ca/en/global-affairs/corporate/reports/arctic-policy-2024?lang=engv"
+    ],
+    "game_url": "https://flags.worldarena.games",
+    "description": "https://flags.worldarena.games\n\nКанада граничит с Данией?! Между ними океан. Где же может проходить сухопутная граница этих стран? На арктическом острове Ханс, который также называют Тартупалук. Соглашение две тысячи двадцать второго года разделило остров между Канадой и Королевством Дания, через Гренландию. Маленький остров меняет привычный ответ. Ты бы назвал Данию? Поделись этой находкой. Ещё страны — в нашей игре.\n\n#WorldArena #GeographyQuiz #Reels\n\nСинтетическая озвучка: OpenAI Cedar. Сценарий, анимация и оригинальная музыка: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true,
+      "speed": 1
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": "61596600096081",
+    "business_asset_id": "1442623565602767",
+    "proposed_at": "2026-11-23T18:00:00+01:00",
+    "planned_at": "2026-11-23T18:00:00+01:00",
+    "status": "export_verified",
+    "ready_to_publish": true,
+    "native_audit_required": true,
+    "file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/mp4/CedarNextHansRU.mp4",
+    "sha256": "80899b70594ad1e06707dceae30ce2cca4f66e159fa2f2c6a3eb149e39b2f0c8",
+    "publication_status": "scheduled_verified",
+    "requested_voiceover": "Канада граничит с Данией?! Между ними океан. Где же может проходить сухопутная граница этих стран? На арктическом острове Ханс, который также называют Тартупалук. Соглашение две тысячи двадцать второго года разделило остров между Канадой и Королевством Дания, через Гренландию. Маленький остров меняет привычный ответ. Ты бы назвал Данию? Поделись этой находкой. Ещё страны — в нашей игре.",
+    "caption_tail_correction": "Independent full and padded-tail ASR confirmed final optional sentence not spoken; retained complete preceding question/share CTA and on-screen game link.",
+    "source_id": "CedarNextHansRU",
+    "voice_model": "gpt-4o-mini-tts",
+    "voice_revision": 3,
+    "voice_tempo": 1,
+    "beats": [
+      {
+        "index": 0,
+        "text": "Канада граничит с Данией?!",
+        "from_frame": 0,
+        "duration_frames": 54,
+        "captions": [
+          {
+            "text": "Канада граничит с Данией?!",
+            "startMs": 0.0,
+            "endMs": 1800.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 0,
+            "to_frame": 54
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "text": "Между ними океан. Где же может проходить сухопутная граница этих стран?",
+        "from_frame": 54,
+        "duration_frames": 174,
+        "captions": [
+          {
+            "text": "Между ними океан. Где же может",
+            "startMs": 1800.0,
+            "endMs": 4633.333333333334,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 54,
+            "to_frame": 139
+          },
+          {
+            "text": "проходить сухопутная граница этих стран?",
+            "startMs": 4633.333333333334,
+            "endMs": 7600.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 139,
+            "to_frame": 228
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "text": "На арктическом острове Ханс, который также называют Тартупалук.",
+        "from_frame": 228,
+        "duration_frames": 146,
+        "captions": [
+          {
+            "text": "На арктическом острове Ханс, который также",
+            "startMs": 7600.0,
+            "endMs": 10266.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 228,
+            "to_frame": 308
+          },
+          {
+            "text": "называют Тартупалук.",
+            "startMs": 10266.666666666668,
+            "endMs": 12466.666666666666,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 308,
+            "to_frame": 374
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "text": "Соглашение две тысячи двадцать второго года разделило остров между Канадой и Королевством Дания, через Гренландию. Маленький остров меняет привычный ответ.",
+        "from_frame": 374,
+        "duration_frames": 339,
+        "captions": [
+          {
+            "text": "Соглашение две тысячи двадцать второго года",
+            "startMs": 12466.666666666666,
+            "endMs": 14966.666666666666,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 374,
+            "to_frame": 449
+          },
+          {
+            "text": "разделило остров между Канадой и Королевством",
+            "startMs": 14966.666666666666,
+            "endMs": 18033.333333333336,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 449,
+            "to_frame": 541
+          },
+          {
+            "text": "Дания, через Гренландию. Маленький остров меняет",
+            "startMs": 18033.333333333336,
+            "endMs": 22266.666666666664,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 541,
+            "to_frame": 668
+          },
+          {
+            "text": "привычный ответ.",
+            "startMs": 22266.666666666664,
+            "endMs": 23766.666666666664,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 668,
+            "to_frame": 713
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "text": "Ты бы назвал Данию? Поделись этой находкой.",
+        "from_frame": 713,
+        "duration_frames": 108,
+        "captions": [
+          {
+            "text": "Ты бы назвал Данию? Поделись этой",
+            "startMs": 23766.666666666664,
+            "endMs": 27366.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 713,
+            "to_frame": 821
+          }
+        ]
+      }
+    ],
+    "duration_frames": 821,
+    "duration_seconds": 27.366666666666667,
+    "mixed_audio": "facebook-next/CedarNextHansRU-mix.wav",
+    "attribution": "Синтетическая озвучка: OpenAI Cedar. Сценарий и оригинальная музыка: World Arena.",
+    "speech_qa": {
+      "word_similarity": 0.851,
+      "alignment_file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/alignment/CedarNextHansRU.json",
+      "human_listening": false
+    },
+    "url": "https://www.facebook.com/reel/1466955961619325/"
+  },
+  {
+    "id": "CedarNextHansUK",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextHansUK",
+    "topic": "Hans",
+    "lang": "uk",
+    "title": "Канада межує з Данією?! | World Arena",
+    "segments": [
+      "Канада межує з Данією?!",
+      "Де їхній сухопутний кордон, якщо між ними океан?",
+      "На острові Ганс в Арктиці.",
+      "Угода дві тисячі двадцять другого року розділила острів між Канадою та Королівством Данія, через Гренландію. Ось чому звична відповідь неповна.",
+      "Ти б назвав Данію? Поділися цією знахідкою."
+    ],
+    "voiceover": "Канада межує з Данією?! Де їхній сухопутний кордон, якщо між ними океан? На острові Ганс в Арктиці. Угода дві тисячі двадцять другого року розділила острів між Канадою та Королівством Данія, через Гренландію. Ось чому звична відповідь неповна. Ти б назвав Данію? Поділися цією знахідкою.",
+    "answer": "ОСТРІВ ГАНС",
+    "labels": [
+      "КАНАДА",
+      "ДАНІЯ"
+    ],
+    "sources": [
+      "https://international.canada.ca/en/global-affairs/corporate/reports/arctic-policy-2024?lang=engv"
+    ],
+    "game_url": "https://flags.worldarena.games",
+    "description": "https://flags.worldarena.games\n\nКанада межує з Данією?! Де їхній сухопутний кордон, якщо між ними океан? На острові Ганс в Арктиці. Угода дві тисячі двадцять другого року розділила острів між Канадою та Королівством Данія, через Гренландію. Ось чому звична відповідь неповна. Ти б назвав Данію? Поділися цією знахідкою.\n\n#WorldArena #GeographyQuiz #Reels\n\nСинтетична озвучка: OpenAI Cedar. Сценарій, анімація й оригінальна музика: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true,
+      "speed": 1
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": "61596655443558",
+    "business_asset_id": "1413281858542183",
+    "proposed_at": "2026-11-23T18:00:00+01:00",
+    "planned_at": "2026-11-23T18:00:00+01:00",
+    "status": "export_verified",
+    "ready_to_publish": true,
+    "native_audit_required": true,
+    "file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/mp4/CedarNextHansUK.mp4",
+    "sha256": "5c14acb3000fa6d12f79848db4a822910d3215009ae0c877fb526e9ad641e48b",
+    "publication_status": "scheduled_verified",
+    "source_id": "CedarNextHansUK",
+    "voice_model": "gpt-4o-mini-tts",
+    "voice_revision": 3,
+    "voice_tempo": 1,
+    "beats": [
+      {
+        "index": 0,
+        "text": "Канада межує з Данією?!",
+        "from_frame": 0,
+        "duration_frames": 95,
+        "captions": [
+          {
+            "text": "Канада межує з Данією?!",
+            "startMs": 0.0,
+            "endMs": 3166.6666666666665,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 0,
+            "to_frame": 95
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "text": "Де їхній сухопутний кордон, якщо між ними океан?",
+        "from_frame": 95,
+        "duration_frames": 131,
+        "captions": [
+          {
+            "text": "Де їхній сухопутний кордон, якщо між",
+            "startMs": 3166.6666666666665,
+            "endMs": 6033.333333333333,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 95,
+            "to_frame": 181
+          },
+          {
+            "text": "ними океан?",
+            "startMs": 6033.333333333333,
+            "endMs": 7533.333333333333,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 181,
+            "to_frame": 226
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "text": "На острові Ганс в Арктиці.",
+        "from_frame": 226,
+        "duration_frames": 81,
+        "captions": [
+          {
+            "text": "На острові Ганс в Арктиці.",
+            "startMs": 7533.333333333333,
+            "endMs": 10233.333333333332,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 226,
+            "to_frame": 307
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "text": "Угода дві тисячі двадцять другого року розділила острів між Канадою та Королівством Данія, через Гренландію. Ось чому звична відповідь неповна.",
+        "from_frame": 307,
+        "duration_frames": 348,
+        "captions": [
+          {
+            "text": "Угода дві тисячі двадцять другого року",
+            "startMs": 10233.333333333332,
+            "endMs": 12733.333333333332,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 307,
+            "to_frame": 382
+          },
+          {
+            "text": "розділила острів між Канадою та Королівством",
+            "startMs": 12733.333333333332,
+            "endMs": 16066.666666666666,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 382,
+            "to_frame": 482
+          },
+          {
+            "text": "Данія, через Гренландію. Ось чому звична",
+            "startMs": 16066.666666666666,
+            "endMs": 19900.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 482,
+            "to_frame": 597
+          },
+          {
+            "text": "відповідь неповна.",
+            "startMs": 19900.0,
+            "endMs": 21833.333333333332,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 597,
+            "to_frame": 655
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "text": "Ти б назвав Данію? Поділися цією знахідкою.",
+        "from_frame": 655,
+        "duration_frames": 125,
+        "captions": [
+          {
+            "text": "Ти б назвав Данію? Поділися цією",
+            "startMs": 21833.333333333332,
+            "endMs": 24933.333333333332,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 655,
+            "to_frame": 748
+          },
+          {
+            "text": "знахідкою.",
+            "startMs": 24933.333333333332,
+            "endMs": 26000.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 748,
+            "to_frame": 780
+          }
+        ]
+      }
+    ],
+    "duration_frames": 780,
+    "duration_seconds": 26.0,
+    "mixed_audio": "facebook-next/CedarNextHansUK-mix.wav",
+    "attribution": "Синтетична озвучка: OpenAI Cedar. Сценарій і оригінальна музика: World Arena.",
+    "speech_qa": {
+      "word_similarity": 0.753,
+      "alignment_file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/alignment/CedarNextHansUK.json",
+      "human_listening": false
+    },
+    "url": "https://www.facebook.com/reel/1891927862236853/"
+  },
+  {
+    "id": "CedarNextHansES",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextHansES",
+    "topic": "Hans",
+    "lang": "es",
+    "title": "¡Canadá limita con Dinamarca! | World Arena",
+    "segments": [
+      "¡Canadá limita con Dinamarca!",
+      "Hay un océano entre ambos. ¿Dónde podrían compartir una frontera terrestre?",
+      "En la isla de Hans, también llamada Tartupaluk, en el Ártico.",
+      "Un acuerdo de dos mil veintidós dividió la isla entre Canadá y el Reino de Dinamarca, por Groenlandia. Esa pequeña isla cambia la respuesta.",
+      "¿Habrías dicho Dinamarca? Comparte la sorpresa y prueba otro reto de países."
+    ],
+    "voiceover": "¡Canadá limita con Dinamarca! Hay un océano entre ambos. ¿Dónde podrían compartir una frontera terrestre? En la isla de Hans, también llamada Tartupaluk, en el Ártico. Un acuerdo de dos mil veintidós dividió la isla entre Canadá y el Reino de Dinamarca, por Groenlandia. Esa pequeña isla cambia la respuesta. ¿Habrías dicho Dinamarca? Comparte la sorpresa y prueba otro reto de países.",
+    "answer": "ISLA DE HANS",
+    "labels": [
+      "CANADÁ",
+      "DINAMARCA"
+    ],
+    "sources": [
+      "https://international.canada.ca/en/global-affairs/corporate/reports/arctic-policy-2024?lang=engv"
+    ],
+    "game_url": "https://flags.worldarena.games",
+    "description": "https://flags.worldarena.games\n\n¡Canadá limita con Dinamarca! Hay un océano entre ambos. ¿Dónde podrían compartir una frontera terrestre? En la isla de Hans, también llamada Tartupaluk, en el Ártico. Un acuerdo de dos mil veintidós dividió la isla entre Canadá y el Reino de Dinamarca, por Groenlandia. Esa pequeña isla cambia la respuesta. ¿Habrías dicho Dinamarca? Comparte la sorpresa y prueba otro reto de países.\n\n#WorldArena #GeographyQuiz #Reels\n\nNarración sintética: OpenAI Cedar. Guion, animación y música original: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true,
+      "speed": 1
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": "61595750334521",
+    "business_asset_id": "1385454061316219",
+    "proposed_at": "2026-11-23T18:00:00+01:00",
+    "planned_at": "2026-11-23T18:00:00+01:00",
+    "status": "export_verified",
+    "ready_to_publish": true,
+    "native_audit_required": true,
+    "file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/mp4/CedarNextHansES.mp4",
+    "sha256": "4e036f9fce7f9d29f88c03f6b7026324c3416fcac5ebb66fd5a8d39196b45817",
+    "publication_status": "scheduled_verified",
+    "source_id": "CedarNextHansES",
+    "voice_model": "gpt-4o-mini-tts",
+    "voice_revision": 3,
+    "voice_tempo": 1,
+    "beats": [
+      {
+        "index": 0,
+        "text": "¡Canadá limita con Dinamarca!",
+        "from_frame": 0,
+        "duration_frames": 75,
+        "captions": [
+          {
+            "text": "¡Canadá limita con Dinamarca!",
+            "startMs": 0.0,
+            "endMs": 2500.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 0,
+            "to_frame": 75
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "text": "Hay un océano entre ambos. ¿Dónde podrían compartir una frontera terrestre?",
+        "from_frame": 75,
+        "duration_frames": 134,
+        "captions": [
+          {
+            "text": "Hay un océano entre ambos. ¿Dónde",
+            "startMs": 2500.0,
+            "endMs": 4533.333333333333,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 75,
+            "to_frame": 136
+          },
+          {
+            "text": "podrían compartir una frontera terrestre?",
+            "startMs": 4533.333333333333,
+            "endMs": 6966.666666666667,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 136,
+            "to_frame": 209
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "text": "En la isla de Hans, también llamada Tartupaluk, en el Ártico.",
+        "from_frame": 209,
+        "duration_frames": 128,
+        "captions": [
+          {
+            "text": "En la isla de Hans, también",
+            "startMs": 6966.666666666667,
+            "endMs": 8566.666666666666,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 209,
+            "to_frame": 257
+          },
+          {
+            "text": "llamada Tartupaluk, en el Ártico.",
+            "startMs": 8566.666666666666,
+            "endMs": 11233.333333333332,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 257,
+            "to_frame": 337
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "text": "Un acuerdo de dos mil veintidós dividió la isla entre Canadá y el Reino de Dinamarca, por Groenlandia. Esa pequeña isla cambia la respuesta.",
+        "from_frame": 337,
+        "duration_frames": 273,
+        "captions": [
+          {
+            "text": "Un acuerdo de dos mil veintidós",
+            "startMs": 11233.333333333332,
+            "endMs": 12533.333333333334,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 337,
+            "to_frame": 376
+          },
+          {
+            "text": "dividió la isla entre Canadá y",
+            "startMs": 12533.333333333334,
+            "endMs": 14866.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 376,
+            "to_frame": 446
+          },
+          {
+            "text": "el Reino de Dinamarca, por Groenlandia.",
+            "startMs": 14866.666666666668,
+            "endMs": 17500.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 446,
+            "to_frame": 525
+          },
+          {
+            "text": "Esa pequeña isla cambia la respuesta.",
+            "startMs": 17500.0,
+            "endMs": 20333.333333333332,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 525,
+            "to_frame": 610
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "text": "¿Habrías dicho Dinamarca? Comparte la sorpresa y prueba otro reto de países.",
+        "from_frame": 610,
+        "duration_frames": 160,
+        "captions": [
+          {
+            "text": "¿Habrías dicho Dinamarca? Comparte la sorpresa",
+            "startMs": 20333.333333333332,
+            "endMs": 23066.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 610,
+            "to_frame": 692
+          },
+          {
+            "text": "y prueba otro reto de países.",
+            "startMs": 23066.666666666668,
+            "endMs": 25666.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 692,
+            "to_frame": 770
+          }
+        ]
+      }
+    ],
+    "duration_frames": 770,
+    "duration_seconds": 25.666666666666668,
+    "mixed_audio": "facebook-next/CedarNextHansES-mix.wav",
+    "attribution": "Narración sintética: OpenAI Cedar. Guion y música original: World Arena.",
+    "speech_qa": {
+      "word_similarity": 0.951,
+      "alignment_file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/alignment/CedarNextHansES.json",
+      "human_listening": false
+    },
+    "url": "https://www.facebook.com/reel/2040331416559754/"
+  },
+  {
+    "id": "CedarNextSummitEN",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextSummitEN",
+    "topic": "Summit",
+    "lang": "en",
+    "title": "Everest loses this round. | World Arena",
+    "segments": [
+      "Everest loses this round.",
+      "Which mountain peak is farthest from the centre of the Earth? Think before choosing.",
+      "Chimborazo, in Ecuador. Not Everest.",
+      "Earth bulges at the equator. That gives Chimborazo a head start. Everest still wins for height above sea level. Change the starting point, change the winner.",
+      "Which measurement did you imagine? Challenge a friend with the same question."
+    ],
+    "voiceover": "Everest loses this round. Which mountain peak is farthest from the centre of the Earth? Think before choosing. Chimborazo, in Ecuador. Not Everest. Earth bulges at the equator. That gives Chimborazo a head start. Everest still wins for height above sea level. Change the starting point, change the winner. Which measurement did you imagine? Challenge a friend with the same question.",
+    "answer": "CHIMBORAZO",
+    "labels": [
+      "FROM EARTH’S CENTRE",
+      "ABOVE SEA LEVEL"
+    ],
+    "sources": [
+      "https://oceanservice.noaa.gov/facts/highestpoint.html"
+    ],
+    "game_url": "https://flags.worldarena.games",
+    "description": "https://flags.worldarena.games\n\nEverest loses this round. Which mountain peak is farthest from the centre of the Earth? Think before choosing. Chimborazo, in Ecuador. Not Everest. Earth bulges at the equator. That gives Chimborazo a head start. Everest still wins for height above sea level. Change the starting point, change the winner. Which measurement did you imagine? Challenge a friend with the same question.\n\n#WorldArena #GeographyQuiz #Reels\n\nAI narration: OpenAI Cedar. Original script, animation and music: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true,
+      "speed": 1
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": "61596587076381",
+    "business_asset_id": "1472633925929678",
+    "proposed_at": "2026-11-24T18:00:00+01:00",
+    "planned_at": "2026-11-24T18:00:00+01:00",
+    "status": "export_verified",
+    "ready_to_publish": true,
+    "native_audit_required": true,
+    "file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/mp4/CedarNextSummitEN.mp4",
+    "sha256": "20cacbaf85b2793c607b7194a53a671a695e7dca42662b418ccefa7c264a4bff",
+    "publication_status": "scheduled_verified",
+    "source_id": "CedarNextSummitEN",
+    "voice_model": "gpt-4o-mini-tts",
+    "voice_revision": 3,
+    "voice_tempo": 1,
+    "beats": [
+      {
+        "index": 0,
+        "text": "Everest loses this round.",
+        "from_frame": 0,
+        "duration_frames": 71,
+        "captions": [
+          {
+            "text": "Everest loses this round.",
+            "startMs": 0.0,
+            "endMs": 2366.6666666666665,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 0,
+            "to_frame": 71
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "text": "Which mountain peak is farthest from the centre of the Earth? Think before choosing.",
+        "from_frame": 71,
+        "duration_frames": 154,
+        "captions": [
+          {
+            "text": "Which mountain peak is farthest from",
+            "startMs": 2366.6666666666665,
+            "endMs": 3733.3333333333335,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 71,
+            "to_frame": 112
+          },
+          {
+            "text": "the centre of the Earth? Think",
+            "startMs": 3733.3333333333335,
+            "endMs": 6033.333333333333,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 112,
+            "to_frame": 181
+          },
+          {
+            "text": "before choosing.",
+            "startMs": 6033.333333333333,
+            "endMs": 7500.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 181,
+            "to_frame": 225
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "text": "Chimborazo, in Ecuador. Not Everest.",
+        "from_frame": 225,
+        "duration_frames": 97,
+        "captions": [
+          {
+            "text": "Chimborazo, in Ecuador. Not Everest.",
+            "startMs": 7500.0,
+            "endMs": 10733.333333333332,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 225,
+            "to_frame": 322
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "text": "Earth bulges at the equator. That gives Chimborazo a head start. Everest still wins for height above sea level. Change the starting point, change the winner.",
+        "from_frame": 322,
+        "duration_frames": 269,
+        "captions": [
+          {
+            "text": "Earth bulges at the equator. That",
+            "startMs": 10733.333333333332,
+            "endMs": 12966.666666666666,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 322,
+            "to_frame": 389
+          },
+          {
+            "text": "gives Chimborazo a head start. Everest",
+            "startMs": 12966.666666666666,
+            "endMs": 15100.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 389,
+            "to_frame": 453
+          },
+          {
+            "text": "still wins for height above sea",
+            "startMs": 15100.0,
+            "endMs": 16433.333333333332,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 453,
+            "to_frame": 493
+          },
+          {
+            "text": "level. Change the starting point, change",
+            "startMs": 16433.333333333332,
+            "endMs": 18833.333333333332,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 493,
+            "to_frame": 565
+          },
+          {
+            "text": "the winner.",
+            "startMs": 18833.333333333332,
+            "endMs": 19700.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 565,
+            "to_frame": 591
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "text": "Which measurement did you imagine? Challenge a friend with the same question.",
+        "from_frame": 591,
+        "duration_frames": 119,
+        "captions": [
+          {
+            "text": "Which measurement did you imagine? Challenge",
+            "startMs": 19700.0,
+            "endMs": 21933.333333333332,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 591,
+            "to_frame": 658
+          },
+          {
+            "text": "a friend with the same question.",
+            "startMs": 21933.333333333332,
+            "endMs": 23666.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 658,
+            "to_frame": 710
+          }
+        ]
+      }
+    ],
+    "duration_frames": 710,
+    "duration_seconds": 23.666666666666668,
+    "mixed_audio": "facebook-next/CedarNextSummitEN-mix.wav",
+    "attribution": "Synthetic narration: OpenAI Cedar. Script and original music: World Arena.",
+    "speech_qa": {
+      "word_similarity": 0.984,
+      "alignment_file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/alignment/CedarNextSummitEN.json",
+      "human_listening": false
+    },
+    "url": "https://www.facebook.com/reel/2661140721003930/"
+  },
+  {
+    "id": "CedarNextSummitRU",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextSummitRU",
+    "topic": "Summit",
+    "lang": "ru",
+    "title": "Эверест здесь проигрывает. | World Arena",
+    "segments": [
+      "Эверест здесь проигрывает.",
+      "Какая вершина дальше всего от центра Земли? Не спеши с привычным ответом.",
+      "Чимборасо в Эквадоре. Не Эверест.",
+      "Земля немного выпуклее у экватора. Это даёт Чимборасо преимущество. А над уровнем моря выше всё-таки Эверест. Меняем точку отсчёта — меняется победитель.",
+      "Откуда ты начал измерять? Задай другу тот же вопрос."
+    ],
+    "voiceover": "Эверест здесь проигрывает. Какая вершина дальше всего от центра Земли? Не спеши с привычным ответом. Чимборасо в Эквадоре. Не Эверест. Земля немного выпуклее у экватора. Это даёт Чимборасо преимущество. А над уровнем моря выше всё-таки Эверест. Меняем точку отсчёта — меняется победитель. Откуда ты начал измерять? Задай другу тот же вопрос.",
+    "answer": "ЧИМБОРАСО",
+    "labels": [
+      "ОТ ЦЕНТРА ЗЕМЛИ",
+      "НАД УРОВНЕМ МОРЯ"
+    ],
+    "sources": [
+      "https://oceanservice.noaa.gov/facts/highestpoint.html"
+    ],
+    "game_url": "https://flags.worldarena.games",
+    "description": "https://flags.worldarena.games\n\nЭверест здесь проигрывает. Какая вершина дальше всего от центра Земли? Не спеши с привычным ответом. Чимборасо в Эквадоре. Не Эверест. Земля немного выпуклее у экватора. Это даёт Чимборасо преимущество. А над уровнем моря выше всё-таки Эверест. Меняем точку отсчёта — меняется победитель. Откуда ты начал измерять? Задай другу тот же вопрос.\n\n#WorldArena #GeographyQuiz #Reels\n\nСинтетическая озвучка: OpenAI Cedar. Сценарий, анимация и оригинальная музыка: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true,
+      "speed": 1
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": "61596600096081",
+    "business_asset_id": "1442623565602767",
+    "proposed_at": "2026-11-24T18:00:00+01:00",
+    "planned_at": "2026-11-24T18:00:00+01:00",
+    "status": "export_verified",
+    "ready_to_publish": true,
+    "native_audit_required": true,
+    "file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/mp4/CedarNextSummitRU.mp4",
+    "sha256": "b46818bb655939dcbc643742189a3968a7e84ea4d983449dff5903f5785d7138",
+    "publication_status": "scheduled_verified",
+    "source_id": "CedarNextSummitRU",
+    "voice_model": "gpt-4o-mini-tts",
+    "voice_revision": 3,
+    "voice_tempo": 1,
+    "beats": [
+      {
+        "index": 0,
+        "text": "Эверест здесь проигрывает.",
+        "from_frame": 0,
+        "duration_frames": 89,
+        "captions": [
+          {
+            "text": "Эверест здесь проигрывает.",
+            "startMs": 0.0,
+            "endMs": 2966.666666666667,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 0,
+            "to_frame": 89
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "text": "Какая вершина дальше всего от центра Земли? Не спеши с привычным ответом.",
+        "from_frame": 89,
+        "duration_frames": 174,
+        "captions": [
+          {
+            "text": "Какая вершина дальше всего от центра",
+            "startMs": 2966.666666666667,
+            "endMs": 5466.666666666667,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 89,
+            "to_frame": 164
+          },
+          {
+            "text": "Земли? Не спеши с привычным ответом.",
+            "startMs": 5466.666666666667,
+            "endMs": 8766.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 164,
+            "to_frame": 263
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "text": "Чимборасо в Эквадоре. Не Эверест.",
+        "from_frame": 263,
+        "duration_frames": 98,
+        "captions": [
+          {
+            "text": "Чимборасо в Эквадоре. Не Эверест.",
+            "startMs": 8766.666666666668,
+            "endMs": 12033.333333333334,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 263,
+            "to_frame": 361
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "text": "Земля немного выпуклее у экватора. Это даёт Чимборасо преимущество. А над уровнем моря выше всё-таки Эверест. Меняем точку отсчёта — меняется победитель.",
+        "from_frame": 361,
+        "duration_frames": 374,
+        "captions": [
+          {
+            "text": "Земля немного выпуклее у экватора. Это",
+            "startMs": 12033.333333333334,
+            "endMs": 14966.666666666666,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 361,
+            "to_frame": 449
+          },
+          {
+            "text": "даёт Чимборасо преимущество. А над уровнем",
+            "startMs": 14966.666666666666,
+            "endMs": 18133.333333333332,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 449,
+            "to_frame": 544
+          },
+          {
+            "text": "моря выше всё-таки Эверест. Меняем точку",
+            "startMs": 18133.333333333332,
+            "endMs": 21800.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 544,
+            "to_frame": 654
+          },
+          {
+            "text": "отсчёта меняется победитель.",
+            "startMs": 21800.0,
+            "endMs": 24500.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 654,
+            "to_frame": 735
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "text": "Откуда ты начал измерять? Задай другу тот же вопрос.",
+        "from_frame": 735,
+        "duration_frames": 126,
+        "captions": [
+          {
+            "text": "Откуда ты начал измерять? Задай другу",
+            "startMs": 24500.0,
+            "endMs": 27366.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 735,
+            "to_frame": 821
+          },
+          {
+            "text": "тот же вопрос.",
+            "startMs": 27366.666666666668,
+            "endMs": 28700.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 821,
+            "to_frame": 861
+          }
+        ]
+      }
+    ],
+    "duration_frames": 861,
+    "duration_seconds": 28.7,
+    "mixed_audio": "facebook-next/CedarNextSummitRU-mix.wav",
+    "attribution": "Синтетическая озвучка: OpenAI Cedar. Сценарий и оригинальная музыка: World Arena.",
+    "speech_qa": {
+      "word_similarity": 0.891,
+      "alignment_file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/alignment/CedarNextSummitRU.json",
+      "human_listening": false
+    },
+    "url": "https://www.facebook.com/reel/1424449223105777/"
+  },
+  {
+    "id": "CedarNextSummitUK",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextSummitUK",
+    "topic": "Summit",
+    "lang": "uk",
+    "title": "Еверест тут програє. | World Arena",
+    "segments": [
+      "Еверест тут програє.",
+      "Яка вершина найдалі від центру Землі?",
+      "Чимборасо в Еквадорі.",
+      "Земля опукліша біля екватора. Це дає Чимборасо перевагу. А над рівнем моря вищий Еверест. Змінюємо точку відліку — змінюється переможець.",
+      "Звідки ти почав вимірювати? Постав другу те саме запитання."
+    ],
+    "voiceover": "Еверест тут програє. Яка вершина найдалі від центру Землі? Чимборасо в Еквадорі. Земля опукліша біля екватора. Це дає Чимборасо перевагу. А над рівнем моря вищий Еверест. Змінюємо точку відліку — змінюється переможець. Звідки ти почав вимірювати? Постав другу те саме запитання.",
+    "answer": "ЧИМБОРАСО",
+    "labels": [
+      "ВІД ЦЕНТРУ ЗЕМЛІ",
+      "НАД РІВНЕМ МОРЯ"
+    ],
+    "sources": [
+      "https://oceanservice.noaa.gov/facts/highestpoint.html"
+    ],
+    "game_url": "https://flags.worldarena.games",
+    "description": "https://flags.worldarena.games\n\nЕверест тут програє. Яка вершина найдалі від центру Землі? Чимборасо в Еквадорі. Земля опукліша біля екватора. Це дає Чимборасо перевагу. А над рівнем моря вищий Еверест. Змінюємо точку відліку — змінюється переможець. Звідки ти почав вимірювати? Постав другу те саме запитання.\n\n#WorldArena #GeographyQuiz #Reels\n\nСинтетична озвучка: OpenAI Cedar. Сценарій, анімація й оригінальна музика: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true,
+      "speed": 1
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": "61596655443558",
+    "business_asset_id": "1413281858542183",
+    "proposed_at": "2026-11-24T18:00:00+01:00",
+    "planned_at": "2026-11-24T18:00:00+01:00",
+    "status": "export_verified",
+    "ready_to_publish": true,
+    "native_audit_required": true,
+    "file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/mp4/CedarNextSummitUK.mp4",
+    "sha256": "8bab09fb74b1c1e396151fb3e075bf34e8a6036031b50a451853572fbc8db5f3",
+    "publication_status": "scheduled_verified",
+    "source_id": "CedarNextSummitUK",
+    "voice_model": "gpt-4o-mini-tts",
+    "voice_revision": 3,
+    "voice_tempo": 1,
+    "beats": [
+      {
+        "index": 0,
+        "text": "Еверест тут програє.",
+        "from_frame": 0,
+        "duration_frames": 79,
+        "captions": [
+          {
+            "text": "Еверест тут програє.",
+            "startMs": 0.0,
+            "endMs": 2633.3333333333335,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 0,
+            "to_frame": 79
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "text": "Яка вершина найдалі від центру Землі?",
+        "from_frame": 79,
+        "duration_frames": 84,
+        "captions": [
+          {
+            "text": "Яка вершина найдалі від центру Землі?",
+            "startMs": 2633.3333333333335,
+            "endMs": 5433.333333333334,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 79,
+            "to_frame": 163
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "text": "Чимборасо в Еквадорі.",
+        "from_frame": 163,
+        "duration_frames": 70,
+        "captions": [
+          {
+            "text": "Чимборасо в Еквадорі.",
+            "startMs": 5433.333333333334,
+            "endMs": 7766.666666666667,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 163,
+            "to_frame": 233
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "text": "Земля опукліша біля екватора. Це дає Чимборасо перевагу. А над рівнем моря вищий Еверест. Змінюємо точку відліку — змінюється переможець.",
+        "from_frame": 233,
+        "duration_frames": 360,
+        "captions": [
+          {
+            "text": "Земля опукліша біля екватора. Це дає",
+            "startMs": 7766.666666666667,
+            "endMs": 10966.666666666666,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 233,
+            "to_frame": 329
+          },
+          {
+            "text": "Чимборасо перевагу. А над рівнем моря",
+            "startMs": 10966.666666666666,
+            "endMs": 14033.333333333334,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 329,
+            "to_frame": 421
+          },
+          {
+            "text": "вищий Еверест. Змінюємо точку відліку змінюється",
+            "startMs": 14033.333333333334,
+            "endMs": 18433.333333333332,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 421,
+            "to_frame": 553
+          },
+          {
+            "text": "переможець.",
+            "startMs": 18433.333333333332,
+            "endMs": 19766.666666666664,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 553,
+            "to_frame": 593
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "text": "Звідки ти почав вимірювати? Постав другу те саме запитання.",
+        "from_frame": 593,
+        "duration_frames": 144,
+        "captions": [
+          {
+            "text": "Звідки ти почав вимірювати? Постав другу",
+            "startMs": 19766.666666666664,
+            "endMs": 22900.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 593,
+            "to_frame": 687
+          },
+          {
+            "text": "те саме запитання.",
+            "startMs": 22900.0,
+            "endMs": 24566.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 687,
+            "to_frame": 737
+          }
+        ]
+      }
+    ],
+    "duration_frames": 737,
+    "duration_seconds": 24.566666666666666,
+    "mixed_audio": "facebook-next/CedarNextSummitUK-mix.wav",
+    "attribution": "Синтетична озвучка: OpenAI Cedar. Сценарій і оригінальна музика: World Arena.",
+    "speech_qa": {
+      "word_similarity": 0.9,
+      "alignment_file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/alignment/CedarNextSummitUK.json",
+      "human_listening": false
+    },
+    "url": "https://www.facebook.com/reel/1163369246044463/"
+  },
+  {
+    "id": "CedarNextSummitES",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextSummitES",
+    "topic": "Summit",
+    "lang": "es",
+    "title": "El Everest pierde esta ronda. | World Arena",
+    "segments": [
+      "El Everest pierde esta ronda.",
+      "¿Qué cima está más lejos del centro de la Tierra? No respondas demasiado rápido.",
+      "El Chimborazo, en Ecuador. No el Everest.",
+      "La Tierra se ensancha en el ecuador. Eso da ventaja al Chimborazo. El Everest sigue ganando en altura sobre el nivel del mar. Cambia la referencia, cambia el ganador.",
+      "¿Desde dónde medías? Hazle esta pregunta a un amigo."
+    ],
+    "voiceover": "El Everest pierde esta ronda. ¿Qué cima está más lejos del centro de la Tierra? No respondas demasiado rápido. El Chimborazo, en Ecuador. No el Everest. La Tierra se ensancha en el ecuador. Eso da ventaja al Chimborazo. El Everest sigue ganando en altura sobre el nivel del mar. Cambia la referencia, cambia el ganador. ¿Desde dónde medías? Hazle esta pregunta a un amigo.",
+    "answer": "CHIMBORAZO",
+    "labels": [
+      "DESDE EL CENTRO",
+      "SOBRE EL NIVEL DEL MAR"
+    ],
+    "sources": [
+      "https://oceanservice.noaa.gov/facts/highestpoint.html"
+    ],
+    "game_url": "https://flags.worldarena.games",
+    "description": "https://flags.worldarena.games\n\nEl Everest pierde esta ronda. ¿Qué cima está más lejos del centro de la Tierra? No respondas demasiado rápido. El Chimborazo, en Ecuador. No el Everest. La Tierra se ensancha en el ecuador. Eso da ventaja al Chimborazo. El Everest sigue ganando en altura sobre el nivel del mar. Cambia la referencia, cambia el ganador. ¿Desde dónde medías? Hazle esta pregunta a un amigo.\n\n#WorldArena #GeographyQuiz #Reels\n\nNarración sintética: OpenAI Cedar. Guion, animación y música original: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true,
+      "speed": 1
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": "61595750334521",
+    "business_asset_id": "1385454061316219",
+    "proposed_at": "2026-11-24T18:00:00+01:00",
+    "planned_at": "2026-11-24T18:00:00+01:00",
+    "status": "export_verified",
+    "ready_to_publish": true,
+    "native_audit_required": true,
+    "file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/mp4/CedarNextSummitES.mp4",
+    "sha256": "4d83a73ceebfdac48afccbdc573c895797c7f0c4ca470a64f1b3a57a0015f049",
+    "publication_status": "scheduled_verified",
+    "source_id": "CedarNextSummitES",
+    "voice_model": "gpt-4o-mini-tts",
+    "voice_revision": 3,
+    "voice_tempo": 1,
+    "beats": [
+      {
+        "index": 0,
+        "text": "El Everest pierde esta ronda.",
+        "from_frame": 0,
+        "duration_frames": 71,
+        "captions": [
+          {
+            "text": "El Everest pierde esta ronda.",
+            "startMs": 0.0,
+            "endMs": 2366.6666666666665,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 0,
+            "to_frame": 71
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "text": "¿Qué cima está más lejos del centro de la Tierra? No respondas demasiado rápido.",
+        "from_frame": 71,
+        "duration_frames": 144,
+        "captions": [
+          {
+            "text": "¿Qué cima está más lejos del",
+            "startMs": 2366.6666666666665,
+            "endMs": 3700.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 71,
+            "to_frame": 111
+          },
+          {
+            "text": "centro de la Tierra? No respondas",
+            "startMs": 3700.0,
+            "endMs": 5866.666666666666,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 111,
+            "to_frame": 176
+          },
+          {
+            "text": "demasiado rápido.",
+            "startMs": 5866.666666666666,
+            "endMs": 7166.666666666667,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 176,
+            "to_frame": 215
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "text": "El Chimborazo, en Ecuador. No el Everest.",
+        "from_frame": 215,
+        "duration_frames": 100,
+        "captions": [
+          {
+            "text": "El Chimborazo, en Ecuador. No el",
+            "startMs": 7166.666666666667,
+            "endMs": 9466.666666666666,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 215,
+            "to_frame": 284
+          },
+          {
+            "text": "Everest.",
+            "startMs": 9466.666666666666,
+            "endMs": 10500.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 284,
+            "to_frame": 315
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "text": "La Tierra se ensancha en el ecuador. Eso da ventaja al Chimborazo. El Everest sigue ganando en altura sobre el nivel del mar. Cambia la referencia, cambia el ganador.",
+        "from_frame": 315,
+        "duration_frames": 329,
+        "captions": [
+          {
+            "text": "La Tierra se ensancha en el",
+            "startMs": 10500.0,
+            "endMs": 11766.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 315,
+            "to_frame": 353
+          },
+          {
+            "text": "ecuador. Eso da ventaja al Chimborazo.",
+            "startMs": 11766.666666666668,
+            "endMs": 15066.666666666666,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 353,
+            "to_frame": 452
+          },
+          {
+            "text": "El Everest sigue ganando en altura",
+            "startMs": 15066.666666666666,
+            "endMs": 16833.333333333332,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 452,
+            "to_frame": 505
+          },
+          {
+            "text": "sobre el nivel del mar. Cambia",
+            "startMs": 16833.333333333332,
+            "endMs": 18966.666666666664,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 505,
+            "to_frame": 569
+          },
+          {
+            "text": "la referencia, cambia el ganador.",
+            "startMs": 18966.666666666664,
+            "endMs": 21466.666666666664,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 569,
+            "to_frame": 644
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "text": "¿Desde dónde medías? Hazle esta pregunta a un amigo.",
+        "from_frame": 644,
+        "duration_frames": 111,
+        "captions": [
+          {
+            "text": "¿Desde dónde medías? Hazle esta pregunta",
+            "startMs": 21466.666666666664,
+            "endMs": 23866.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 644,
+            "to_frame": 716
+          },
+          {
+            "text": "a un amigo.",
+            "startMs": 23866.666666666668,
+            "endMs": 25166.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 716,
+            "to_frame": 755
+          }
+        ]
+      }
+    ],
+    "duration_frames": 755,
+    "duration_seconds": 25.166666666666668,
+    "mixed_audio": "facebook-next/CedarNextSummitES-mix.wav",
+    "attribution": "Narración sintética: OpenAI Cedar. Guion y música original: World Arena.",
+    "speech_qa": {
+      "word_similarity": 0.984,
+      "alignment_file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/alignment/CedarNextSummitES.json",
+      "human_listening": false
+    },
+    "url": "https://www.facebook.com/reel/2283028405888614/"
+  },
+  {
+    "id": "CedarNextCapitalsEN",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextCapitalsEN",
+    "topic": "Capitals",
+    "lang": "en",
+    "title": "Two capitals. One river. | World Arena",
+    "segments": [
+      "Two capitals. One river.",
+      "These cities face each other across the Congo. Are they in the same country?",
+      "No. Kinshasa and Brazzaville belong to two different countries.",
+      "Kinshasa is the capital of the Democratic Republic of the Congo. Brazzaville is the capital of the Republic of the Congo. Similar country names, different capitals.",
+      "Which one did you mix up? Save the pair, then test your capitals through the link."
+    ],
+    "voiceover": "Two capitals. One river. These cities face each other across the Congo. Are they in the same country? No. Kinshasa and Brazzaville belong to two different countries. Kinshasa is the capital of the Democratic Republic of the Congo. Brazzaville is the capital of the Republic of the Congo. Similar country names, different capitals. Which one did you mix up? Save the pair, then test your capitals through the link.",
+    "answer": "TWO COUNTRIES",
+    "labels": [
+      "BRAZZAVILLE",
+      "KINSHASA"
+    ],
+    "sources": [
+      "https://science.nasa.gov/earth/earth-observatory/kinshasa-and-brazzaville-4329/"
+    ],
+    "game_url": "https://capital.worldarena.games",
+    "description": "https://capital.worldarena.games\n\nTwo capitals. One river. These cities face each other across the Congo. Are they in the same country? No. Kinshasa and Brazzaville belong to two different countries. Kinshasa is the capital of the Democratic Republic of the Congo. Brazzaville is the capital of the Republic of the Congo. Similar country names, different capitals. Which one did you mix up? Save the pair, then test your capitals through the link.\n\n#WorldArena #GeographyQuiz #Reels\n\nAI narration: OpenAI Cedar. Original script, animation and music: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true,
+      "speed": 1
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": "61596587076381",
+    "business_asset_id": "1472633925929678",
+    "proposed_at": "2026-11-25T18:00:00+01:00",
+    "planned_at": "2026-11-25T18:00:00+01:00",
+    "status": "export_verified",
+    "ready_to_publish": true,
+    "native_audit_required": true,
+    "file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/mp4/CedarNextCapitalsEN.mp4",
+    "sha256": "6cad66c98f51f2e5439278ab4f126b3a24a7a09292974458e298bee8993c1150",
+    "publication_status": "scheduled_verified",
+    "source_id": "CedarNextCapitalsEN",
+    "voice_model": "gpt-4o-mini-tts",
+    "voice_revision": 3,
+    "voice_tempo": 1,
+    "beats": [
+      {
+        "index": 0,
+        "text": "Two capitals. One river.",
+        "from_frame": 0,
+        "duration_frames": 68,
+        "captions": [
+          {
+            "text": "Two capitals. One river.",
+            "startMs": 0.0,
+            "endMs": 2266.6666666666665,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 0,
+            "to_frame": 68
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "text": "These cities face each other across the Congo. Are they in the same country?",
+        "from_frame": 68,
+        "duration_frames": 126,
+        "captions": [
+          {
+            "text": "These cities face each other across",
+            "startMs": 2266.6666666666665,
+            "endMs": 3766.6666666666665,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 68,
+            "to_frame": 113
+          },
+          {
+            "text": "the Congo. Are they in the",
+            "startMs": 3766.6666666666665,
+            "endMs": 5366.666666666666,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 113,
+            "to_frame": 161
+          },
+          {
+            "text": "same country?",
+            "startMs": 5366.666666666666,
+            "endMs": 6466.666666666667,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 161,
+            "to_frame": 194
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "text": "No. Kinshasa and Brazzaville belong to two different countries.",
+        "from_frame": 194,
+        "duration_frames": 118,
+        "captions": [
+          {
+            "text": "No. Kinshasa and Brazzaville belong to",
+            "startMs": 6466.666666666667,
+            "endMs": 8933.333333333334,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 194,
+            "to_frame": 268
+          },
+          {
+            "text": "two different countries.",
+            "startMs": 8933.333333333334,
+            "endMs": 10400.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 268,
+            "to_frame": 312
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "text": "Kinshasa is the capital of the Democratic Republic of the Congo. Brazzaville is the capital of the Republic of the Congo. Similar country names, different capitals.",
+        "from_frame": 312,
+        "duration_frames": 279,
+        "captions": [
+          {
+            "text": "Kinshasa is the capital of the",
+            "startMs": 10400.0,
+            "endMs": 11866.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 312,
+            "to_frame": 356
+          },
+          {
+            "text": "Democratic Republic of the Congo. Brazzaville",
+            "startMs": 11866.666666666668,
+            "endMs": 14500.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 356,
+            "to_frame": 435
+          },
+          {
+            "text": "is the capital of the Republic",
+            "startMs": 14500.0,
+            "endMs": 15900.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 435,
+            "to_frame": 477
+          },
+          {
+            "text": "of the Congo. Similar country names,",
+            "startMs": 15900.0,
+            "endMs": 18466.666666666664,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 477,
+            "to_frame": 554
+          },
+          {
+            "text": "different capitals.",
+            "startMs": 18466.666666666664,
+            "endMs": 19700.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 554,
+            "to_frame": 591
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "text": "Which one did you mix up? Save the pair, then test your capitals through the link.",
+        "from_frame": 591,
+        "duration_frames": 137,
+        "captions": [
+          {
+            "text": "Which one did you mix up?",
+            "startMs": 19700.0,
+            "endMs": 21166.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 591,
+            "to_frame": 635
+          },
+          {
+            "text": "Save the pair, then test your",
+            "startMs": 21166.666666666668,
+            "endMs": 22700.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 635,
+            "to_frame": 681
+          },
+          {
+            "text": "capitals through the link.",
+            "startMs": 22700.0,
+            "endMs": 24266.666666666664,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 681,
+            "to_frame": 728
+          }
+        ]
+      }
+    ],
+    "duration_frames": 728,
+    "duration_seconds": 24.266666666666666,
+    "mixed_audio": "facebook-next/CedarNextCapitalsEN-mix.wav",
+    "attribution": "Synthetic narration: OpenAI Cedar. Script and original music: World Arena.",
+    "speech_qa": {
+      "word_similarity": 1.0,
+      "alignment_file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/alignment/CedarNextCapitalsEN.json",
+      "human_listening": false
+    },
+    "url": "https://www.facebook.com/reel/1095856393488326/"
+  },
+  {
+    "id": "CedarNextCapitalsRU",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextCapitalsRU",
+    "topic": "Capitals",
+    "lang": "ru",
+    "title": "Две столицы. Одна река. | World Arena",
+    "segments": [
+      "Две столицы. Одна река.",
+      "Эти города смотрят друг на друга через Конго. Они в одной стране?",
+      "Нет. Киншаса и Браззавиль — столицы разных государств.",
+      "Киншаса — столица Демократической Республики Конго. Браззавиль — Республики Конго. Похожие названия стран, но разные столицы на противоположных берегах.",
+      "Какую пару ты раньше путал? Сохрани эту подсказку и проверь столицы в игре."
+    ],
+    "voiceover": "Две столицы. Одна река. Эти города смотрят друг на друга через Конго. Они в одной стране? Нет. Киншаса и Браззавиль — столицы разных государств. Киншаса — столица Демократической Республики Конго. Браззавиль — Республики Конго. Похожие названия стран, но разные столицы на противоположных берегах. Какую пару ты раньше путал? Сохрани эту подсказку и проверь столицы в игре.",
+    "answer": "ДВЕ СТРАНЫ",
+    "labels": [
+      "БРАЗЗАВИЛЬ",
+      "КИНШАСА"
+    ],
+    "sources": [
+      "https://science.nasa.gov/earth/earth-observatory/kinshasa-and-brazzaville-4329/"
+    ],
+    "game_url": "https://capital.worldarena.games",
+    "description": "https://capital.worldarena.games\n\nДве столицы. Одна река. Эти города смотрят друг на друга через Конго. Они в одной стране? Нет. Киншаса и Браззавиль — столицы разных государств. Киншаса — столица Демократической Республики Конго. Браззавиль — Республики Конго. Похожие названия стран, но разные столицы на противоположных берегах. Какую пару ты раньше путал? Сохрани эту подсказку и проверь столицы в игре.\n\n#WorldArena #GeographyQuiz #Reels\n\nСинтетическая озвучка: OpenAI Cedar. Сценарий, анимация и оригинальная музыка: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true,
+      "speed": 1
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": "61596600096081",
+    "business_asset_id": "1442623565602767",
+    "proposed_at": "2026-11-25T18:00:00+01:00",
+    "planned_at": "2026-11-25T18:00:00+01:00",
+    "status": "export_verified",
+    "ready_to_publish": true,
+    "native_audit_required": true,
+    "file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/mp4/CedarNextCapitalsRU.mp4",
+    "sha256": "11cdaa8dcf7ef1874cbd209dfe4f36439627a72e9c021f3abad9c25013eefd26",
+    "publication_status": "scheduled_verified",
+    "source_id": "CedarNextCapitalsRU",
+    "voice_model": "gpt-4o-mini-tts",
+    "voice_revision": 3,
+    "voice_tempo": 1,
+    "beats": [
+      {
+        "index": 0,
+        "text": "Две столицы. Одна река.",
+        "from_frame": 0,
+        "duration_frames": 88,
+        "captions": [
+          {
+            "text": "Две столицы. Одна река.",
+            "startMs": 0.0,
+            "endMs": 2933.333333333333,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 0,
+            "to_frame": 88
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "text": "Эти города смотрят друг на друга через Конго. Они в одной стране?",
+        "from_frame": 88,
+        "duration_frames": 138,
+        "captions": [
+          {
+            "text": "Эти города смотрят друг на друга",
+            "startMs": 2933.333333333333,
+            "endMs": 4633.333333333334,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 88,
+            "to_frame": 139
+          },
+          {
+            "text": "через Конго. Они в одной стране?",
+            "startMs": 4633.333333333334,
+            "endMs": 7533.333333333333,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 139,
+            "to_frame": 226
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "text": "Нет. Киншаса и Браззавиль — столицы разных государств.",
+        "from_frame": 226,
+        "duration_frames": 132,
+        "captions": [
+          {
+            "text": "Нет. Киншаса и Браззавиль столицы разных",
+            "startMs": 7533.333333333333,
+            "endMs": 10833.333333333334,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 226,
+            "to_frame": 325
+          },
+          {
+            "text": "государств.",
+            "startMs": 10833.333333333334,
+            "endMs": 11933.333333333334,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 325,
+            "to_frame": 358
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "text": "Киншаса — столица Демократической Республики Конго. Браззавиль — Республики Конго. Похожие названия стран, но разные столицы на противоположных берегах.",
+        "from_frame": 358,
+        "duration_frames": 328,
+        "captions": [
+          {
+            "text": "Киншаса столица Демократической Республики Конго. Браззавиль",
+            "startMs": 11933.333333333334,
+            "endMs": 16466.666666666664,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 358,
+            "to_frame": 494
+          },
+          {
+            "text": "Республики Конго. Похожие названия стран, но",
+            "startMs": 16466.666666666664,
+            "endMs": 19766.666666666664,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 494,
+            "to_frame": 593
+          },
+          {
+            "text": "разные столицы на противоположных берегах.",
+            "startMs": 19766.666666666664,
+            "endMs": 22866.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 593,
+            "to_frame": 686
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "text": "Какую пару ты раньше путал? Сохрани эту подсказку и проверь столицы в игре.",
+        "from_frame": 686,
+        "duration_frames": 183,
+        "captions": [
+          {
+            "text": "Какую пару ты раньше путал? Сохрани",
+            "startMs": 22866.666666666668,
+            "endMs": 25566.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 686,
+            "to_frame": 767
+          },
+          {
+            "text": "эту подсказку и проверь столицы в",
+            "startMs": 25566.666666666668,
+            "endMs": 27800.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 767,
+            "to_frame": 834
+          },
+          {
+            "text": "игре.",
+            "startMs": 27800.0,
+            "endMs": 28966.666666666664,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 834,
+            "to_frame": 869
+          }
+        ]
+      }
+    ],
+    "duration_frames": 869,
+    "duration_seconds": 28.966666666666665,
+    "mixed_audio": "facebook-next/CedarNextCapitalsRU-mix.wav",
+    "attribution": "Синтетическая озвучка: OpenAI Cedar. Сценарий и оригинальная музыка: World Arena.",
+    "speech_qa": {
+      "word_similarity": 0.962,
+      "alignment_file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/alignment/CedarNextCapitalsRU.json",
+      "human_listening": false
+    },
+    "url": "https://www.facebook.com/reel/1138721612097107/"
+  },
+  {
+    "id": "CedarNextCapitalsUK",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextCapitalsUK",
+    "topic": "Capitals",
+    "lang": "uk",
+    "title": "Дві столиці. Одна річка. | World Arena",
+    "segments": [
+      "Дві столиці. Одна річка.",
+      "Кіншаса й Браззавіль — в одній країні?",
+      "Ні, це різні держави.",
+      "Кіншаса — столиця Демократичної Республіки Конго. Браззавіль — Республіки Конго. Столиці розташовані на протилежних берегах річки Конго. Схожі назви легко переплутати.",
+      "Збережи цю пару й перевір свої знання у грі."
+    ],
+    "voiceover": "Дві столиці. Одна річка. Кіншаса й Браззавіль — в одній країні? Ні, це різні держави. Кіншаса — столиця Демократичної Республіки Конго. Браззавіль — Республіки Конго. Столиці розташовані на протилежних берегах річки Конго. Схожі назви легко переплутати. Збережи цю пару й перевір свої знання у грі.",
+    "answer": "ДВІ КРАЇНИ",
+    "labels": [
+      "БРАЗЗАВІЛЬ",
+      "КІНШАСА"
+    ],
+    "sources": [
+      "https://science.nasa.gov/earth/earth-observatory/kinshasa-and-brazzaville-4329/"
+    ],
+    "game_url": "https://capital.worldarena.games",
+    "description": "https://capital.worldarena.games\n\nДві столиці. Одна річка. Кіншаса й Браззавіль — в одній країні? Ні, це різні держави. Кіншаса — столиця Демократичної Республіки Конго. Браззавіль — Республіки Конго. Столиці розташовані на протилежних берегах річки Конго. Схожі назви легко переплутати. Збережи цю пару й перевір свої знання у грі.\n\n#WorldArena #GeographyQuiz #Reels\n\nСинтетична озвучка: OpenAI Cedar. Сценарій, анімація й оригінальна музика: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true,
+      "speed": 1
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": "61596655443558",
+    "business_asset_id": "1413281858542183",
+    "proposed_at": "2026-11-25T18:00:00+01:00",
+    "planned_at": "2026-11-25T18:00:00+01:00",
+    "status": "export_verified",
+    "ready_to_publish": true,
+    "native_audit_required": true,
+    "file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/mp4/CedarNextCapitalsUK.mp4",
+    "sha256": "95fbabdf48db65ef83ad618770e995986a5aafc2e513f5f5ca2ea5cbbe2ea832",
+    "publication_status": "scheduled_verified",
+    "source_id": "CedarNextCapitalsUK",
+    "voice_model": "gpt-4o-mini-tts",
+    "voice_revision": 3,
+    "voice_tempo": 1,
+    "beats": [
+      {
+        "index": 0,
+        "text": "Дві столиці. Одна річка.",
+        "from_frame": 0,
+        "duration_frames": 94,
+        "captions": [
+          {
+            "text": "Дві столиці. Одна річка.",
+            "startMs": 0.0,
+            "endMs": 3133.3333333333335,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 0,
+            "to_frame": 94
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "text": "Кіншаса й Браззавіль — в одній країні?",
+        "from_frame": 94,
+        "duration_frames": 111,
+        "captions": [
+          {
+            "text": "Кіншаса й Браззавіль в одній країні?",
+            "startMs": 3133.3333333333335,
+            "endMs": 6833.333333333333,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 94,
+            "to_frame": 205
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "text": "Ні, це різні держави.",
+        "from_frame": 205,
+        "duration_frames": 73,
+        "captions": [
+          {
+            "text": "Ні, це різні держави.",
+            "startMs": 6833.333333333333,
+            "endMs": 9266.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 205,
+            "to_frame": 278
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "text": "Кіншаса — столиця Демократичної Республіки Конго. Браззавіль — Республіки Конго. Столиці розташовані на протилежних берегах річки Конго. Схожі назви легко переплутати.",
+        "from_frame": 278,
+        "duration_frames": 456,
+        "captions": [
+          {
+            "text": "Кіншаса столиця Демократичної Республіки Конго. Браззавіль",
+            "startMs": 9266.666666666668,
+            "endMs": 14633.333333333332,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 278,
+            "to_frame": 439
+          },
+          {
+            "text": "Республіки Конго. Столиці розташовані на протилежних",
+            "startMs": 14633.333333333332,
+            "endMs": 19166.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 439,
+            "to_frame": 575
+          },
+          {
+            "text": "берегах річки Конго. Схожі назви легко",
+            "startMs": 19166.666666666668,
+            "endMs": 23033.333333333336,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 575,
+            "to_frame": 691
+          },
+          {
+            "text": "переплутати.",
+            "startMs": 23033.333333333336,
+            "endMs": 24466.666666666664,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 691,
+            "to_frame": 734
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "text": "Збережи цю пару й перевір свої знання у грі.",
+        "from_frame": 734,
+        "duration_frames": 117,
+        "captions": [
+          {
+            "text": "Збережи цю пару й перевір свої",
+            "startMs": 24466.666666666664,
+            "endMs": 26966.666666666664,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 734,
+            "to_frame": 809
+          },
+          {
+            "text": "знання у грі.",
+            "startMs": 26966.666666666664,
+            "endMs": 28366.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 809,
+            "to_frame": 851
+          }
+        ]
+      }
+    ],
+    "duration_frames": 851,
+    "duration_seconds": 28.366666666666667,
+    "mixed_audio": "facebook-next/CedarNextCapitalsUK-mix.wav",
+    "attribution": "Синтетична озвучка: OpenAI Cedar. Сценарій і оригінальна музика: World Arena.",
+    "speech_qa": {
+      "word_similarity": 0.738,
+      "alignment_file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/alignment/CedarNextCapitalsUK.json",
+      "human_listening": false
+    },
+    "url": "https://www.facebook.com/reel/29550311994605745/"
+  },
+  {
+    "id": "CedarNextCapitalsES",
+    "version_id": "facebook-nov21-25-cedar-v1/CedarNextCapitalsES",
+    "topic": "Capitals",
+    "lang": "es",
+    "title": "Dos capitales. Un río. | World Arena",
+    "segments": [
+      "Dos capitales. Un río.",
+      "Estas ciudades se miran a través del Congo. ¿Están en el mismo país?",
+      "No. Kinshasa y Brazzaville son capitales de países distintos.",
+      "Kinshasa es la capital de la República Democrática del Congo. Brazzaville, de la República del Congo. Nombres parecidos, pero dos países frente a frente.",
+      "¿Cuál confundías? Guarda esta pareja y pon a prueba tus capitales en el enlace."
+    ],
+    "voiceover": "Dos capitales. Un río. Estas ciudades se miran a través del Congo. ¿Están en el mismo país? No. Kinshasa y Brazzaville son capitales de países distintos. Kinshasa es la capital de la República Democrática del Congo. Brazzaville, de la República del Congo. Nombres parecidos, pero dos países frente a frente. ¿Cuál confundías? Guarda esta pareja y pon a prueba tus capitales en el enlace.",
+    "answer": "DOS PAÍSES",
+    "labels": [
+      "BRAZZAVILLE",
+      "KINSHASA"
+    ],
+    "sources": [
+      "https://science.nasa.gov/earth/earth-observatory/kinshasa-and-brazzaville-4329/"
+    ],
+    "game_url": "https://capital.worldarena.games",
+    "description": "https://capital.worldarena.games\n\nDos capitales. Un río. Estas ciudades se miran a través del Congo. ¿Están en el mismo país? No. Kinshasa y Brazzaville son capitales de países distintos. Kinshasa es la capital de la República Democrática del Congo. Brazzaville, de la República del Congo. Nombres parecidos, pero dos países frente a frente. ¿Cuál confundías? Guarda esta pareja y pon a prueba tus capitales en el enlace.\n\n#WorldArena #GeographyQuiz #Reels\n\nNarración sintética: OpenAI Cedar. Guion, animación y música original: World Arena.",
+    "voice": "cedar",
+    "music": "Original World Arena discovery beat v6",
+    "mix_settings": {
+      "voice_lufs_target": -16,
+      "music_lufs_target": -38,
+      "ducking": true,
+      "speed": 1
+    },
+    "duration_target_seconds": [
+      20,
+      30
+    ],
+    "page_id": "61595750334521",
+    "business_asset_id": "1385454061316219",
+    "proposed_at": "2026-11-25T18:00:00+01:00",
+    "planned_at": "2026-11-25T18:00:00+01:00",
+    "status": "export_verified",
+    "ready_to_publish": true,
+    "native_audit_required": true,
+    "file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/mp4/CedarNextCapitalsES.mp4",
+    "sha256": "289acd13988adcb0c839c46fe7bcfbd167e2058cf503ee6c0345d0cc0a07d704",
+    "publication_status": "scheduled_verified",
+    "source_id": "CedarNextCapitalsES",
+    "voice_model": "gpt-4o-mini-tts",
+    "voice_revision": 3,
+    "voice_tempo": 1,
+    "beats": [
+      {
+        "index": 0,
+        "text": "Dos capitales. Un río.",
+        "from_frame": 0,
+        "duration_frames": 80,
+        "captions": [
+          {
+            "text": "Dos capitales. Un río.",
+            "startMs": 0.0,
+            "endMs": 2666.6666666666665,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 0,
+            "to_frame": 80
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "text": "Estas ciudades se miran a través del Congo. ¿Están en el mismo país?",
+        "from_frame": 80,
+        "duration_frames": 140,
+        "captions": [
+          {
+            "text": "Estas ciudades se miran a través",
+            "startMs": 2666.6666666666665,
+            "endMs": 4466.666666666667,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 80,
+            "to_frame": 134
+          },
+          {
+            "text": "del Congo. ¿Están en el mismo",
+            "startMs": 4466.666666666667,
+            "endMs": 6433.333333333334,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 134,
+            "to_frame": 193
+          },
+          {
+            "text": "país?",
+            "startMs": 6433.333333333334,
+            "endMs": 7333.333333333333,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 193,
+            "to_frame": 220
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "text": "No. Kinshasa y Brazzaville son capitales de países distintos.",
+        "from_frame": 220,
+        "duration_frames": 155,
+        "captions": [
+          {
+            "text": "No. Kinshasa y Brazzaville son capitales",
+            "startMs": 7333.333333333333,
+            "endMs": 10766.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 220,
+            "to_frame": 323
+          },
+          {
+            "text": "de países distintos.",
+            "startMs": 10766.666666666668,
+            "endMs": 12500.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 323,
+            "to_frame": 375
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "text": "Kinshasa es la capital de la República Democrática del Congo. Brazzaville, de la República del Congo. Nombres parecidos, pero dos países frente a frente.",
+        "from_frame": 375,
+        "duration_frames": 315,
+        "captions": [
+          {
+            "text": "Kinshasa es la capital de la",
+            "startMs": 12500.0,
+            "endMs": 14200.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 375,
+            "to_frame": 426
+          },
+          {
+            "text": "República Democrática del Congo. Brazzaville, de",
+            "startMs": 14200.0,
+            "endMs": 17500.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 426,
+            "to_frame": 525
+          },
+          {
+            "text": "la República del Congo. Nombres parecidos,",
+            "startMs": 17500.0,
+            "endMs": 20633.333333333332,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 525,
+            "to_frame": 619
+          },
+          {
+            "text": "pero dos países frente a frente.",
+            "startMs": 20633.333333333332,
+            "endMs": 23000.0,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 619,
+            "to_frame": 690
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "text": "¿Cuál confundías? Guarda esta pareja y pon a prueba tus capitales en el enlace.",
+        "from_frame": 690,
+        "duration_frames": 161,
+        "captions": [
+          {
+            "text": "¿Cuál confundías? Guarda esta pareja y",
+            "startMs": 23000.0,
+            "endMs": 25933.333333333332,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 690,
+            "to_frame": 778
+          },
+          {
+            "text": "pon a prueba tus capitales en",
+            "startMs": 25933.333333333332,
+            "endMs": 27433.333333333332,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 778,
+            "to_frame": 823
+          },
+          {
+            "text": "el enlace.",
+            "startMs": 27433.333333333332,
+            "endMs": 28366.666666666668,
+            "timestampMs": null,
+            "confidence": null,
+            "from_frame": 823,
+            "to_frame": 851
+          }
+        ]
+      }
+    ],
+    "duration_frames": 851,
+    "duration_seconds": 28.366666666666667,
+    "mixed_audio": "facebook-next/CedarNextCapitalsES-mix.wav",
+    "attribution": "Narración sintética: OpenAI Cedar. Guion y música original: World Arena.",
+    "speech_qa": {
+      "word_similarity": 0.953,
+      "alignment_file": "Marketing/WorldArenaSocial/facebook-nov21-25-cedar/alignment/CedarNextCapitalsES.json",
+      "human_listening": false
+    },
+    "url": "https://www.facebook.com/reel/1882570719852843/"
+  }
+]

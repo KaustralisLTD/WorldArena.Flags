@@ -1,0 +1,578 @@
+{
+  "id": "WeeklyFederalUK",
+  "source_text": "У Швейцарії є пастка. Цюрих, Женева чи Берн: де працює федеральний уряд? Берн. Точна назва — федеральне місто. Він виконує роль столиці. Популярність Цюриха й міжнародні організації Женеви легко збивають із пантелику. Але уряд і парламент працюють у Берні. Яка відповідь тебе ледь не підловила?",
+  "transcript": "У Швейцарії є пастка. Цюрих, Женева чи Берн, де працює федеральний уряд? Берн точна назва федеральне місто. Він виконує ронь столиці. Популярність цюриха і міжнародні організації Женеви легко збивають із пантелику. Але уряд і парламент працюють у Берні. Яка відповідь тебе ледне підловила?",
+  "word_similarity": 0.92,
+  "recognized_words": [
+    {
+      "text": "У",
+      "start": 0.0,
+      "end": 0.12,
+      "probability": 0.7706465125083923
+    },
+    {
+      "text": "Швейцарії",
+      "start": 0.12,
+      "end": 0.94,
+      "probability": 0.9637763897577921
+    },
+    {
+      "text": "є",
+      "start": 0.94,
+      "end": 1.42,
+      "probability": 0.9854722619056702
+    },
+    {
+      "text": "пастка.",
+      "start": 1.42,
+      "end": 2.06,
+      "probability": 0.9329750339190165
+    },
+    {
+      "text": "Цюрих,",
+      "start": 2.48,
+      "end": 2.92,
+      "probability": 0.9386759102344513
+    },
+    {
+      "text": "Женева",
+      "start": 3.24,
+      "end": 3.72,
+      "probability": 0.9247653285662333
+    },
+    {
+      "text": "чи",
+      "start": 3.72,
+      "end": 3.92,
+      "probability": 0.9818108081817627
+    },
+    {
+      "text": "Берн,",
+      "start": 3.92,
+      "end": 4.32,
+      "probability": 0.9765727718671163
+    },
+    {
+      "text": "де",
+      "start": 4.62,
+      "end": 4.96,
+      "probability": 0.9846659898757935
+    },
+    {
+      "text": "працює",
+      "start": 4.96,
+      "end": 5.52,
+      "probability": 0.9954672455787659
+    },
+    {
+      "text": "федеральний",
+      "start": 5.52,
+      "end": 6.1,
+      "probability": 0.9369900703430176
+    },
+    {
+      "text": "уряд?",
+      "start": 6.1,
+      "end": 6.46,
+      "probability": 0.9850396811962128
+    },
+    {
+      "text": "Берн",
+      "start": 7.0,
+      "end": 7.48,
+      "probability": 0.977212647596995
+    },
+    {
+      "text": "точна",
+      "start": 7.92,
+      "end": 8.34,
+      "probability": 0.7399524003267288
+    },
+    {
+      "text": "назва",
+      "start": 8.34,
+      "end": 8.74,
+      "probability": 0.9138627350330353
+    },
+    {
+      "text": "федеральне",
+      "start": 8.74,
+      "end": 9.64,
+      "probability": 0.8727414608001709
+    },
+    {
+      "text": "місто.",
+      "start": 9.64,
+      "end": 10.02,
+      "probability": 0.9782478014628092
+    },
+    {
+      "text": "Він",
+      "start": 10.7,
+      "end": 10.84,
+      "probability": 0.9811674654483795
+    },
+    {
+      "text": "виконує",
+      "start": 10.84,
+      "end": 11.3,
+      "probability": 0.9931866526603699
+    },
+    {
+      "text": "ронь",
+      "start": 11.3,
+      "end": 11.56,
+      "probability": 0.49004651606082916
+    },
+    {
+      "text": "столиці.",
+      "start": 11.56,
+      "end": 12.16,
+      "probability": 0.8584044575691223
+    },
+    {
+      "text": "Популярність",
+      "start": 12.7,
+      "end": 13.5,
+      "probability": 0.9709466338157654
+    },
+    {
+      "text": "цюриха",
+      "start": 13.5,
+      "end": 14.12,
+      "probability": 0.9126522541046143
+    },
+    {
+      "text": "і",
+      "start": 14.12,
+      "end": 14.5,
+      "probability": 0.9488611221313477
+    },
+    {
+      "text": "міжнародні",
+      "start": 14.5,
+      "end": 15.08,
+      "probability": 0.9924569129943848
+    },
+    {
+      "text": "організації",
+      "start": 15.08,
+      "end": 15.86,
+      "probability": 0.9878061890602112
+    },
+    {
+      "text": "Женеви",
+      "start": 15.86,
+      "end": 16.46,
+      "probability": 0.9633962064981461
+    },
+    {
+      "text": "легко",
+      "start": 16.46,
+      "end": 17.18,
+      "probability": 0.2659188508987427
+    },
+    {
+      "text": "збивають",
+      "start": 17.18,
+      "end": 17.84,
+      "probability": 0.9757609367370605
+    },
+    {
+      "text": "із",
+      "start": 17.84,
+      "end": 17.98,
+      "probability": 0.9468891024589539
+    },
+    {
+      "text": "пантелику.",
+      "start": 17.98,
+      "end": 18.56,
+      "probability": 0.8212533444166183
+    },
+    {
+      "text": "Але",
+      "start": 19.2,
+      "end": 19.62,
+      "probability": 0.9906303286552429
+    },
+    {
+      "text": "уряд",
+      "start": 19.62,
+      "end": 20.12,
+      "probability": 0.9684677422046661
+    },
+    {
+      "text": "і",
+      "start": 20.12,
+      "end": 20.46,
+      "probability": 0.954271137714386
+    },
+    {
+      "text": "парламент",
+      "start": 20.46,
+      "end": 21.06,
+      "probability": 0.9915892879168192
+    },
+    {
+      "text": "працюють",
+      "start": 21.06,
+      "end": 21.88,
+      "probability": 0.9945618063211441
+    },
+    {
+      "text": "у",
+      "start": 21.88,
+      "end": 22.04,
+      "probability": 0.7177571058273315
+    },
+    {
+      "text": "Берні.",
+      "start": 22.04,
+      "end": 22.44,
+      "probability": 0.9176598191261292
+    },
+    {
+      "text": "Яка",
+      "start": 23.1,
+      "end": 23.4,
+      "probability": 0.9378124177455902
+    },
+    {
+      "text": "відповідь",
+      "start": 23.4,
+      "end": 23.92,
+      "probability": 0.9941000491380692
+    },
+    {
+      "text": "тебе",
+      "start": 23.92,
+      "end": 24.12,
+      "probability": 0.9093865752220154
+    },
+    {
+      "text": "ледне",
+      "start": 24.12,
+      "end": 24.82,
+      "probability": 0.8524394432703654
+    },
+    {
+      "text": "підловила?",
+      "start": 24.82,
+      "end": 25.38,
+      "probability": 0.9839127659797668
+    }
+  ],
+  "captions": [
+    {
+      "text": "У",
+      "startMs": 0.0,
+      "endMs": 120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Швейцарії",
+      "startMs": 120.0,
+      "endMs": 940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " є",
+      "startMs": 940.0,
+      "endMs": 1420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " пастка.",
+      "startMs": 1420.0,
+      "endMs": 2480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Цюрих,",
+      "startMs": 2480.0,
+      "endMs": 3240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Женева",
+      "startMs": 3240.0,
+      "endMs": 3720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " чи",
+      "startMs": 3720.0,
+      "endMs": 3920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Берн:",
+      "startMs": 3920.0,
+      "endMs": 4620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " де",
+      "startMs": 4620.0,
+      "endMs": 4960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " працює",
+      "startMs": 4960.0,
+      "endMs": 5520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " федеральний",
+      "startMs": 5520.0,
+      "endMs": 6100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " уряд?",
+      "startMs": 6100.0,
+      "endMs": 7000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Берн.",
+      "startMs": 7000.0,
+      "endMs": 7920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Точна",
+      "startMs": 7920.0,
+      "endMs": 8340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " назва",
+      "startMs": 8340.0,
+      "endMs": 8740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " федеральне",
+      "startMs": 8740.0,
+      "endMs": 9640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " місто.",
+      "startMs": 9640.0,
+      "endMs": 10700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Він",
+      "startMs": 10700.0,
+      "endMs": 10840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " виконує",
+      "startMs": 10840.0,
+      "endMs": 11300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " роль",
+      "startMs": 11300.0,
+      "endMs": 11560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столиці.",
+      "startMs": 11560.0,
+      "endMs": 12700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Популярність",
+      "startMs": 12700.0,
+      "endMs": 13500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Цюриха",
+      "startMs": 13500.0,
+      "endMs": 14120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " й",
+      "startMs": 14120.0,
+      "endMs": 14500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " міжнародні",
+      "startMs": 14500.0,
+      "endMs": 15080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " організації",
+      "startMs": 15080.0,
+      "endMs": 15860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Женеви",
+      "startMs": 15860.0,
+      "endMs": 16460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " легко",
+      "startMs": 16460.0,
+      "endMs": 17180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " збивають",
+      "startMs": 17180.0,
+      "endMs": 17840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " із",
+      "startMs": 17840.0,
+      "endMs": 17980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " пантелику.",
+      "startMs": 17980.0,
+      "endMs": 19200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Але",
+      "startMs": 19200.0,
+      "endMs": 19620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " уряд",
+      "startMs": 19620.0,
+      "endMs": 20120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " і",
+      "startMs": 20120.0,
+      "endMs": 20460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " парламент",
+      "startMs": 20460.0,
+      "endMs": 21060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " працюють",
+      "startMs": 21060.0,
+      "endMs": 21880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " у",
+      "startMs": 21880.0,
+      "endMs": 22040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Берні.",
+      "startMs": 22040.0,
+      "endMs": 23100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Яка",
+      "startMs": 23100.0,
+      "endMs": 23400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " відповідь",
+      "startMs": 23400.0,
+      "endMs": 23920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " тебе",
+      "startMs": 23920.0,
+      "endMs": 24120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ледь",
+      "startMs": 24120.0,
+      "endMs": 24470.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 24470.0,
+      "endMs": 24820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " підловила?",
+      "startMs": 24820.0,
+      "endMs": 25750.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 25.75,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

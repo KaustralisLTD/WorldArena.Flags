@@ -1,0 +1,786 @@
+{
+  "id": "DecemberHagueEN",
+  "source_text": "The government is elsewhere. Amsterdam or The Hague: which one is the capital of the Netherlands? Do not follow the politicians. The capital is Amsterdam. The government and parliament work in The Hague. Capital city and seat of government can be different places. Both names belong in the explanation, but they answer different questions. Would this catch your quiz team?",
+  "transcript": "The government is elsewhere. Amsterdam or The Hague. Which one is the capital of the Netherlands? Do not follow the politicians. The capital is Amsterdam. The government and parliament work in The Hague. Capital City and CEDA's government can be different places. Both names belong in the explanation, but they answer different questions. Would this catch your quiz team?",
+  "word_similarity": 0.975,
+  "recognized_words": [
+    {
+      "text": "The",
+      "start": 0.0,
+      "end": 0.48,
+      "probability": 0.7991713285446167
+    },
+    {
+      "text": "government",
+      "start": 0.48,
+      "end": 0.82,
+      "probability": 0.840892493724823
+    },
+    {
+      "text": "is",
+      "start": 0.82,
+      "end": 1.14,
+      "probability": 0.9964343309402466
+    },
+    {
+      "text": "elsewhere.",
+      "start": 1.14,
+      "end": 1.48,
+      "probability": 0.993403971195221
+    },
+    {
+      "text": "Amsterdam",
+      "start": 2.04,
+      "end": 2.58,
+      "probability": 0.9589866399765015
+    },
+    {
+      "text": "or",
+      "start": 2.58,
+      "end": 3.04,
+      "probability": 0.8340885639190674
+    },
+    {
+      "text": "The",
+      "start": 3.04,
+      "end": 3.2,
+      "probability": 0.6587620973587036
+    },
+    {
+      "text": "Hague.",
+      "start": 3.2,
+      "end": 3.42,
+      "probability": 0.988396167755127
+    },
+    {
+      "text": "Which",
+      "start": 4.0,
+      "end": 4.14,
+      "probability": 0.983756422996521
+    },
+    {
+      "text": "one",
+      "start": 4.14,
+      "end": 4.32,
+      "probability": 0.9942113757133484
+    },
+    {
+      "text": "is",
+      "start": 4.32,
+      "end": 4.44,
+      "probability": 0.9975942969322205
+    },
+    {
+      "text": "the",
+      "start": 4.44,
+      "end": 4.56,
+      "probability": 0.9915184378623962
+    },
+    {
+      "text": "capital",
+      "start": 4.56,
+      "end": 4.84,
+      "probability": 0.9384233951568604
+    },
+    {
+      "text": "of",
+      "start": 4.84,
+      "end": 5.06,
+      "probability": 0.9976121187210083
+    },
+    {
+      "text": "the",
+      "start": 5.06,
+      "end": 5.16,
+      "probability": 0.950331449508667
+    },
+    {
+      "text": "Netherlands?",
+      "start": 5.16,
+      "end": 5.32,
+      "probability": 0.9852065443992615
+    },
+    {
+      "text": "Do",
+      "start": 6.22,
+      "end": 6.32,
+      "probability": 0.9768217206001282
+    },
+    {
+      "text": "not",
+      "start": 6.32,
+      "end": 6.52,
+      "probability": 0.9925438165664673
+    },
+    {
+      "text": "follow",
+      "start": 6.52,
+      "end": 6.82,
+      "probability": 0.9889780879020691
+    },
+    {
+      "text": "the",
+      "start": 6.82,
+      "end": 6.96,
+      "probability": 0.9931297898292542
+    },
+    {
+      "text": "politicians.",
+      "start": 6.96,
+      "end": 7.4,
+      "probability": 0.9919811487197876
+    },
+    {
+      "text": "The",
+      "start": 8.18,
+      "end": 8.28,
+      "probability": 0.9903415441513062
+    },
+    {
+      "text": "capital",
+      "start": 8.28,
+      "end": 8.64,
+      "probability": 0.8631512522697449
+    },
+    {
+      "text": "is",
+      "start": 8.64,
+      "end": 9.0,
+      "probability": 0.9939029216766357
+    },
+    {
+      "text": "Amsterdam.",
+      "start": 9.0,
+      "end": 9.36,
+      "probability": 0.9994397759437561
+    },
+    {
+      "text": "The",
+      "start": 10.1,
+      "end": 10.18,
+      "probability": 0.9954965114593506
+    },
+    {
+      "text": "government",
+      "start": 10.18,
+      "end": 10.52,
+      "probability": 0.9830467104911804
+    },
+    {
+      "text": "and",
+      "start": 10.52,
+      "end": 10.72,
+      "probability": 0.997715950012207
+    },
+    {
+      "text": "parliament",
+      "start": 10.72,
+      "end": 11.04,
+      "probability": 0.7852047681808472
+    },
+    {
+      "text": "work",
+      "start": 11.04,
+      "end": 11.42,
+      "probability": 0.9977545142173767
+    },
+    {
+      "text": "in",
+      "start": 11.42,
+      "end": 11.58,
+      "probability": 0.9963709115982056
+    },
+    {
+      "text": "The",
+      "start": 11.58,
+      "end": 11.68,
+      "probability": 0.8824601769447327
+    },
+    {
+      "text": "Hague.",
+      "start": 11.68,
+      "end": 11.92,
+      "probability": 0.9993275701999664
+    },
+    {
+      "text": "Capital",
+      "start": 12.48,
+      "end": 12.88,
+      "probability": 0.89847332239151
+    },
+    {
+      "text": "City",
+      "start": 12.88,
+      "end": 13.18,
+      "probability": 0.34286198019981384
+    },
+    {
+      "text": "and",
+      "start": 13.18,
+      "end": 13.38,
+      "probability": 0.9909476637840271
+    },
+    {
+      "text": "CEDA's",
+      "start": 13.38,
+      "end": 13.7,
+      "probability": 0.7120866179466248
+    },
+    {
+      "text": "government",
+      "start": 13.7,
+      "end": 13.98,
+      "probability": 0.9771034717559814
+    },
+    {
+      "text": "can",
+      "start": 13.98,
+      "end": 14.26,
+      "probability": 0.9960994720458984
+    },
+    {
+      "text": "be",
+      "start": 14.26,
+      "end": 14.38,
+      "probability": 0.9989539384841919
+    },
+    {
+      "text": "different",
+      "start": 14.38,
+      "end": 14.66,
+      "probability": 0.9967448711395264
+    },
+    {
+      "text": "places.",
+      "start": 14.66,
+      "end": 14.96,
+      "probability": 0.9976578950881958
+    },
+    {
+      "text": "Both",
+      "start": 15.76,
+      "end": 15.92,
+      "probability": 0.9950466156005859
+    },
+    {
+      "text": "names",
+      "start": 15.92,
+      "end": 16.24,
+      "probability": 0.9928038716316223
+    },
+    {
+      "text": "belong",
+      "start": 16.24,
+      "end": 16.54,
+      "probability": 0.8854516744613647
+    },
+    {
+      "text": "in",
+      "start": 16.54,
+      "end": 16.78,
+      "probability": 0.9918100237846375
+    },
+    {
+      "text": "the",
+      "start": 16.78,
+      "end": 16.86,
+      "probability": 0.9743230938911438
+    },
+    {
+      "text": "explanation,",
+      "start": 16.86,
+      "end": 17.26,
+      "probability": 0.9738777279853821
+    },
+    {
+      "text": "but",
+      "start": 17.84,
+      "end": 18.02,
+      "probability": 0.9966204166412354
+    },
+    {
+      "text": "they",
+      "start": 18.02,
+      "end": 18.16,
+      "probability": 0.9979748129844666
+    },
+    {
+      "text": "answer",
+      "start": 18.16,
+      "end": 18.5,
+      "probability": 0.9813109636306763
+    },
+    {
+      "text": "different",
+      "start": 18.5,
+      "end": 18.84,
+      "probability": 0.9949659705162048
+    },
+    {
+      "text": "questions.",
+      "start": 18.84,
+      "end": 19.22,
+      "probability": 0.9976160526275635
+    },
+    {
+      "text": "Would",
+      "start": 19.94,
+      "end": 20.2,
+      "probability": 0.9773363471031189
+    },
+    {
+      "text": "this",
+      "start": 20.2,
+      "end": 20.4,
+      "probability": 0.9962523579597473
+    },
+    {
+      "text": "catch",
+      "start": 20.4,
+      "end": 20.6,
+      "probability": 0.992074728012085
+    },
+    {
+      "text": "your",
+      "start": 20.6,
+      "end": 20.74,
+      "probability": 0.9844295978546143
+    },
+    {
+      "text": "quiz",
+      "start": 20.74,
+      "end": 20.9,
+      "probability": 0.9867657423019409
+    },
+    {
+      "text": "team?",
+      "start": 20.9,
+      "end": 21.12,
+      "probability": 0.9397659301757812
+    }
+  ],
+  "captions": [
+    {
+      "text": "The",
+      "startMs": 0.0,
+      "endMs": 480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " government",
+      "startMs": 480.0,
+      "endMs": 820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 820.0,
+      "endMs": 1140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " elsewhere.",
+      "startMs": 1140.0,
+      "endMs": 2040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Amsterdam",
+      "startMs": 2040.0,
+      "endMs": 2580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " or",
+      "startMs": 2580.0,
+      "endMs": 3040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 3040.0,
+      "endMs": 3200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Hague:",
+      "startMs": 3200.0,
+      "endMs": 4000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " which",
+      "startMs": 4000.0,
+      "endMs": 4140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " one",
+      "startMs": 4140.0,
+      "endMs": 4320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 4320.0,
+      "endMs": 4440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 4440.0,
+      "endMs": 4560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital",
+      "startMs": 4560.0,
+      "endMs": 4840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 4840.0,
+      "endMs": 5060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 5060.0,
+      "endMs": 5160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Netherlands?",
+      "startMs": 5160.0,
+      "endMs": 6220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Do",
+      "startMs": 6220.0,
+      "endMs": 6320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " not",
+      "startMs": 6320.0,
+      "endMs": 6520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " follow",
+      "startMs": 6520.0,
+      "endMs": 6820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 6820.0,
+      "endMs": 6960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " politicians.",
+      "startMs": 6960.0,
+      "endMs": 8180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 8180.0,
+      "endMs": 8280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital",
+      "startMs": 8280.0,
+      "endMs": 8640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 8640.0,
+      "endMs": 9000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Amsterdam.",
+      "startMs": 9000.0,
+      "endMs": 10100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 10100.0,
+      "endMs": 10180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " government",
+      "startMs": 10180.0,
+      "endMs": 10520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 10520.0,
+      "endMs": 10720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " parliament",
+      "startMs": 10720.0,
+      "endMs": 11040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " work",
+      "startMs": 11040.0,
+      "endMs": 11420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 11420.0,
+      "endMs": 11580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 11580.0,
+      "endMs": 11680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Hague.",
+      "startMs": 11680.0,
+      "endMs": 12480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Capital",
+      "startMs": 12480.0,
+      "endMs": 12880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " city",
+      "startMs": 12880.0,
+      "endMs": 13180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 13180.0,
+      "endMs": 13380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " seat",
+      "startMs": 13380.0,
+      "endMs": 13540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 13540.0,
+      "endMs": 13700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " government",
+      "startMs": 13700.0,
+      "endMs": 13980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " can",
+      "startMs": 13980.0,
+      "endMs": 14260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " be",
+      "startMs": 14260.0,
+      "endMs": 14380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " different",
+      "startMs": 14380.0,
+      "endMs": 14660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " places.",
+      "startMs": 14660.0,
+      "endMs": 15760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Both",
+      "startMs": 15760.0,
+      "endMs": 15920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " names",
+      "startMs": 15920.0,
+      "endMs": 16239.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " belong",
+      "startMs": 16239.999999999998,
+      "endMs": 16540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 16540.0,
+      "endMs": 16780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 16780.0,
+      "endMs": 16860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " explanation,",
+      "startMs": 16860.0,
+      "endMs": 17840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " but",
+      "startMs": 17840.0,
+      "endMs": 18020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " they",
+      "startMs": 18020.0,
+      "endMs": 18160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " answer",
+      "startMs": 18160.0,
+      "endMs": 18500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " different",
+      "startMs": 18500.0,
+      "endMs": 18840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " questions.",
+      "startMs": 18840.0,
+      "endMs": 19940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Would",
+      "startMs": 19940.0,
+      "endMs": 20200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " this",
+      "startMs": 20200.0,
+      "endMs": 20400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " catch",
+      "startMs": 20400.0,
+      "endMs": 20600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " your",
+      "startMs": 20600.0,
+      "endMs": 20740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " quiz",
+      "startMs": 20740.0,
+      "endMs": 20900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " team?",
+      "startMs": 20900.0,
+      "endMs": 21350.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 21.35,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

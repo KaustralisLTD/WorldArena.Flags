@@ -1,0 +1,56 @@
+{
+  "en": {
+    "pick": "CHOOSE ONE",
+    "answer": "THE ANSWER",
+    "cta": "Play more — links on the channel",
+    "pair": {
+      "title": "The largest desert.\nThink cold.",
+      "hint": "A desert does not have to be hot.",
+      "choices": [
+        "Sahara",
+        "Antarctica",
+        "Gobi"
+      ],
+      "correct": 1,
+      "answer": "B · ANTARCTICA",
+      "explain": "A desert gets very little precipitation.\nAntarctica is the largest cold desert.",
+      "label": "COLD DESERT"
+    }
+  },
+  "ru": {
+    "pick": "ВЫБЕРИ ОТВЕТ",
+    "answer": "ПРАВИЛЬНЫЙ ОТВЕТ",
+    "cta": "Играть дальше — ссылки на канале",
+    "pair": {
+      "title": "Крупнейшая пустыня.\nПодумай о холоде.",
+      "hint": "Пустыня не обязана быть жаркой.",
+      "choices": [
+        "Сахара",
+        "Антарктида",
+        "Гоби"
+      ],
+      "correct": 1,
+      "answer": "Б · АНТАРКТИДА",
+      "explain": "Пустыня получает очень мало осадков.\nАнтарктида — крупнейшая из них.",
+      "label": "ХОЛОДНАЯ ПУСТЫНЯ"
+    }
+  },
+  "uk": {
+    "pick": "ОБЕРИ ВІДПОВІДЬ",
+    "answer": "ПРАВИЛЬНА ВІДПОВІДЬ",
+    "cta": "Грати далі — посилання на каналі",
+    "pair": {
+      "title": "Найбільша пустеля.\nПодумай про холод.",
+      "hint": "Пустеля не обов’язково спекотна.",
+      "choices": [
+        "Сахара",
+        "Антарктида",
+        "Гобі"
+      ],
+      "correct": 1,
+      "answer": "Б · АНТАРКТИДА",
+      "explain": "Пустеля отримує дуже мало опадів.\nАнтарктида — найбільша серед них.",
+      "label": "ХОЛОДНА ПУСТЕЛЯ"
+    }
+  }
+}

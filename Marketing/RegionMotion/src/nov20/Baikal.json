@@ -1,0 +1,56 @@
+{
+  "en": {
+    "pick": "CHOOSE ONE",
+    "answer": "THE ANSWER",
+    "cta": "Play more — links on the channel",
+    "pair": {
+      "title": "Deepest lake.\nNot the widest.",
+      "hint": "Which lake reaches the greatest depth?",
+      "choices": [
+        "Victoria",
+        "Superior",
+        "Baikal"
+      ],
+      "correct": 2,
+      "answer": "C · BAIKAL",
+      "explain": "Lake Baikal lies in Siberia.\nNo other lake reaches its depth.",
+      "label": "DEPTH"
+    }
+  },
+  "ru": {
+    "pick": "ВЫБЕРИ ОТВЕТ",
+    "answer": "ПРАВИЛЬНЫЙ ОТВЕТ",
+    "cta": "Играть дальше — ссылки на канале",
+    "pair": {
+      "title": "Глубже всех.\nНо не шире всех.",
+      "hint": "Какое озеро самое глубокое?",
+      "choices": [
+        "Виктория",
+        "Верхнее",
+        "Байкал"
+      ],
+      "correct": 2,
+      "answer": "В · БАЙКАЛ",
+      "explain": "Байкал находится в Сибири.\nПо глубине он опережает все озёра.",
+      "label": "ГЛУБИНА"
+    }
+  },
+  "uk": {
+    "pick": "ОБЕРИ ВІДПОВІДЬ",
+    "answer": "ПРАВИЛЬНА ВІДПОВІДЬ",
+    "cta": "Грати далі — посилання на каналі",
+    "pair": {
+      "title": "Найглибше.\nНе найширше.",
+      "hint": "Яке озеро має найбільшу глибину?",
+      "choices": [
+        "Вікторія",
+        "Верхнє",
+        "Байкал"
+      ],
+      "correct": 2,
+      "answer": "В · БАЙКАЛ",
+      "explain": "Байкал розташований у Сибіру.\nЗа глибиною він випереджає всі озера.",
+      "label": "ГЛИБИНА"
+    }
+  }
+}

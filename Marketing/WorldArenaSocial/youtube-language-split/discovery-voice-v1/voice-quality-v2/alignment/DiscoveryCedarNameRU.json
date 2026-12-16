@@ -1,0 +1,668 @@
+{
+  "id": "DiscoveryCedarNameRU",
+  "source_text": "Ты знаешь эту страну. Но узнаешь её собственное название? Венгрия, Финляндия или Польша? Это Венгрия. Так страна называется на венгерском языке. Местное название страны может совсем не походить на привычное нам. Её столица — Будапешт. Ловушкой было незнакомое слово, а не незнакомая страна. Узнал название? Напиши, как называют твою страну дома.",
+  "transcript": "Ты знаешь эту страну, но узнаешь ее собственное название. Венгрия, Финляндия или Польша? Это в Венгрия, так страна называется на рентгевском языке. Местное название страны может совсем не походить на привычное нам. Ее столица Будапешт. Ловушкой было незнакомое слово, а не незнакомая страна. Узнал название? Напиши, как называют твою страну дома.",
+  "word_similarity": 0.97,
+  "recognized_words": [
+    {
+      "text": "Ты",
+      "start": 0.0,
+      "end": 0.32,
+      "probability": 0.8114408254623413
+    },
+    {
+      "text": "знаешь",
+      "start": 0.32,
+      "end": 0.76,
+      "probability": 0.990646481513977
+    },
+    {
+      "text": "эту",
+      "start": 0.76,
+      "end": 1.0,
+      "probability": 0.9980217218399048
+    },
+    {
+      "text": "страну,",
+      "start": 1.0,
+      "end": 1.48,
+      "probability": 0.9982686340808868
+    },
+    {
+      "text": "но",
+      "start": 1.9,
+      "end": 2.12,
+      "probability": 0.9951807260513306
+    },
+    {
+      "text": "узнаешь",
+      "start": 2.12,
+      "end": 2.64,
+      "probability": 0.9872609972953796
+    },
+    {
+      "text": "ее",
+      "start": 2.64,
+      "end": 2.88,
+      "probability": 0.5020853281021118
+    },
+    {
+      "text": "собственное",
+      "start": 2.88,
+      "end": 3.54,
+      "probability": 0.9945211708545685
+    },
+    {
+      "text": "название.",
+      "start": 3.54,
+      "end": 4.08,
+      "probability": 0.9984593689441681
+    },
+    {
+      "text": "Венгрия,",
+      "start": 4.74,
+      "end": 5.36,
+      "probability": 0.9011984586715698
+    },
+    {
+      "text": "Финляндия",
+      "start": 5.58,
+      "end": 6.14,
+      "probability": 0.9653856754302979
+    },
+    {
+      "text": "или",
+      "start": 6.14,
+      "end": 6.54,
+      "probability": 0.948296070098877
+    },
+    {
+      "text": "Польша?",
+      "start": 6.54,
+      "end": 7.16,
+      "probability": 0.9899620612462362
+    },
+    {
+      "text": "Это",
+      "start": 7.68,
+      "end": 7.92,
+      "probability": 0.9041938781738281
+    },
+    {
+      "text": "в",
+      "start": 7.92,
+      "end": 8.08,
+      "probability": 0.5494586229324341
+    },
+    {
+      "text": "Венгрия,",
+      "start": 8.08,
+      "end": 8.58,
+      "probability": 0.8863710284233093
+    },
+    {
+      "text": "так",
+      "start": 8.96,
+      "end": 9.22,
+      "probability": 0.9852129220962524
+    },
+    {
+      "text": "страна",
+      "start": 9.22,
+      "end": 9.68,
+      "probability": 0.9821756780147552
+    },
+    {
+      "text": "называется",
+      "start": 9.68,
+      "end": 10.2,
+      "probability": 0.9828541278839111
+    },
+    {
+      "text": "на",
+      "start": 10.2,
+      "end": 10.46,
+      "probability": 0.9737734198570251
+    },
+    {
+      "text": "рентгевском",
+      "start": 10.46,
+      "end": 11.02,
+      "probability": 0.7800737857818604
+    },
+    {
+      "text": "языке.",
+      "start": 11.02,
+      "end": 11.46,
+      "probability": 0.9992750883102417
+    },
+    {
+      "text": "Местное",
+      "start": 12.36,
+      "end": 12.76,
+      "probability": 0.9880137046178182
+    },
+    {
+      "text": "название",
+      "start": 12.76,
+      "end": 13.24,
+      "probability": 0.9986621737480164
+    },
+    {
+      "text": "страны",
+      "start": 13.24,
+      "end": 13.78,
+      "probability": 0.9929670095443726
+    },
+    {
+      "text": "может",
+      "start": 13.78,
+      "end": 14.3,
+      "probability": 0.9962636828422546
+    },
+    {
+      "text": "совсем",
+      "start": 14.3,
+      "end": 14.82,
+      "probability": 0.9912699460983276
+    },
+    {
+      "text": "не",
+      "start": 14.82,
+      "end": 15.08,
+      "probability": 0.9951958060264587
+    },
+    {
+      "text": "походить",
+      "start": 15.08,
+      "end": 15.58,
+      "probability": 0.9615191022555033
+    },
+    {
+      "text": "на",
+      "start": 15.58,
+      "end": 15.9,
+      "probability": 0.9348915219306946
+    },
+    {
+      "text": "привычное",
+      "start": 15.9,
+      "end": 16.42,
+      "probability": 0.9002482493718466
+    },
+    {
+      "text": "нам.",
+      "start": 16.42,
+      "end": 16.64,
+      "probability": 0.9820433259010315
+    },
+    {
+      "text": "Ее",
+      "start": 17.36,
+      "end": 17.62,
+      "probability": 0.9509098827838898
+    },
+    {
+      "text": "столица",
+      "start": 17.62,
+      "end": 18.16,
+      "probability": 0.994325856367747
+    },
+    {
+      "text": "Будапешт.",
+      "start": 18.16,
+      "end": 19.04,
+      "probability": 0.8147374466061592
+    },
+    {
+      "text": "Ловушкой",
+      "start": 19.62,
+      "end": 20.2,
+      "probability": 0.9748483002185822
+    },
+    {
+      "text": "было",
+      "start": 20.2,
+      "end": 20.44,
+      "probability": 0.9957081079483032
+    },
+    {
+      "text": "незнакомое",
+      "start": 20.44,
+      "end": 21.14,
+      "probability": 0.9511932333310446
+    },
+    {
+      "text": "слово,",
+      "start": 21.14,
+      "end": 21.44,
+      "probability": 0.9980424642562866
+    },
+    {
+      "text": "а",
+      "start": 22.02,
+      "end": 22.06,
+      "probability": 0.9844036102294922
+    },
+    {
+      "text": "не",
+      "start": 22.06,
+      "end": 22.14,
+      "probability": 0.9885087609291077
+    },
+    {
+      "text": "незнакомая",
+      "start": 22.14,
+      "end": 22.78,
+      "probability": 0.9920403957366943
+    },
+    {
+      "text": "страна.",
+      "start": 22.78,
+      "end": 23.26,
+      "probability": 0.9937046468257904
+    },
+    {
+      "text": "Узнал",
+      "start": 24.02,
+      "end": 24.42,
+      "probability": 0.9855667352676392
+    },
+    {
+      "text": "название?",
+      "start": 24.42,
+      "end": 25.0,
+      "probability": 0.9762989282608032
+    },
+    {
+      "text": "Напиши,",
+      "start": 25.7,
+      "end": 26.24,
+      "probability": 0.9957336783409119
+    },
+    {
+      "text": "как",
+      "start": 26.46,
+      "end": 26.7,
+      "probability": 0.9947077035903931
+    },
+    {
+      "text": "называют",
+      "start": 26.7,
+      "end": 27.32,
+      "probability": 0.9960411787033081
+    },
+    {
+      "text": "твою",
+      "start": 27.32,
+      "end": 27.66,
+      "probability": 0.9863480627536774
+    },
+    {
+      "text": "страну",
+      "start": 27.66,
+      "end": 28.06,
+      "probability": 0.9966631233692169
+    },
+    {
+      "text": "дома.",
+      "start": 28.06,
+      "end": 28.22,
+      "probability": 0.960364580154419
+    }
+  ],
+  "captions": [
+    {
+      "text": "Ты",
+      "startMs": 0.0,
+      "endMs": 320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " знаешь",
+      "startMs": 320.0,
+      "endMs": 760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " эту",
+      "startMs": 760.0,
+      "endMs": 1000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " страну.",
+      "startMs": 1000.0,
+      "endMs": 1900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Но",
+      "startMs": 1900.0,
+      "endMs": 2120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " узнаешь",
+      "startMs": 2120.0,
+      "endMs": 2640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " её",
+      "startMs": 2640.0,
+      "endMs": 2880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " собственное",
+      "startMs": 2880.0,
+      "endMs": 3540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " название?",
+      "startMs": 3540.0,
+      "endMs": 4740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Венгрия,",
+      "startMs": 4740.0,
+      "endMs": 5580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Финляндия",
+      "startMs": 5580.0,
+      "endMs": 6140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " или",
+      "startMs": 6140.0,
+      "endMs": 6540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Польша?",
+      "startMs": 6540.0,
+      "endMs": 7680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Это",
+      "startMs": 7680.0,
+      "endMs": 8080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Венгрия.",
+      "startMs": 8080.0,
+      "endMs": 8960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Так",
+      "startMs": 8960.0,
+      "endMs": 9220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " страна",
+      "startMs": 9220.0,
+      "endMs": 9680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " называется",
+      "startMs": 9680.0,
+      "endMs": 10200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 10200.0,
+      "endMs": 10460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " венгерском",
+      "startMs": 10460.0,
+      "endMs": 11020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " языке.",
+      "startMs": 11020.0,
+      "endMs": 12360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Местное",
+      "startMs": 12360.0,
+      "endMs": 12760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " название",
+      "startMs": 12760.0,
+      "endMs": 13240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " страны",
+      "startMs": 13240.0,
+      "endMs": 13780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " может",
+      "startMs": 13780.0,
+      "endMs": 14300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " совсем",
+      "startMs": 14300.0,
+      "endMs": 14820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 14820.0,
+      "endMs": 15080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " походить",
+      "startMs": 15080.0,
+      "endMs": 15580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 15580.0,
+      "endMs": 15900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " привычное",
+      "startMs": 15900.0,
+      "endMs": 16420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " нам.",
+      "startMs": 16420.0,
+      "endMs": 17360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Её",
+      "startMs": 17360.0,
+      "endMs": 17620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столица",
+      "startMs": 17620.0,
+      "endMs": 18160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Будапешт.",
+      "startMs": 18160.0,
+      "endMs": 19620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ловушкой",
+      "startMs": 19620.0,
+      "endMs": 20200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " было",
+      "startMs": 20200.0,
+      "endMs": 20440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " незнакомое",
+      "startMs": 20440.0,
+      "endMs": 21140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " слово,",
+      "startMs": 21140.0,
+      "endMs": 22020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " а",
+      "startMs": 22020.0,
+      "endMs": 22060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 22060.0,
+      "endMs": 22140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " незнакомая",
+      "startMs": 22140.0,
+      "endMs": 22780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " страна.",
+      "startMs": 22780.0,
+      "endMs": 24020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Узнал",
+      "startMs": 24020.0,
+      "endMs": 24420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " название?",
+      "startMs": 24420.0,
+      "endMs": 25700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Напиши,",
+      "startMs": 25700.0,
+      "endMs": 26460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " как",
+      "startMs": 26460.0,
+      "endMs": 26700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " называют",
+      "startMs": 26700.0,
+      "endMs": 27320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " твою",
+      "startMs": 27320.0,
+      "endMs": 27660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " страну",
+      "startMs": 27660.0,
+      "endMs": 28060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " дома.",
+      "startMs": 28060.0,
+      "endMs": 28369.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 28.5,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

@@ -1,0 +1,532 @@
+{
+  "id": "CedarNextSummitUK",
+  "source_text": "Еверест тут програє. Яка вершина найдалі від центру Землі? Чимборасо в Еквадорі. Земля опукліша біля екватора. Це дає Чимборасо перевагу. А над рівнем моря вищий Еверест. Змінюємо точку відліку — змінюється переможець. Звідки ти почав вимірювати? Постав другу те саме запитання.",
+  "transcript": "«Еверест» тут програє. Яка вершина найдалі від центру землі? Чимборасо в еквадорі. Земля опуклиша біля екватора. Це дає Чимборасо перевагу. А на Дрівнем моря вищий «Еверест». Змінюємо точку відліку, змінюється переможець. Звідки ти почав вимілювати? Постав другу те саме запитання.",
+  "word_similarity": 0.9,
+  "recognized_words": [
+    {
+      "text": "«Еверест»",
+      "start": 0.0,
+      "end": 0.74,
+      "probability": 0.5333852261304856
+    },
+    {
+      "text": "тут",
+      "start": 0.74,
+      "end": 1.04,
+      "probability": 0.9698156714439392
+    },
+    {
+      "text": "програє.",
+      "start": 1.04,
+      "end": 1.98,
+      "probability": 0.897503932317098
+    },
+    {
+      "text": "Яка",
+      "start": 2.62,
+      "end": 3.08,
+      "probability": 0.8469218611717224
+    },
+    {
+      "text": "вершина",
+      "start": 3.08,
+      "end": 3.58,
+      "probability": 0.9684411684672037
+    },
+    {
+      "text": "найдалі",
+      "start": 3.58,
+      "end": 4.06,
+      "probability": 0.8428417518734932
+    },
+    {
+      "text": "від",
+      "start": 4.06,
+      "end": 4.18,
+      "probability": 0.9900632500648499
+    },
+    {
+      "text": "центру",
+      "start": 4.18,
+      "end": 4.6,
+      "probability": 0.8759932518005371
+    },
+    {
+      "text": "землі?",
+      "start": 4.6,
+      "end": 5.02,
+      "probability": 0.9145740270614624
+    },
+    {
+      "text": "Чимборасо",
+      "start": 5.42,
+      "end": 6.34,
+      "probability": 0.8917100727558136
+    },
+    {
+      "text": "в",
+      "start": 6.34,
+      "end": 6.68,
+      "probability": 0.8129493594169617
+    },
+    {
+      "text": "еквадорі.",
+      "start": 6.68,
+      "end": 7.36,
+      "probability": 0.8167070031166077
+    },
+    {
+      "text": "Земля",
+      "start": 7.78,
+      "end": 8.18,
+      "probability": 0.977001428604126
+    },
+    {
+      "text": "опуклиша",
+      "start": 8.18,
+      "end": 8.88,
+      "probability": 0.7139367498457432
+    },
+    {
+      "text": "біля",
+      "start": 8.88,
+      "end": 9.12,
+      "probability": 0.9666223327318827
+    },
+    {
+      "text": "екватора.",
+      "start": 9.12,
+      "end": 9.7,
+      "probability": 0.9234515577554703
+    },
+    {
+      "text": "Це",
+      "start": 10.42,
+      "end": 10.64,
+      "probability": 0.6106269955635071
+    },
+    {
+      "text": "дає",
+      "start": 10.64,
+      "end": 10.98,
+      "probability": 0.8115607798099518
+    },
+    {
+      "text": "Чимборасо",
+      "start": 10.98,
+      "end": 11.7,
+      "probability": 0.9438004891077677
+    },
+    {
+      "text": "перевагу.",
+      "start": 11.7,
+      "end": 12.28,
+      "probability": 0.9695597489674886
+    },
+    {
+      "text": "А",
+      "start": 12.94,
+      "end": 13.16,
+      "probability": 0.9836540818214417
+    },
+    {
+      "text": "на",
+      "start": 13.16,
+      "end": 13.28,
+      "probability": 0.4483214318752289
+    },
+    {
+      "text": "Дрівнем",
+      "start": 13.28,
+      "end": 13.66,
+      "probability": 0.8746726661920547
+    },
+    {
+      "text": "моря",
+      "start": 13.66,
+      "end": 14.04,
+      "probability": 0.956506609916687
+    },
+    {
+      "text": "вищий",
+      "start": 14.04,
+      "end": 14.68,
+      "probability": 0.7155555884043375
+    },
+    {
+      "text": "«Еверест».",
+      "start": 14.68,
+      "end": 15.14,
+      "probability": 0.8412335515022278
+    },
+    {
+      "text": "Змінюємо",
+      "start": 15.96,
+      "end": 16.56,
+      "probability": 0.937399665514628
+    },
+    {
+      "text": "точку",
+      "start": 16.56,
+      "end": 16.96,
+      "probability": 0.9943901300430298
+    },
+    {
+      "text": "відліку,",
+      "start": 16.96,
+      "end": 17.42,
+      "probability": 0.8561282157897949
+    },
+    {
+      "text": "змінюється",
+      "start": 17.72,
+      "end": 18.44,
+      "probability": 0.940671968460083
+    },
+    {
+      "text": "переможець.",
+      "start": 18.44,
+      "end": 19.26,
+      "probability": 0.8708173036575317
+    },
+    {
+      "text": "Звідки",
+      "start": 19.78,
+      "end": 20.3,
+      "probability": 0.9227289110422134
+    },
+    {
+      "text": "ти",
+      "start": 20.3,
+      "end": 20.4,
+      "probability": 0.9554844498634338
+    },
+    {
+      "text": "почав",
+      "start": 20.4,
+      "end": 20.74,
+      "probability": 0.9784016609191895
+    },
+    {
+      "text": "вимілювати?",
+      "start": 20.74,
+      "end": 21.28,
+      "probability": 0.9175730148951212
+    },
+    {
+      "text": "Постав",
+      "start": 22.02,
+      "end": 22.44,
+      "probability": 0.993237167596817
+    },
+    {
+      "text": "другу",
+      "start": 22.44,
+      "end": 22.9,
+      "probability": 0.8960944414138794
+    },
+    {
+      "text": "те",
+      "start": 22.9,
+      "end": 23.04,
+      "probability": 0.8740183711051941
+    },
+    {
+      "text": "саме",
+      "start": 23.04,
+      "end": 23.42,
+      "probability": 0.8818400204181671
+    },
+    {
+      "text": "запитання.",
+      "start": 23.42,
+      "end": 23.94,
+      "probability": 0.9809403419494629
+    }
+  ],
+  "captions": [
+    {
+      "text": "Еверест",
+      "startMs": 0.0,
+      "endMs": 740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " тут",
+      "startMs": 740.0,
+      "endMs": 1040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " програє.",
+      "startMs": 1040.0,
+      "endMs": 2620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Яка",
+      "startMs": 2620.0,
+      "endMs": 3080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вершина",
+      "startMs": 3080.0,
+      "endMs": 3580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " найдалі",
+      "startMs": 3580.0,
+      "endMs": 4059.9999999999995,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " від",
+      "startMs": 4059.9999999999995,
+      "endMs": 4180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " центру",
+      "startMs": 4180.0,
+      "endMs": 4600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Землі?",
+      "startMs": 4600.0,
+      "endMs": 5420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Чимборасо",
+      "startMs": 5420.0,
+      "endMs": 6340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 6340.0,
+      "endMs": 6680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Еквадорі.",
+      "startMs": 6680.0,
+      "endMs": 7780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Земля",
+      "startMs": 7780.0,
+      "endMs": 8180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " опукліша",
+      "startMs": 8180.0,
+      "endMs": 8880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " біля",
+      "startMs": 8880.0,
+      "endMs": 9120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " екватора.",
+      "startMs": 9120.0,
+      "endMs": 10420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Це",
+      "startMs": 10420.0,
+      "endMs": 10640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " дає",
+      "startMs": 10640.0,
+      "endMs": 10980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Чимборасо",
+      "startMs": 10980.0,
+      "endMs": 11700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " перевагу.",
+      "startMs": 11700.0,
+      "endMs": 12940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " А",
+      "startMs": 12940.0,
+      "endMs": 13160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " над",
+      "startMs": 13160.0,
+      "endMs": 13410.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " рівнем",
+      "startMs": 13410.0,
+      "endMs": 13660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " моря",
+      "startMs": 13660.0,
+      "endMs": 14040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вищий",
+      "startMs": 14040.0,
+      "endMs": 14680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Еверест.",
+      "startMs": 14680.0,
+      "endMs": 15960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Змінюємо",
+      "startMs": 15960.0,
+      "endMs": 16560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " точку",
+      "startMs": 16560.0,
+      "endMs": 16960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " відліку",
+      "startMs": 16960.0,
+      "endMs": 17720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " змінюється",
+      "startMs": 17720.0,
+      "endMs": 18440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " переможець.",
+      "startMs": 18440.0,
+      "endMs": 19780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Звідки",
+      "startMs": 19780.0,
+      "endMs": 20300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ти",
+      "startMs": 20300.0,
+      "endMs": 20400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " почав",
+      "startMs": 20400.0,
+      "endMs": 20740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вимірювати?",
+      "startMs": 20740.0,
+      "endMs": 22020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Постав",
+      "startMs": 22020.0,
+      "endMs": 22440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " другу",
+      "startMs": 22440.0,
+      "endMs": 22900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " те",
+      "startMs": 22900.0,
+      "endMs": 23040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " саме",
+      "startMs": 23040.0,
+      "endMs": 23420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " запитання.",
+      "startMs": 23420.0,
+      "endMs": 24090.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 24.25,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

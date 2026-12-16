@@ -1,0 +1,25 @@
+{
+  "active_platform": "tiktok",
+  "status": "viral_v4_completed",
+  "sequence": [
+    "tiktok",
+    "instagram"
+  ],
+  "user_instruction": "4Nov: remove future blue static TikTok cards; create and publish dynamic viral quizzes in four separate languages; Stories untouched.",
+  "timezone": "Europe/Madrid",
+  "manual_result_pending": false,
+  "user_manual_result": "TikTok says can schedule30publications",
+  "capacity_limit_reported": 30,
+  "resume_policy": "Never restore removed static cards. Read viral-pilots-v4/tiktok-publications.json before any action; all12 done. Do not duplicate. Instagram paused per user; Facebook100complete. New creative batches need defined scope; do not auto-generate endlessly.",
+  "automation_guard_installed": false,
+  "current_account_observed": "worldarena.games",
+  "required_account": "worldarena.games",
+  "queue_capacity_verified": true,
+  "last_checked_at": "2026-11-04T20:06:36.879150+00:00",
+  "notes": "All 15 future blue cards Nov5–19 removed, recovery30days. 12 NEW v4 videos scheduled Nov5–7. Existing capital and published viral v2/v3 preserved. No login action pending.",
+  "scheduled_count": 19,
+  "free_slots_against_reported_limit": 11,
+  "removed_blue_static_scheduled": 15,
+  "latest_series": "viral-pilots-v4",
+  "latest_series_verified": 12
+}

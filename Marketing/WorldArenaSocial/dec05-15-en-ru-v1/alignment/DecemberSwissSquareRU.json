@@ -1,0 +1,624 @@
+{
+  "id": "DecemberSwissSquareRU",
+  "source_text": "Не растягивай этот флаг. Флаг Швейцарии рядом с другими кажется обрезанным. Неужели потерялась часть полотнища? Нет, он квадратный. Высота и ширина равны. Для морского использования существует прямоугольный вариант, поэтому контекст важен. Но обычный национальный флаг имеет именно квадратную форму. Ты замечал эту особенность?",
+  "transcript": "Не растягивай этот флаг. Флаг Швейцарии рядом с другими кажется обрезанным. Неужели потерялась часть полотнище? Нет, он квадратный. Высота и ширина равны. Для морского использования существует прямоугольный вариант, поэтому контекст важен. Но обычный национальный флаг имеет именно квадратную форму.",
+  "word_similarity": 0.941,
+  "recognized_words": [
+    {
+      "text": "Не",
+      "start": 0.0,
+      "end": 0.6,
+      "probability": 0.5586118102073669
+    },
+    {
+      "text": "растягивай",
+      "start": 0.6,
+      "end": 1.56,
+      "probability": 0.9913063794374466
+    },
+    {
+      "text": "этот",
+      "start": 1.56,
+      "end": 1.88,
+      "probability": 0.9930518865585327
+    },
+    {
+      "text": "флаг.",
+      "start": 1.88,
+      "end": 2.26,
+      "probability": 0.9674833416938782
+    },
+    {
+      "text": "Флаг",
+      "start": 2.8,
+      "end": 3.24,
+      "probability": 0.9740175008773804
+    },
+    {
+      "text": "Швейцарии",
+      "start": 3.24,
+      "end": 3.98,
+      "probability": 0.9269562562306722
+    },
+    {
+      "text": "рядом",
+      "start": 3.98,
+      "end": 4.58,
+      "probability": 0.8379275798797607
+    },
+    {
+      "text": "с",
+      "start": 4.58,
+      "end": 4.78,
+      "probability": 0.9990777969360352
+    },
+    {
+      "text": "другими",
+      "start": 4.78,
+      "end": 5.18,
+      "probability": 0.9648132026195526
+    },
+    {
+      "text": "кажется",
+      "start": 5.18,
+      "end": 5.54,
+      "probability": 0.7572576999664307
+    },
+    {
+      "text": "обрезанным.",
+      "start": 5.54,
+      "end": 6.48,
+      "probability": 0.9878527224063873
+    },
+    {
+      "text": "Неужели",
+      "start": 7.32,
+      "end": 8.04,
+      "probability": 0.9386334220568339
+    },
+    {
+      "text": "потерялась",
+      "start": 8.04,
+      "end": 8.66,
+      "probability": 0.97854083776474
+    },
+    {
+      "text": "часть",
+      "start": 8.66,
+      "end": 8.88,
+      "probability": 0.989994466304779
+    },
+    {
+      "text": "полотнище?",
+      "start": 8.88,
+      "end": 9.54,
+      "probability": 0.8106038048863411
+    },
+    {
+      "text": "Нет,",
+      "start": 10.22,
+      "end": 10.42,
+      "probability": 0.9719178080558777
+    },
+    {
+      "text": "он",
+      "start": 10.84,
+      "end": 10.96,
+      "probability": 0.9942610263824463
+    },
+    {
+      "text": "квадратный.",
+      "start": 10.96,
+      "end": 11.78,
+      "probability": 0.9987335652112961
+    },
+    {
+      "text": "Высота",
+      "start": 12.5,
+      "end": 12.9,
+      "probability": 0.9582566022872925
+    },
+    {
+      "text": "и",
+      "start": 12.9,
+      "end": 13.14,
+      "probability": 0.7105746865272522
+    },
+    {
+      "text": "ширина",
+      "start": 13.14,
+      "end": 13.48,
+      "probability": 0.9959797561168671
+    },
+    {
+      "text": "равны.",
+      "start": 13.48,
+      "end": 14.16,
+      "probability": 0.9928088188171387
+    },
+    {
+      "text": "Для",
+      "start": 14.84,
+      "end": 15.06,
+      "probability": 0.976917028427124
+    },
+    {
+      "text": "морского",
+      "start": 15.06,
+      "end": 15.52,
+      "probability": 0.8080806136131287
+    },
+    {
+      "text": "использования",
+      "start": 15.52,
+      "end": 16.24,
+      "probability": 0.993188887834549
+    },
+    {
+      "text": "существует",
+      "start": 16.24,
+      "end": 17.2,
+      "probability": 0.9946097731590271
+    },
+    {
+      "text": "прямоугольный",
+      "start": 17.2,
+      "end": 18.02,
+      "probability": 0.9893350601196289
+    },
+    {
+      "text": "вариант,",
+      "start": 18.02,
+      "end": 18.38,
+      "probability": 0.999123752117157
+    },
+    {
+      "text": "поэтому",
+      "start": 18.86,
+      "end": 19.28,
+      "probability": 0.9845660328865051
+    },
+    {
+      "text": "контекст",
+      "start": 19.28,
+      "end": 19.88,
+      "probability": 0.9958197772502899
+    },
+    {
+      "text": "важен.",
+      "start": 19.88,
+      "end": 20.38,
+      "probability": 0.9920016527175903
+    },
+    {
+      "text": "Но",
+      "start": 21.14,
+      "end": 21.48,
+      "probability": 0.9882289171218872
+    },
+    {
+      "text": "обычный",
+      "start": 21.48,
+      "end": 22.02,
+      "probability": 0.997279554605484
+    },
+    {
+      "text": "национальный",
+      "start": 22.02,
+      "end": 22.62,
+      "probability": 0.9850941896438599
+    },
+    {
+      "text": "флаг",
+      "start": 22.62,
+      "end": 22.96,
+      "probability": 0.9945239126682281
+    },
+    {
+      "text": "имеет",
+      "start": 22.96,
+      "end": 23.64,
+      "probability": 0.9945012331008911
+    },
+    {
+      "text": "именно",
+      "start": 23.64,
+      "end": 24.12,
+      "probability": 0.9989207983016968
+    },
+    {
+      "text": "квадратную",
+      "start": 24.12,
+      "end": 24.9,
+      "probability": 0.9994280487298965
+    },
+    {
+      "text": "форму.",
+      "start": 24.9,
+      "end": 25.38,
+      "probability": 0.9996303915977478
+    }
+  ],
+  "captions": [
+    {
+      "text": "Не",
+      "startMs": 0.0,
+      "endMs": 600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " растягивай",
+      "startMs": 600.0,
+      "endMs": 1560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " этот",
+      "startMs": 1560.0,
+      "endMs": 1880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " флаг.",
+      "startMs": 1880.0,
+      "endMs": 2800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Флаг",
+      "startMs": 2800.0,
+      "endMs": 3240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Швейцарии",
+      "startMs": 3240.0,
+      "endMs": 3980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " рядом",
+      "startMs": 3980.0,
+      "endMs": 4580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " с",
+      "startMs": 4580.0,
+      "endMs": 4780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " другими",
+      "startMs": 4780.0,
+      "endMs": 5180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " кажется",
+      "startMs": 5180.0,
+      "endMs": 5540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " обрезанным.",
+      "startMs": 5540.0,
+      "endMs": 7320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Неужели",
+      "startMs": 7320.0,
+      "endMs": 8039.999999999999,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " потерялась",
+      "startMs": 8039.999999999999,
+      "endMs": 8660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " часть",
+      "startMs": 8660.0,
+      "endMs": 8880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " полотнища?",
+      "startMs": 8880.0,
+      "endMs": 10220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Нет,",
+      "startMs": 10220.0,
+      "endMs": 10840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " он",
+      "startMs": 10840.0,
+      "endMs": 10960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " квадратный.",
+      "startMs": 10960.0,
+      "endMs": 12500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Высота",
+      "startMs": 12500.0,
+      "endMs": 12900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 12900.0,
+      "endMs": 13140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ширина",
+      "startMs": 13140.0,
+      "endMs": 13480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " равны.",
+      "startMs": 13480.0,
+      "endMs": 14840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Для",
+      "startMs": 14840.0,
+      "endMs": 15060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " морского",
+      "startMs": 15060.0,
+      "endMs": 15520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " использования",
+      "startMs": 15520.0,
+      "endMs": 16239.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " существует",
+      "startMs": 16239.999999999998,
+      "endMs": 17200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " прямоугольный",
+      "startMs": 17200.0,
+      "endMs": 18020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вариант,",
+      "startMs": 18020.0,
+      "endMs": 18860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " поэтому",
+      "startMs": 18860.0,
+      "endMs": 19280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " контекст",
+      "startMs": 19280.0,
+      "endMs": 19880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " важен.",
+      "startMs": 19880.0,
+      "endMs": 21140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Но",
+      "startMs": 21140.0,
+      "endMs": 21480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " обычный",
+      "startMs": 21480.0,
+      "endMs": 22020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " национальный",
+      "startMs": 22020.0,
+      "endMs": 22620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " флаг",
+      "startMs": 22620.0,
+      "endMs": 22960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " имеет",
+      "startMs": 22960.0,
+      "endMs": 23640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " именно",
+      "startMs": 23640.0,
+      "endMs": 24120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " квадратную",
+      "startMs": 24120.0,
+      "endMs": 24900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " форму.",
+      "startMs": 24900.0,
+      "endMs": 26160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Подгонять",
+      "startMs": 26160.0,
+      "endMs": 26720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " его",
+      "startMs": 26720.0,
+      "endMs": 26960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " под",
+      "startMs": 26960.0,
+      "endMs": 27160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " пропорции",
+      "startMs": 27160.0,
+      "endMs": 27660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " всех",
+      "startMs": 27660.0,
+      "endMs": 27920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " остальных",
+      "startMs": 27920.0,
+      "endMs": 28400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " значит",
+      "startMs": 28400.0,
+      "endMs": 29080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " менять",
+      "startMs": 29080.0,
+      "endMs": 29740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " правильный",
+      "startMs": 29740.0,
+      "endMs": 30240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " рисунок.",
+      "startMs": 30240.0,
+      "endMs": 30561.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ты",
+      "startMs": 30561.999999999996,
+      "endMs": 30884.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " замечал",
+      "startMs": 30884.0,
+      "endMs": 31206.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " эту",
+      "startMs": 31206.0,
+      "endMs": 31528.000000000004,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " особенность?",
+      "startMs": 31528.000000000004,
+      "endMs": 30889.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 27.07,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening.",
+  "edit": {
+    "removed_sentence": "Подгонять его под пропорции всех остальных — значит менять правильный рисунок.",
+    "cut_start": 26.06,
+    "cut_end": 30.84,
+    "match": 1.0,
+    "tempo": 1
+  }
+}

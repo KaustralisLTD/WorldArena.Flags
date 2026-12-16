@@ -1,0 +1,1 @@
+12 animated pilots: 3 formats × RU/EN/ES/UK. 12sec,1080x1920,30fps. Preview in Remotion Studio. Not published; no schedule changes. Original soundtrack. Photo attribution in metadata.json; preserve in publication captions. No guarantee of viral reach.

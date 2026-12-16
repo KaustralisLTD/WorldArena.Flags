@@ -1,0 +1,909 @@
+{
+  "id": "DecemberVaticanEN",
+  "source_text": "A country inside a city. Are you still in Italy when you enter Vatican City from Rome? The border is easy to miss. You enter a separate state. Vatican City is surrounded by Rome, but it is not simply another Italian neighbourhood. City boundaries and national borders are different layers. Zooming in on this tiny area reveals a whole country inside the urban map. Would you notice the border?",
+  "transcript": "A country inside a city. Are you still in Italy when you enter Vatican City from Rome? The border is easy to miss. You enter a separate state. Vatican City is surrounded by Rome, but it is not simply another Italian neighborhood. City boundaries and national borders are different layers. Zooming in on this tiny area reveals a whole country inside the urban map. Would you notice the border?",
+  "word_similarity": 0.986,
+  "recognized_words": [
+    {
+      "text": "A",
+      "start": 0.0,
+      "end": 0.1,
+      "probability": 0.3823792636394501
+    },
+    {
+      "text": "country",
+      "start": 0.1,
+      "end": 0.5,
+      "probability": 0.8835787177085876
+    },
+    {
+      "text": "inside",
+      "start": 0.5,
+      "end": 1.12,
+      "probability": 0.973362922668457
+    },
+    {
+      "text": "a",
+      "start": 1.12,
+      "end": 1.34,
+      "probability": 0.9842923879623413
+    },
+    {
+      "text": "city.",
+      "start": 1.34,
+      "end": 1.58,
+      "probability": 0.9971233010292053
+    },
+    {
+      "text": "Are",
+      "start": 2.16,
+      "end": 2.32,
+      "probability": 0.960357129573822
+    },
+    {
+      "text": "you",
+      "start": 2.32,
+      "end": 2.42,
+      "probability": 0.9983348250389099
+    },
+    {
+      "text": "still",
+      "start": 2.42,
+      "end": 2.62,
+      "probability": 0.9987379908561707
+    },
+    {
+      "text": "in",
+      "start": 2.62,
+      "end": 2.74,
+      "probability": 0.9977788329124451
+    },
+    {
+      "text": "Italy",
+      "start": 2.74,
+      "end": 2.98,
+      "probability": 0.9938176274299622
+    },
+    {
+      "text": "when",
+      "start": 2.98,
+      "end": 3.36,
+      "probability": 0.7809569835662842
+    },
+    {
+      "text": "you",
+      "start": 3.36,
+      "end": 3.44,
+      "probability": 0.9982218146324158
+    },
+    {
+      "text": "enter",
+      "start": 3.44,
+      "end": 3.62,
+      "probability": 0.9972007274627686
+    },
+    {
+      "text": "Vatican",
+      "start": 3.62,
+      "end": 3.86,
+      "probability": 0.9874987006187439
+    },
+    {
+      "text": "City",
+      "start": 3.86,
+      "end": 4.22,
+      "probability": 0.8909705281257629
+    },
+    {
+      "text": "from",
+      "start": 4.22,
+      "end": 4.44,
+      "probability": 0.9820668697357178
+    },
+    {
+      "text": "Rome?",
+      "start": 4.44,
+      "end": 4.68,
+      "probability": 0.9988197684288025
+    },
+    {
+      "text": "The",
+      "start": 5.34,
+      "end": 5.48,
+      "probability": 0.9806735515594482
+    },
+    {
+      "text": "border",
+      "start": 5.48,
+      "end": 5.76,
+      "probability": 0.9951514005661011
+    },
+    {
+      "text": "is",
+      "start": 5.76,
+      "end": 6.02,
+      "probability": 0.9984219074249268
+    },
+    {
+      "text": "easy",
+      "start": 6.02,
+      "end": 6.3,
+      "probability": 0.9981197714805603
+    },
+    {
+      "text": "to",
+      "start": 6.3,
+      "end": 6.44,
+      "probability": 0.9984195232391357
+    },
+    {
+      "text": "miss.",
+      "start": 6.44,
+      "end": 6.66,
+      "probability": 0.998931348323822
+    },
+    {
+      "text": "You",
+      "start": 7.3,
+      "end": 7.4,
+      "probability": 0.9950265288352966
+    },
+    {
+      "text": "enter",
+      "start": 7.4,
+      "end": 7.58,
+      "probability": 0.9991349577903748
+    },
+    {
+      "text": "a",
+      "start": 7.58,
+      "end": 7.74,
+      "probability": 0.9991071820259094
+    },
+    {
+      "text": "separate",
+      "start": 7.74,
+      "end": 8.02,
+      "probability": 0.9901161789894104
+    },
+    {
+      "text": "state.",
+      "start": 8.02,
+      "end": 8.34,
+      "probability": 0.9775114059448242
+    },
+    {
+      "text": "Vatican",
+      "start": 9.1,
+      "end": 9.4,
+      "probability": 0.9957962036132812
+    },
+    {
+      "text": "City",
+      "start": 9.4,
+      "end": 9.78,
+      "probability": 0.8921712636947632
+    },
+    {
+      "text": "is",
+      "start": 9.78,
+      "end": 9.92,
+      "probability": 0.9977198243141174
+    },
+    {
+      "text": "surrounded",
+      "start": 9.92,
+      "end": 10.28,
+      "probability": 0.9975811243057251
+    },
+    {
+      "text": "by",
+      "start": 10.28,
+      "end": 10.54,
+      "probability": 0.9987993240356445
+    },
+    {
+      "text": "Rome,",
+      "start": 10.54,
+      "end": 10.86,
+      "probability": 0.9978817105293274
+    },
+    {
+      "text": "but",
+      "start": 11.3,
+      "end": 11.46,
+      "probability": 0.9944086670875549
+    },
+    {
+      "text": "it",
+      "start": 11.46,
+      "end": 11.58,
+      "probability": 0.9943758249282837
+    },
+    {
+      "text": "is",
+      "start": 11.58,
+      "end": 11.7,
+      "probability": 0.9959932565689087
+    },
+    {
+      "text": "not",
+      "start": 11.7,
+      "end": 11.88,
+      "probability": 0.998318076133728
+    },
+    {
+      "text": "simply",
+      "start": 11.88,
+      "end": 12.24,
+      "probability": 0.9973390698432922
+    },
+    {
+      "text": "another",
+      "start": 12.24,
+      "end": 12.48,
+      "probability": 0.9981006979942322
+    },
+    {
+      "text": "Italian",
+      "start": 12.48,
+      "end": 12.92,
+      "probability": 0.9713631868362427
+    },
+    {
+      "text": "neighborhood.",
+      "start": 12.92,
+      "end": 13.26,
+      "probability": 0.9064152836799622
+    },
+    {
+      "text": "City",
+      "start": 13.96,
+      "end": 14.3,
+      "probability": 0.9821848273277283
+    },
+    {
+      "text": "boundaries",
+      "start": 14.3,
+      "end": 14.58,
+      "probability": 0.991265594959259
+    },
+    {
+      "text": "and",
+      "start": 14.58,
+      "end": 15.02,
+      "probability": 0.997556209564209
+    },
+    {
+      "text": "national",
+      "start": 15.02,
+      "end": 15.34,
+      "probability": 0.9688348174095154
+    },
+    {
+      "text": "borders",
+      "start": 15.34,
+      "end": 15.68,
+      "probability": 0.9962102174758911
+    },
+    {
+      "text": "are",
+      "start": 15.68,
+      "end": 15.98,
+      "probability": 0.9980091452598572
+    },
+    {
+      "text": "different",
+      "start": 15.98,
+      "end": 16.26,
+      "probability": 0.9988239407539368
+    },
+    {
+      "text": "layers.",
+      "start": 16.26,
+      "end": 16.6,
+      "probability": 0.9986554384231567
+    },
+    {
+      "text": "Zooming",
+      "start": 17.38,
+      "end": 17.8,
+      "probability": 0.9820003807544708
+    },
+    {
+      "text": "in",
+      "start": 17.8,
+      "end": 17.96,
+      "probability": 0.9972966313362122
+    },
+    {
+      "text": "on",
+      "start": 17.96,
+      "end": 18.08,
+      "probability": 0.9976504445075989
+    },
+    {
+      "text": "this",
+      "start": 18.08,
+      "end": 18.22,
+      "probability": 0.9966452717781067
+    },
+    {
+      "text": "tiny",
+      "start": 18.22,
+      "end": 18.46,
+      "probability": 0.9989118576049805
+    },
+    {
+      "text": "area",
+      "start": 18.46,
+      "end": 18.86,
+      "probability": 0.9989678859710693
+    },
+    {
+      "text": "reveals",
+      "start": 18.86,
+      "end": 19.26,
+      "probability": 0.9479319453239441
+    },
+    {
+      "text": "a",
+      "start": 19.26,
+      "end": 19.46,
+      "probability": 0.9985992312431335
+    },
+    {
+      "text": "whole",
+      "start": 19.46,
+      "end": 19.66,
+      "probability": 0.9992066025733948
+    },
+    {
+      "text": "country",
+      "start": 19.66,
+      "end": 20.04,
+      "probability": 0.9963440299034119
+    },
+    {
+      "text": "inside",
+      "start": 20.04,
+      "end": 20.36,
+      "probability": 0.9983140230178833
+    },
+    {
+      "text": "the",
+      "start": 20.36,
+      "end": 20.52,
+      "probability": 0.9979676604270935
+    },
+    {
+      "text": "urban",
+      "start": 20.52,
+      "end": 20.7,
+      "probability": 0.9692795872688293
+    },
+    {
+      "text": "map.",
+      "start": 20.7,
+      "end": 21.02,
+      "probability": 0.9986397624015808
+    },
+    {
+      "text": "Would",
+      "start": 21.56,
+      "end": 21.72,
+      "probability": 0.9900363683700562
+    },
+    {
+      "text": "you",
+      "start": 21.72,
+      "end": 21.86,
+      "probability": 0.9994418025016785
+    },
+    {
+      "text": "notice",
+      "start": 21.86,
+      "end": 22.1,
+      "probability": 0.9973994493484497
+    },
+    {
+      "text": "the",
+      "start": 22.1,
+      "end": 22.3,
+      "probability": 0.9988303780555725
+    },
+    {
+      "text": "border?",
+      "start": 22.3,
+      "end": 22.54,
+      "probability": 0.9984128475189209
+    }
+  ],
+  "captions": [
+    {
+      "text": "A",
+      "startMs": 0.0,
+      "endMs": 100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " country",
+      "startMs": 100.0,
+      "endMs": 500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " inside",
+      "startMs": 500.0,
+      "endMs": 1120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 1120.0,
+      "endMs": 1340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " city.",
+      "startMs": 1340.0,
+      "endMs": 2160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Are",
+      "startMs": 2160.0,
+      "endMs": 2320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 2320.0,
+      "endMs": 2420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " still",
+      "startMs": 2420.0,
+      "endMs": 2620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 2620.0,
+      "endMs": 2740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Italy",
+      "startMs": 2740.0,
+      "endMs": 2980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " when",
+      "startMs": 2980.0,
+      "endMs": 3360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 3360.0,
+      "endMs": 3440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " enter",
+      "startMs": 3440.0,
+      "endMs": 3620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Vatican",
+      "startMs": 3620.0,
+      "endMs": 3860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " City",
+      "startMs": 3860.0,
+      "endMs": 4220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " from",
+      "startMs": 4220.0,
+      "endMs": 4440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Rome?",
+      "startMs": 4440.0,
+      "endMs": 5340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 5340.0,
+      "endMs": 5480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " border",
+      "startMs": 5480.0,
+      "endMs": 5760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 5760.0,
+      "endMs": 6020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " easy",
+      "startMs": 6020.0,
+      "endMs": 6300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 6300.0,
+      "endMs": 6440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " miss.",
+      "startMs": 6440.0,
+      "endMs": 7300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " You",
+      "startMs": 7300.0,
+      "endMs": 7400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " enter",
+      "startMs": 7400.0,
+      "endMs": 7580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 7580.0,
+      "endMs": 7740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " separate",
+      "startMs": 7740.0,
+      "endMs": 8020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " state.",
+      "startMs": 8020.0,
+      "endMs": 9100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Vatican",
+      "startMs": 9100.0,
+      "endMs": 9400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " City",
+      "startMs": 9400.0,
+      "endMs": 9780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 9780.0,
+      "endMs": 9920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " surrounded",
+      "startMs": 9920.0,
+      "endMs": 10280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " by",
+      "startMs": 10280.0,
+      "endMs": 10540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Rome,",
+      "startMs": 10540.0,
+      "endMs": 11300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " but",
+      "startMs": 11300.0,
+      "endMs": 11460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 11460.0,
+      "endMs": 11580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 11580.0,
+      "endMs": 11700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " not",
+      "startMs": 11700.0,
+      "endMs": 11880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " simply",
+      "startMs": 11880.0,
+      "endMs": 12240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " another",
+      "startMs": 12240.0,
+      "endMs": 12480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Italian",
+      "startMs": 12480.0,
+      "endMs": 12920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " neighbourhood.",
+      "startMs": 12920.0,
+      "endMs": 13960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " City",
+      "startMs": 13960.0,
+      "endMs": 14300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " boundaries",
+      "startMs": 14300.0,
+      "endMs": 14580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 14580.0,
+      "endMs": 15020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " national",
+      "startMs": 15020.0,
+      "endMs": 15340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " borders",
+      "startMs": 15340.0,
+      "endMs": 15680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " are",
+      "startMs": 15680.0,
+      "endMs": 15980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " different",
+      "startMs": 15980.0,
+      "endMs": 16260.000000000002,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " layers.",
+      "startMs": 16260.000000000002,
+      "endMs": 17380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Zooming",
+      "startMs": 17380.0,
+      "endMs": 17800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 17800.0,
+      "endMs": 17960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 17960.0,
+      "endMs": 18080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " this",
+      "startMs": 18080.0,
+      "endMs": 18220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tiny",
+      "startMs": 18220.0,
+      "endMs": 18460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " area",
+      "startMs": 18460.0,
+      "endMs": 18860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " reveals",
+      "startMs": 18860.0,
+      "endMs": 19260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 19260.0,
+      "endMs": 19460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " whole",
+      "startMs": 19460.0,
+      "endMs": 19660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " country",
+      "startMs": 19660.0,
+      "endMs": 20040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " inside",
+      "startMs": 20040.0,
+      "endMs": 20360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 20360.0,
+      "endMs": 20520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " urban",
+      "startMs": 20520.0,
+      "endMs": 20700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " map.",
+      "startMs": 20700.0,
+      "endMs": 21560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Would",
+      "startMs": 21560.0,
+      "endMs": 21720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 21720.0,
+      "endMs": 21860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " notice",
+      "startMs": 21860.0,
+      "endMs": 22100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 22100.0,
+      "endMs": 22300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " border?",
+      "startMs": 22300.0,
+      "endMs": 22689.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 22.8,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

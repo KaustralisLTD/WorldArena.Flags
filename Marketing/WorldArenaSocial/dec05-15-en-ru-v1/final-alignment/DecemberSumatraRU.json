@@ -1,0 +1,598 @@
+{
+  "id": "DecemberSumatraRU",
+  "source_text": "Этот остров пересекает линию. Суматра севернее или южнее экватора? Ловушка — в необходимости выбрать только одну сторону. Она находится по обе стороны. Экватор пересекает этот индонезийский остров. У точки одна широта, а остров занимает много широт. Поэтому Суматра лежит сразу в двух полушариях. Попросил бы третий вариант?",
+  "transcript": "Этот остров пересекает линию. Сума тро севернее или южнее экватора? Ловушка в необходимости выбрать только одну сторону. Она находится по обе стороны. Экватор пересекает этот индонезийский остров. У точки одна широта, а остров занимает много широт. Поэтому сума тро лежит сразу в двух полушариях.",
+  "word_similarity": 0.889,
+  "recognized_words": [
+    {
+      "text": "Этот",
+      "start": 0.0,
+      "end": 0.28,
+      "probability": 0.6660897731781006
+    },
+    {
+      "text": "остров",
+      "start": 0.28,
+      "end": 0.96,
+      "probability": 0.998534083366394
+    },
+    {
+      "text": "пересекает",
+      "start": 0.96,
+      "end": 1.98,
+      "probability": 0.9887148886919022
+    },
+    {
+      "text": "линию.",
+      "start": 1.98,
+      "end": 2.44,
+      "probability": 0.97693399588267
+    },
+    {
+      "text": "Сума",
+      "start": 3.0,
+      "end": 3.42,
+      "probability": 0.7521542509396871
+    },
+    {
+      "text": "тро",
+      "start": 3.42,
+      "end": 3.62,
+      "probability": 0.6101773679256439
+    },
+    {
+      "text": "севернее",
+      "start": 3.62,
+      "end": 4.18,
+      "probability": 0.8879759460687637
+    },
+    {
+      "text": "или",
+      "start": 4.18,
+      "end": 4.62,
+      "probability": 0.9479355812072754
+    },
+    {
+      "text": "южнее",
+      "start": 4.62,
+      "end": 5.04,
+      "probability": 0.9881477753321329
+    },
+    {
+      "text": "экватора?",
+      "start": 5.04,
+      "end": 5.52,
+      "probability": 0.8925836086273193
+    },
+    {
+      "text": "Ловушка",
+      "start": 6.08,
+      "end": 6.64,
+      "probability": 0.9613747398058573
+    },
+    {
+      "text": "в",
+      "start": 6.64,
+      "end": 7.06,
+      "probability": 0.9265066385269165
+    },
+    {
+      "text": "необходимости",
+      "start": 7.06,
+      "end": 7.82,
+      "probability": 0.997134268283844
+    },
+    {
+      "text": "выбрать",
+      "start": 7.82,
+      "end": 8.2,
+      "probability": 0.984833300113678
+    },
+    {
+      "text": "только",
+      "start": 8.2,
+      "end": 8.46,
+      "probability": 0.9985621571540833
+    },
+    {
+      "text": "одну",
+      "start": 8.46,
+      "end": 8.92,
+      "probability": 0.9993876218795776
+    },
+    {
+      "text": "сторону.",
+      "start": 8.92,
+      "end": 9.3,
+      "probability": 0.9973586201667786
+    },
+    {
+      "text": "Она",
+      "start": 10.02,
+      "end": 10.2,
+      "probability": 0.9928777813911438
+    },
+    {
+      "text": "находится",
+      "start": 10.2,
+      "end": 10.72,
+      "probability": 0.9877683520317078
+    },
+    {
+      "text": "по",
+      "start": 10.72,
+      "end": 11.0,
+      "probability": 0.9980657696723938
+    },
+    {
+      "text": "обе",
+      "start": 11.0,
+      "end": 11.3,
+      "probability": 0.9948413074016571
+    },
+    {
+      "text": "стороны.",
+      "start": 11.3,
+      "end": 11.68,
+      "probability": 0.9951294660568237
+    },
+    {
+      "text": "Экватор",
+      "start": 12.38,
+      "end": 12.96,
+      "probability": 0.9801194965839386
+    },
+    {
+      "text": "пересекает",
+      "start": 12.96,
+      "end": 13.92,
+      "probability": 0.997616320848465
+    },
+    {
+      "text": "этот",
+      "start": 13.92,
+      "end": 14.22,
+      "probability": 0.9948375821113586
+    },
+    {
+      "text": "индонезийский",
+      "start": 14.22,
+      "end": 15.04,
+      "probability": 0.9397113442420959
+    },
+    {
+      "text": "остров.",
+      "start": 15.04,
+      "end": 15.54,
+      "probability": 0.9994052350521088
+    },
+    {
+      "text": "У",
+      "start": 16.06,
+      "end": 16.2,
+      "probability": 0.9524484872817993
+    },
+    {
+      "text": "точки",
+      "start": 16.2,
+      "end": 16.5,
+      "probability": 0.5571950674057007
+    },
+    {
+      "text": "одна",
+      "start": 16.5,
+      "end": 17.1,
+      "probability": 0.7223107814788818
+    },
+    {
+      "text": "широта,",
+      "start": 17.1,
+      "end": 17.66,
+      "probability": 0.9595360457897186
+    },
+    {
+      "text": "а",
+      "start": 18.28,
+      "end": 18.34,
+      "probability": 0.9912524819374084
+    },
+    {
+      "text": "остров",
+      "start": 18.34,
+      "end": 18.88,
+      "probability": 0.9982268810272217
+    },
+    {
+      "text": "занимает",
+      "start": 18.88,
+      "end": 19.54,
+      "probability": 0.9956584274768829
+    },
+    {
+      "text": "много",
+      "start": 19.54,
+      "end": 19.8,
+      "probability": 0.9724242687225342
+    },
+    {
+      "text": "широт.",
+      "start": 19.8,
+      "end": 20.28,
+      "probability": 0.961955189704895
+    },
+    {
+      "text": "Поэтому",
+      "start": 20.8,
+      "end": 21.28,
+      "probability": 0.9532426595687866
+    },
+    {
+      "text": "сума",
+      "start": 21.28,
+      "end": 22.04,
+      "probability": 0.7999453246593475
+    },
+    {
+      "text": "тро",
+      "start": 22.04,
+      "end": 22.22,
+      "probability": 0.942483514547348
+    },
+    {
+      "text": "лежит",
+      "start": 22.22,
+      "end": 22.54,
+      "probability": 0.992219865322113
+    },
+    {
+      "text": "сразу",
+      "start": 22.54,
+      "end": 22.86,
+      "probability": 0.9971616268157959
+    },
+    {
+      "text": "в",
+      "start": 22.86,
+      "end": 23.12,
+      "probability": 0.9936884045600891
+    },
+    {
+      "text": "двух",
+      "start": 23.12,
+      "end": 23.3,
+      "probability": 0.9527712464332581
+    },
+    {
+      "text": "полушариях.",
+      "start": 23.3,
+      "end": 24.0,
+      "probability": 0.9472940564155579
+    }
+  ],
+  "captions": [
+    {
+      "text": "Этот",
+      "startMs": 0.0,
+      "endMs": 280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " остров",
+      "startMs": 280.0,
+      "endMs": 960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " пересекает",
+      "startMs": 960.0,
+      "endMs": 1980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " линию.",
+      "startMs": 1980.0,
+      "endMs": 3000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Суматра",
+      "startMs": 3000.0,
+      "endMs": 3620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " севернее",
+      "startMs": 3620.0,
+      "endMs": 4180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " или",
+      "startMs": 4180.0,
+      "endMs": 4620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " южнее",
+      "startMs": 4620.0,
+      "endMs": 5040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " экватора?",
+      "startMs": 5040.0,
+      "endMs": 6080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ловушка",
+      "startMs": 6080.0,
+      "endMs": 6640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 6640.0,
+      "endMs": 7060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " необходимости",
+      "startMs": 7060.0,
+      "endMs": 7820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " выбрать",
+      "startMs": 7820.0,
+      "endMs": 8200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " только",
+      "startMs": 8200.0,
+      "endMs": 8460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " одну",
+      "startMs": 8460.0,
+      "endMs": 8920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сторону.",
+      "startMs": 8920.0,
+      "endMs": 10020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Она",
+      "startMs": 10020.0,
+      "endMs": 10200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " находится",
+      "startMs": 10200.0,
+      "endMs": 10720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " по",
+      "startMs": 10720.0,
+      "endMs": 11000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " обе",
+      "startMs": 11000.0,
+      "endMs": 11300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " стороны.",
+      "startMs": 11300.0,
+      "endMs": 12380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Экватор",
+      "startMs": 12380.0,
+      "endMs": 12960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " пересекает",
+      "startMs": 12960.0,
+      "endMs": 13920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " этот",
+      "startMs": 13920.0,
+      "endMs": 14220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " индонезийский",
+      "startMs": 14220.0,
+      "endMs": 15040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " остров.",
+      "startMs": 15040.0,
+      "endMs": 16059.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " У",
+      "startMs": 16059.999999999998,
+      "endMs": 16200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " точки",
+      "startMs": 16200.0,
+      "endMs": 16500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " одна",
+      "startMs": 16500.0,
+      "endMs": 17100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " широта,",
+      "startMs": 17100.0,
+      "endMs": 18280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " а",
+      "startMs": 18280.0,
+      "endMs": 18340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " остров",
+      "startMs": 18340.0,
+      "endMs": 18880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " занимает",
+      "startMs": 18880.0,
+      "endMs": 19540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " много",
+      "startMs": 19540.0,
+      "endMs": 19800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " широт.",
+      "startMs": 19800.0,
+      "endMs": 20800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Поэтому",
+      "startMs": 20800.0,
+      "endMs": 21280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Суматра",
+      "startMs": 21280.0,
+      "endMs": 22220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " лежит",
+      "startMs": 22220.0,
+      "endMs": 22540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сразу",
+      "startMs": 22540.0,
+      "endMs": 22860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 22860.0,
+      "endMs": 23120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " двух",
+      "startMs": 23120.0,
+      "endMs": 23300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " полушариях.",
+      "startMs": 23300.0,
+      "endMs": 23550.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Попросил",
+      "startMs": 23550.0,
+      "endMs": 23800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " бы",
+      "startMs": 23800.0,
+      "endMs": 24050.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " третий",
+      "startMs": 24050.0,
+      "endMs": 24300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вариант?",
+      "startMs": 24300.0,
+      "endMs": 24550.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 24.55,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

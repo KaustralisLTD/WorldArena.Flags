@@ -1,0 +1,908 @@
+{
+  "id": "WeeklyTrigramsEN",
+  "source_text": "Those bars are a code. South Korea’s flag has four groups of black bars. Are they all the same pattern? No. Each trigram is different. They represent heaven, earth, water and fire. The solid and broken lines form different combinations around the red-and-blue centre. Once you notice that, the corners stop looking like random decoration. The details carry the answer. Look back: which corner has three solid lines?",
+  "transcript": "Those bars are a code. South Korea's flag has four groups of black bars. Are they all the same pattern? No. Each trigram is different. They represent heaven, earth, water, and fire. The solid and broken lines form different combinations around the red and blue center. Once you notice that, the corners stop looking like random decoration. The details carry the answer. Look back. Which corner has three solid lines?",
+  "word_similarity": 0.957,
+  "recognized_words": [
+    {
+      "text": "Those",
+      "start": 0.0,
+      "end": 0.48,
+      "probability": 0.8485106825828552
+    },
+    {
+      "text": "bars",
+      "start": 0.48,
+      "end": 0.8,
+      "probability": 0.9945104122161865
+    },
+    {
+      "text": "are",
+      "start": 0.8,
+      "end": 1.08,
+      "probability": 0.9962575435638428
+    },
+    {
+      "text": "a",
+      "start": 1.08,
+      "end": 1.18,
+      "probability": 0.9868059158325195
+    },
+    {
+      "text": "code.",
+      "start": 1.18,
+      "end": 1.5,
+      "probability": 0.9621254205703735
+    },
+    {
+      "text": "South",
+      "start": 2.02,
+      "end": 2.28,
+      "probability": 0.9748839139938354
+    },
+    {
+      "text": "Korea's",
+      "start": 2.28,
+      "end": 2.7,
+      "probability": 0.987980455160141
+    },
+    {
+      "text": "flag",
+      "start": 2.7,
+      "end": 2.92,
+      "probability": 0.9922925233840942
+    },
+    {
+      "text": "has",
+      "start": 2.92,
+      "end": 3.18,
+      "probability": 0.9979774355888367
+    },
+    {
+      "text": "four",
+      "start": 3.18,
+      "end": 3.42,
+      "probability": 0.6405825614929199
+    },
+    {
+      "text": "groups",
+      "start": 3.42,
+      "end": 3.72,
+      "probability": 0.9954332709312439
+    },
+    {
+      "text": "of",
+      "start": 3.72,
+      "end": 3.88,
+      "probability": 0.9992945194244385
+    },
+    {
+      "text": "black",
+      "start": 3.88,
+      "end": 4.1,
+      "probability": 0.9772391319274902
+    },
+    {
+      "text": "bars.",
+      "start": 4.1,
+      "end": 4.46,
+      "probability": 0.9984968900680542
+    },
+    {
+      "text": "Are",
+      "start": 4.94,
+      "end": 5.08,
+      "probability": 0.9934862852096558
+    },
+    {
+      "text": "they",
+      "start": 5.08,
+      "end": 5.22,
+      "probability": 0.9982428550720215
+    },
+    {
+      "text": "all",
+      "start": 5.22,
+      "end": 5.36,
+      "probability": 0.9993101358413696
+    },
+    {
+      "text": "the",
+      "start": 5.36,
+      "end": 5.48,
+      "probability": 0.9988442659378052
+    },
+    {
+      "text": "same",
+      "start": 5.48,
+      "end": 5.66,
+      "probability": 0.9997957348823547
+    },
+    {
+      "text": "pattern?",
+      "start": 5.66,
+      "end": 5.96,
+      "probability": 0.9987601041793823
+    },
+    {
+      "text": "No.",
+      "start": 6.66,
+      "end": 6.84,
+      "probability": 0.9669802784919739
+    },
+    {
+      "text": "Each",
+      "start": 7.34,
+      "end": 7.56,
+      "probability": 0.9895452857017517
+    },
+    {
+      "text": "trigram",
+      "start": 7.56,
+      "end": 7.98,
+      "probability": 0.908714234828949
+    },
+    {
+      "text": "is",
+      "start": 7.98,
+      "end": 8.18,
+      "probability": 0.9985446929931641
+    },
+    {
+      "text": "different.",
+      "start": 8.18,
+      "end": 8.44,
+      "probability": 0.9993141889572144
+    },
+    {
+      "text": "They",
+      "start": 9.1,
+      "end": 9.22,
+      "probability": 0.9955241680145264
+    },
+    {
+      "text": "represent",
+      "start": 9.22,
+      "end": 9.58,
+      "probability": 0.9991268515586853
+    },
+    {
+      "text": "heaven,",
+      "start": 9.58,
+      "end": 9.9,
+      "probability": 0.8943491578102112
+    },
+    {
+      "text": "earth,",
+      "start": 10.3,
+      "end": 10.52,
+      "probability": 0.9234567284584045
+    },
+    {
+      "text": "water,",
+      "start": 10.9,
+      "end": 11.16,
+      "probability": 0.9992214441299438
+    },
+    {
+      "text": "and",
+      "start": 11.44,
+      "end": 11.52,
+      "probability": 0.9986422657966614
+    },
+    {
+      "text": "fire.",
+      "start": 11.52,
+      "end": 11.8,
+      "probability": 0.999061644077301
+    },
+    {
+      "text": "The",
+      "start": 12.44,
+      "end": 12.54,
+      "probability": 0.9948766827583313
+    },
+    {
+      "text": "solid",
+      "start": 12.54,
+      "end": 12.86,
+      "probability": 0.9980365633964539
+    },
+    {
+      "text": "and",
+      "start": 12.86,
+      "end": 13.02,
+      "probability": 0.9783090949058533
+    },
+    {
+      "text": "broken",
+      "start": 13.02,
+      "end": 13.22,
+      "probability": 0.999446451663971
+    },
+    {
+      "text": "lines",
+      "start": 13.22,
+      "end": 13.64,
+      "probability": 0.9984360337257385
+    },
+    {
+      "text": "form",
+      "start": 13.64,
+      "end": 13.88,
+      "probability": 0.9973326921463013
+    },
+    {
+      "text": "different",
+      "start": 13.88,
+      "end": 14.18,
+      "probability": 0.9990664124488831
+    },
+    {
+      "text": "combinations",
+      "start": 14.18,
+      "end": 14.74,
+      "probability": 0.9989750385284424
+    },
+    {
+      "text": "around",
+      "start": 14.74,
+      "end": 15.08,
+      "probability": 0.99874347448349
+    },
+    {
+      "text": "the",
+      "start": 15.08,
+      "end": 15.28,
+      "probability": 0.9509825110435486
+    },
+    {
+      "text": "red",
+      "start": 15.28,
+      "end": 15.44,
+      "probability": 0.9760733842849731
+    },
+    {
+      "text": "and",
+      "start": 15.44,
+      "end": 15.54,
+      "probability": 0.9816470742225647
+    },
+    {
+      "text": "blue",
+      "start": 15.54,
+      "end": 15.7,
+      "probability": 0.9938457608222961
+    },
+    {
+      "text": "center.",
+      "start": 15.7,
+      "end": 16.0,
+      "probability": 0.937179684638977
+    },
+    {
+      "text": "Once",
+      "start": 16.6,
+      "end": 16.8,
+      "probability": 0.9962185025215149
+    },
+    {
+      "text": "you",
+      "start": 16.8,
+      "end": 16.94,
+      "probability": 0.9988735318183899
+    },
+    {
+      "text": "notice",
+      "start": 16.94,
+      "end": 17.14,
+      "probability": 0.9941269159317017
+    },
+    {
+      "text": "that,",
+      "start": 17.14,
+      "end": 17.4,
+      "probability": 0.9993923902511597
+    },
+    {
+      "text": "the",
+      "start": 17.86,
+      "end": 17.96,
+      "probability": 0.9928264617919922
+    },
+    {
+      "text": "corners",
+      "start": 17.96,
+      "end": 18.22,
+      "probability": 0.5299800038337708
+    },
+    {
+      "text": "stop",
+      "start": 18.22,
+      "end": 18.54,
+      "probability": 0.9967042803764343
+    },
+    {
+      "text": "looking",
+      "start": 18.54,
+      "end": 18.82,
+      "probability": 0.9985198378562927
+    },
+    {
+      "text": "like",
+      "start": 18.82,
+      "end": 19.02,
+      "probability": 0.9989964365959167
+    },
+    {
+      "text": "random",
+      "start": 19.02,
+      "end": 19.34,
+      "probability": 0.9903883337974548
+    },
+    {
+      "text": "decoration.",
+      "start": 19.34,
+      "end": 19.88,
+      "probability": 0.9861302971839905
+    },
+    {
+      "text": "The",
+      "start": 20.48,
+      "end": 20.68,
+      "probability": 0.996131420135498
+    },
+    {
+      "text": "details",
+      "start": 20.68,
+      "end": 21.02,
+      "probability": 0.9984525442123413
+    },
+    {
+      "text": "carry",
+      "start": 21.02,
+      "end": 21.36,
+      "probability": 0.9977169036865234
+    },
+    {
+      "text": "the",
+      "start": 21.36,
+      "end": 21.54,
+      "probability": 0.9994683861732483
+    },
+    {
+      "text": "answer.",
+      "start": 21.54,
+      "end": 21.78,
+      "probability": 0.9985558390617371
+    },
+    {
+      "text": "Look",
+      "start": 22.36,
+      "end": 22.48,
+      "probability": 0.9916690587997437
+    },
+    {
+      "text": "back.",
+      "start": 22.48,
+      "end": 22.7,
+      "probability": 0.9900760054588318
+    },
+    {
+      "text": "Which",
+      "start": 23.24,
+      "end": 23.4,
+      "probability": 0.990436851978302
+    },
+    {
+      "text": "corner",
+      "start": 23.4,
+      "end": 23.68,
+      "probability": 0.9971932768821716
+    },
+    {
+      "text": "has",
+      "start": 23.68,
+      "end": 23.9,
+      "probability": 0.9990721940994263
+    },
+    {
+      "text": "three",
+      "start": 23.9,
+      "end": 24.18,
+      "probability": 0.9266420602798462
+    },
+    {
+      "text": "solid",
+      "start": 24.18,
+      "end": 24.5,
+      "probability": 0.9980810880661011
+    },
+    {
+      "text": "lines?",
+      "start": 24.5,
+      "end": 24.86,
+      "probability": 0.9975542426109314
+    }
+  ],
+  "captions": [
+    {
+      "text": "Those",
+      "startMs": 0.0,
+      "endMs": 480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " bars",
+      "startMs": 480.0,
+      "endMs": 800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " are",
+      "startMs": 800.0,
+      "endMs": 1080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 1080.0,
+      "endMs": 1180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " code.",
+      "startMs": 1180.0,
+      "endMs": 2020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " South",
+      "startMs": 2020.0,
+      "endMs": 2280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Korea’s",
+      "startMs": 2280.0,
+      "endMs": 2700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " flag",
+      "startMs": 2700.0,
+      "endMs": 2920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " has",
+      "startMs": 2920.0,
+      "endMs": 3180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " four",
+      "startMs": 3180.0,
+      "endMs": 3420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " groups",
+      "startMs": 3420.0,
+      "endMs": 3720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 3720.0,
+      "endMs": 3880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " black",
+      "startMs": 3880.0,
+      "endMs": 4100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " bars.",
+      "startMs": 4100.0,
+      "endMs": 4940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Are",
+      "startMs": 4940.0,
+      "endMs": 5080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " they",
+      "startMs": 5080.0,
+      "endMs": 5220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " all",
+      "startMs": 5220.0,
+      "endMs": 5360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 5360.0,
+      "endMs": 5480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " same",
+      "startMs": 5480.0,
+      "endMs": 5660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pattern?",
+      "startMs": 5660.0,
+      "endMs": 6660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " No.",
+      "startMs": 6660.0,
+      "endMs": 7340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Each",
+      "startMs": 7340.0,
+      "endMs": 7560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " trigram",
+      "startMs": 7560.0,
+      "endMs": 7980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 7980.0,
+      "endMs": 8180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " different.",
+      "startMs": 8180.0,
+      "endMs": 9100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " They",
+      "startMs": 9100.0,
+      "endMs": 9220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " represent",
+      "startMs": 9220.0,
+      "endMs": 9580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " heaven,",
+      "startMs": 9580.0,
+      "endMs": 10300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " earth,",
+      "startMs": 10300.0,
+      "endMs": 10900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " water",
+      "startMs": 10900.0,
+      "endMs": 11440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 11440.0,
+      "endMs": 11520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " fire.",
+      "startMs": 11520.0,
+      "endMs": 12440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 12440.0,
+      "endMs": 12540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " solid",
+      "startMs": 12540.0,
+      "endMs": 12860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 12860.0,
+      "endMs": 13020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " broken",
+      "startMs": 13020.0,
+      "endMs": 13220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " lines",
+      "startMs": 13220.0,
+      "endMs": 13640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " form",
+      "startMs": 13640.0,
+      "endMs": 13880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " different",
+      "startMs": 13880.0,
+      "endMs": 14180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " combinations",
+      "startMs": 14180.0,
+      "endMs": 14740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " around",
+      "startMs": 14740.0,
+      "endMs": 15080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 15080.0,
+      "endMs": 15280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " red-and-blue",
+      "startMs": 15280.0,
+      "endMs": 15640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " centre.",
+      "startMs": 15640.0,
+      "endMs": 16600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Once",
+      "startMs": 16600.0,
+      "endMs": 16800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 16800.0,
+      "endMs": 16940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " notice",
+      "startMs": 16940.0,
+      "endMs": 17140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " that,",
+      "startMs": 17140.0,
+      "endMs": 17860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 17860.0,
+      "endMs": 17960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " corners",
+      "startMs": 17960.0,
+      "endMs": 18220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " stop",
+      "startMs": 18220.0,
+      "endMs": 18540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " looking",
+      "startMs": 18540.0,
+      "endMs": 18820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " like",
+      "startMs": 18820.0,
+      "endMs": 19020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " random",
+      "startMs": 19020.0,
+      "endMs": 19340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " decoration.",
+      "startMs": 19340.0,
+      "endMs": 20480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 20480.0,
+      "endMs": 20680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " details",
+      "startMs": 20680.0,
+      "endMs": 21020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " carry",
+      "startMs": 21020.0,
+      "endMs": 21360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 21360.0,
+      "endMs": 21540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " answer.",
+      "startMs": 21540.0,
+      "endMs": 22360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Look",
+      "startMs": 22360.0,
+      "endMs": 22480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " back:",
+      "startMs": 22480.0,
+      "endMs": 23240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " which",
+      "startMs": 23240.0,
+      "endMs": 23400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " corner",
+      "startMs": 23400.0,
+      "endMs": 23680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " has",
+      "startMs": 23680.0,
+      "endMs": 23900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " three",
+      "startMs": 23900.0,
+      "endMs": 24180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " solid",
+      "startMs": 24180.0,
+      "endMs": 24500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " lines?",
+      "startMs": 24500.0,
+      "endMs": 25009.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 25.1,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

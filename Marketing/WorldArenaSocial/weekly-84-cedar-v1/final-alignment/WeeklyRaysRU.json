@@ -1,0 +1,603 @@
+{
+  "id": "WeeklyRaysRU",
+  "source_text": "Следи за цветными лучами. Пять полос расходятся из угла. Это логотип или настоящий флаг? Настоящий. Это Сейшельские Острова. Синий, жёлтый, красный, белый и зелёный расходятся веером от нижнего угла у древка. Страну помогает узнать не только палитра, но и направление полос. Теперь нарисуешь по памяти?",
+  "transcript": "Следи за цветными лучами. Пять полос расходятся из угла. Это логотип или настоящий флаг? Настоящий. Это сейшельские острова. Синий, желтый, красный, белый и зеленый расходятся в веером от нижнего угла у Древка. Страну помогает узнать не только палитра, но и направление полос. Теперь нарисуешь по памяти.",
+  "word_similarity": 0.989,
+  "recognized_words": [
+    {
+      "text": "Следи",
+      "start": 0.0,
+      "end": 0.56,
+      "probability": 0.7027169317007065
+    },
+    {
+      "text": "за",
+      "start": 0.56,
+      "end": 0.9,
+      "probability": 0.9953970313072205
+    },
+    {
+      "text": "цветными",
+      "start": 0.9,
+      "end": 1.46,
+      "probability": 0.9922532737255096
+    },
+    {
+      "text": "лучами.",
+      "start": 1.46,
+      "end": 1.98,
+      "probability": 0.980316549539566
+    },
+    {
+      "text": "Пять",
+      "start": 2.42,
+      "end": 2.62,
+      "probability": 0.5756750181317329
+    },
+    {
+      "text": "полос",
+      "start": 2.62,
+      "end": 3.06,
+      "probability": 0.9822225272655487
+    },
+    {
+      "text": "расходятся",
+      "start": 3.06,
+      "end": 3.84,
+      "probability": 0.9820976853370667
+    },
+    {
+      "text": "из",
+      "start": 3.84,
+      "end": 3.98,
+      "probability": 0.9978876709938049
+    },
+    {
+      "text": "угла.",
+      "start": 3.98,
+      "end": 4.28,
+      "probability": 0.9887304306030273
+    },
+    {
+      "text": "Это",
+      "start": 4.8,
+      "end": 5.1,
+      "probability": 0.9582563638687134
+    },
+    {
+      "text": "логотип",
+      "start": 5.1,
+      "end": 5.72,
+      "probability": 0.9854706972837448
+    },
+    {
+      "text": "или",
+      "start": 5.72,
+      "end": 6.04,
+      "probability": 0.8926613330841064
+    },
+    {
+      "text": "настоящий",
+      "start": 6.04,
+      "end": 6.72,
+      "probability": 0.9924527704715729
+    },
+    {
+      "text": "флаг?",
+      "start": 6.72,
+      "end": 6.98,
+      "probability": 0.9041473269462585
+    },
+    {
+      "text": "Настоящий.",
+      "start": 7.64,
+      "end": 8.36,
+      "probability": 0.9532460272312164
+    },
+    {
+      "text": "Это",
+      "start": 8.74,
+      "end": 9.1,
+      "probability": 0.9780527949333191
+    },
+    {
+      "text": "сейшельские",
+      "start": 9.1,
+      "end": 9.8,
+      "probability": 0.8198159694671631
+    },
+    {
+      "text": "острова.",
+      "start": 9.8,
+      "end": 10.26,
+      "probability": 0.9929499328136444
+    },
+    {
+      "text": "Синий,",
+      "start": 10.92,
+      "end": 11.32,
+      "probability": 0.9436917106310526
+    },
+    {
+      "text": "желтый,",
+      "start": 11.62,
+      "end": 12.04,
+      "probability": 0.8993968963623047
+    },
+    {
+      "text": "красный,",
+      "start": 12.2,
+      "end": 12.66,
+      "probability": 0.9984143972396851
+    },
+    {
+      "text": "белый",
+      "start": 12.9,
+      "end": 13.24,
+      "probability": 0.9964610040187836
+    },
+    {
+      "text": "и",
+      "start": 13.24,
+      "end": 13.4,
+      "probability": 0.9267433285713196
+    },
+    {
+      "text": "зеленый",
+      "start": 13.4,
+      "end": 14.06,
+      "probability": 0.9837254087130228
+    },
+    {
+      "text": "расходятся",
+      "start": 14.06,
+      "end": 14.84,
+      "probability": 0.9681004484494528
+    },
+    {
+      "text": "в",
+      "start": 14.84,
+      "end": 15.0,
+      "probability": 0.7891480326652527
+    },
+    {
+      "text": "веером",
+      "start": 15.0,
+      "end": 15.26,
+      "probability": 0.5714828843871752
+    },
+    {
+      "text": "от",
+      "start": 15.26,
+      "end": 15.56,
+      "probability": 0.9923641681671143
+    },
+    {
+      "text": "нижнего",
+      "start": 15.56,
+      "end": 16.0,
+      "probability": 0.9784954786300659
+    },
+    {
+      "text": "угла",
+      "start": 16.0,
+      "end": 16.38,
+      "probability": 0.996925950050354
+    },
+    {
+      "text": "у",
+      "start": 16.38,
+      "end": 16.54,
+      "probability": 0.8340101838111877
+    },
+    {
+      "text": "Древка.",
+      "start": 16.54,
+      "end": 16.96,
+      "probability": 0.7555396457513174
+    },
+    {
+      "text": "Страну",
+      "start": 17.5,
+      "end": 17.98,
+      "probability": 0.9429934024810791
+    },
+    {
+      "text": "помогает",
+      "start": 17.98,
+      "end": 18.46,
+      "probability": 0.9802323281764984
+    },
+    {
+      "text": "узнать",
+      "start": 18.46,
+      "end": 18.82,
+      "probability": 0.9775830209255219
+    },
+    {
+      "text": "не",
+      "start": 18.82,
+      "end": 18.94,
+      "probability": 0.9969078898429871
+    },
+    {
+      "text": "только",
+      "start": 18.94,
+      "end": 19.2,
+      "probability": 0.998557984828949
+    },
+    {
+      "text": "палитра,",
+      "start": 19.2,
+      "end": 19.78,
+      "probability": 0.8992972373962402
+    },
+    {
+      "text": "но",
+      "start": 20.08,
+      "end": 20.28,
+      "probability": 0.995498538017273
+    },
+    {
+      "text": "и",
+      "start": 20.28,
+      "end": 20.38,
+      "probability": 0.9984159469604492
+    },
+    {
+      "text": "направление",
+      "start": 20.38,
+      "end": 20.94,
+      "probability": 0.9467118382453918
+    },
+    {
+      "text": "полос.",
+      "start": 20.94,
+      "end": 21.44,
+      "probability": 0.9969156086444855
+    },
+    {
+      "text": "Теперь",
+      "start": 21.88,
+      "end": 22.16,
+      "probability": 0.9931435585021973
+    },
+    {
+      "text": "нарисуешь",
+      "start": 22.16,
+      "end": 22.8,
+      "probability": 0.9751467704772949
+    },
+    {
+      "text": "по",
+      "start": 22.8,
+      "end": 22.94,
+      "probability": 0.9941708445549011
+    },
+    {
+      "text": "памяти.",
+      "start": 22.94,
+      "end": 23.32,
+      "probability": 0.9922035336494446
+    }
+  ],
+  "captions": [
+    {
+      "text": "Следи",
+      "startMs": 0.0,
+      "endMs": 560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " за",
+      "startMs": 560.0,
+      "endMs": 900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " цветными",
+      "startMs": 900.0,
+      "endMs": 1460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " лучами.",
+      "startMs": 1460.0,
+      "endMs": 2420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Пять",
+      "startMs": 2420.0,
+      "endMs": 2620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " полос",
+      "startMs": 2620.0,
+      "endMs": 3060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " расходятся",
+      "startMs": 3060.0,
+      "endMs": 3840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " из",
+      "startMs": 3840.0,
+      "endMs": 3980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " угла.",
+      "startMs": 3980.0,
+      "endMs": 4800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Это",
+      "startMs": 4800.0,
+      "endMs": 5100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " логотип",
+      "startMs": 5100.0,
+      "endMs": 5720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " или",
+      "startMs": 5720.0,
+      "endMs": 6040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " настоящий",
+      "startMs": 6040.0,
+      "endMs": 6720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " флаг?",
+      "startMs": 6720.0,
+      "endMs": 7640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Настоящий.",
+      "startMs": 7640.0,
+      "endMs": 8740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Это",
+      "startMs": 8740.0,
+      "endMs": 9100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Сейшельские",
+      "startMs": 9100.0,
+      "endMs": 9800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Острова.",
+      "startMs": 9800.0,
+      "endMs": 10920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Синий,",
+      "startMs": 10920.0,
+      "endMs": 11620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " жёлтый,",
+      "startMs": 11620.0,
+      "endMs": 12200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " красный,",
+      "startMs": 12200.0,
+      "endMs": 12900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " белый",
+      "startMs": 12900.0,
+      "endMs": 13240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 13240.0,
+      "endMs": 13400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " зелёный",
+      "startMs": 13400.0,
+      "endMs": 14060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " расходятся",
+      "startMs": 14060.0,
+      "endMs": 15000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " веером",
+      "startMs": 15000.0,
+      "endMs": 15260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " от",
+      "startMs": 15260.0,
+      "endMs": 15560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " нижнего",
+      "startMs": 15560.0,
+      "endMs": 16000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " угла",
+      "startMs": 16000.0,
+      "endMs": 16379.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " у",
+      "startMs": 16379.999999999998,
+      "endMs": 16540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " древка.",
+      "startMs": 16540.0,
+      "endMs": 17500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Страну",
+      "startMs": 17500.0,
+      "endMs": 17980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " помогает",
+      "startMs": 17980.0,
+      "endMs": 18460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " узнать",
+      "startMs": 18460.0,
+      "endMs": 18820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 18820.0,
+      "endMs": 18940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " только",
+      "startMs": 18940.0,
+      "endMs": 19200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " палитра,",
+      "startMs": 19200.0,
+      "endMs": 20080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " но",
+      "startMs": 20080.0,
+      "endMs": 20280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 20280.0,
+      "endMs": 20380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " направление",
+      "startMs": 20380.0,
+      "endMs": 20940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " полос.",
+      "startMs": 20940.0,
+      "endMs": 21880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Теперь",
+      "startMs": 21880.0,
+      "endMs": 22160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " нарисуешь",
+      "startMs": 22160.0,
+      "endMs": 22800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " по",
+      "startMs": 22800.0,
+      "endMs": 22940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " памяти?",
+      "startMs": 22940.0,
+      "endMs": 23550.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 23.55,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

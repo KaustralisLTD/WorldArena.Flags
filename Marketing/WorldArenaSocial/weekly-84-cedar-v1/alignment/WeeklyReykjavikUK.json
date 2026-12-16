@@ -1,0 +1,606 @@
+{
+  "id": "WeeklyReykjavikUK",
+  "source_text": "Хто переможе на півночі? Осло, Гельсінкі чи Рейк’явік: яка столиця північніше? Рейк’явік, столиця Ісландії. Він розташований приблизно на шістдесят четвертому градусі північної широти. Це найпівнічніша столиця суверенної держави. Адміністративні центри окремих територій — інша категорія. Тут вирішує широта, а не кількість снігу на фотографіях. Ти обрав місто на материку?",
+  "transcript": "Хто переможе на півночі? Осло, Гельсімкі чи Рейкєвік, яка столиця північніше? Рейкєвік, столиця Ісландії. Він розташований приблизно на 64 -му градусі північної Широти. Це найпівнічніша столиця Суверенної Держави. Адміністративні центри окремих територій інша категорія. Тут вирішує Широта, а не кількість снігу на фотографіях.",
+  "word_similarity": 0.835,
+  "recognized_words": [
+    {
+      "text": "Хто",
+      "start": 0.0,
+      "end": 0.34,
+      "probability": 0.7676528990268707
+    },
+    {
+      "text": "переможе",
+      "start": 0.34,
+      "end": 1.18,
+      "probability": 0.9852686822414398
+    },
+    {
+      "text": "на",
+      "start": 1.18,
+      "end": 1.4,
+      "probability": 0.9816059470176697
+    },
+    {
+      "text": "півночі?",
+      "start": 1.4,
+      "end": 2.08,
+      "probability": 0.9022385835647583
+    },
+    {
+      "text": "Осло,",
+      "start": 2.66,
+      "end": 3.14,
+      "probability": 0.6987830599149069
+    },
+    {
+      "text": "Гельсімкі",
+      "start": 3.56,
+      "end": 4.18,
+      "probability": 0.7673769295215607
+    },
+    {
+      "text": "чи",
+      "start": 4.18,
+      "end": 4.74,
+      "probability": 0.768425703048706
+    },
+    {
+      "text": "Рейкєвік,",
+      "start": 4.74,
+      "end": 5.52,
+      "probability": 0.8060467938582102
+    },
+    {
+      "text": "яка",
+      "start": 5.98,
+      "end": 6.28,
+      "probability": 0.9775349795818329
+    },
+    {
+      "text": "столиця",
+      "start": 6.28,
+      "end": 6.8,
+      "probability": 0.9154284000396729
+    },
+    {
+      "text": "північніше?",
+      "start": 6.8,
+      "end": 7.54,
+      "probability": 0.9445584118366241
+    },
+    {
+      "text": "Рейкєвік,",
+      "start": 8.1,
+      "end": 8.76,
+      "probability": 0.9937114715576172
+    },
+    {
+      "text": "столиця",
+      "start": 9.08,
+      "end": 9.68,
+      "probability": 0.9786373178164164
+    },
+    {
+      "text": "Ісландії.",
+      "start": 9.68,
+      "end": 10.28,
+      "probability": 0.8501661419868469
+    },
+    {
+      "text": "Він",
+      "start": 10.82,
+      "end": 11.08,
+      "probability": 0.9926429390907288
+    },
+    {
+      "text": "розташований",
+      "start": 11.08,
+      "end": 11.84,
+      "probability": 0.9715100526809692
+    },
+    {
+      "text": "приблизно",
+      "start": 11.84,
+      "end": 12.52,
+      "probability": 0.995775043964386
+    },
+    {
+      "text": "на",
+      "start": 12.52,
+      "end": 12.9,
+      "probability": 0.9909063577651978
+    },
+    {
+      "text": "64",
+      "start": 12.9,
+      "end": 13.4,
+      "probability": 0.9120891690254211
+    },
+    {
+      "text": "-му",
+      "start": 13.4,
+      "end": 14.14,
+      "probability": 0.7367048263549805
+    },
+    {
+      "text": "градусі",
+      "start": 14.14,
+      "end": 14.7,
+      "probability": 0.9958407680193583
+    },
+    {
+      "text": "північної",
+      "start": 14.7,
+      "end": 15.58,
+      "probability": 0.9437440037727356
+    },
+    {
+      "text": "Широти.",
+      "start": 15.58,
+      "end": 16.02,
+      "probability": 0.8008101582527161
+    },
+    {
+      "text": "Це",
+      "start": 16.56,
+      "end": 16.86,
+      "probability": 0.9817008376121521
+    },
+    {
+      "text": "найпівнічніша",
+      "start": 16.86,
+      "end": 18.1,
+      "probability": 0.9712382810456412
+    },
+    {
+      "text": "столиця",
+      "start": 18.1,
+      "end": 18.66,
+      "probability": 0.9719857374827067
+    },
+    {
+      "text": "Суверенної",
+      "start": 18.66,
+      "end": 19.54,
+      "probability": 0.8294797539710999
+    },
+    {
+      "text": "Держави.",
+      "start": 19.54,
+      "end": 20.0,
+      "probability": 0.9201434254646301
+    },
+    {
+      "text": "Адміністративні",
+      "start": 20.72,
+      "end": 21.6,
+      "probability": 0.957148365676403
+    },
+    {
+      "text": "центри",
+      "start": 21.6,
+      "end": 22.04,
+      "probability": 0.7833058536052704
+    },
+    {
+      "text": "окремих",
+      "start": 22.04,
+      "end": 22.54,
+      "probability": 0.9900304277737936
+    },
+    {
+      "text": "територій",
+      "start": 22.54,
+      "end": 23.18,
+      "probability": 0.9837214946746826
+    },
+    {
+      "text": "інша",
+      "start": 23.6,
+      "end": 23.86,
+      "probability": 0.9906441867351532
+    },
+    {
+      "text": "категорія.",
+      "start": 23.86,
+      "end": 24.44,
+      "probability": 0.9837401062250137
+    },
+    {
+      "text": "Тут",
+      "start": 24.9,
+      "end": 25.22,
+      "probability": 0.9890039563179016
+    },
+    {
+      "text": "вирішує",
+      "start": 25.22,
+      "end": 25.98,
+      "probability": 0.9909644573926926
+    },
+    {
+      "text": "Широта,",
+      "start": 25.98,
+      "end": 26.44,
+      "probability": 0.9817667206128439
+    },
+    {
+      "text": "а",
+      "start": 26.94,
+      "end": 27.04,
+      "probability": 0.9894129633903503
+    },
+    {
+      "text": "не",
+      "start": 27.04,
+      "end": 27.14,
+      "probability": 0.9948103427886963
+    },
+    {
+      "text": "кількість",
+      "start": 27.14,
+      "end": 27.62,
+      "probability": 0.9794873297214508
+    },
+    {
+      "text": "снігу",
+      "start": 27.62,
+      "end": 28.02,
+      "probability": 0.7199185987313589
+    },
+    {
+      "text": "на",
+      "start": 28.02,
+      "end": 28.16,
+      "probability": 0.997480571269989
+    },
+    {
+      "text": "фотографіях.",
+      "start": 28.16,
+      "end": 28.78,
+      "probability": 0.9807310899098715
+    }
+  ],
+  "captions": [
+    {
+      "text": "Хто",
+      "startMs": 0.0,
+      "endMs": 340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " переможе",
+      "startMs": 340.0,
+      "endMs": 1180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 1180.0,
+      "endMs": 1400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " півночі?",
+      "startMs": 1400.0,
+      "endMs": 2660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Осло,",
+      "startMs": 2660.0,
+      "endMs": 3560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Гельсінкі",
+      "startMs": 3560.0,
+      "endMs": 4180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " чи",
+      "startMs": 4180.0,
+      "endMs": 4740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Рейк’явік:",
+      "startMs": 4740.0,
+      "endMs": 5980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " яка",
+      "startMs": 5980.0,
+      "endMs": 6280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столиця",
+      "startMs": 6280.0,
+      "endMs": 6800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " північніше?",
+      "startMs": 6800.0,
+      "endMs": 8100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Рейк’явік,",
+      "startMs": 8100.0,
+      "endMs": 9080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столиця",
+      "startMs": 9080.0,
+      "endMs": 9680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ісландії.",
+      "startMs": 9680.0,
+      "endMs": 10820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Він",
+      "startMs": 10820.0,
+      "endMs": 11080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " розташований",
+      "startMs": 11080.0,
+      "endMs": 11840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " приблизно",
+      "startMs": 11840.0,
+      "endMs": 12520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 12520.0,
+      "endMs": 12900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " шістдесят",
+      "startMs": 12900.0,
+      "endMs": 13520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " четвертому",
+      "startMs": 13520.0,
+      "endMs": 14140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " градусі",
+      "startMs": 14140.0,
+      "endMs": 14700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " північної",
+      "startMs": 14700.0,
+      "endMs": 15580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " широти.",
+      "startMs": 15580.0,
+      "endMs": 16560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Це",
+      "startMs": 16560.0,
+      "endMs": 16860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " найпівнічніша",
+      "startMs": 16860.0,
+      "endMs": 18100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столиця",
+      "startMs": 18100.0,
+      "endMs": 18660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " суверенної",
+      "startMs": 18660.0,
+      "endMs": 19540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " держави.",
+      "startMs": 19540.0,
+      "endMs": 20720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Адміністративні",
+      "startMs": 20720.0,
+      "endMs": 21600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " центри",
+      "startMs": 21600.0,
+      "endMs": 22040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " окремих",
+      "startMs": 22040.0,
+      "endMs": 22540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " територій",
+      "startMs": 22540.0,
+      "endMs": 23600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " інша",
+      "startMs": 23600.0,
+      "endMs": 23860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " категорія.",
+      "startMs": 23860.0,
+      "endMs": 24900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Тут",
+      "startMs": 24900.0,
+      "endMs": 25220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вирішує",
+      "startMs": 25220.0,
+      "endMs": 25980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " широта,",
+      "startMs": 25980.0,
+      "endMs": 26940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " а",
+      "startMs": 26940.0,
+      "endMs": 27040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 27040.0,
+      "endMs": 27140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " кількість",
+      "startMs": 27140.0,
+      "endMs": 27620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " снігу",
+      "startMs": 27620.0,
+      "endMs": 28020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 28020.0,
+      "endMs": 28160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " фотографіях.",
+      "startMs": 28160.0,
+      "endMs": 28333.333333333332,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ти",
+      "startMs": 28333.333333333332,
+      "endMs": 28506.666666666668,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " обрав",
+      "startMs": 28506.666666666668,
+      "endMs": 28680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " місто",
+      "startMs": 28680.0,
+      "endMs": 28853.333333333332,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 28853.333333333332,
+      "endMs": 29026.666666666668,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " материку?",
+      "startMs": 29026.666666666668,
+      "endMs": 28930.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 29.2,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

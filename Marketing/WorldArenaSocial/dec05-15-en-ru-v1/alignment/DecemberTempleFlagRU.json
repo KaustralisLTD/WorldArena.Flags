@@ -1,0 +1,601 @@
+{
+  "id": "DecemberTempleFlagRU",
+  "source_text": "Это настоящее здание. Белая фигура на флаге Камбоджи — не корона. Узнаешь, какой памятник она изображает? Ангкор-Ват. Ангкор-Ват нарисован на красной полосе между двумя синими. Башни храма — узнаваемая подсказка. Здесь силуэт здания помогает быстрее, чем запоминание цветов. Какое здание ты узнал бы так же?",
+  "transcript": "Это настоящее здание. Белая фигура на флаге Камбоджи не корона. Узнаешь, какой памятник она изображает? Анкор Ватт. Анкор Ватт нарисован на красной полосе между двумя синями. Башня храма узнаваемая подсказка. Здесь силуэт здания помогает быстрее, чем запоминание цветов. Какое здание ты узнал бы также? Редактор субтитров Н .Новикова",
+  "word_similarity": 0.813,
+  "recognized_words": [
+    {
+      "text": "Это",
+      "start": 0.0,
+      "end": 0.3,
+      "probability": 0.7222396731376648
+    },
+    {
+      "text": "настоящее",
+      "start": 0.3,
+      "end": 1.36,
+      "probability": 0.930131196975708
+    },
+    {
+      "text": "здание.",
+      "start": 1.36,
+      "end": 1.84,
+      "probability": 0.9876232147216797
+    },
+    {
+      "text": "Белая",
+      "start": 2.6,
+      "end": 2.94,
+      "probability": 0.9411017894744873
+    },
+    {
+      "text": "фигура",
+      "start": 2.94,
+      "end": 3.34,
+      "probability": 0.9948603908220927
+    },
+    {
+      "text": "на",
+      "start": 3.34,
+      "end": 3.48,
+      "probability": 0.989329993724823
+    },
+    {
+      "text": "флаге",
+      "start": 3.48,
+      "end": 3.82,
+      "probability": 0.985810379187266
+    },
+    {
+      "text": "Камбоджи",
+      "start": 3.82,
+      "end": 4.42,
+      "probability": 0.9178586999575297
+    },
+    {
+      "text": "не",
+      "start": 4.42,
+      "end": 4.78,
+      "probability": 0.33326810598373413
+    },
+    {
+      "text": "корона.",
+      "start": 4.78,
+      "end": 5.26,
+      "probability": 0.7373771369457245
+    },
+    {
+      "text": "Узнаешь,",
+      "start": 5.76,
+      "end": 6.36,
+      "probability": 0.9597718417644501
+    },
+    {
+      "text": "какой",
+      "start": 6.58,
+      "end": 6.76,
+      "probability": 0.9923684000968933
+    },
+    {
+      "text": "памятник",
+      "start": 6.76,
+      "end": 7.36,
+      "probability": 0.9928391377131144
+    },
+    {
+      "text": "она",
+      "start": 7.36,
+      "end": 7.56,
+      "probability": 0.995665967464447
+    },
+    {
+      "text": "изображает?",
+      "start": 7.56,
+      "end": 8.22,
+      "probability": 0.9962218801180521
+    },
+    {
+      "text": "Анкор",
+      "start": 8.76,
+      "end": 9.16,
+      "probability": 0.7487094899018606
+    },
+    {
+      "text": "Ватт.",
+      "start": 9.16,
+      "end": 9.58,
+      "probability": 0.40490909417470294
+    },
+    {
+      "text": "Анкор",
+      "start": 10.06,
+      "end": 10.56,
+      "probability": 0.9977134664853414
+    },
+    {
+      "text": "Ватт",
+      "start": 10.56,
+      "end": 11.12,
+      "probability": 0.9804655512173971
+    },
+    {
+      "text": "нарисован",
+      "start": 11.12,
+      "end": 11.64,
+      "probability": 0.9864335258801779
+    },
+    {
+      "text": "на",
+      "start": 11.64,
+      "end": 11.8,
+      "probability": 0.9990302324295044
+    },
+    {
+      "text": "красной",
+      "start": 11.8,
+      "end": 12.24,
+      "probability": 0.8904508352279663
+    },
+    {
+      "text": "полосе",
+      "start": 12.24,
+      "end": 12.74,
+      "probability": 0.9949319760004679
+    },
+    {
+      "text": "между",
+      "start": 12.74,
+      "end": 13.26,
+      "probability": 0.9832155108451843
+    },
+    {
+      "text": "двумя",
+      "start": 13.26,
+      "end": 13.7,
+      "probability": 0.9957283139228821
+    },
+    {
+      "text": "синями.",
+      "start": 13.7,
+      "end": 14.16,
+      "probability": 0.5124452114105225
+    },
+    {
+      "text": "Башня",
+      "start": 14.72,
+      "end": 15.22,
+      "probability": 0.91761181751887
+    },
+    {
+      "text": "храма",
+      "start": 15.22,
+      "end": 15.74,
+      "probability": 0.9063619176546732
+    },
+    {
+      "text": "узнаваемая",
+      "start": 16.04,
+      "end": 16.78,
+      "probability": 0.9744267702102661
+    },
+    {
+      "text": "подсказка.",
+      "start": 16.78,
+      "end": 17.42,
+      "probability": 0.992271825671196
+    },
+    {
+      "text": "Здесь",
+      "start": 18.04,
+      "end": 18.44,
+      "probability": 0.9955207109451294
+    },
+    {
+      "text": "силуэт",
+      "start": 18.44,
+      "end": 19.22,
+      "probability": 0.7868544658025106
+    },
+    {
+      "text": "здания",
+      "start": 19.22,
+      "end": 19.62,
+      "probability": 0.9423131346702576
+    },
+    {
+      "text": "помогает",
+      "start": 19.62,
+      "end": 20.4,
+      "probability": 0.9965648949146271
+    },
+    {
+      "text": "быстрее,",
+      "start": 20.4,
+      "end": 21.04,
+      "probability": 0.9965737760066986
+    },
+    {
+      "text": "чем",
+      "start": 21.14,
+      "end": 21.34,
+      "probability": 0.9994528889656067
+    },
+    {
+      "text": "запоминание",
+      "start": 21.34,
+      "end": 21.94,
+      "probability": 0.9254168421030045
+    },
+    {
+      "text": "цветов.",
+      "start": 21.94,
+      "end": 22.46,
+      "probability": 0.9948538243770599
+    },
+    {
+      "text": "Какое",
+      "start": 23.04,
+      "end": 23.42,
+      "probability": 0.9888808727264404
+    },
+    {
+      "text": "здание",
+      "start": 23.42,
+      "end": 23.84,
+      "probability": 0.997338205575943
+    },
+    {
+      "text": "ты",
+      "start": 23.84,
+      "end": 24.16,
+      "probability": 0.9631707072257996
+    },
+    {
+      "text": "узнал",
+      "start": 24.16,
+      "end": 24.5,
+      "probability": 0.9967104494571686
+    },
+    {
+      "text": "бы",
+      "start": 24.5,
+      "end": 24.66,
+      "probability": 0.9980564117431641
+    },
+    {
+      "text": "также?",
+      "start": 24.66,
+      "end": 24.92,
+      "probability": 0.6465187072753906
+    },
+    {
+      "text": "Редактор",
+      "start": 24.92,
+      "end": 24.92,
+      "probability": 0.5172890103422105
+    },
+    {
+      "text": "субтитров",
+      "start": 24.92,
+      "end": 25.04,
+      "probability": 0.9971810340881347
+    },
+    {
+      "text": "Н",
+      "start": 25.04,
+      "end": 25.06,
+      "probability": 0.1792149394750595
+    },
+    {
+      "text": ".Новикова",
+      "start": 25.06,
+      "end": 25.16,
+      "probability": 0.8192879319190979
+    }
+  ],
+  "captions": [
+    {
+      "text": "Это",
+      "startMs": 0.0,
+      "endMs": 300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " настоящее",
+      "startMs": 300.0,
+      "endMs": 1360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " здание.",
+      "startMs": 1360.0,
+      "endMs": 2600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Белая",
+      "startMs": 2600.0,
+      "endMs": 2940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " фигура",
+      "startMs": 2940.0,
+      "endMs": 3340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 3340.0,
+      "endMs": 3480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " флаге",
+      "startMs": 3480.0,
+      "endMs": 3820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Камбоджи",
+      "startMs": 3820.0,
+      "endMs": 4420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 4420.0,
+      "endMs": 4780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " корона.",
+      "startMs": 4780.0,
+      "endMs": 5760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Узнаешь,",
+      "startMs": 5760.0,
+      "endMs": 6580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " какой",
+      "startMs": 6580.0,
+      "endMs": 6760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " памятник",
+      "startMs": 6760.0,
+      "endMs": 7360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " она",
+      "startMs": 7360.0,
+      "endMs": 7560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " изображает?",
+      "startMs": 7560.0,
+      "endMs": 8760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ангкор-Ват.",
+      "startMs": 8760.0,
+      "endMs": 9940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ангкор-Ват",
+      "startMs": 9940.0,
+      "endMs": 11120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " нарисован",
+      "startMs": 11120.0,
+      "endMs": 11640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 11640.0,
+      "endMs": 11800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " красной",
+      "startMs": 11800.0,
+      "endMs": 12240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " полосе",
+      "startMs": 12240.0,
+      "endMs": 12740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " между",
+      "startMs": 12740.0,
+      "endMs": 13260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " двумя",
+      "startMs": 13260.0,
+      "endMs": 13700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " синими.",
+      "startMs": 13700.0,
+      "endMs": 14460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Башни",
+      "startMs": 14460.0,
+      "endMs": 15220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " храма",
+      "startMs": 15220.0,
+      "endMs": 16040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " узнаваемая",
+      "startMs": 16040.0,
+      "endMs": 16780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " подсказка.",
+      "startMs": 16780.0,
+      "endMs": 18040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Здесь",
+      "startMs": 18040.0,
+      "endMs": 18440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " силуэт",
+      "startMs": 18440.0,
+      "endMs": 19220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " здания",
+      "startMs": 19220.0,
+      "endMs": 19620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " помогает",
+      "startMs": 19620.0,
+      "endMs": 20400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " быстрее,",
+      "startMs": 20400.0,
+      "endMs": 21140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " чем",
+      "startMs": 21140.0,
+      "endMs": 21340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " запоминание",
+      "startMs": 21340.0,
+      "endMs": 21940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " цветов.",
+      "startMs": 21940.0,
+      "endMs": 23040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Какое",
+      "startMs": 23040.0,
+      "endMs": 23420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " здание",
+      "startMs": 23420.0,
+      "endMs": 23840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ты",
+      "startMs": 23840.0,
+      "endMs": 24160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " узнал",
+      "startMs": 24160.0,
+      "endMs": 24500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " бы",
+      "startMs": 24500.0,
+      "endMs": 24660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " так",
+      "startMs": 24660.0,
+      "endMs": 24910.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " же?",
+      "startMs": 24910.0,
+      "endMs": 25200.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 25.2,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

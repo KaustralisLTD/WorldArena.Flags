@@ -1,0 +1,805 @@
+{
+  "id": "DecemberVictoriaEN",
+  "source_text": "This lake has three neighbours. Kenya and Uganda touch Lake Victoria. Which third country completes the shoreline? Tanzania. The lake is shared by all three. Rwanda and Burundi belong to its wider drainage basin, but they do not have a shore on the lake itself. Shoreline and drainage basin are different maps answering different questions. Did you choose the basin instead?",
+  "transcript": "This lake has three neighbors. Kenya and Uganda touch Lake Victoria. Which third country completes the shoreline? Tanzania. The lake is shared by all three. Rwanda and Burundi belong to its wider drainage basin, but they do not have a shore on the lake itself. Shoreline and drainage basin are different maps answering different questions. Did you choose the basin instead?",
+  "word_similarity": 0.984,
+  "recognized_words": [
+    {
+      "text": "This",
+      "start": 0.0,
+      "end": 0.24,
+      "probability": 0.8771305084228516
+    },
+    {
+      "text": "lake",
+      "start": 0.24,
+      "end": 0.46,
+      "probability": 0.9522711634635925
+    },
+    {
+      "text": "has",
+      "start": 0.46,
+      "end": 0.7,
+      "probability": 0.9981239438056946
+    },
+    {
+      "text": "three",
+      "start": 0.7,
+      "end": 0.98,
+      "probability": 0.6254505515098572
+    },
+    {
+      "text": "neighbors.",
+      "start": 0.98,
+      "end": 1.32,
+      "probability": 0.8528451323509216
+    },
+    {
+      "text": "Kenya",
+      "start": 1.92,
+      "end": 2.3,
+      "probability": 0.9805713891983032
+    },
+    {
+      "text": "and",
+      "start": 2.3,
+      "end": 2.58,
+      "probability": 0.8989171981811523
+    },
+    {
+      "text": "Uganda",
+      "start": 2.58,
+      "end": 2.88,
+      "probability": 0.9961612224578857
+    },
+    {
+      "text": "touch",
+      "start": 2.88,
+      "end": 3.34,
+      "probability": 0.9049631357192993
+    },
+    {
+      "text": "Lake",
+      "start": 3.34,
+      "end": 3.58,
+      "probability": 0.9290425181388855
+    },
+    {
+      "text": "Victoria.",
+      "start": 3.58,
+      "end": 3.96,
+      "probability": 0.9961978793144226
+    },
+    {
+      "text": "Which",
+      "start": 4.68,
+      "end": 4.86,
+      "probability": 0.9829337000846863
+    },
+    {
+      "text": "third",
+      "start": 4.86,
+      "end": 5.12,
+      "probability": 0.9742693305015564
+    },
+    {
+      "text": "country",
+      "start": 5.12,
+      "end": 5.44,
+      "probability": 0.9970821738243103
+    },
+    {
+      "text": "completes",
+      "start": 5.44,
+      "end": 5.76,
+      "probability": 0.9975391626358032
+    },
+    {
+      "text": "the",
+      "start": 5.76,
+      "end": 5.98,
+      "probability": 0.994847297668457
+    },
+    {
+      "text": "shoreline?",
+      "start": 5.98,
+      "end": 6.34,
+      "probability": 0.9916110038757324
+    },
+    {
+      "text": "Tanzania.",
+      "start": 6.82,
+      "end": 7.3,
+      "probability": 0.9927865862846375
+    },
+    {
+      "text": "The",
+      "start": 8.06,
+      "end": 8.12,
+      "probability": 0.9925147891044617
+    },
+    {
+      "text": "lake",
+      "start": 8.12,
+      "end": 8.3,
+      "probability": 0.977546751499176
+    },
+    {
+      "text": "is",
+      "start": 8.3,
+      "end": 8.44,
+      "probability": 0.9991862177848816
+    },
+    {
+      "text": "shared",
+      "start": 8.44,
+      "end": 8.66,
+      "probability": 0.9971426129341125
+    },
+    {
+      "text": "by",
+      "start": 8.66,
+      "end": 8.84,
+      "probability": 0.9986565113067627
+    },
+    {
+      "text": "all",
+      "start": 8.84,
+      "end": 9.0,
+      "probability": 0.9982495903968811
+    },
+    {
+      "text": "three.",
+      "start": 9.0,
+      "end": 9.2,
+      "probability": 0.9902247786521912
+    },
+    {
+      "text": "Rwanda",
+      "start": 9.98,
+      "end": 10.44,
+      "probability": 0.9831710855166117
+    },
+    {
+      "text": "and",
+      "start": 10.44,
+      "end": 10.62,
+      "probability": 0.9944376945495605
+    },
+    {
+      "text": "Burundi",
+      "start": 10.62,
+      "end": 11.04,
+      "probability": 0.9575623273849487
+    },
+    {
+      "text": "belong",
+      "start": 11.04,
+      "end": 11.24,
+      "probability": 0.9918539524078369
+    },
+    {
+      "text": "to",
+      "start": 11.24,
+      "end": 11.5,
+      "probability": 0.9987863898277283
+    },
+    {
+      "text": "its",
+      "start": 11.5,
+      "end": 11.62,
+      "probability": 0.9823634624481201
+    },
+    {
+      "text": "wider",
+      "start": 11.62,
+      "end": 11.88,
+      "probability": 0.9955769777297974
+    },
+    {
+      "text": "drainage",
+      "start": 11.88,
+      "end": 12.24,
+      "probability": 0.9988840222358704
+    },
+    {
+      "text": "basin,",
+      "start": 12.24,
+      "end": 12.64,
+      "probability": 0.9987037181854248
+    },
+    {
+      "text": "but",
+      "start": 13.18,
+      "end": 13.26,
+      "probability": 0.9972562193870544
+    },
+    {
+      "text": "they",
+      "start": 13.26,
+      "end": 13.38,
+      "probability": 0.9965614676475525
+    },
+    {
+      "text": "do",
+      "start": 13.38,
+      "end": 13.48,
+      "probability": 0.9943603873252869
+    },
+    {
+      "text": "not",
+      "start": 13.48,
+      "end": 13.64,
+      "probability": 0.9986410737037659
+    },
+    {
+      "text": "have",
+      "start": 13.64,
+      "end": 13.84,
+      "probability": 0.9994688630104065
+    },
+    {
+      "text": "a",
+      "start": 13.84,
+      "end": 13.92,
+      "probability": 0.9629949927330017
+    },
+    {
+      "text": "shore",
+      "start": 13.92,
+      "end": 14.14,
+      "probability": 0.9962309002876282
+    },
+    {
+      "text": "on",
+      "start": 14.14,
+      "end": 14.34,
+      "probability": 0.9970303773880005
+    },
+    {
+      "text": "the",
+      "start": 14.34,
+      "end": 14.42,
+      "probability": 0.999352753162384
+    },
+    {
+      "text": "lake",
+      "start": 14.42,
+      "end": 14.58,
+      "probability": 0.996681272983551
+    },
+    {
+      "text": "itself.",
+      "start": 14.58,
+      "end": 14.84,
+      "probability": 0.9942219853401184
+    },
+    {
+      "text": "Shoreline",
+      "start": 15.76,
+      "end": 16.26,
+      "probability": 0.958213210105896
+    },
+    {
+      "text": "and",
+      "start": 16.26,
+      "end": 16.4,
+      "probability": 0.9967358708381653
+    },
+    {
+      "text": "drainage",
+      "start": 16.4,
+      "end": 16.64,
+      "probability": 0.9945623278617859
+    },
+    {
+      "text": "basin",
+      "start": 16.64,
+      "end": 17.04,
+      "probability": 0.9965789914131165
+    },
+    {
+      "text": "are",
+      "start": 17.04,
+      "end": 17.14,
+      "probability": 0.9969297051429749
+    },
+    {
+      "text": "different",
+      "start": 17.14,
+      "end": 17.42,
+      "probability": 0.998244047164917
+    },
+    {
+      "text": "maps",
+      "start": 17.42,
+      "end": 17.76,
+      "probability": 0.9988992214202881
+    },
+    {
+      "text": "answering",
+      "start": 17.76,
+      "end": 18.4,
+      "probability": 0.774373471736908
+    },
+    {
+      "text": "different",
+      "start": 18.4,
+      "end": 18.7,
+      "probability": 0.9988481998443604
+    },
+    {
+      "text": "questions.",
+      "start": 18.7,
+      "end": 19.12,
+      "probability": 0.9982379674911499
+    },
+    {
+      "text": "Did",
+      "start": 19.76,
+      "end": 19.86,
+      "probability": 0.9918498992919922
+    },
+    {
+      "text": "you",
+      "start": 19.86,
+      "end": 20.0,
+      "probability": 0.9993675351142883
+    },
+    {
+      "text": "choose",
+      "start": 20.0,
+      "end": 20.16,
+      "probability": 0.9855715036392212
+    },
+    {
+      "text": "the",
+      "start": 20.16,
+      "end": 20.28,
+      "probability": 0.9987367987632751
+    },
+    {
+      "text": "basin",
+      "start": 20.28,
+      "end": 20.54,
+      "probability": 0.9973823428153992
+    },
+    {
+      "text": "instead?",
+      "start": 20.54,
+      "end": 20.8,
+      "probability": 0.9916266202926636
+    }
+  ],
+  "captions": [
+    {
+      "text": "This",
+      "startMs": 0.0,
+      "endMs": 240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " lake",
+      "startMs": 240.0,
+      "endMs": 460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " has",
+      "startMs": 460.0,
+      "endMs": 700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " three",
+      "startMs": 700.0,
+      "endMs": 980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " neighbours.",
+      "startMs": 980.0,
+      "endMs": 1920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Kenya",
+      "startMs": 1920.0,
+      "endMs": 2300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 2300.0,
+      "endMs": 2580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Uganda",
+      "startMs": 2580.0,
+      "endMs": 2880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " touch",
+      "startMs": 2880.0,
+      "endMs": 3340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Lake",
+      "startMs": 3340.0,
+      "endMs": 3580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Victoria.",
+      "startMs": 3580.0,
+      "endMs": 4680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Which",
+      "startMs": 4680.0,
+      "endMs": 4860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " third",
+      "startMs": 4860.0,
+      "endMs": 5120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " country",
+      "startMs": 5120.0,
+      "endMs": 5440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " completes",
+      "startMs": 5440.0,
+      "endMs": 5760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 5760.0,
+      "endMs": 5980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " shoreline?",
+      "startMs": 5980.0,
+      "endMs": 6820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Tanzania.",
+      "startMs": 6820.0,
+      "endMs": 8060.000000000001,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 8060.000000000001,
+      "endMs": 8119.999999999999,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " lake",
+      "startMs": 8119.999999999999,
+      "endMs": 8300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 8300.0,
+      "endMs": 8440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " shared",
+      "startMs": 8440.0,
+      "endMs": 8660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " by",
+      "startMs": 8660.0,
+      "endMs": 8840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " all",
+      "startMs": 8840.0,
+      "endMs": 9000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " three.",
+      "startMs": 9000.0,
+      "endMs": 9980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Rwanda",
+      "startMs": 9980.0,
+      "endMs": 10440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 10440.0,
+      "endMs": 10620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Burundi",
+      "startMs": 10620.0,
+      "endMs": 11040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " belong",
+      "startMs": 11040.0,
+      "endMs": 11240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 11240.0,
+      "endMs": 11500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " its",
+      "startMs": 11500.0,
+      "endMs": 11620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " wider",
+      "startMs": 11620.0,
+      "endMs": 11880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " drainage",
+      "startMs": 11880.0,
+      "endMs": 12240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " basin,",
+      "startMs": 12240.0,
+      "endMs": 13180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " but",
+      "startMs": 13180.0,
+      "endMs": 13260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " they",
+      "startMs": 13260.0,
+      "endMs": 13380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " do",
+      "startMs": 13380.0,
+      "endMs": 13480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " not",
+      "startMs": 13480.0,
+      "endMs": 13640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " have",
+      "startMs": 13640.0,
+      "endMs": 13840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 13840.0,
+      "endMs": 13920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " shore",
+      "startMs": 13920.0,
+      "endMs": 14140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 14140.0,
+      "endMs": 14340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 14340.0,
+      "endMs": 14420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " lake",
+      "startMs": 14420.0,
+      "endMs": 14580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " itself.",
+      "startMs": 14580.0,
+      "endMs": 15760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Shoreline",
+      "startMs": 15760.0,
+      "endMs": 16260.000000000002,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 16260.000000000002,
+      "endMs": 16400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " drainage",
+      "startMs": 16400.0,
+      "endMs": 16640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " basin",
+      "startMs": 16640.0,
+      "endMs": 17040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " are",
+      "startMs": 17040.0,
+      "endMs": 17140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " different",
+      "startMs": 17140.0,
+      "endMs": 17420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " maps",
+      "startMs": 17420.0,
+      "endMs": 17760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " answering",
+      "startMs": 17760.0,
+      "endMs": 18400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " different",
+      "startMs": 18400.0,
+      "endMs": 18700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " questions.",
+      "startMs": 18700.0,
+      "endMs": 19760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Did",
+      "startMs": 19760.0,
+      "endMs": 19860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 19860.0,
+      "endMs": 20000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " choose",
+      "startMs": 20000.0,
+      "endMs": 20160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 20160.0,
+      "endMs": 20280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " basin",
+      "startMs": 20280.0,
+      "endMs": 20540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " instead?",
+      "startMs": 20540.0,
+      "endMs": 20950.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 21.2,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

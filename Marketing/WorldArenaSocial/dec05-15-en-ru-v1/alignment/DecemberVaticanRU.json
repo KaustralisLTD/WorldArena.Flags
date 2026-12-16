@@ -1,0 +1,662 @@
+{
+  "id": "DecemberVaticanRU",
+  "source_text": "Страна внутри города. Когда из Рима входишь в Ватикан, ты всё ещё в Италии? Границу легко не заметить. Ты входишь в отдельное государство. Ватикан окружён Римом, но остаётся отдельным государством. Граница города и граница страны — разные линии. Здесь целая страна помещается внутри городской застройки. Заметил бы такой переход без подсказки?",
+  "transcript": "Страна внутри города. Когда из Рима входишь в Ватикан, ты все еще в Италии? Границу легко не заметить. Ты входишь в отдельное государство. Ватикан окружен Римом, но остается отдельной территории. Граница города и граница страны разные линии. Здесь целая страна помещается внутри городской застройки. Заметил бы такой переход без подсказки.",
+  "word_similarity": 0.96,
+  "recognized_words": [
+    {
+      "text": "Страна",
+      "start": 0.0,
+      "end": 0.52,
+      "probability": 0.7422258605559667
+    },
+    {
+      "text": "внутри",
+      "start": 0.52,
+      "end": 0.72,
+      "probability": 0.9762064218521118
+    },
+    {
+      "text": "города.",
+      "start": 0.72,
+      "end": 1.28,
+      "probability": 0.9973022937774658
+    },
+    {
+      "text": "Когда",
+      "start": 2.48,
+      "end": 2.82,
+      "probability": 0.9591432213783264
+    },
+    {
+      "text": "из",
+      "start": 2.82,
+      "end": 3.08,
+      "probability": 0.9958323836326599
+    },
+    {
+      "text": "Рима",
+      "start": 3.08,
+      "end": 3.36,
+      "probability": 0.9636924068133036
+    },
+    {
+      "text": "входишь",
+      "start": 3.36,
+      "end": 3.74,
+      "probability": 0.8908329010009766
+    },
+    {
+      "text": "в",
+      "start": 3.74,
+      "end": 3.86,
+      "probability": 0.9887505173683167
+    },
+    {
+      "text": "Ватикан,",
+      "start": 3.86,
+      "end": 4.24,
+      "probability": 0.8137543201446533
+    },
+    {
+      "text": "ты",
+      "start": 4.56,
+      "end": 4.64,
+      "probability": 0.9746519327163696
+    },
+    {
+      "text": "все",
+      "start": 4.64,
+      "end": 4.92,
+      "probability": 0.4400354027748108
+    },
+    {
+      "text": "еще",
+      "start": 4.92,
+      "end": 5.14,
+      "probability": 0.939887523651123
+    },
+    {
+      "text": "в",
+      "start": 5.14,
+      "end": 5.28,
+      "probability": 0.9963296055793762
+    },
+    {
+      "text": "Италии?",
+      "start": 5.28,
+      "end": 5.76,
+      "probability": 0.9932862967252731
+    },
+    {
+      "text": "Границу",
+      "start": 6.2,
+      "end": 6.74,
+      "probability": 0.9547977894544601
+    },
+    {
+      "text": "легко",
+      "start": 6.74,
+      "end": 6.98,
+      "probability": 0.9969052672386169
+    },
+    {
+      "text": "не",
+      "start": 6.98,
+      "end": 7.22,
+      "probability": 0.9880236387252808
+    },
+    {
+      "text": "заметить.",
+      "start": 7.22,
+      "end": 7.7,
+      "probability": 0.9954727590084076
+    },
+    {
+      "text": "Ты",
+      "start": 8.22,
+      "end": 8.44,
+      "probability": 0.9848988652229309
+    },
+    {
+      "text": "входишь",
+      "start": 8.44,
+      "end": 8.86,
+      "probability": 0.987774133682251
+    },
+    {
+      "text": "в",
+      "start": 8.86,
+      "end": 9.0,
+      "probability": 0.9993484616279602
+    },
+    {
+      "text": "отдельное",
+      "start": 9.0,
+      "end": 9.5,
+      "probability": 0.9924070537090302
+    },
+    {
+      "text": "государство.",
+      "start": 9.5,
+      "end": 10.16,
+      "probability": 0.9981536865234375
+    },
+    {
+      "text": "Ватикан",
+      "start": 10.78,
+      "end": 11.28,
+      "probability": 0.9927370101213455
+    },
+    {
+      "text": "окружен",
+      "start": 11.28,
+      "end": 11.84,
+      "probability": 0.953693687915802
+    },
+    {
+      "text": "Римом,",
+      "start": 11.84,
+      "end": 12.24,
+      "probability": 0.9068482518196106
+    },
+    {
+      "text": "но",
+      "start": 12.5,
+      "end": 12.68,
+      "probability": 0.9964085221290588
+    },
+    {
+      "text": "остается",
+      "start": 12.68,
+      "end": 13.16,
+      "probability": 0.8337853252887726
+    },
+    {
+      "text": "отдельной",
+      "start": 13.16,
+      "end": 13.88,
+      "probability": 0.9936899840831757
+    },
+    {
+      "text": "территории.",
+      "start": 13.88,
+      "end": 14.46,
+      "probability": 0.8801490366458893
+    },
+    {
+      "text": "Граница",
+      "start": 15.08,
+      "end": 15.6,
+      "probability": 0.9900470077991486
+    },
+    {
+      "text": "города",
+      "start": 15.6,
+      "end": 15.98,
+      "probability": 0.9985804557800293
+    },
+    {
+      "text": "и",
+      "start": 15.98,
+      "end": 16.42,
+      "probability": 0.9190278649330139
+    },
+    {
+      "text": "граница",
+      "start": 16.42,
+      "end": 16.84,
+      "probability": 0.9000430305798849
+    },
+    {
+      "text": "страны",
+      "start": 16.84,
+      "end": 17.34,
+      "probability": 0.9979932606220245
+    },
+    {
+      "text": "разные",
+      "start": 17.34,
+      "end": 17.82,
+      "probability": 0.45249006152153015
+    },
+    {
+      "text": "линии.",
+      "start": 17.82,
+      "end": 18.42,
+      "probability": 0.992460290590922
+    },
+    {
+      "text": "Здесь",
+      "start": 18.88,
+      "end": 19.22,
+      "probability": 0.9975812435150146
+    },
+    {
+      "text": "целая",
+      "start": 19.22,
+      "end": 19.68,
+      "probability": 0.9934653043746948
+    },
+    {
+      "text": "страна",
+      "start": 19.68,
+      "end": 20.22,
+      "probability": 0.9927131235599518
+    },
+    {
+      "text": "помещается",
+      "start": 20.22,
+      "end": 20.94,
+      "probability": 0.9959176381429037
+    },
+    {
+      "text": "внутри",
+      "start": 20.94,
+      "end": 21.22,
+      "probability": 0.9932704567909241
+    },
+    {
+      "text": "городской",
+      "start": 21.22,
+      "end": 21.8,
+      "probability": 0.998893678188324
+    },
+    {
+      "text": "застройки.",
+      "start": 21.8,
+      "end": 22.4,
+      "probability": 0.9915656844774882
+    },
+    {
+      "text": "Заметил",
+      "start": 22.98,
+      "end": 23.58,
+      "probability": 0.9854540526866913
+    },
+    {
+      "text": "бы",
+      "start": 23.58,
+      "end": 23.7,
+      "probability": 0.9986510872840881
+    },
+    {
+      "text": "такой",
+      "start": 23.7,
+      "end": 23.92,
+      "probability": 0.9979740977287292
+    },
+    {
+      "text": "переход",
+      "start": 23.92,
+      "end": 24.38,
+      "probability": 0.9958006739616394
+    },
+    {
+      "text": "без",
+      "start": 24.38,
+      "end": 24.76,
+      "probability": 0.9811444878578186
+    },
+    {
+      "text": "подсказки.",
+      "start": 24.76,
+      "end": 25.42,
+      "probability": 0.9908795058727264
+    }
+  ],
+  "captions": [
+    {
+      "text": "Страна",
+      "startMs": 0.0,
+      "endMs": 520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " внутри",
+      "startMs": 520.0,
+      "endMs": 720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " города.",
+      "startMs": 720.0,
+      "endMs": 2480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Когда",
+      "startMs": 2480.0,
+      "endMs": 2820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " из",
+      "startMs": 2820.0,
+      "endMs": 3080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Рима",
+      "startMs": 3080.0,
+      "endMs": 3360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " входишь",
+      "startMs": 3360.0,
+      "endMs": 3740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 3740.0,
+      "endMs": 3860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ватикан,",
+      "startMs": 3860.0,
+      "endMs": 4560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ты",
+      "startMs": 4560.0,
+      "endMs": 4640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " всё",
+      "startMs": 4640.0,
+      "endMs": 4920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ещё",
+      "startMs": 4920.0,
+      "endMs": 5140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 5140.0,
+      "endMs": 5280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Италии?",
+      "startMs": 5280.0,
+      "endMs": 6200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Границу",
+      "startMs": 6200.0,
+      "endMs": 6740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " легко",
+      "startMs": 6740.0,
+      "endMs": 6980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 6980.0,
+      "endMs": 7220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " заметить.",
+      "startMs": 7220.0,
+      "endMs": 8220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ты",
+      "startMs": 8220.0,
+      "endMs": 8440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " входишь",
+      "startMs": 8440.0,
+      "endMs": 8860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 8860.0,
+      "endMs": 9000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " отдельное",
+      "startMs": 9000.0,
+      "endMs": 9500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " государство.",
+      "startMs": 9500.0,
+      "endMs": 10780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ватикан",
+      "startMs": 10780.0,
+      "endMs": 11280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " окружён",
+      "startMs": 11280.0,
+      "endMs": 11840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Римом,",
+      "startMs": 11840.0,
+      "endMs": 12500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " но",
+      "startMs": 12500.0,
+      "endMs": 12680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " остаётся",
+      "startMs": 12680.0,
+      "endMs": 13160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " отдельным",
+      "startMs": 13160.0,
+      "endMs": 13810.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " государством.",
+      "startMs": 13810.0,
+      "endMs": 15080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Граница",
+      "startMs": 15080.0,
+      "endMs": 15600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " города",
+      "startMs": 15600.0,
+      "endMs": 15980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 15980.0,
+      "endMs": 16420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " граница",
+      "startMs": 16420.0,
+      "endMs": 16840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " страны",
+      "startMs": 16840.0,
+      "endMs": 17340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " разные",
+      "startMs": 17340.0,
+      "endMs": 17820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " линии.",
+      "startMs": 17820.0,
+      "endMs": 18880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Здесь",
+      "startMs": 18880.0,
+      "endMs": 19220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " целая",
+      "startMs": 19220.0,
+      "endMs": 19680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " страна",
+      "startMs": 19680.0,
+      "endMs": 20220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " помещается",
+      "startMs": 20220.0,
+      "endMs": 20940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " внутри",
+      "startMs": 20940.0,
+      "endMs": 21220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " городской",
+      "startMs": 21220.0,
+      "endMs": 21800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " застройки.",
+      "startMs": 21800.0,
+      "endMs": 22980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Заметил",
+      "startMs": 22980.0,
+      "endMs": 23580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " бы",
+      "startMs": 23580.0,
+      "endMs": 23700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " такой",
+      "startMs": 23700.0,
+      "endMs": 23920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " переход",
+      "startMs": 23920.0,
+      "endMs": 24380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " без",
+      "startMs": 24380.0,
+      "endMs": 24760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " подсказки?",
+      "startMs": 24760.0,
+      "endMs": 25570.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 25.6,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

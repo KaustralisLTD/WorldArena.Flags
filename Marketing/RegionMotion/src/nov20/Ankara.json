@@ -1,0 +1,56 @@
+{
+  "en": {
+    "pick": "CHOOSE ONE",
+    "answer": "THE ANSWER",
+    "cta": "Play more — links on the channel",
+    "pair": {
+      "title": "Türkiye.\nNot Istanbul.",
+      "hint": "Which city is the capital?",
+      "choices": [
+        "Istanbul",
+        "Ankara",
+        "Izmir"
+      ],
+      "correct": 1,
+      "answer": "B · ANKARA",
+      "explain": "Ankara became the capital in 1923.\nIstanbul is the famous distractor.",
+      "label": "TÜRKİYE"
+    }
+  },
+  "ru": {
+    "pick": "ВЫБЕРИ ОТВЕТ",
+    "answer": "ПРАВИЛЬНЫЙ ОТВЕТ",
+    "cta": "Играть дальше — ссылки на канале",
+    "pair": {
+      "title": "Турция.\nНе Стамбул.",
+      "hint": "Какой город — столица?",
+      "choices": [
+        "Стамбул",
+        "Анкара",
+        "Измир"
+      ],
+      "correct": 1,
+      "answer": "Б · АНКАРА",
+      "explain": "Анкара стала столицей в 1923 году.\nСтамбул — известная ловушка.",
+      "label": "ТУРЦИЯ"
+    }
+  },
+  "uk": {
+    "pick": "ОБЕРИ ВІДПОВІДЬ",
+    "answer": "ПРАВИЛЬНА ВІДПОВІДЬ",
+    "cta": "Грати далі — посилання на каналі",
+    "pair": {
+      "title": "Туреччина.\nНе Стамбул.",
+      "hint": "Яке місто — столиця?",
+      "choices": [
+        "Стамбул",
+        "Анкара",
+        "Ізмір"
+      ],
+      "correct": 1,
+      "answer": "Б · АНКАРА",
+      "explain": "Анкара стала столицею 1923 року.\nСтамбул — відома пастка.",
+      "label": "ТУРЕЧЧИНА"
+    }
+  }
+}

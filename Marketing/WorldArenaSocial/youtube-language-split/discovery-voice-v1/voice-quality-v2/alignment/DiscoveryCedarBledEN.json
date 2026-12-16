@@ -1,0 +1,727 @@
+{
+  "id": "DiscoveryCedarBledEN",
+  "source_text": "Switzerland? Look again. This island church is your clue. Switzerland, Slovenia, or Austria? Slovenia. This is Lake Bled. The church stands on the island in the middle of the lake. Mountains alone could mislead you. The island and church together are the useful clue. What gave it away? Try another country through our channel links.",
+  "transcript": "Switzerland? Look again. This island church is your clue. Switzerland, Slovenia, or Austria? Slovenia. This is Lake Bled. The church stands on the island in the middle of the lake. Mountains alone could mislead you. The island and church together are the useful clue. What gave it away? Try another country through our channel links.",
+  "word_similarity": 1.0,
+  "recognized_words": [
+    {
+      "text": "Switzerland?",
+      "start": 0.0,
+      "end": 0.48,
+      "probability": 0.906843900680542
+    },
+    {
+      "text": "Look",
+      "start": 1.16,
+      "end": 1.48,
+      "probability": 0.9561737775802612
+    },
+    {
+      "text": "again.",
+      "start": 1.48,
+      "end": 1.78,
+      "probability": 0.9808953404426575
+    },
+    {
+      "text": "This",
+      "start": 2.64,
+      "end": 2.82,
+      "probability": 0.9359390139579773
+    },
+    {
+      "text": "island",
+      "start": 2.82,
+      "end": 3.22,
+      "probability": 0.7972146272659302
+    },
+    {
+      "text": "church",
+      "start": 3.22,
+      "end": 3.6,
+      "probability": 0.7107610702514648
+    },
+    {
+      "text": "is",
+      "start": 3.6,
+      "end": 3.98,
+      "probability": 0.9974827170372009
+    },
+    {
+      "text": "your",
+      "start": 3.98,
+      "end": 4.12,
+      "probability": 0.9972625970840454
+    },
+    {
+      "text": "clue.",
+      "start": 4.12,
+      "end": 4.34,
+      "probability": 0.987155556678772
+    },
+    {
+      "text": "Switzerland,",
+      "start": 5.06,
+      "end": 5.42,
+      "probability": 0.945615291595459
+    },
+    {
+      "text": "Slovenia,",
+      "start": 5.9,
+      "end": 6.44,
+      "probability": 0.9344052672386169
+    },
+    {
+      "text": "or",
+      "start": 6.62,
+      "end": 6.68,
+      "probability": 0.9861246347427368
+    },
+    {
+      "text": "Austria?",
+      "start": 6.68,
+      "end": 7.0,
+      "probability": 0.9901740550994873
+    },
+    {
+      "text": "Slovenia.",
+      "start": 7.8,
+      "end": 8.32,
+      "probability": 0.9651131629943848
+    },
+    {
+      "text": "This",
+      "start": 8.86,
+      "end": 9.04,
+      "probability": 0.9944077730178833
+    },
+    {
+      "text": "is",
+      "start": 9.04,
+      "end": 9.18,
+      "probability": 0.9978728294372559
+    },
+    {
+      "text": "Lake",
+      "start": 9.18,
+      "end": 9.4,
+      "probability": 0.49803367257118225
+    },
+    {
+      "text": "Bled.",
+      "start": 9.4,
+      "end": 9.7,
+      "probability": 0.8725442588329315
+    },
+    {
+      "text": "The",
+      "start": 10.2,
+      "end": 10.32,
+      "probability": 0.9962332844734192
+    },
+    {
+      "text": "church",
+      "start": 10.32,
+      "end": 10.56,
+      "probability": 0.970282256603241
+    },
+    {
+      "text": "stands",
+      "start": 10.56,
+      "end": 10.9,
+      "probability": 0.9973414540290833
+    },
+    {
+      "text": "on",
+      "start": 10.9,
+      "end": 11.14,
+      "probability": 0.9988742470741272
+    },
+    {
+      "text": "the",
+      "start": 11.14,
+      "end": 11.22,
+      "probability": 0.9990383386611938
+    },
+    {
+      "text": "island",
+      "start": 11.22,
+      "end": 11.52,
+      "probability": 0.994670569896698
+    },
+    {
+      "text": "in",
+      "start": 11.52,
+      "end": 11.74,
+      "probability": 0.9964914917945862
+    },
+    {
+      "text": "the",
+      "start": 11.74,
+      "end": 11.82,
+      "probability": 0.9991564750671387
+    },
+    {
+      "text": "middle",
+      "start": 11.82,
+      "end": 11.98,
+      "probability": 0.9994320273399353
+    },
+    {
+      "text": "of",
+      "start": 11.98,
+      "end": 12.1,
+      "probability": 0.9997969269752502
+    },
+    {
+      "text": "the",
+      "start": 12.1,
+      "end": 12.2,
+      "probability": 0.9982616305351257
+    },
+    {
+      "text": "lake.",
+      "start": 12.2,
+      "end": 12.42,
+      "probability": 0.9899688363075256
+    },
+    {
+      "text": "Mountains",
+      "start": 13.02,
+      "end": 13.36,
+      "probability": 0.9752870798110962
+    },
+    {
+      "text": "alone",
+      "start": 13.36,
+      "end": 13.74,
+      "probability": 0.9985369443893433
+    },
+    {
+      "text": "could",
+      "start": 13.74,
+      "end": 13.98,
+      "probability": 0.9958000779151917
+    },
+    {
+      "text": "mislead",
+      "start": 13.98,
+      "end": 14.42,
+      "probability": 0.9933385054270426
+    },
+    {
+      "text": "you.",
+      "start": 14.42,
+      "end": 14.54,
+      "probability": 0.9993144273757935
+    },
+    {
+      "text": "The",
+      "start": 15.12,
+      "end": 15.22,
+      "probability": 0.9966478943824768
+    },
+    {
+      "text": "island",
+      "start": 15.22,
+      "end": 15.58,
+      "probability": 0.9902662634849548
+    },
+    {
+      "text": "and",
+      "start": 15.58,
+      "end": 15.76,
+      "probability": 0.9975663423538208
+    },
+    {
+      "text": "church",
+      "start": 15.76,
+      "end": 15.96,
+      "probability": 0.9889463782310486
+    },
+    {
+      "text": "together",
+      "start": 15.96,
+      "end": 16.36,
+      "probability": 0.9845899343490601
+    },
+    {
+      "text": "are",
+      "start": 16.36,
+      "end": 16.92,
+      "probability": 0.9783974885940552
+    },
+    {
+      "text": "the",
+      "start": 16.92,
+      "end": 17.04,
+      "probability": 0.9972905516624451
+    },
+    {
+      "text": "useful",
+      "start": 17.04,
+      "end": 17.36,
+      "probability": 0.9870474338531494
+    },
+    {
+      "text": "clue.",
+      "start": 17.36,
+      "end": 17.64,
+      "probability": 0.9936302304267883
+    },
+    {
+      "text": "What",
+      "start": 18.36,
+      "end": 18.62,
+      "probability": 0.994179368019104
+    },
+    {
+      "text": "gave",
+      "start": 18.62,
+      "end": 18.78,
+      "probability": 0.9988874793052673
+    },
+    {
+      "text": "it",
+      "start": 18.78,
+      "end": 18.92,
+      "probability": 0.9979031085968018
+    },
+    {
+      "text": "away?",
+      "start": 18.92,
+      "end": 19.1,
+      "probability": 0.9868344664573669
+    },
+    {
+      "text": "Try",
+      "start": 19.58,
+      "end": 19.76,
+      "probability": 0.9904013276100159
+    },
+    {
+      "text": "another",
+      "start": 19.76,
+      "end": 19.96,
+      "probability": 0.9971985816955566
+    },
+    {
+      "text": "country",
+      "start": 19.96,
+      "end": 20.4,
+      "probability": 0.9983903169631958
+    },
+    {
+      "text": "through",
+      "start": 20.4,
+      "end": 20.62,
+      "probability": 0.9971616268157959
+    },
+    {
+      "text": "our",
+      "start": 20.62,
+      "end": 20.74,
+      "probability": 0.9977725148200989
+    },
+    {
+      "text": "channel",
+      "start": 20.74,
+      "end": 21.0,
+      "probability": 0.9718491435050964
+    },
+    {
+      "text": "links.",
+      "start": 21.0,
+      "end": 21.26,
+      "probability": 0.9933450222015381
+    }
+  ],
+  "captions": [
+    {
+      "text": "Switzerland?",
+      "startMs": 0.0,
+      "endMs": 1160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Look",
+      "startMs": 1160.0,
+      "endMs": 1480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " again.",
+      "startMs": 1480.0,
+      "endMs": 2640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " This",
+      "startMs": 2640.0,
+      "endMs": 2820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " island",
+      "startMs": 2820.0,
+      "endMs": 3220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " church",
+      "startMs": 3220.0,
+      "endMs": 3600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 3600.0,
+      "endMs": 3980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " your",
+      "startMs": 3980.0,
+      "endMs": 4120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " clue.",
+      "startMs": 4120.0,
+      "endMs": 5060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Switzerland,",
+      "startMs": 5060.0,
+      "endMs": 5900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Slovenia,",
+      "startMs": 5900.0,
+      "endMs": 6620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " or",
+      "startMs": 6620.0,
+      "endMs": 6680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Austria?",
+      "startMs": 6680.0,
+      "endMs": 7800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Slovenia.",
+      "startMs": 7800.0,
+      "endMs": 8860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " This",
+      "startMs": 8860.0,
+      "endMs": 9040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 9040.0,
+      "endMs": 9180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Lake",
+      "startMs": 9180.0,
+      "endMs": 9400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Bled.",
+      "startMs": 9400.0,
+      "endMs": 10200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 10200.0,
+      "endMs": 10320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " church",
+      "startMs": 10320.0,
+      "endMs": 10560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " stands",
+      "startMs": 10560.0,
+      "endMs": 10900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 10900.0,
+      "endMs": 11140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 11140.0,
+      "endMs": 11220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " island",
+      "startMs": 11220.0,
+      "endMs": 11520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 11520.0,
+      "endMs": 11740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 11740.0,
+      "endMs": 11820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " middle",
+      "startMs": 11820.0,
+      "endMs": 11980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 11980.0,
+      "endMs": 12100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 12100.0,
+      "endMs": 12200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " lake.",
+      "startMs": 12200.0,
+      "endMs": 13020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Mountains",
+      "startMs": 13020.0,
+      "endMs": 13360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " alone",
+      "startMs": 13360.0,
+      "endMs": 13740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " could",
+      "startMs": 13740.0,
+      "endMs": 13980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " mislead",
+      "startMs": 13980.0,
+      "endMs": 14420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you.",
+      "startMs": 14420.0,
+      "endMs": 15120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 15120.0,
+      "endMs": 15220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " island",
+      "startMs": 15220.0,
+      "endMs": 15580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 15580.0,
+      "endMs": 15760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " church",
+      "startMs": 15760.0,
+      "endMs": 15960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " together",
+      "startMs": 15960.0,
+      "endMs": 16360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " are",
+      "startMs": 16360.0,
+      "endMs": 16920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 16920.0,
+      "endMs": 17040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " useful",
+      "startMs": 17040.0,
+      "endMs": 17360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " clue.",
+      "startMs": 17360.0,
+      "endMs": 18360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " What",
+      "startMs": 18360.0,
+      "endMs": 18620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " gave",
+      "startMs": 18620.0,
+      "endMs": 18780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 18780.0,
+      "endMs": 18920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " away?",
+      "startMs": 18920.0,
+      "endMs": 19580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Try",
+      "startMs": 19580.0,
+      "endMs": 19760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " another",
+      "startMs": 19760.0,
+      "endMs": 19960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " country",
+      "startMs": 19960.0,
+      "endMs": 20400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " through",
+      "startMs": 20400.0,
+      "endMs": 20620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " our",
+      "startMs": 20620.0,
+      "endMs": 20740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " channel",
+      "startMs": 20740.0,
+      "endMs": 21000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " links.",
+      "startMs": 21000.0,
+      "endMs": 21410.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 21.55,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

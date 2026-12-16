@@ -1,0 +1,844 @@
+{
+  "id": "CedarNextSummitES",
+  "source_text": "El Everest pierde esta ronda. ¿Qué cima está más lejos del centro de la Tierra? No respondas demasiado rápido. El Chimborazo, en Ecuador. No el Everest. La Tierra se ensancha en el ecuador. Eso da ventaja al Chimborazo. El Everest sigue ganando en altura sobre el nivel del mar. Cambia la referencia, cambia el ganador. ¿Desde dónde medías? Hazle esta pregunta a un amigo.",
+  "transcript": "El Everest pierde esta ronda. ¿Qué cima está más lejos del centro de la tierra? No respondas demasiado rápido. El chimborazo en Ecuador. No el Everest. La tierra se ensancha en el Ecuador. Eso da ventaja al chimborazo. El Everest sigue ganando en altura sobre el nivel del mar. Cambia la referencia, cambia el ganador. Desde donde medías? Hazle esta pregunta a un amigo.",
+  "word_similarity": 0.984,
+  "recognized_words": [
+    {
+      "text": "El",
+      "start": 0.0,
+      "end": 0.18,
+      "probability": 0.4097233712673187
+    },
+    {
+      "text": "Everest",
+      "start": 0.18,
+      "end": 0.46,
+      "probability": 0.7525387406349182
+    },
+    {
+      "text": "pierde",
+      "start": 0.46,
+      "end": 1.16,
+      "probability": 0.9910069108009338
+    },
+    {
+      "text": "esta",
+      "start": 1.16,
+      "end": 1.34,
+      "probability": 0.9760432839393616
+    },
+    {
+      "text": "ronda.",
+      "start": 1.34,
+      "end": 1.7,
+      "probability": 0.9934595227241516
+    },
+    {
+      "text": "¿Qué",
+      "start": 2.38,
+      "end": 2.46,
+      "probability": 0.9352141916751862
+    },
+    {
+      "text": "cima",
+      "start": 2.46,
+      "end": 2.78,
+      "probability": 0.5608007311820984
+    },
+    {
+      "text": "está",
+      "start": 2.78,
+      "end": 3.02,
+      "probability": 0.9853376746177673
+    },
+    {
+      "text": "más",
+      "start": 3.02,
+      "end": 3.22,
+      "probability": 0.9907638430595398
+    },
+    {
+      "text": "lejos",
+      "start": 3.22,
+      "end": 3.52,
+      "probability": 0.9974969327449799
+    },
+    {
+      "text": "del",
+      "start": 3.52,
+      "end": 3.7,
+      "probability": 0.9912542700767517
+    },
+    {
+      "text": "centro",
+      "start": 3.7,
+      "end": 3.94,
+      "probability": 0.994470477104187
+    },
+    {
+      "text": "de",
+      "start": 3.94,
+      "end": 4.08,
+      "probability": 0.9983789920806885
+    },
+    {
+      "text": "la",
+      "start": 4.08,
+      "end": 4.18,
+      "probability": 0.9972872734069824
+    },
+    {
+      "text": "tierra?",
+      "start": 4.18,
+      "end": 4.42,
+      "probability": 0.19396744668483734
+    },
+    {
+      "text": "No",
+      "start": 5.08,
+      "end": 5.3,
+      "probability": 0.8865182399749756
+    },
+    {
+      "text": "respondas",
+      "start": 5.3,
+      "end": 5.86,
+      "probability": 0.9480651915073395
+    },
+    {
+      "text": "demasiado",
+      "start": 5.86,
+      "end": 6.14,
+      "probability": 0.9987780451774597
+    },
+    {
+      "text": "rápido.",
+      "start": 6.14,
+      "end": 6.5,
+      "probability": 0.9963629841804504
+    },
+    {
+      "text": "El",
+      "start": 7.16,
+      "end": 7.32,
+      "probability": 0.8644607663154602
+    },
+    {
+      "text": "chimborazo",
+      "start": 7.32,
+      "end": 7.9,
+      "probability": 0.768785297870636
+    },
+    {
+      "text": "en",
+      "start": 7.9,
+      "end": 8.2,
+      "probability": 0.9558338522911072
+    },
+    {
+      "text": "Ecuador.",
+      "start": 8.2,
+      "end": 8.48,
+      "probability": 0.7930305600166321
+    },
+    {
+      "text": "No",
+      "start": 9.18,
+      "end": 9.3,
+      "probability": 0.9277929067611694
+    },
+    {
+      "text": "el",
+      "start": 9.3,
+      "end": 9.46,
+      "probability": 0.988032341003418
+    },
+    {
+      "text": "Everest.",
+      "start": 9.46,
+      "end": 9.68,
+      "probability": 0.99798583984375
+    },
+    {
+      "text": "La",
+      "start": 10.5,
+      "end": 10.62,
+      "probability": 0.9657223224639893
+    },
+    {
+      "text": "tierra",
+      "start": 10.62,
+      "end": 10.9,
+      "probability": 0.7067476511001587
+    },
+    {
+      "text": "se",
+      "start": 10.9,
+      "end": 11.14,
+      "probability": 0.9914596080780029
+    },
+    {
+      "text": "ensancha",
+      "start": 11.14,
+      "end": 11.58,
+      "probability": 0.8571886817614237
+    },
+    {
+      "text": "en",
+      "start": 11.58,
+      "end": 11.7,
+      "probability": 0.9978037476539612
+    },
+    {
+      "text": "el",
+      "start": 11.7,
+      "end": 11.78,
+      "probability": 0.9850581288337708
+    },
+    {
+      "text": "Ecuador.",
+      "start": 11.78,
+      "end": 12.08,
+      "probability": 0.8599405884742737
+    },
+    {
+      "text": "Eso",
+      "start": 12.78,
+      "end": 12.98,
+      "probability": 0.980614185333252
+    },
+    {
+      "text": "da",
+      "start": 12.98,
+      "end": 13.14,
+      "probability": 0.9908447861671448
+    },
+    {
+      "text": "ventaja",
+      "start": 13.14,
+      "end": 13.62,
+      "probability": 0.9913356602191925
+    },
+    {
+      "text": "al",
+      "start": 13.62,
+      "end": 13.82,
+      "probability": 0.9951436519622803
+    },
+    {
+      "text": "chimborazo.",
+      "start": 13.82,
+      "end": 14.36,
+      "probability": 0.9495968669652939
+    },
+    {
+      "text": "El",
+      "start": 15.08,
+      "end": 15.22,
+      "probability": 0.9694342017173767
+    },
+    {
+      "text": "Everest",
+      "start": 15.22,
+      "end": 15.58,
+      "probability": 0.999453604221344
+    },
+    {
+      "text": "sigue",
+      "start": 15.58,
+      "end": 16.02,
+      "probability": 0.9839590191841125
+    },
+    {
+      "text": "ganando",
+      "start": 16.02,
+      "end": 16.46,
+      "probability": 0.9977766573429108
+    },
+    {
+      "text": "en",
+      "start": 16.46,
+      "end": 16.54,
+      "probability": 0.9920949339866638
+    },
+    {
+      "text": "altura",
+      "start": 16.54,
+      "end": 16.84,
+      "probability": 0.9085557460784912
+    },
+    {
+      "text": "sobre",
+      "start": 16.84,
+      "end": 17.22,
+      "probability": 0.9793283939361572
+    },
+    {
+      "text": "el",
+      "start": 17.22,
+      "end": 17.36,
+      "probability": 0.9974260926246643
+    },
+    {
+      "text": "nivel",
+      "start": 17.36,
+      "end": 17.54,
+      "probability": 0.9959051609039307
+    },
+    {
+      "text": "del",
+      "start": 17.54,
+      "end": 17.72,
+      "probability": 0.9984151124954224
+    },
+    {
+      "text": "mar.",
+      "start": 17.72,
+      "end": 17.9,
+      "probability": 0.9890719652175903
+    },
+    {
+      "text": "Cambia",
+      "start": 18.6,
+      "end": 18.98,
+      "probability": 0.7781949937343597
+    },
+    {
+      "text": "la",
+      "start": 18.98,
+      "end": 19.08,
+      "probability": 0.9929854273796082
+    },
+    {
+      "text": "referencia,",
+      "start": 19.08,
+      "end": 19.66,
+      "probability": 0.9981907308101654
+    },
+    {
+      "text": "cambia",
+      "start": 20.08,
+      "end": 20.38,
+      "probability": 0.9610458612442017
+    },
+    {
+      "text": "el",
+      "start": 20.38,
+      "end": 20.46,
+      "probability": 0.9952241778373718
+    },
+    {
+      "text": "ganador.",
+      "start": 20.46,
+      "end": 20.8,
+      "probability": 0.9991540312767029
+    },
+    {
+      "text": "Desde",
+      "start": 21.46,
+      "end": 21.66,
+      "probability": 0.7735137939453125
+    },
+    {
+      "text": "donde",
+      "start": 21.66,
+      "end": 21.94,
+      "probability": 0.3295654356479645
+    },
+    {
+      "text": "medías?",
+      "start": 21.94,
+      "end": 22.36,
+      "probability": 0.8748792111873627
+    },
+    {
+      "text": "Hazle",
+      "start": 22.98,
+      "end": 23.32,
+      "probability": 0.9365616738796234
+    },
+    {
+      "text": "esta",
+      "start": 23.32,
+      "end": 23.5,
+      "probability": 0.9796008467674255
+    },
+    {
+      "text": "pregunta",
+      "start": 23.5,
+      "end": 23.88,
+      "probability": 0.9995044469833374
+    },
+    {
+      "text": "a",
+      "start": 23.88,
+      "end": 24.14,
+      "probability": 0.32715481519699097
+    },
+    {
+      "text": "un",
+      "start": 24.14,
+      "end": 24.3,
+      "probability": 0.9883390665054321
+    },
+    {
+      "text": "amigo.",
+      "start": 24.3,
+      "end": 24.48,
+      "probability": 0.9959760308265686
+    }
+  ],
+  "captions": [
+    {
+      "text": "El",
+      "startMs": 0.0,
+      "endMs": 180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Everest",
+      "startMs": 180.0,
+      "endMs": 460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pierde",
+      "startMs": 460.0,
+      "endMs": 1160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " esta",
+      "startMs": 1160.0,
+      "endMs": 1340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ronda.",
+      "startMs": 1340.0,
+      "endMs": 2380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Qué",
+      "startMs": 2380.0,
+      "endMs": 2460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cima",
+      "startMs": 2460.0,
+      "endMs": 2780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " está",
+      "startMs": 2780.0,
+      "endMs": 3020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " más",
+      "startMs": 3020.0,
+      "endMs": 3220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " lejos",
+      "startMs": 3220.0,
+      "endMs": 3520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " del",
+      "startMs": 3520.0,
+      "endMs": 3700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " centro",
+      "startMs": 3700.0,
+      "endMs": 3940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 3940.0,
+      "endMs": 4080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 4080.0,
+      "endMs": 4180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Tierra?",
+      "startMs": 4180.0,
+      "endMs": 5080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " No",
+      "startMs": 5080.0,
+      "endMs": 5300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " respondas",
+      "startMs": 5300.0,
+      "endMs": 5860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " demasiado",
+      "startMs": 5860.0,
+      "endMs": 6140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " rápido.",
+      "startMs": 6140.0,
+      "endMs": 7160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " El",
+      "startMs": 7160.0,
+      "endMs": 7320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Chimborazo,",
+      "startMs": 7320.0,
+      "endMs": 7900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 7900.0,
+      "endMs": 8200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ecuador.",
+      "startMs": 8200.0,
+      "endMs": 9180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " No",
+      "startMs": 9180.0,
+      "endMs": 9300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 9300.0,
+      "endMs": 9460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Everest.",
+      "startMs": 9460.0,
+      "endMs": 10500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " La",
+      "startMs": 10500.0,
+      "endMs": 10620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Tierra",
+      "startMs": 10620.0,
+      "endMs": 10900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " se",
+      "startMs": 10900.0,
+      "endMs": 11140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ensancha",
+      "startMs": 11140.0,
+      "endMs": 11580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 11580.0,
+      "endMs": 11700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 11700.0,
+      "endMs": 11780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ecuador.",
+      "startMs": 11780.0,
+      "endMs": 12780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Eso",
+      "startMs": 12780.0,
+      "endMs": 12980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " da",
+      "startMs": 12980.0,
+      "endMs": 13140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ventaja",
+      "startMs": 13140.0,
+      "endMs": 13620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " al",
+      "startMs": 13620.0,
+      "endMs": 13820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Chimborazo.",
+      "startMs": 13820.0,
+      "endMs": 15080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " El",
+      "startMs": 15080.0,
+      "endMs": 15220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Everest",
+      "startMs": 15220.0,
+      "endMs": 15580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sigue",
+      "startMs": 15580.0,
+      "endMs": 16020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ganando",
+      "startMs": 16020.0,
+      "endMs": 16460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 16460.0,
+      "endMs": 16540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " altura",
+      "startMs": 16540.0,
+      "endMs": 16840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sobre",
+      "startMs": 16840.0,
+      "endMs": 17220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 17220.0,
+      "endMs": 17360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " nivel",
+      "startMs": 17360.0,
+      "endMs": 17540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " del",
+      "startMs": 17540.0,
+      "endMs": 17720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " mar.",
+      "startMs": 17720.0,
+      "endMs": 18600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Cambia",
+      "startMs": 18600.0,
+      "endMs": 18980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 18980.0,
+      "endMs": 19080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " referencia,",
+      "startMs": 19080.0,
+      "endMs": 20080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cambia",
+      "startMs": 20080.0,
+      "endMs": 20380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 20380.0,
+      "endMs": 20460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ganador.",
+      "startMs": 20460.0,
+      "endMs": 21460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Desde",
+      "startMs": 21460.0,
+      "endMs": 21660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " dónde",
+      "startMs": 21660.0,
+      "endMs": 21940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " medías?",
+      "startMs": 21940.0,
+      "endMs": 22980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Hazle",
+      "startMs": 22980.0,
+      "endMs": 23320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " esta",
+      "startMs": 23320.0,
+      "endMs": 23500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pregunta",
+      "startMs": 23500.0,
+      "endMs": 23880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 23880.0,
+      "endMs": 24140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " un",
+      "startMs": 24140.0,
+      "endMs": 24300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " amigo.",
+      "startMs": 24300.0,
+      "endMs": 24630.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 24.85,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

@@ -1,0 +1,753 @@
+{
+  "id": "DiscoveryCedarJamaicaES",
+  "source_text": "Ni rojo. Ni blanco. Tampoco azul. ¿Reconoces esta bandera por los otros tres colores? Jamaica. Verde, negro y dorado. Fíjate en el dibujo: una cruz diagonal dorada, triángulos verdes arriba y abajo, y negros a los lados. La combinación de colores ya daba la pista. ¿Qué color te ayudó primero? Más retos de banderas en el canal.",
+  "transcript": "Mi rojo, mi blanco. Tampoco azul. ¿Reconoces esta bandera por los otros tres colores? Jamaica. Verde, negro y dorado. Fíjate en el dibujo. Una cruz diagonal dorada. Triángulos verdes arriba y abajo. Y negros a los lados. La combinación de colores ya daba la pista. ¿Qué color te ayudó primero? Más retos de banderas en el canal.",
+  "word_similarity": 0.965,
+  "recognized_words": [
+    {
+      "text": "Mi",
+      "start": 0.0,
+      "end": 0.24,
+      "probability": 0.6628990173339844
+    },
+    {
+      "text": "rojo,",
+      "start": 0.24,
+      "end": 0.7,
+      "probability": 0.9720496237277985
+    },
+    {
+      "text": "mi",
+      "start": 1.14,
+      "end": 1.24,
+      "probability": 0.984442412853241
+    },
+    {
+      "text": "blanco.",
+      "start": 1.24,
+      "end": 1.7,
+      "probability": 0.9971429705619812
+    },
+    {
+      "text": "Tampoco",
+      "start": 2.32,
+      "end": 2.7,
+      "probability": 0.9338386257489523
+    },
+    {
+      "text": "azul.",
+      "start": 2.7,
+      "end": 2.98,
+      "probability": 0.9970519542694092
+    },
+    {
+      "text": "¿Reconoces",
+      "start": 3.72,
+      "end": 4.24,
+      "probability": 0.8551983535289764
+    },
+    {
+      "text": "esta",
+      "start": 4.24,
+      "end": 4.48,
+      "probability": 0.9705673456192017
+    },
+    {
+      "text": "bandera",
+      "start": 4.48,
+      "end": 4.86,
+      "probability": 0.9865535497665405
+    },
+    {
+      "text": "por",
+      "start": 4.86,
+      "end": 5.1,
+      "probability": 0.9913376569747925
+    },
+    {
+      "text": "los",
+      "start": 5.1,
+      "end": 5.32,
+      "probability": 0.9984285235404968
+    },
+    {
+      "text": "otros",
+      "start": 5.32,
+      "end": 5.56,
+      "probability": 0.9951381087303162
+    },
+    {
+      "text": "tres",
+      "start": 5.56,
+      "end": 5.82,
+      "probability": 0.8920436501502991
+    },
+    {
+      "text": "colores?",
+      "start": 5.82,
+      "end": 6.26,
+      "probability": 0.9969759285449982
+    },
+    {
+      "text": "Jamaica.",
+      "start": 6.88,
+      "end": 7.22,
+      "probability": 0.4841790795326233
+    },
+    {
+      "text": "Verde,",
+      "start": 8.08,
+      "end": 8.56,
+      "probability": 0.5849005207419395
+    },
+    {
+      "text": "negro",
+      "start": 8.66,
+      "end": 8.88,
+      "probability": 0.9757000207901001
+    },
+    {
+      "text": "y",
+      "start": 8.88,
+      "end": 9.04,
+      "probability": 0.9716143012046814
+    },
+    {
+      "text": "dorado.",
+      "start": 9.04,
+      "end": 9.44,
+      "probability": 0.9894087612628937
+    },
+    {
+      "text": "Fíjate",
+      "start": 10.1,
+      "end": 10.4,
+      "probability": 0.9747882932424545
+    },
+    {
+      "text": "en",
+      "start": 10.4,
+      "end": 10.52,
+      "probability": 0.9961674809455872
+    },
+    {
+      "text": "el",
+      "start": 10.52,
+      "end": 10.6,
+      "probability": 0.9994643330574036
+    },
+    {
+      "text": "dibujo.",
+      "start": 10.6,
+      "end": 11.1,
+      "probability": 0.9982149600982666
+    },
+    {
+      "text": "Una",
+      "start": 11.56,
+      "end": 11.74,
+      "probability": 0.9672127366065979
+    },
+    {
+      "text": "cruz",
+      "start": 11.74,
+      "end": 12.1,
+      "probability": 0.884529709815979
+    },
+    {
+      "text": "diagonal",
+      "start": 12.1,
+      "end": 12.3,
+      "probability": 0.982682466506958
+    },
+    {
+      "text": "dorada.",
+      "start": 12.3,
+      "end": 12.92,
+      "probability": 0.9940786361694336
+    },
+    {
+      "text": "Triángulos",
+      "start": 13.36,
+      "end": 13.86,
+      "probability": 0.9616171518961588
+    },
+    {
+      "text": "verdes",
+      "start": 13.86,
+      "end": 14.34,
+      "probability": 0.9437256753444672
+    },
+    {
+      "text": "arriba",
+      "start": 14.34,
+      "end": 14.58,
+      "probability": 0.9819928407669067
+    },
+    {
+      "text": "y",
+      "start": 14.58,
+      "end": 14.84,
+      "probability": 0.998736560344696
+    },
+    {
+      "text": "abajo.",
+      "start": 14.84,
+      "end": 15.12,
+      "probability": 0.998970627784729
+    },
+    {
+      "text": "Y",
+      "start": 15.68,
+      "end": 15.76,
+      "probability": 0.9664778113365173
+    },
+    {
+      "text": "negros",
+      "start": 15.76,
+      "end": 16.14,
+      "probability": 0.9736009836196899
+    },
+    {
+      "text": "a",
+      "start": 16.14,
+      "end": 16.22,
+      "probability": 0.9984084963798523
+    },
+    {
+      "text": "los",
+      "start": 16.22,
+      "end": 16.34,
+      "probability": 0.9992135763168335
+    },
+    {
+      "text": "lados.",
+      "start": 16.34,
+      "end": 16.6,
+      "probability": 0.9989344477653503
+    },
+    {
+      "text": "La",
+      "start": 17.36,
+      "end": 17.52,
+      "probability": 0.9663256406784058
+    },
+    {
+      "text": "combinación",
+      "start": 17.52,
+      "end": 18.04,
+      "probability": 0.9983098804950714
+    },
+    {
+      "text": "de",
+      "start": 18.04,
+      "end": 18.16,
+      "probability": 0.9988844990730286
+    },
+    {
+      "text": "colores",
+      "start": 18.16,
+      "end": 18.56,
+      "probability": 0.9984486103057861
+    },
+    {
+      "text": "ya",
+      "start": 18.56,
+      "end": 18.98,
+      "probability": 0.803521990776062
+    },
+    {
+      "text": "daba",
+      "start": 18.98,
+      "end": 19.18,
+      "probability": 0.972487598657608
+    },
+    {
+      "text": "la",
+      "start": 19.18,
+      "end": 19.3,
+      "probability": 0.9957284331321716
+    },
+    {
+      "text": "pista.",
+      "start": 19.3,
+      "end": 19.56,
+      "probability": 0.9950106143951416
+    },
+    {
+      "text": "¿Qué",
+      "start": 20.18,
+      "end": 20.3,
+      "probability": 0.9660636186599731
+    },
+    {
+      "text": "color",
+      "start": 20.3,
+      "end": 20.58,
+      "probability": 0.998134434223175
+    },
+    {
+      "text": "te",
+      "start": 20.58,
+      "end": 20.76,
+      "probability": 0.9950370192527771
+    },
+    {
+      "text": "ayudó",
+      "start": 20.76,
+      "end": 21.06,
+      "probability": 0.9411315321922302
+    },
+    {
+      "text": "primero?",
+      "start": 21.06,
+      "end": 21.28,
+      "probability": 0.9901549816131592
+    },
+    {
+      "text": "Más",
+      "start": 21.9,
+      "end": 22.24,
+      "probability": 0.8351117968559265
+    },
+    {
+      "text": "retos",
+      "start": 22.24,
+      "end": 22.6,
+      "probability": 0.9755075573921204
+    },
+    {
+      "text": "de",
+      "start": 22.6,
+      "end": 22.72,
+      "probability": 0.998376727104187
+    },
+    {
+      "text": "banderas",
+      "start": 22.72,
+      "end": 23.08,
+      "probability": 0.9668339490890503
+    },
+    {
+      "text": "en",
+      "start": 23.08,
+      "end": 23.26,
+      "probability": 0.9957829713821411
+    },
+    {
+      "text": "el",
+      "start": 23.26,
+      "end": 23.36,
+      "probability": 0.998035728931427
+    },
+    {
+      "text": "canal.",
+      "start": 23.36,
+      "end": 23.56,
+      "probability": 0.9967604279518127
+    }
+  ],
+  "captions": [
+    {
+      "text": "Ni",
+      "startMs": 0.0,
+      "endMs": 240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " rojo.",
+      "startMs": 240.0,
+      "endMs": 1140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ni",
+      "startMs": 1140.0,
+      "endMs": 1240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " blanco.",
+      "startMs": 1240.0,
+      "endMs": 2320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Tampoco",
+      "startMs": 2320.0,
+      "endMs": 2700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " azul.",
+      "startMs": 2700.0,
+      "endMs": 3720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Reconoces",
+      "startMs": 3720.0,
+      "endMs": 4240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " esta",
+      "startMs": 4240.0,
+      "endMs": 4480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " bandera",
+      "startMs": 4480.0,
+      "endMs": 4860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " por",
+      "startMs": 4860.0,
+      "endMs": 5100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " los",
+      "startMs": 5100.0,
+      "endMs": 5320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " otros",
+      "startMs": 5320.0,
+      "endMs": 5560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tres",
+      "startMs": 5560.0,
+      "endMs": 5820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " colores?",
+      "startMs": 5820.0,
+      "endMs": 6880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Jamaica.",
+      "startMs": 6880.0,
+      "endMs": 8080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Verde,",
+      "startMs": 8080.0,
+      "endMs": 8660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " negro",
+      "startMs": 8660.0,
+      "endMs": 8880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 8880.0,
+      "endMs": 9040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " dorado.",
+      "startMs": 9040.0,
+      "endMs": 10100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Fíjate",
+      "startMs": 10100.0,
+      "endMs": 10400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 10400.0,
+      "endMs": 10520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 10520.0,
+      "endMs": 10600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " dibujo:",
+      "startMs": 10600.0,
+      "endMs": 11560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " una",
+      "startMs": 11560.0,
+      "endMs": 11740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cruz",
+      "startMs": 11740.0,
+      "endMs": 12100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " diagonal",
+      "startMs": 12100.0,
+      "endMs": 12300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " dorada,",
+      "startMs": 12300.0,
+      "endMs": 13360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " triángulos",
+      "startMs": 13360.0,
+      "endMs": 13860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " verdes",
+      "startMs": 13860.0,
+      "endMs": 14340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " arriba",
+      "startMs": 14340.0,
+      "endMs": 14580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 14580.0,
+      "endMs": 14840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " abajo,",
+      "startMs": 14840.0,
+      "endMs": 15680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 15680.0,
+      "endMs": 15760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " negros",
+      "startMs": 15760.0,
+      "endMs": 16140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 16140.0,
+      "endMs": 16219.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " los",
+      "startMs": 16219.999999999998,
+      "endMs": 16340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " lados.",
+      "startMs": 16340.0,
+      "endMs": 17360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " La",
+      "startMs": 17360.0,
+      "endMs": 17520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " combinación",
+      "startMs": 17520.0,
+      "endMs": 18040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 18040.0,
+      "endMs": 18160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " colores",
+      "startMs": 18160.0,
+      "endMs": 18560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ya",
+      "startMs": 18560.0,
+      "endMs": 18980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " daba",
+      "startMs": 18980.0,
+      "endMs": 19180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 19180.0,
+      "endMs": 19300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pista.",
+      "startMs": 19300.0,
+      "endMs": 20180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Qué",
+      "startMs": 20180.0,
+      "endMs": 20300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " color",
+      "startMs": 20300.0,
+      "endMs": 20580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " te",
+      "startMs": 20580.0,
+      "endMs": 20760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ayudó",
+      "startMs": 20760.0,
+      "endMs": 21060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " primero?",
+      "startMs": 21060.0,
+      "endMs": 21900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Más",
+      "startMs": 21900.0,
+      "endMs": 22240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " retos",
+      "startMs": 22240.0,
+      "endMs": 22600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 22600.0,
+      "endMs": 22720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " banderas",
+      "startMs": 22720.0,
+      "endMs": 23080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 23080.0,
+      "endMs": 23260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 23260.0,
+      "endMs": 23360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " canal.",
+      "startMs": 23360.0,
+      "endMs": 23709.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 23.95,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

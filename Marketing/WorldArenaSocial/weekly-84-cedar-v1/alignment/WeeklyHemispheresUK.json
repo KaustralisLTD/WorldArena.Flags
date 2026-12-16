@@ -1,0 +1,629 @@
+{
+  "id": "WeeklyHemispheresUK",
+  "source_text": "Одразу в чотирьох. Яка країна розташована в усіх чотирьох півкулях Землі? Кірибаті, острівна держава в Тихому океані. Її острови лежать по обидва боки екватора й сто вісімдесятого меридіана. Це дві різні лінії поділу. Перетинаєш обидві — отримуєш чотири півкулі. Велетенський материк не потрібен. Збережи для наступної географічної суперечки.",
+  "transcript": "одразу у чотирьох, яка країна розташована у вусіх чотирьох півкуляк землі. Кіри Баті, пострівна держава в Тихому океані. Її острови лежать по обидва боки екватора із 180 -го мередіана. Це дві різні лінії поділу. Перетинаєш обидві, отримуєш чотири півкулі. Велетинський материк не потрібен. Збережи для наступної географічної суперечки.",
+  "word_similarity": 0.758,
+  "recognized_words": [
+    {
+      "text": "одразу",
+      "start": 0.0,
+      "end": 0.6,
+      "probability": 0.6761114448308945
+    },
+    {
+      "text": "у",
+      "start": 0.6,
+      "end": 1.34,
+      "probability": 0.8290620446205139
+    },
+    {
+      "text": "чотирьох,",
+      "start": 1.34,
+      "end": 2.06,
+      "probability": 0.8314467638731002
+    },
+    {
+      "text": "яка",
+      "start": 2.54,
+      "end": 2.96,
+      "probability": 0.7323692888021469
+    },
+    {
+      "text": "країна",
+      "start": 2.96,
+      "end": 3.42,
+      "probability": 0.9949559768040975
+    },
+    {
+      "text": "розташована",
+      "start": 3.42,
+      "end": 4.12,
+      "probability": 0.9761647820472718
+    },
+    {
+      "text": "у",
+      "start": 4.12,
+      "end": 4.38,
+      "probability": 0.902344822883606
+    },
+    {
+      "text": "вусіх",
+      "start": 4.38,
+      "end": 4.8,
+      "probability": 0.6446674093604088
+    },
+    {
+      "text": "чотирьох",
+      "start": 4.8,
+      "end": 5.26,
+      "probability": 0.9699297904968261
+    },
+    {
+      "text": "півкуляк",
+      "start": 5.26,
+      "end": 5.82,
+      "probability": 0.8123631805181504
+    },
+    {
+      "text": "землі.",
+      "start": 5.82,
+      "end": 6.2,
+      "probability": 0.9181076486905416
+    },
+    {
+      "text": "Кіри",
+      "start": 6.8,
+      "end": 7.12,
+      "probability": 0.8471517364184061
+    },
+    {
+      "text": "Баті,",
+      "start": 7.12,
+      "end": 7.58,
+      "probability": 0.7186578214168549
+    },
+    {
+      "text": "пострівна",
+      "start": 8.02,
+      "end": 8.54,
+      "probability": 0.8497526943683624
+    },
+    {
+      "text": "держава",
+      "start": 8.54,
+      "end": 9.06,
+      "probability": 0.9987969994544983
+    },
+    {
+      "text": "в",
+      "start": 9.06,
+      "end": 9.14,
+      "probability": 0.9649672508239746
+    },
+    {
+      "text": "Тихому",
+      "start": 9.14,
+      "end": 9.52,
+      "probability": 0.9092805782953898
+    },
+    {
+      "text": "океані.",
+      "start": 9.52,
+      "end": 10.06,
+      "probability": 0.9765917807817459
+    },
+    {
+      "text": "Її",
+      "start": 10.7,
+      "end": 11.0,
+      "probability": 0.9732548991839091
+    },
+    {
+      "text": "острови",
+      "start": 11.0,
+      "end": 11.58,
+      "probability": 0.9724888602892557
+    },
+    {
+      "text": "лежать",
+      "start": 11.58,
+      "end": 12.24,
+      "probability": 0.9818724095821381
+    },
+    {
+      "text": "по",
+      "start": 12.24,
+      "end": 12.46,
+      "probability": 0.9983653426170349
+    },
+    {
+      "text": "обидва",
+      "start": 12.46,
+      "end": 12.9,
+      "probability": 0.8447428544362386
+    },
+    {
+      "text": "боки",
+      "start": 12.9,
+      "end": 13.24,
+      "probability": 0.9629852175712585
+    },
+    {
+      "text": "екватора",
+      "start": 13.24,
+      "end": 13.78,
+      "probability": 0.9183169901371002
+    },
+    {
+      "text": "із",
+      "start": 13.78,
+      "end": 14.26,
+      "probability": 0.8722083568572998
+    },
+    {
+      "text": "180",
+      "start": 14.26,
+      "end": 14.82,
+      "probability": 0.9311888217926025
+    },
+    {
+      "text": "-го",
+      "start": 14.82,
+      "end": 15.32,
+      "probability": 0.7521620094776154
+    },
+    {
+      "text": "мередіана.",
+      "start": 15.32,
+      "end": 15.88,
+      "probability": 0.8096630275249481
+    },
+    {
+      "text": "Це",
+      "start": 16.44,
+      "end": 16.66,
+      "probability": 0.9086577892303467
+    },
+    {
+      "text": "дві",
+      "start": 16.66,
+      "end": 16.94,
+      "probability": 0.9406489729881287
+    },
+    {
+      "text": "різні",
+      "start": 16.94,
+      "end": 17.26,
+      "probability": 0.9966945250829061
+    },
+    {
+      "text": "лінії",
+      "start": 17.26,
+      "end": 17.62,
+      "probability": 0.8998305201530457
+    },
+    {
+      "text": "поділу.",
+      "start": 17.62,
+      "end": 18.1,
+      "probability": 0.8806915084520975
+    },
+    {
+      "text": "Перетинаєш",
+      "start": 18.58,
+      "end": 19.3,
+      "probability": 0.9656818389892579
+    },
+    {
+      "text": "обидві,",
+      "start": 19.3,
+      "end": 19.84,
+      "probability": 0.9809354990720749
+    },
+    {
+      "text": "отримуєш",
+      "start": 20.18,
+      "end": 20.8,
+      "probability": 0.9928823560476303
+    },
+    {
+      "text": "чотири",
+      "start": 20.8,
+      "end": 21.22,
+      "probability": 0.9529434889554977
+    },
+    {
+      "text": "півкулі.",
+      "start": 21.22,
+      "end": 21.74,
+      "probability": 0.9974142789840699
+    },
+    {
+      "text": "Велетинський",
+      "start": 22.18,
+      "end": 22.96,
+      "probability": 0.820425217350324
+    },
+    {
+      "text": "материк",
+      "start": 22.96,
+      "end": 23.44,
+      "probability": 0.9924229184786478
+    },
+    {
+      "text": "не",
+      "start": 23.44,
+      "end": 23.92,
+      "probability": 0.5487337708473206
+    },
+    {
+      "text": "потрібен.",
+      "start": 23.92,
+      "end": 24.5,
+      "probability": 0.994503378868103
+    },
+    {
+      "text": "Збережи",
+      "start": 24.92,
+      "end": 25.48,
+      "probability": 0.8974995613098145
+    },
+    {
+      "text": "для",
+      "start": 25.48,
+      "end": 25.64,
+      "probability": 0.8784724473953247
+    },
+    {
+      "text": "наступної",
+      "start": 25.64,
+      "end": 26.32,
+      "probability": 0.9785105437040329
+    },
+    {
+      "text": "географічної",
+      "start": 26.32,
+      "end": 27.1,
+      "probability": 0.9560499091943105
+    },
+    {
+      "text": "суперечки.",
+      "start": 27.1,
+      "end": 27.62,
+      "probability": 0.9924228638410568
+    }
+  ],
+  "captions": [
+    {
+      "text": "Одразу",
+      "startMs": 0.0,
+      "endMs": 600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 600.0,
+      "endMs": 1340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " чотирьох.",
+      "startMs": 1340.0,
+      "endMs": 2540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Яка",
+      "startMs": 2540.0,
+      "endMs": 2960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " країна",
+      "startMs": 2960.0,
+      "endMs": 3420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " розташована",
+      "startMs": 3420.0,
+      "endMs": 4120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 4120.0,
+      "endMs": 4460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " усіх",
+      "startMs": 4460.0,
+      "endMs": 4800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " чотирьох",
+      "startMs": 4800.0,
+      "endMs": 5260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " півкулях",
+      "startMs": 5260.0,
+      "endMs": 5820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Землі?",
+      "startMs": 5820.0,
+      "endMs": 6800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Кірибаті,",
+      "startMs": 6800.0,
+      "endMs": 7670.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " острівна",
+      "startMs": 7670.0,
+      "endMs": 8540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " держава",
+      "startMs": 8540.0,
+      "endMs": 9060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 9060.0,
+      "endMs": 9140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Тихому",
+      "startMs": 9140.0,
+      "endMs": 9520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " океані.",
+      "startMs": 9520.0,
+      "endMs": 10700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Її",
+      "startMs": 10700.0,
+      "endMs": 11000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " острови",
+      "startMs": 11000.0,
+      "endMs": 11580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " лежать",
+      "startMs": 11580.0,
+      "endMs": 12240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " по",
+      "startMs": 12240.0,
+      "endMs": 12460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " обидва",
+      "startMs": 12460.0,
+      "endMs": 12900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " боки",
+      "startMs": 12900.0,
+      "endMs": 13240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " екватора",
+      "startMs": 13240.0,
+      "endMs": 13780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " й",
+      "startMs": 13780.0,
+      "endMs": 14305.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сто",
+      "startMs": 14305.0,
+      "endMs": 14830.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вісімдесятого",
+      "startMs": 14830.0,
+      "endMs": 15355.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " меридіана.",
+      "startMs": 15355.0,
+      "endMs": 16440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Це",
+      "startMs": 16440.0,
+      "endMs": 16660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " дві",
+      "startMs": 16660.0,
+      "endMs": 16940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " різні",
+      "startMs": 16940.0,
+      "endMs": 17260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " лінії",
+      "startMs": 17260.0,
+      "endMs": 17620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " поділу.",
+      "startMs": 17620.0,
+      "endMs": 18580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Перетинаєш",
+      "startMs": 18580.0,
+      "endMs": 19300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " обидві",
+      "startMs": 19300.0,
+      "endMs": 20180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " отримуєш",
+      "startMs": 20180.0,
+      "endMs": 20800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " чотири",
+      "startMs": 20800.0,
+      "endMs": 21220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " півкулі.",
+      "startMs": 21220.0,
+      "endMs": 22180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Велетенський",
+      "startMs": 22180.0,
+      "endMs": 22960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " материк",
+      "startMs": 22960.0,
+      "endMs": 23440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 23440.0,
+      "endMs": 23920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " потрібен.",
+      "startMs": 23920.0,
+      "endMs": 24920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Збережи",
+      "startMs": 24920.0,
+      "endMs": 25480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " для",
+      "startMs": 25480.0,
+      "endMs": 25640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " наступної",
+      "startMs": 25640.0,
+      "endMs": 26320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " географічної",
+      "startMs": 26320.0,
+      "endMs": 27100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " суперечки.",
+      "startMs": 27100.0,
+      "endMs": 27770.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 27.9,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

@@ -1,0 +1,759 @@
+{
+  "id": "WeeklyKotteES",
+  "source_text": "Colombo no basta. ¿Cuál es la capital legislativa de Sri Lanka? Kotte. Allí está el Parlamento. Su nombre completo es Sri Jayawardenepura Kotte. Colombo sigue siendo un centro comercial y conserva funciones gubernamentales. Por eso la palabra «legislativa» cambia la respuesta. Distintas ciudades pueden repartirse las funciones de capital. Envíalo a tu compañero de concursos más exigente.",
+  "transcript": "Colombo no basta. ¿Cuál es la capital legislativa de Sri Lanka? Cote. Allí está el Parlamento. Su nombre completo es Sri Yaya Wardenepura Cote. Colombo sigue siendo un centro comercial y conserva funciones gubernamentales. Por eso la palabra legislativa cambia la respuesta. Distintas ciudades pueden repartirse las funciones de capital. Enviálo a tu compañero de concursos más exigente.",
+  "word_similarity": 0.922,
+  "recognized_words": [
+    {
+      "text": "Colombo",
+      "start": 0.0,
+      "end": 0.54,
+      "probability": 0.8340953588485718
+    },
+    {
+      "text": "no",
+      "start": 0.54,
+      "end": 0.88,
+      "probability": 0.8503437638282776
+    },
+    {
+      "text": "basta.",
+      "start": 0.88,
+      "end": 1.26,
+      "probability": 0.9808967113494873
+    },
+    {
+      "text": "¿Cuál",
+      "start": 1.8,
+      "end": 2.26,
+      "probability": 0.9537323514620463
+    },
+    {
+      "text": "es",
+      "start": 2.26,
+      "end": 2.4,
+      "probability": 0.9984446167945862
+    },
+    {
+      "text": "la",
+      "start": 2.4,
+      "end": 2.5,
+      "probability": 0.9971150159835815
+    },
+    {
+      "text": "capital",
+      "start": 2.5,
+      "end": 2.76,
+      "probability": 0.9339775443077087
+    },
+    {
+      "text": "legislativa",
+      "start": 2.76,
+      "end": 3.54,
+      "probability": 0.9977670013904572
+    },
+    {
+      "text": "de",
+      "start": 3.54,
+      "end": 3.72,
+      "probability": 0.9963492155075073
+    },
+    {
+      "text": "Sri",
+      "start": 3.72,
+      "end": 3.88,
+      "probability": 0.9747036099433899
+    },
+    {
+      "text": "Lanka?",
+      "start": 3.88,
+      "end": 4.1,
+      "probability": 0.9930971264839172
+    },
+    {
+      "text": "Cote.",
+      "start": 4.64,
+      "end": 4.9,
+      "probability": 0.9102441668510437
+    },
+    {
+      "text": "Allí",
+      "start": 5.64,
+      "end": 6.0,
+      "probability": 0.9447639882564545
+    },
+    {
+      "text": "está",
+      "start": 6.0,
+      "end": 6.26,
+      "probability": 0.9945188164710999
+    },
+    {
+      "text": "el",
+      "start": 6.26,
+      "end": 6.38,
+      "probability": 0.9908896088600159
+    },
+    {
+      "text": "Parlamento.",
+      "start": 6.38,
+      "end": 6.88,
+      "probability": 0.8372747600078583
+    },
+    {
+      "text": "Su",
+      "start": 7.74,
+      "end": 7.92,
+      "probability": 0.9706650972366333
+    },
+    {
+      "text": "nombre",
+      "start": 7.92,
+      "end": 8.18,
+      "probability": 0.9992559552192688
+    },
+    {
+      "text": "completo",
+      "start": 8.18,
+      "end": 8.66,
+      "probability": 0.9989525079727173
+    },
+    {
+      "text": "es",
+      "start": 8.66,
+      "end": 9.06,
+      "probability": 0.9964884519577026
+    },
+    {
+      "text": "Sri",
+      "start": 9.06,
+      "end": 9.52,
+      "probability": 0.8581814765930176
+    },
+    {
+      "text": "Yaya",
+      "start": 9.52,
+      "end": 9.82,
+      "probability": 0.35545623302459717
+    },
+    {
+      "text": "Wardenepura",
+      "start": 9.82,
+      "end": 10.5,
+      "probability": 0.6105321049690247
+    },
+    {
+      "text": "Cote.",
+      "start": 10.5,
+      "end": 10.86,
+      "probability": 0.8923295736312866
+    },
+    {
+      "text": "Colombo",
+      "start": 11.66,
+      "end": 12.3,
+      "probability": 0.9880771040916443
+    },
+    {
+      "text": "sigue",
+      "start": 12.3,
+      "end": 12.56,
+      "probability": 0.9988440275192261
+    },
+    {
+      "text": "siendo",
+      "start": 12.56,
+      "end": 12.9,
+      "probability": 0.9995763897895813
+    },
+    {
+      "text": "un",
+      "start": 12.9,
+      "end": 13.1,
+      "probability": 0.9980558156967163
+    },
+    {
+      "text": "centro",
+      "start": 13.1,
+      "end": 13.32,
+      "probability": 0.9910576343536377
+    },
+    {
+      "text": "comercial",
+      "start": 13.32,
+      "end": 13.8,
+      "probability": 0.9993273019790649
+    },
+    {
+      "text": "y",
+      "start": 13.8,
+      "end": 14.38,
+      "probability": 0.9401707649230957
+    },
+    {
+      "text": "conserva",
+      "start": 14.38,
+      "end": 14.88,
+      "probability": 0.9940753877162933
+    },
+    {
+      "text": "funciones",
+      "start": 14.88,
+      "end": 15.34,
+      "probability": 0.9976580440998077
+    },
+    {
+      "text": "gubernamentales.",
+      "start": 15.34,
+      "end": 16.14,
+      "probability": 0.9721402823925018
+    },
+    {
+      "text": "Por",
+      "start": 16.88,
+      "end": 17.1,
+      "probability": 0.993634819984436
+    },
+    {
+      "text": "eso",
+      "start": 17.1,
+      "end": 17.28,
+      "probability": 0.9980219602584839
+    },
+    {
+      "text": "la",
+      "start": 17.28,
+      "end": 17.44,
+      "probability": 0.9641194939613342
+    },
+    {
+      "text": "palabra",
+      "start": 17.44,
+      "end": 17.8,
+      "probability": 0.997014045715332
+    },
+    {
+      "text": "legislativa",
+      "start": 17.8,
+      "end": 18.9,
+      "probability": 0.5735340341925621
+    },
+    {
+      "text": "cambia",
+      "start": 18.9,
+      "end": 19.68,
+      "probability": 0.9529919922351837
+    },
+    {
+      "text": "la",
+      "start": 19.68,
+      "end": 19.78,
+      "probability": 0.9981034994125366
+    },
+    {
+      "text": "respuesta.",
+      "start": 19.78,
+      "end": 20.16,
+      "probability": 0.999202311038971
+    },
+    {
+      "text": "Distintas",
+      "start": 21.28,
+      "end": 21.88,
+      "probability": 0.826521654923757
+    },
+    {
+      "text": "ciudades",
+      "start": 21.88,
+      "end": 22.26,
+      "probability": 0.9989954829216003
+    },
+    {
+      "text": "pueden",
+      "start": 22.26,
+      "end": 22.64,
+      "probability": 0.9976859092712402
+    },
+    {
+      "text": "repartirse",
+      "start": 22.64,
+      "end": 23.28,
+      "probability": 0.9952044089635214
+    },
+    {
+      "text": "las",
+      "start": 23.28,
+      "end": 23.44,
+      "probability": 0.9948350191116333
+    },
+    {
+      "text": "funciones",
+      "start": 23.44,
+      "end": 23.88,
+      "probability": 0.9975369572639465
+    },
+    {
+      "text": "de",
+      "start": 23.88,
+      "end": 24.02,
+      "probability": 0.9965234398841858
+    },
+    {
+      "text": "capital.",
+      "start": 24.02,
+      "end": 24.4,
+      "probability": 0.9821321964263916
+    },
+    {
+      "text": "Enviálo",
+      "start": 25.14,
+      "end": 25.72,
+      "probability": 0.7848256751894951
+    },
+    {
+      "text": "a",
+      "start": 25.72,
+      "end": 25.8,
+      "probability": 0.9979491829872131
+    },
+    {
+      "text": "tu",
+      "start": 25.8,
+      "end": 25.9,
+      "probability": 0.9967318773269653
+    },
+    {
+      "text": "compañero",
+      "start": 25.9,
+      "end": 26.4,
+      "probability": 0.9983923435211182
+    },
+    {
+      "text": "de",
+      "start": 26.4,
+      "end": 26.5,
+      "probability": 0.9987536668777466
+    },
+    {
+      "text": "concursos",
+      "start": 26.5,
+      "end": 27.08,
+      "probability": 0.9449923237164816
+    },
+    {
+      "text": "más",
+      "start": 27.08,
+      "end": 27.28,
+      "probability": 0.9960377216339111
+    },
+    {
+      "text": "exigente.",
+      "start": 27.28,
+      "end": 27.82,
+      "probability": 0.9902960260709127
+    }
+  ],
+  "captions": [
+    {
+      "text": "Colombo",
+      "startMs": 0.0,
+      "endMs": 540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " no",
+      "startMs": 540.0,
+      "endMs": 880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " basta.",
+      "startMs": 880.0,
+      "endMs": 1800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Cuál",
+      "startMs": 1800.0,
+      "endMs": 2260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " es",
+      "startMs": 2260.0,
+      "endMs": 2400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 2400.0,
+      "endMs": 2500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital",
+      "startMs": 2500.0,
+      "endMs": 2760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " legislativa",
+      "startMs": 2760.0,
+      "endMs": 3540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 3540.0,
+      "endMs": 3720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Sri",
+      "startMs": 3720.0,
+      "endMs": 3880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Lanka?",
+      "startMs": 3880.0,
+      "endMs": 4640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Kotte.",
+      "startMs": 4640.0,
+      "endMs": 5640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Allí",
+      "startMs": 5640.0,
+      "endMs": 6000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " está",
+      "startMs": 6000.0,
+      "endMs": 6260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 6260.0,
+      "endMs": 6380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Parlamento.",
+      "startMs": 6380.0,
+      "endMs": 7740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Su",
+      "startMs": 7740.0,
+      "endMs": 7920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " nombre",
+      "startMs": 7920.0,
+      "endMs": 8180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " completo",
+      "startMs": 8180.0,
+      "endMs": 8660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " es",
+      "startMs": 8660.0,
+      "endMs": 9060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Sri",
+      "startMs": 9060.0,
+      "endMs": 9520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Jayawardenepura",
+      "startMs": 9520.0,
+      "endMs": 10190.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Kotte.",
+      "startMs": 10190.0,
+      "endMs": 11660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Colombo",
+      "startMs": 11660.0,
+      "endMs": 12300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sigue",
+      "startMs": 12300.0,
+      "endMs": 12560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " siendo",
+      "startMs": 12560.0,
+      "endMs": 12900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " un",
+      "startMs": 12900.0,
+      "endMs": 13100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " centro",
+      "startMs": 13100.0,
+      "endMs": 13320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " comercial",
+      "startMs": 13320.0,
+      "endMs": 13800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 13800.0,
+      "endMs": 14380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " conserva",
+      "startMs": 14380.0,
+      "endMs": 14880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " funciones",
+      "startMs": 14880.0,
+      "endMs": 15340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " gubernamentales.",
+      "startMs": 15340.0,
+      "endMs": 16880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Por",
+      "startMs": 16880.0,
+      "endMs": 17100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " eso",
+      "startMs": 17100.0,
+      "endMs": 17280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 17280.0,
+      "endMs": 17440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " palabra",
+      "startMs": 17440.0,
+      "endMs": 17800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " «legislativa»",
+      "startMs": 17800.0,
+      "endMs": 18900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cambia",
+      "startMs": 18900.0,
+      "endMs": 19680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 19680.0,
+      "endMs": 19780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " respuesta.",
+      "startMs": 19780.0,
+      "endMs": 21280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Distintas",
+      "startMs": 21280.0,
+      "endMs": 21880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ciudades",
+      "startMs": 21880.0,
+      "endMs": 22260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pueden",
+      "startMs": 22260.0,
+      "endMs": 22640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " repartirse",
+      "startMs": 22640.0,
+      "endMs": 23280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " las",
+      "startMs": 23280.0,
+      "endMs": 23440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " funciones",
+      "startMs": 23440.0,
+      "endMs": 23880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 23880.0,
+      "endMs": 24020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital.",
+      "startMs": 24020.0,
+      "endMs": 25140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Envíalo",
+      "startMs": 25140.0,
+      "endMs": 25720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 25720.0,
+      "endMs": 25800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tu",
+      "startMs": 25800.0,
+      "endMs": 25900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " compañero",
+      "startMs": 25900.0,
+      "endMs": 26400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 26400.0,
+      "endMs": 26500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " concursos",
+      "startMs": 26500.0,
+      "endMs": 27080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " más",
+      "startMs": 27080.0,
+      "endMs": 27280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " exigente.",
+      "startMs": 27280.0,
+      "endMs": 27970.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 28.4,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

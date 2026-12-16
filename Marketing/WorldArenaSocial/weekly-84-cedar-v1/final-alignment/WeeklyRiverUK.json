@@ -1,0 +1,571 @@
+{
+  "id": "WeeklyRiverUK",
+  "source_text": "Двічі через нуль. Ця річка перетинає екватор один раз чи двічі? Двічі. Це річкова система Конго. Велика дуга йде з південної півкулі в північну, потім повертається на південь перед Атлантикою. Екватор — лінія широти, а не перешкода для води. Річка спокійно перетинає його знову.",
+  "transcript": "Двічі через ноль Ця річка перетинає екватор один раз, чи двічі? Двічі Це річкова система конго Велика дуга, йде з південної півкулі в північну Потім повертається на південь перед Атлантикою Екватор, лінія широти, а не перешкода для води Річка спокійно перетинає його знову",
+  "word_similarity": 0.977,
+  "recognized_words": [
+    {
+      "text": "Двічі",
+      "start": 0.0,
+      "end": 0.68,
+      "probability": 0.8881779909133911
+    },
+    {
+      "text": "через",
+      "start": 0.68,
+      "end": 1.22,
+      "probability": 0.47009187936782837
+    },
+    {
+      "text": "ноль",
+      "start": 1.22,
+      "end": 1.82,
+      "probability": 0.713746964931488
+    },
+    {
+      "text": "Ця",
+      "start": 2.179999999999999,
+      "end": 2.74,
+      "probability": 0.6431277245283127
+    },
+    {
+      "text": "річка",
+      "start": 2.74,
+      "end": 3.2,
+      "probability": 0.9973711967468262
+    },
+    {
+      "text": "перетинає",
+      "start": 3.2,
+      "end": 4.0,
+      "probability": 0.9787871688604355
+    },
+    {
+      "text": "екватор",
+      "start": 4.0,
+      "end": 4.62,
+      "probability": 0.9650461375713348
+    },
+    {
+      "text": "один",
+      "start": 4.62,
+      "end": 4.88,
+      "probability": 0.9791081547737122
+    },
+    {
+      "text": "раз,",
+      "start": 4.88,
+      "end": 5.22,
+      "probability": 0.9879047870635986
+    },
+    {
+      "text": "чи",
+      "start": 5.44,
+      "end": 5.72,
+      "probability": 0.9919386506080627
+    },
+    {
+      "text": "двічі?",
+      "start": 5.72,
+      "end": 6.28,
+      "probability": 0.9651213685671488
+    },
+    {
+      "text": "Двічі",
+      "start": 6.68,
+      "end": 7.4,
+      "probability": 0.973933070898056
+    },
+    {
+      "text": "Це",
+      "start": 7.579999999999999,
+      "end": 8.14,
+      "probability": 0.4359796643257141
+    },
+    {
+      "text": "річкова",
+      "start": 8.14,
+      "end": 8.78,
+      "probability": 0.9683444201946259
+    },
+    {
+      "text": "система",
+      "start": 8.78,
+      "end": 9.12,
+      "probability": 0.9786607027053833
+    },
+    {
+      "text": "конго",
+      "start": 9.12,
+      "end": 9.86,
+      "probability": 0.6958680599927902
+    },
+    {
+      "text": "Велика",
+      "start": 10.44,
+      "end": 11.04,
+      "probability": 0.8553430040677389
+    },
+    {
+      "text": "дуга,",
+      "start": 11.04,
+      "end": 11.46,
+      "probability": 0.8607466618220011
+    },
+    {
+      "text": "йде",
+      "start": 11.5,
+      "end": 11.98,
+      "probability": 0.6731657236814499
+    },
+    {
+      "text": "з",
+      "start": 11.98,
+      "end": 12.12,
+      "probability": 0.9729429483413696
+    },
+    {
+      "text": "південної",
+      "start": 12.12,
+      "end": 12.74,
+      "probability": 0.8924019575119019
+    },
+    {
+      "text": "півкулі",
+      "start": 12.74,
+      "end": 13.3,
+      "probability": 0.9450341105461121
+    },
+    {
+      "text": "в",
+      "start": 13.3,
+      "end": 13.36,
+      "probability": 0.8014985918998718
+    },
+    {
+      "text": "північну",
+      "start": 13.36,
+      "end": 14.0,
+      "probability": 0.9234222650527955
+    },
+    {
+      "text": "Потім",
+      "start": 14.34,
+      "end": 14.9,
+      "probability": 0.6536226123571396
+    },
+    {
+      "text": "повертається",
+      "start": 14.9,
+      "end": 15.72,
+      "probability": 0.9149341434240341
+    },
+    {
+      "text": "на",
+      "start": 15.72,
+      "end": 15.88,
+      "probability": 0.9389562606811523
+    },
+    {
+      "text": "південь",
+      "start": 15.88,
+      "end": 16.32,
+      "probability": 0.9891212731599808
+    },
+    {
+      "text": "перед",
+      "start": 16.32,
+      "end": 16.8,
+      "probability": 0.9835079908370972
+    },
+    {
+      "text": "Атлантикою",
+      "start": 16.8,
+      "end": 17.76,
+      "probability": 0.8785956104596456
+    },
+    {
+      "text": "Екватор,",
+      "start": 18.28,
+      "end": 18.96,
+      "probability": 0.9371083974838257
+    },
+    {
+      "text": "лінія",
+      "start": 19.22,
+      "end": 19.78,
+      "probability": 0.791919395327568
+    },
+    {
+      "text": "широти,",
+      "start": 19.78,
+      "end": 20.4,
+      "probability": 0.9306098620096842
+    },
+    {
+      "text": "а",
+      "start": 20.54,
+      "end": 20.86,
+      "probability": 0.9735053777694702
+    },
+    {
+      "text": "не",
+      "start": 20.86,
+      "end": 21.08,
+      "probability": 0.9915227890014648
+    },
+    {
+      "text": "перешкода",
+      "start": 21.08,
+      "end": 21.72,
+      "probability": 0.9592785686254501
+    },
+    {
+      "text": "для",
+      "start": 21.72,
+      "end": 21.9,
+      "probability": 0.995284378528595
+    },
+    {
+      "text": "води",
+      "start": 21.9,
+      "end": 22.5,
+      "probability": 0.9762391448020935
+    },
+    {
+      "text": "Річка",
+      "start": 22.5,
+      "end": 23.5,
+      "probability": 0.993501623471578
+    },
+    {
+      "text": "спокійно",
+      "start": 23.5,
+      "end": 24.36,
+      "probability": 0.8571031391620636
+    },
+    {
+      "text": "перетинає",
+      "start": 24.36,
+      "end": 25.06,
+      "probability": 0.9968389123678207
+    },
+    {
+      "text": "його",
+      "start": 25.06,
+      "end": 25.3,
+      "probability": 0.9974848031997681
+    },
+    {
+      "text": "знову",
+      "start": 25.3,
+      "end": 25.9,
+      "probability": 0.9655922055244446
+    }
+  ],
+  "captions": [
+    {
+      "text": "Двічі",
+      "startMs": 0.0,
+      "endMs": 680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " через",
+      "startMs": 680.0,
+      "endMs": 1220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " нуль.",
+      "startMs": 1220.0,
+      "endMs": 2179.9999999999986,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ця",
+      "startMs": 2179.9999999999986,
+      "endMs": 2740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " річка",
+      "startMs": 2740.0,
+      "endMs": 3200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " перетинає",
+      "startMs": 3200.0,
+      "endMs": 4000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " екватор",
+      "startMs": 4000.0,
+      "endMs": 4620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " один",
+      "startMs": 4620.0,
+      "endMs": 4880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " раз",
+      "startMs": 4880.0,
+      "endMs": 5440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " чи",
+      "startMs": 5440.0,
+      "endMs": 5720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " двічі?",
+      "startMs": 5720.0,
+      "endMs": 6680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Двічі.",
+      "startMs": 6680.0,
+      "endMs": 7579.999999999999,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Це",
+      "startMs": 7579.999999999999,
+      "endMs": 8140.000000000001,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " річкова",
+      "startMs": 8140.000000000001,
+      "endMs": 8780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " система",
+      "startMs": 8780.0,
+      "endMs": 9120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Конго.",
+      "startMs": 9120.0,
+      "endMs": 10440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Велика",
+      "startMs": 10440.0,
+      "endMs": 11040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " дуга",
+      "startMs": 11040.0,
+      "endMs": 11500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " йде",
+      "startMs": 11500.0,
+      "endMs": 11980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " з",
+      "startMs": 11980.0,
+      "endMs": 12120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " південної",
+      "startMs": 12120.0,
+      "endMs": 12740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " півкулі",
+      "startMs": 12740.0,
+      "endMs": 13300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 13300.0,
+      "endMs": 13360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " північну,",
+      "startMs": 13360.0,
+      "endMs": 14340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " потім",
+      "startMs": 14340.0,
+      "endMs": 14900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " повертається",
+      "startMs": 14900.0,
+      "endMs": 15720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 15720.0,
+      "endMs": 15880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " південь",
+      "startMs": 15880.0,
+      "endMs": 16320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " перед",
+      "startMs": 16320.0,
+      "endMs": 16800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Атлантикою.",
+      "startMs": 16800.0,
+      "endMs": 18280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Екватор",
+      "startMs": 18280.0,
+      "endMs": 19220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " лінія",
+      "startMs": 19220.0,
+      "endMs": 19780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " широти,",
+      "startMs": 19780.0,
+      "endMs": 20540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " а",
+      "startMs": 20540.0,
+      "endMs": 20860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 20860.0,
+      "endMs": 21080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " перешкода",
+      "startMs": 21080.0,
+      "endMs": 21720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " для",
+      "startMs": 21720.0,
+      "endMs": 21900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " води.",
+      "startMs": 21900.0,
+      "endMs": 22500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Річка",
+      "startMs": 22500.0,
+      "endMs": 23500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " спокійно",
+      "startMs": 23500.0,
+      "endMs": 24360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " перетинає",
+      "startMs": 24360.0,
+      "endMs": 25060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " його",
+      "startMs": 25060.0,
+      "endMs": 25300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " знову.",
+      "startMs": 25300.0,
+      "endMs": 26350.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 26.35,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

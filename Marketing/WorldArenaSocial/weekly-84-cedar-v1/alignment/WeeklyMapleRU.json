@@ -1,0 +1,582 @@
+{
+  "id": "WeeklyMapleRU",
+  "source_text": "Посчитай кончики листа. Одиннадцать концов кленового листа на флаге Канады обозначают провинции? Нет. Они не считают провинции. Символом является сам кленовый лист, а его форма — стилизованный рисунок. Убедительная история о числе не обязательно правильна. Так рождаются географические мифы. Какой флаг разобрать следующим?",
+  "transcript": "Посчитай кончики листа. Одиннадцать концов кленового листа на флаге Канады обозначают провинции. Нет, они не считают провинции. Символом является сам кленовый лист, а его форма стилизованный рисунок. Убедительная история о числе не обязательно правильно. Так рождаются географические мифы. Какой флаг разобрать следующим. Редактор субтитров Н .Закомолдина",
+  "word_similarity": 0.932,
+  "recognized_words": [
+    {
+      "text": "Посчитай",
+      "start": 0.0,
+      "end": 0.6,
+      "probability": 0.8855161070823669
+    },
+    {
+      "text": "кончики",
+      "start": 0.6,
+      "end": 1.08,
+      "probability": 0.9139172434806824
+    },
+    {
+      "text": "листа.",
+      "start": 1.08,
+      "end": 1.52,
+      "probability": 0.979113757610321
+    },
+    {
+      "text": "Одиннадцать",
+      "start": 2.22,
+      "end": 2.78,
+      "probability": 0.8438214540481568
+    },
+    {
+      "text": "концов",
+      "start": 2.78,
+      "end": 3.18,
+      "probability": 0.8591267466545105
+    },
+    {
+      "text": "кленового",
+      "start": 3.18,
+      "end": 3.66,
+      "probability": 0.9029383361339569
+    },
+    {
+      "text": "листа",
+      "start": 3.66,
+      "end": 4.02,
+      "probability": 0.9973414838314056
+    },
+    {
+      "text": "на",
+      "start": 4.02,
+      "end": 4.46,
+      "probability": 0.9156901240348816
+    },
+    {
+      "text": "флаге",
+      "start": 4.46,
+      "end": 4.82,
+      "probability": 0.989026407400767
+    },
+    {
+      "text": "Канады",
+      "start": 4.82,
+      "end": 5.32,
+      "probability": 0.9075507521629333
+    },
+    {
+      "text": "обозначают",
+      "start": 5.32,
+      "end": 6.18,
+      "probability": 0.9894190579652786
+    },
+    {
+      "text": "провинции.",
+      "start": 6.18,
+      "end": 6.76,
+      "probability": 0.9926037589708964
+    },
+    {
+      "text": "Нет,",
+      "start": 7.48,
+      "end": 7.92,
+      "probability": 0.9842034578323364
+    },
+    {
+      "text": "они",
+      "start": 8.44,
+      "end": 8.8,
+      "probability": 0.994654655456543
+    },
+    {
+      "text": "не",
+      "start": 8.8,
+      "end": 9.02,
+      "probability": 0.9976211190223694
+    },
+    {
+      "text": "считают",
+      "start": 9.02,
+      "end": 9.5,
+      "probability": 0.9983276724815369
+    },
+    {
+      "text": "провинции.",
+      "start": 9.5,
+      "end": 10.06,
+      "probability": 0.9957451820373535
+    },
+    {
+      "text": "Символом",
+      "start": 10.7,
+      "end": 11.2,
+      "probability": 0.9004926830530167
+    },
+    {
+      "text": "является",
+      "start": 11.2,
+      "end": 11.74,
+      "probability": 0.9902065396308899
+    },
+    {
+      "text": "сам",
+      "start": 11.74,
+      "end": 12.24,
+      "probability": 0.997692346572876
+    },
+    {
+      "text": "кленовый",
+      "start": 12.24,
+      "end": 12.76,
+      "probability": 0.98152294754982
+    },
+    {
+      "text": "лист,",
+      "start": 12.76,
+      "end": 13.08,
+      "probability": 0.9983263313770294
+    },
+    {
+      "text": "а",
+      "start": 13.48,
+      "end": 13.58,
+      "probability": 0.9959821701049805
+    },
+    {
+      "text": "его",
+      "start": 13.58,
+      "end": 13.76,
+      "probability": 0.999481737613678
+    },
+    {
+      "text": "форма",
+      "start": 13.76,
+      "end": 14.3,
+      "probability": 0.997551292181015
+    },
+    {
+      "text": "стилизованный",
+      "start": 14.68,
+      "end": 15.36,
+      "probability": 0.9831562161445617
+    },
+    {
+      "text": "рисунок.",
+      "start": 15.36,
+      "end": 15.92,
+      "probability": 0.9964349468549093
+    },
+    {
+      "text": "Убедительная",
+      "start": 16.56,
+      "end": 17.36,
+      "probability": 0.9819745898246766
+    },
+    {
+      "text": "история",
+      "start": 17.36,
+      "end": 17.8,
+      "probability": 0.9994478821754456
+    },
+    {
+      "text": "о",
+      "start": 17.8,
+      "end": 18.08,
+      "probability": 0.9975455403327942
+    },
+    {
+      "text": "числе",
+      "start": 18.08,
+      "end": 18.42,
+      "probability": 0.9962175190448761
+    },
+    {
+      "text": "не",
+      "start": 18.42,
+      "end": 19.02,
+      "probability": 0.6379671096801758
+    },
+    {
+      "text": "обязательно",
+      "start": 19.02,
+      "end": 19.58,
+      "probability": 0.9872287511825562
+    },
+    {
+      "text": "правильно.",
+      "start": 19.58,
+      "end": 20.08,
+      "probability": 0.8968741297721863
+    },
+    {
+      "text": "Так",
+      "start": 20.78,
+      "end": 21.08,
+      "probability": 0.9938029050827026
+    },
+    {
+      "text": "рождаются",
+      "start": 21.08,
+      "end": 21.98,
+      "probability": 0.9815299808979034
+    },
+    {
+      "text": "географические",
+      "start": 21.98,
+      "end": 22.86,
+      "probability": 0.9951469749212265
+    },
+    {
+      "text": "мифы.",
+      "start": 22.86,
+      "end": 23.3,
+      "probability": 0.9585372805595398
+    },
+    {
+      "text": "Какой",
+      "start": 24.16,
+      "end": 24.64,
+      "probability": 0.9850720465183258
+    },
+    {
+      "text": "флаг",
+      "start": 24.64,
+      "end": 24.94,
+      "probability": 0.9823664724826813
+    },
+    {
+      "text": "разобрать",
+      "start": 24.94,
+      "end": 25.84,
+      "probability": 0.9366596539815267
+    },
+    {
+      "text": "следующим.",
+      "start": 25.84,
+      "end": 26.4,
+      "probability": 0.879220724105835
+    },
+    {
+      "text": "Редактор",
+      "start": 26.4,
+      "end": 26.4,
+      "probability": 0.6667639731895179
+    },
+    {
+      "text": "субтитров",
+      "start": 26.4,
+      "end": 26.4,
+      "probability": 0.9967469573020935
+    },
+    {
+      "text": "Н",
+      "start": 26.4,
+      "end": 26.4,
+      "probability": 0.16464614868164062
+    },
+    {
+      "text": ".Закомолдина",
+      "start": 26.4,
+      "end": 26.48,
+      "probability": 0.8770128616264888
+    }
+  ],
+  "captions": [
+    {
+      "text": "Посчитай",
+      "startMs": 0.0,
+      "endMs": 600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " кончики",
+      "startMs": 600.0,
+      "endMs": 1080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " листа.",
+      "startMs": 1080.0,
+      "endMs": 2220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Одиннадцать",
+      "startMs": 2220.0,
+      "endMs": 2780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " концов",
+      "startMs": 2780.0,
+      "endMs": 3180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " кленового",
+      "startMs": 3180.0,
+      "endMs": 3660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " листа",
+      "startMs": 3660.0,
+      "endMs": 4019.9999999999995,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 4019.9999999999995,
+      "endMs": 4460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " флаге",
+      "startMs": 4460.0,
+      "endMs": 4820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Канады",
+      "startMs": 4820.0,
+      "endMs": 5320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " обозначают",
+      "startMs": 5320.0,
+      "endMs": 6180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " провинции?",
+      "startMs": 6180.0,
+      "endMs": 7480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Нет.",
+      "startMs": 7480.0,
+      "endMs": 8440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Они",
+      "startMs": 8440.0,
+      "endMs": 8800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 8800.0,
+      "endMs": 9020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " считают",
+      "startMs": 9020.0,
+      "endMs": 9500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " провинции.",
+      "startMs": 9500.0,
+      "endMs": 10700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Символом",
+      "startMs": 10700.0,
+      "endMs": 11200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " является",
+      "startMs": 11200.0,
+      "endMs": 11740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сам",
+      "startMs": 11740.0,
+      "endMs": 12240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " кленовый",
+      "startMs": 12240.0,
+      "endMs": 12760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " лист,",
+      "startMs": 12760.0,
+      "endMs": 13480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " а",
+      "startMs": 13480.0,
+      "endMs": 13580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " его",
+      "startMs": 13580.0,
+      "endMs": 13760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " форма",
+      "startMs": 13760.0,
+      "endMs": 14680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " стилизованный",
+      "startMs": 14680.0,
+      "endMs": 15360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " рисунок.",
+      "startMs": 15360.0,
+      "endMs": 16560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Убедительная",
+      "startMs": 16560.0,
+      "endMs": 17360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " история",
+      "startMs": 17360.0,
+      "endMs": 17800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " о",
+      "startMs": 17800.0,
+      "endMs": 18080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " числе",
+      "startMs": 18080.0,
+      "endMs": 18420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 18420.0,
+      "endMs": 19020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " обязательно",
+      "startMs": 19020.0,
+      "endMs": 19580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " правильна.",
+      "startMs": 19580.0,
+      "endMs": 20780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Так",
+      "startMs": 20780.0,
+      "endMs": 21080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " рождаются",
+      "startMs": 21080.0,
+      "endMs": 21980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " географические",
+      "startMs": 21980.0,
+      "endMs": 22860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " мифы.",
+      "startMs": 22860.0,
+      "endMs": 24160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Какой",
+      "startMs": 24160.0,
+      "endMs": 24640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " флаг",
+      "startMs": 24640.0,
+      "endMs": 24940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " разобрать",
+      "startMs": 24940.0,
+      "endMs": 25840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " следующим?",
+      "startMs": 25840.0,
+      "endMs": 26500.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 26.5,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

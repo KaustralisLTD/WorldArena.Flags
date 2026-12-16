@@ -1,0 +1,801 @@
+{
+  "id": "DecemberBalticOrderEN",
+  "source_text": "Three names. One correct order. Put the Baltic states from north to south: Latvia, Lithuania, Estonia. Start at the top. Estonia, Latvia, Lithuania. Tallinn is in Estonia, Riga in Latvia, and Vilnius in Lithuania. Pair each country with its capital as you move down the map. One ordered route is easier to recall than three names floating separately. Can you repeat it backwards?",
+  "transcript": "Three names. One correct order. Put the Baltic states from north to south. Latvia, Lithuania, Estonia. Start at the top. Estonia, Latvia, Lithuania. Tallinn is in Estonia, Riga in Latvia, and Vilnius in Lithuania. Pair each country with its capital as you move down the map. One ordered route is easier to recall than three names floating separately.",
+  "word_similarity": 0.959,
+  "recognized_words": [
+    {
+      "text": "Three",
+      "start": 0.0,
+      "end": 0.38,
+      "probability": 0.6297281980514526
+    },
+    {
+      "text": "names.",
+      "start": 0.38,
+      "end": 0.78,
+      "probability": 0.7759529948234558
+    },
+    {
+      "text": "One",
+      "start": 1.32,
+      "end": 1.56,
+      "probability": 0.9801780581474304
+    },
+    {
+      "text": "correct",
+      "start": 1.56,
+      "end": 1.9,
+      "probability": 0.9920517206192017
+    },
+    {
+      "text": "order.",
+      "start": 1.9,
+      "end": 2.3,
+      "probability": 0.9980188608169556
+    },
+    {
+      "text": "Put",
+      "start": 2.9,
+      "end": 3.04,
+      "probability": 0.9797673225402832
+    },
+    {
+      "text": "the",
+      "start": 3.04,
+      "end": 3.18,
+      "probability": 0.9929068088531494
+    },
+    {
+      "text": "Baltic",
+      "start": 3.18,
+      "end": 3.5,
+      "probability": 0.9989413321018219
+    },
+    {
+      "text": "states",
+      "start": 3.5,
+      "end": 3.7,
+      "probability": 0.7678826451301575
+    },
+    {
+      "text": "from",
+      "start": 3.7,
+      "end": 3.94,
+      "probability": 0.9943906664848328
+    },
+    {
+      "text": "north",
+      "start": 3.94,
+      "end": 4.18,
+      "probability": 0.7704269886016846
+    },
+    {
+      "text": "to",
+      "start": 4.18,
+      "end": 4.36,
+      "probability": 0.9971621036529541
+    },
+    {
+      "text": "south.",
+      "start": 4.36,
+      "end": 4.66,
+      "probability": 0.994419515132904
+    },
+    {
+      "text": "Latvia,",
+      "start": 5.36,
+      "end": 5.62,
+      "probability": 0.9664168059825897
+    },
+    {
+      "text": "Lithuania,",
+      "start": 5.92,
+      "end": 6.34,
+      "probability": 0.9960429867108663
+    },
+    {
+      "text": "Estonia.",
+      "start": 6.7,
+      "end": 7.04,
+      "probability": 0.9966272115707397
+    },
+    {
+      "text": "Start",
+      "start": 7.78,
+      "end": 7.94,
+      "probability": 0.9947999715805054
+    },
+    {
+      "text": "at",
+      "start": 7.94,
+      "end": 8.06,
+      "probability": 0.9965921640396118
+    },
+    {
+      "text": "the",
+      "start": 8.06,
+      "end": 8.16,
+      "probability": 0.9994818568229675
+    },
+    {
+      "text": "top.",
+      "start": 8.16,
+      "end": 8.38,
+      "probability": 0.9988928437232971
+    },
+    {
+      "text": "Estonia,",
+      "start": 8.9,
+      "end": 9.32,
+      "probability": 0.9919897615909576
+    },
+    {
+      "text": "Latvia,",
+      "start": 9.66,
+      "end": 9.98,
+      "probability": 0.9983269274234772
+    },
+    {
+      "text": "Lithuania.",
+      "start": 10.24,
+      "end": 10.68,
+      "probability": 0.9994856913884481
+    },
+    {
+      "text": "Tallinn",
+      "start": 11.2,
+      "end": 11.6,
+      "probability": 0.7715952098369598
+    },
+    {
+      "text": "is",
+      "start": 11.6,
+      "end": 11.76,
+      "probability": 0.9914081692695618
+    },
+    {
+      "text": "in",
+      "start": 11.76,
+      "end": 11.86,
+      "probability": 0.9964147806167603
+    },
+    {
+      "text": "Estonia,",
+      "start": 11.86,
+      "end": 12.28,
+      "probability": 0.9992935359477997
+    },
+    {
+      "text": "Riga",
+      "start": 12.72,
+      "end": 13.02,
+      "probability": 0.9492258429527283
+    },
+    {
+      "text": "in",
+      "start": 13.02,
+      "end": 13.22,
+      "probability": 0.9858713746070862
+    },
+    {
+      "text": "Latvia,",
+      "start": 13.22,
+      "end": 13.62,
+      "probability": 0.998650312423706
+    },
+    {
+      "text": "and",
+      "start": 13.96,
+      "end": 14.12,
+      "probability": 0.993331253528595
+    },
+    {
+      "text": "Vilnius",
+      "start": 14.12,
+      "end": 14.56,
+      "probability": 0.9893148144086202
+    },
+    {
+      "text": "in",
+      "start": 14.56,
+      "end": 14.72,
+      "probability": 0.996020495891571
+    },
+    {
+      "text": "Lithuania.",
+      "start": 14.72,
+      "end": 15.2,
+      "probability": 0.9995957414309183
+    },
+    {
+      "text": "Pair",
+      "start": 15.82,
+      "end": 16.08,
+      "probability": 0.961720883846283
+    },
+    {
+      "text": "each",
+      "start": 16.08,
+      "end": 16.34,
+      "probability": 0.9978874325752258
+    },
+    {
+      "text": "country",
+      "start": 16.34,
+      "end": 16.68,
+      "probability": 0.9962127208709717
+    },
+    {
+      "text": "with",
+      "start": 16.68,
+      "end": 16.84,
+      "probability": 0.9988821148872375
+    },
+    {
+      "text": "its",
+      "start": 16.84,
+      "end": 16.96,
+      "probability": 0.988131046295166
+    },
+    {
+      "text": "capital",
+      "start": 16.96,
+      "end": 17.3,
+      "probability": 0.9598308801651001
+    },
+    {
+      "text": "as",
+      "start": 17.3,
+      "end": 17.74,
+      "probability": 0.9618095755577087
+    },
+    {
+      "text": "you",
+      "start": 17.74,
+      "end": 17.86,
+      "probability": 0.9990776777267456
+    },
+    {
+      "text": "move",
+      "start": 17.86,
+      "end": 18.06,
+      "probability": 0.9989489912986755
+    },
+    {
+      "text": "down",
+      "start": 18.06,
+      "end": 18.26,
+      "probability": 0.9969178438186646
+    },
+    {
+      "text": "the",
+      "start": 18.26,
+      "end": 18.38,
+      "probability": 0.9990772008895874
+    },
+    {
+      "text": "map.",
+      "start": 18.38,
+      "end": 18.6,
+      "probability": 0.9985255599021912
+    },
+    {
+      "text": "One",
+      "start": 19.14,
+      "end": 19.4,
+      "probability": 0.9952908754348755
+    },
+    {
+      "text": "ordered",
+      "start": 19.4,
+      "end": 19.74,
+      "probability": 0.9897144436836243
+    },
+    {
+      "text": "route",
+      "start": 19.74,
+      "end": 20.04,
+      "probability": 0.9954934120178223
+    },
+    {
+      "text": "is",
+      "start": 20.04,
+      "end": 20.42,
+      "probability": 0.9918920993804932
+    },
+    {
+      "text": "easier",
+      "start": 20.42,
+      "end": 20.76,
+      "probability": 0.9985694885253906
+    },
+    {
+      "text": "to",
+      "start": 20.76,
+      "end": 20.9,
+      "probability": 0.9996594190597534
+    },
+    {
+      "text": "recall",
+      "start": 20.9,
+      "end": 21.24,
+      "probability": 0.9981340765953064
+    },
+    {
+      "text": "than",
+      "start": 21.24,
+      "end": 21.72,
+      "probability": 0.9609931111335754
+    },
+    {
+      "text": "three",
+      "start": 21.72,
+      "end": 22.0,
+      "probability": 0.9727296233177185
+    },
+    {
+      "text": "names",
+      "start": 22.0,
+      "end": 22.28,
+      "probability": 0.9974243640899658
+    },
+    {
+      "text": "floating",
+      "start": 22.28,
+      "end": 22.52,
+      "probability": 0.9988429546356201
+    },
+    {
+      "text": "separately.",
+      "start": 22.52,
+      "end": 22.92,
+      "probability": 0.9991440773010254
+    }
+  ],
+  "captions": [
+    {
+      "text": "Three",
+      "startMs": 0.0,
+      "endMs": 380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " names.",
+      "startMs": 380.0,
+      "endMs": 1320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " One",
+      "startMs": 1320.0,
+      "endMs": 1560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " correct",
+      "startMs": 1560.0,
+      "endMs": 1900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " order.",
+      "startMs": 1900.0,
+      "endMs": 2900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Put",
+      "startMs": 2900.0,
+      "endMs": 3040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 3040.0,
+      "endMs": 3180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Baltic",
+      "startMs": 3180.0,
+      "endMs": 3500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " states",
+      "startMs": 3500.0,
+      "endMs": 3700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " from",
+      "startMs": 3700.0,
+      "endMs": 3940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " north",
+      "startMs": 3940.0,
+      "endMs": 4180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 4180.0,
+      "endMs": 4360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " south:",
+      "startMs": 4360.0,
+      "endMs": 5360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Latvia,",
+      "startMs": 5360.0,
+      "endMs": 5920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Lithuania,",
+      "startMs": 5920.0,
+      "endMs": 6700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Estonia.",
+      "startMs": 6700.0,
+      "endMs": 7780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Start",
+      "startMs": 7780.0,
+      "endMs": 7940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " at",
+      "startMs": 7940.0,
+      "endMs": 8060.000000000001,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 8060.000000000001,
+      "endMs": 8160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " top.",
+      "startMs": 8160.0,
+      "endMs": 8900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Estonia,",
+      "startMs": 8900.0,
+      "endMs": 9660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Latvia,",
+      "startMs": 9660.0,
+      "endMs": 10240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Lithuania.",
+      "startMs": 10240.0,
+      "endMs": 11200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Tallinn",
+      "startMs": 11200.0,
+      "endMs": 11600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 11600.0,
+      "endMs": 11760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 11760.0,
+      "endMs": 11860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Estonia,",
+      "startMs": 11860.0,
+      "endMs": 12720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Riga",
+      "startMs": 12720.0,
+      "endMs": 13020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 13020.0,
+      "endMs": 13220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Latvia,",
+      "startMs": 13220.0,
+      "endMs": 13960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 13960.0,
+      "endMs": 14120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Vilnius",
+      "startMs": 14120.0,
+      "endMs": 14560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 14560.0,
+      "endMs": 14720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Lithuania.",
+      "startMs": 14720.0,
+      "endMs": 15820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Pair",
+      "startMs": 15820.0,
+      "endMs": 16079.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " each",
+      "startMs": 16079.999999999998,
+      "endMs": 16340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " country",
+      "startMs": 16340.0,
+      "endMs": 16680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " with",
+      "startMs": 16680.0,
+      "endMs": 16840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " its",
+      "startMs": 16840.0,
+      "endMs": 16960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital",
+      "startMs": 16960.0,
+      "endMs": 17300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " as",
+      "startMs": 17300.0,
+      "endMs": 17740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 17740.0,
+      "endMs": 17860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " move",
+      "startMs": 17860.0,
+      "endMs": 18060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " down",
+      "startMs": 18060.0,
+      "endMs": 18260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 18260.0,
+      "endMs": 18380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " map.",
+      "startMs": 18380.0,
+      "endMs": 19140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " One",
+      "startMs": 19140.0,
+      "endMs": 19400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ordered",
+      "startMs": 19400.0,
+      "endMs": 19740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " route",
+      "startMs": 19740.0,
+      "endMs": 20040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 20040.0,
+      "endMs": 20420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " easier",
+      "startMs": 20420.0,
+      "endMs": 20760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 20760.0,
+      "endMs": 20900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " recall",
+      "startMs": 20900.0,
+      "endMs": 21240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " than",
+      "startMs": 21240.0,
+      "endMs": 21720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " three",
+      "startMs": 21720.0,
+      "endMs": 22000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " names",
+      "startMs": 22000.0,
+      "endMs": 22280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " floating",
+      "startMs": 22280.0,
+      "endMs": 22520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " separately.",
+      "startMs": 22520.0,
+      "endMs": 22641.666666666664,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Can",
+      "startMs": 22641.666666666664,
+      "endMs": 22763.333333333332,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 22763.333333333332,
+      "endMs": 22884.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " repeat",
+      "startMs": 22884.999999999996,
+      "endMs": 23006.666666666668,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 23006.666666666668,
+      "endMs": 23128.333333333332,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " backwards?",
+      "startMs": 23128.333333333332,
+      "endMs": 23070.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 23.25,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

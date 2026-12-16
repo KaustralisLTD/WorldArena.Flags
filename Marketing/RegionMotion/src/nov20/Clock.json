@@ -1,0 +1,56 @@
+{
+  "en": {
+    "pick": "CHOOSE ONE",
+    "answer": "THE ANSWER",
+    "cta": "Play more — links on the channel",
+    "pair": {
+      "title": "UTC +5:45.\nWho keeps this time?",
+      "hint": "A time zone with an extra 45 minutes.",
+      "choices": [
+        "Nepal",
+        "India",
+        "Bhutan"
+      ],
+      "correct": 0,
+      "answer": "A · NEPAL",
+      "explain": "Nepal uses UTC +5:45.\nThat is 15 minutes ahead of India.",
+      "label": "+5:45"
+    }
+  },
+  "ru": {
+    "pick": "ВЫБЕРИ ОТВЕТ",
+    "answer": "ПРАВИЛЬНЫЙ ОТВЕТ",
+    "cta": "Играть дальше — ссылки на канале",
+    "pair": {
+      "title": "UTC +5:45.\nУ кого такое время?",
+      "hint": "Часовой пояс с добавкой в 45 минут.",
+      "choices": [
+        "Непал",
+        "Индия",
+        "Бутан"
+      ],
+      "correct": 0,
+      "answer": "А · НЕПАЛ",
+      "explain": "Непал живёт по UTC +5:45.\nЭто на 15 минут впереди Индии.",
+      "label": "+5:45"
+    }
+  },
+  "uk": {
+    "pick": "ОБЕРИ ВІДПОВІДЬ",
+    "answer": "ПРАВИЛЬНА ВІДПОВІДЬ",
+    "cta": "Грати далі — посилання на каналі",
+    "pair": {
+      "title": "UTC +5:45.\nУ кого такий час?",
+      "hint": "Часовий пояс із додатковими 45 хвилинами.",
+      "choices": [
+        "Непал",
+        "Індія",
+        "Бутан"
+      ],
+      "correct": 0,
+      "answer": "А · НЕПАЛ",
+      "explain": "Непал живе за UTC +5:45.\nЦе на 15 хвилин попереду Індії.",
+      "label": "+5:45"
+    }
+  }
+}

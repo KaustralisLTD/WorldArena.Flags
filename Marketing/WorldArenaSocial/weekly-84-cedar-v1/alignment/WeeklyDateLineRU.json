@@ -1,0 +1,571 @@
+{
+  "id": "WeeklyDateLineRU",
+  "source_text": "Завтра совсем рядом. Почему на соседних островах могут быть разные календарные даты? Между островами Диомида проходит линия перемены дат. Малый остров принадлежит США, большой — России. Воды между ними немного. Но граница календарных суток проходит именно здесь, посреди пролива. Покажи тому, кто вечно опаздывает.",
+  "transcript": "Завтра совсем рядом. Почему на соседних островах могут быть разные календарные даты? Между островами Диамида проходит линия перемены дат. Малый остров принадлежит США, большой России. Воды между ними немного, но граница календарных суток проходит именно здесь, посреди пролива. Покажи тому, кто вечно опаздывает.",
+  "word_similarity": 0.977,
+  "recognized_words": [
+    {
+      "text": "Завтра",
+      "start": 0.0,
+      "end": 0.58,
+      "probability": 0.9304812947909037
+    },
+    {
+      "text": "совсем",
+      "start": 0.58,
+      "end": 1.06,
+      "probability": 0.7025903463363647
+    },
+    {
+      "text": "рядом.",
+      "start": 1.06,
+      "end": 1.62,
+      "probability": 0.9990608096122742
+    },
+    {
+      "text": "Почему",
+      "start": 2.38,
+      "end": 2.76,
+      "probability": 0.9904449582099915
+    },
+    {
+      "text": "на",
+      "start": 2.76,
+      "end": 2.98,
+      "probability": 0.9000475406646729
+    },
+    {
+      "text": "соседних",
+      "start": 2.98,
+      "end": 3.4,
+      "probability": 0.998569111029307
+    },
+    {
+      "text": "островах",
+      "start": 3.4,
+      "end": 3.94,
+      "probability": 0.9916926821072897
+    },
+    {
+      "text": "могут",
+      "start": 3.94,
+      "end": 4.54,
+      "probability": 0.996651828289032
+    },
+    {
+      "text": "быть",
+      "start": 4.54,
+      "end": 4.86,
+      "probability": 0.9983205199241638
+    },
+    {
+      "text": "разные",
+      "start": 4.86,
+      "end": 5.26,
+      "probability": 0.9896056652069092
+    },
+    {
+      "text": "календарные",
+      "start": 5.26,
+      "end": 5.98,
+      "probability": 0.9895495295524597
+    },
+    {
+      "text": "даты?",
+      "start": 5.98,
+      "end": 6.28,
+      "probability": 0.9942650198936462
+    },
+    {
+      "text": "Между",
+      "start": 7.34,
+      "end": 7.64,
+      "probability": 0.9637123346328735
+    },
+    {
+      "text": "островами",
+      "start": 7.64,
+      "end": 8.18,
+      "probability": 0.7248336126406988
+    },
+    {
+      "text": "Диамида",
+      "start": 8.18,
+      "end": 8.72,
+      "probability": 0.8524262189865113
+    },
+    {
+      "text": "проходит",
+      "start": 8.72,
+      "end": 9.56,
+      "probability": 0.9441132247447968
+    },
+    {
+      "text": "линия",
+      "start": 9.56,
+      "end": 10.08,
+      "probability": 0.9859519203503927
+    },
+    {
+      "text": "перемены",
+      "start": 10.08,
+      "end": 10.5,
+      "probability": 0.7391228973865509
+    },
+    {
+      "text": "дат.",
+      "start": 10.5,
+      "end": 10.88,
+      "probability": 0.7255215644836426
+    },
+    {
+      "text": "Малый",
+      "start": 11.84,
+      "end": 12.36,
+      "probability": 0.9716703693072001
+    },
+    {
+      "text": "остров",
+      "start": 12.36,
+      "end": 12.8,
+      "probability": 0.9984341561794281
+    },
+    {
+      "text": "принадлежит",
+      "start": 12.8,
+      "end": 13.42,
+      "probability": 0.9978626847267151
+    },
+    {
+      "text": "США,",
+      "start": 13.42,
+      "end": 13.78,
+      "probability": 0.977360188961029
+    },
+    {
+      "text": "большой",
+      "start": 14.34,
+      "end": 14.92,
+      "probability": 0.8634660243988037
+    },
+    {
+      "text": "России.",
+      "start": 14.92,
+      "end": 15.62,
+      "probability": 0.6585783958435059
+    },
+    {
+      "text": "Воды",
+      "start": 16.9,
+      "end": 17.32,
+      "probability": 0.9717833399772644
+    },
+    {
+      "text": "между",
+      "start": 17.32,
+      "end": 17.6,
+      "probability": 0.993694007396698
+    },
+    {
+      "text": "ними",
+      "start": 17.6,
+      "end": 17.84,
+      "probability": 0.9986382126808167
+    },
+    {
+      "text": "немного,",
+      "start": 17.84,
+      "end": 18.22,
+      "probability": 0.8621594309806824
+    },
+    {
+      "text": "но",
+      "start": 19.0,
+      "end": 19.2,
+      "probability": 0.9955847859382629
+    },
+    {
+      "text": "граница",
+      "start": 19.2,
+      "end": 19.7,
+      "probability": 0.9882670243581136
+    },
+    {
+      "text": "календарных",
+      "start": 19.7,
+      "end": 20.38,
+      "probability": 0.9965171098709107
+    },
+    {
+      "text": "суток",
+      "start": 20.38,
+      "end": 20.82,
+      "probability": 0.9887562394142151
+    },
+    {
+      "text": "проходит",
+      "start": 20.82,
+      "end": 21.64,
+      "probability": 0.9915687739849091
+    },
+    {
+      "text": "именно",
+      "start": 21.64,
+      "end": 22.06,
+      "probability": 0.9984581470489502
+    },
+    {
+      "text": "здесь,",
+      "start": 22.06,
+      "end": 22.56,
+      "probability": 0.9993465542793274
+    },
+    {
+      "text": "посреди",
+      "start": 23.02,
+      "end": 23.5,
+      "probability": 0.9855610529581705
+    },
+    {
+      "text": "пролива.",
+      "start": 23.5,
+      "end": 24.02,
+      "probability": 0.9331523925065994
+    },
+    {
+      "text": "Покажи",
+      "start": 24.98,
+      "end": 25.62,
+      "probability": 0.9845784902572632
+    },
+    {
+      "text": "тому,",
+      "start": 25.62,
+      "end": 25.9,
+      "probability": 0.993071973323822
+    },
+    {
+      "text": "кто",
+      "start": 26.0,
+      "end": 26.16,
+      "probability": 0.9976319074630737
+    },
+    {
+      "text": "вечно",
+      "start": 26.16,
+      "end": 26.5,
+      "probability": 0.9350009560585022
+    },
+    {
+      "text": "опаздывает.",
+      "start": 26.5,
+      "end": 27.06,
+      "probability": 0.996874729792277
+    }
+  ],
+  "captions": [
+    {
+      "text": "Завтра",
+      "startMs": 0.0,
+      "endMs": 580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " совсем",
+      "startMs": 580.0,
+      "endMs": 1060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " рядом.",
+      "startMs": 1060.0,
+      "endMs": 2380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Почему",
+      "startMs": 2380.0,
+      "endMs": 2760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 2760.0,
+      "endMs": 2980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " соседних",
+      "startMs": 2980.0,
+      "endMs": 3400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " островах",
+      "startMs": 3400.0,
+      "endMs": 3940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " могут",
+      "startMs": 3940.0,
+      "endMs": 4540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " быть",
+      "startMs": 4540.0,
+      "endMs": 4860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " разные",
+      "startMs": 4860.0,
+      "endMs": 5260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " календарные",
+      "startMs": 5260.0,
+      "endMs": 5980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " даты?",
+      "startMs": 5980.0,
+      "endMs": 7340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Между",
+      "startMs": 7340.0,
+      "endMs": 7640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " островами",
+      "startMs": 7640.0,
+      "endMs": 8180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Диомида",
+      "startMs": 8180.0,
+      "endMs": 8720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " проходит",
+      "startMs": 8720.0,
+      "endMs": 9560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " линия",
+      "startMs": 9560.0,
+      "endMs": 10080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " перемены",
+      "startMs": 10080.0,
+      "endMs": 10500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " дат.",
+      "startMs": 10500.0,
+      "endMs": 11840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Малый",
+      "startMs": 11840.0,
+      "endMs": 12360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " остров",
+      "startMs": 12360.0,
+      "endMs": 12800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " принадлежит",
+      "startMs": 12800.0,
+      "endMs": 13420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " США,",
+      "startMs": 13420.0,
+      "endMs": 14340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " большой",
+      "startMs": 14340.0,
+      "endMs": 14920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " России.",
+      "startMs": 14920.0,
+      "endMs": 16900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Воды",
+      "startMs": 16900.0,
+      "endMs": 17320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " между",
+      "startMs": 17320.0,
+      "endMs": 17600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ними",
+      "startMs": 17600.0,
+      "endMs": 17840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " немного.",
+      "startMs": 17840.0,
+      "endMs": 19000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Но",
+      "startMs": 19000.0,
+      "endMs": 19200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " граница",
+      "startMs": 19200.0,
+      "endMs": 19700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " календарных",
+      "startMs": 19700.0,
+      "endMs": 20380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " суток",
+      "startMs": 20380.0,
+      "endMs": 20820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " проходит",
+      "startMs": 20820.0,
+      "endMs": 21640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " именно",
+      "startMs": 21640.0,
+      "endMs": 22060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " здесь,",
+      "startMs": 22060.0,
+      "endMs": 23020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " посреди",
+      "startMs": 23020.0,
+      "endMs": 23500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " пролива.",
+      "startMs": 23500.0,
+      "endMs": 24980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Покажи",
+      "startMs": 24980.0,
+      "endMs": 25620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " тому,",
+      "startMs": 25620.0,
+      "endMs": 26000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " кто",
+      "startMs": 26000.0,
+      "endMs": 26160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вечно",
+      "startMs": 26160.0,
+      "endMs": 26500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " опаздывает.",
+      "startMs": 26500.0,
+      "endMs": 27209.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 27.4,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

@@ -1,0 +1,605 @@
+{
+  "id": "DecemberAstanaRU",
+  "source_text": "Старый ответ мог устареть. Столица Казахстана — Астана или Нур-Султан? Оба названия относятся к одному городу. Сейчас это Астана. В две тысячи девятнадцатом город назвали Нур-Султаном. В две тысячи двадцать втором вернули название Астана. Столица всё это время оставалась в одном месте. Какое имя осталось в твоём атласе?",
+  "transcript": "Старый ответ мог устареть. Столица Казахстана, Остана или Новсултан. Оба названия относятся к одному городу. Сейчас это Остана. В 2019 -м город назвали Нурсултаном. В 2022 -м вернули название Остана. Столица все это время оставалась в одном месте. Какое имя осталось в твоем атласе?",
+  "word_similarity": 0.791,
+  "recognized_words": [
+    {
+      "text": "Старый",
+      "start": 0.0,
+      "end": 0.88,
+      "probability": 0.8976473212242126
+    },
+    {
+      "text": "ответ",
+      "start": 0.88,
+      "end": 1.24,
+      "probability": 0.997806966304779
+    },
+    {
+      "text": "мог",
+      "start": 1.24,
+      "end": 1.5,
+      "probability": 0.9894412755966187
+    },
+    {
+      "text": "устареть.",
+      "start": 1.5,
+      "end": 2.06,
+      "probability": 0.7906773885091146
+    },
+    {
+      "text": "Столица",
+      "start": 2.6,
+      "end": 3.0,
+      "probability": 0.8969833701848984
+    },
+    {
+      "text": "Казахстана,",
+      "start": 3.0,
+      "end": 3.6,
+      "probability": 0.945000970363617
+    },
+    {
+      "text": "Остана",
+      "start": 4.1,
+      "end": 4.56,
+      "probability": 0.7348277469476064
+    },
+    {
+      "text": "или",
+      "start": 4.56,
+      "end": 5.1,
+      "probability": 0.8442434668540955
+    },
+    {
+      "text": "Новсултан.",
+      "start": 5.1,
+      "end": 5.76,
+      "probability": 0.9012775301933289
+    },
+    {
+      "text": "Оба",
+      "start": 6.32,
+      "end": 6.72,
+      "probability": 0.9552263021469116
+    },
+    {
+      "text": "названия",
+      "start": 6.72,
+      "end": 7.18,
+      "probability": 0.9946843981742859
+    },
+    {
+      "text": "относятся",
+      "start": 7.18,
+      "end": 7.8,
+      "probability": 0.9918580253918966
+    },
+    {
+      "text": "к",
+      "start": 7.8,
+      "end": 7.86,
+      "probability": 0.9912288188934326
+    },
+    {
+      "text": "одному",
+      "start": 7.86,
+      "end": 8.12,
+      "probability": 0.9914171397686005
+    },
+    {
+      "text": "городу.",
+      "start": 8.12,
+      "end": 8.62,
+      "probability": 0.997026652097702
+    },
+    {
+      "text": "Сейчас",
+      "start": 9.26,
+      "end": 9.56,
+      "probability": 0.9424465298652649
+    },
+    {
+      "text": "это",
+      "start": 9.56,
+      "end": 9.94,
+      "probability": 0.942130446434021
+    },
+    {
+      "text": "Остана.",
+      "start": 9.94,
+      "end": 10.4,
+      "probability": 0.9648551344871521
+    },
+    {
+      "text": "В",
+      "start": 10.98,
+      "end": 11.06,
+      "probability": 0.9969245791435242
+    },
+    {
+      "text": "2019",
+      "start": 11.06,
+      "end": 11.76,
+      "probability": 0.9460139870643616
+    },
+    {
+      "text": "-м",
+      "start": 11.76,
+      "end": 12.38,
+      "probability": 0.6508182287216187
+    },
+    {
+      "text": "город",
+      "start": 12.38,
+      "end": 12.92,
+      "probability": 0.9709227085113525
+    },
+    {
+      "text": "назвали",
+      "start": 12.92,
+      "end": 13.42,
+      "probability": 0.9943521320819855
+    },
+    {
+      "text": "Нурсултаном.",
+      "start": 13.42,
+      "end": 14.18,
+      "probability": 0.9379251343863351
+    },
+    {
+      "text": "В",
+      "start": 14.92,
+      "end": 15.0,
+      "probability": 0.9922192096710205
+    },
+    {
+      "text": "2022",
+      "start": 15.0,
+      "end": 15.78,
+      "probability": 0.9710479974746704
+    },
+    {
+      "text": "-м",
+      "start": 15.78,
+      "end": 16.42,
+      "probability": 0.9342580735683441
+    },
+    {
+      "text": "вернули",
+      "start": 16.42,
+      "end": 17.12,
+      "probability": 0.9943485061327616
+    },
+    {
+      "text": "название",
+      "start": 17.12,
+      "end": 17.6,
+      "probability": 0.9081579744815826
+    },
+    {
+      "text": "Остана.",
+      "start": 17.6,
+      "end": 18.14,
+      "probability": 0.8948171337445577
+    },
+    {
+      "text": "Столица",
+      "start": 18.84,
+      "end": 19.48,
+      "probability": 0.9867601543664932
+    },
+    {
+      "text": "все",
+      "start": 19.48,
+      "end": 19.84,
+      "probability": 0.56191486120224
+    },
+    {
+      "text": "это",
+      "start": 19.84,
+      "end": 20.04,
+      "probability": 0.9930740594863892
+    },
+    {
+      "text": "время",
+      "start": 20.04,
+      "end": 20.36,
+      "probability": 0.9956164360046387
+    },
+    {
+      "text": "оставалась",
+      "start": 20.36,
+      "end": 21.2,
+      "probability": 0.9411611557006836
+    },
+    {
+      "text": "в",
+      "start": 21.2,
+      "end": 21.32,
+      "probability": 0.999489426612854
+    },
+    {
+      "text": "одном",
+      "start": 21.32,
+      "end": 21.48,
+      "probability": 0.9992857575416565
+    },
+    {
+      "text": "месте.",
+      "start": 21.48,
+      "end": 21.86,
+      "probability": 0.9987078905105591
+    },
+    {
+      "text": "Какое",
+      "start": 22.72,
+      "end": 23.14,
+      "probability": 0.9884069263935089
+    },
+    {
+      "text": "имя",
+      "start": 23.14,
+      "end": 23.56,
+      "probability": 0.9888173937797546
+    },
+    {
+      "text": "осталось",
+      "start": 23.56,
+      "end": 24.14,
+      "probability": 0.9748808443546295
+    },
+    {
+      "text": "в",
+      "start": 24.14,
+      "end": 24.28,
+      "probability": 0.9976220726966858
+    },
+    {
+      "text": "твоем",
+      "start": 24.28,
+      "end": 24.6,
+      "probability": 0.8637271225452423
+    },
+    {
+      "text": "атласе?",
+      "start": 24.6,
+      "end": 25.04,
+      "probability": 0.7296851277351379
+    }
+  ],
+  "captions": [
+    {
+      "text": "Старый",
+      "startMs": 0.0,
+      "endMs": 880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ответ",
+      "startMs": 880.0,
+      "endMs": 1240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " мог",
+      "startMs": 1240.0,
+      "endMs": 1500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " устареть.",
+      "startMs": 1500.0,
+      "endMs": 2600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Столица",
+      "startMs": 2600.0,
+      "endMs": 3000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Казахстана",
+      "startMs": 3000.0,
+      "endMs": 4100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Астана",
+      "startMs": 4100.0,
+      "endMs": 4560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " или",
+      "startMs": 4560.0,
+      "endMs": 5100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Нур-Султан?",
+      "startMs": 5100.0,
+      "endMs": 6320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Оба",
+      "startMs": 6320.0,
+      "endMs": 6720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " названия",
+      "startMs": 6720.0,
+      "endMs": 7180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " относятся",
+      "startMs": 7180.0,
+      "endMs": 7800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " к",
+      "startMs": 7800.0,
+      "endMs": 7860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " одному",
+      "startMs": 7860.0,
+      "endMs": 8119.999999999999,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " городу.",
+      "startMs": 8119.999999999999,
+      "endMs": 9260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Сейчас",
+      "startMs": 9260.0,
+      "endMs": 9560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " это",
+      "startMs": 9560.0,
+      "endMs": 9940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Астана.",
+      "startMs": 9940.0,
+      "endMs": 10980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " В",
+      "startMs": 10980.0,
+      "endMs": 11060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " две",
+      "startMs": 11060.0,
+      "endMs": 11500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " тысячи",
+      "startMs": 11500.0,
+      "endMs": 11940.000000000002,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " девятнадцатом",
+      "startMs": 11940.000000000002,
+      "endMs": 12380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " город",
+      "startMs": 12380.0,
+      "endMs": 12920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " назвали",
+      "startMs": 12920.0,
+      "endMs": 13420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Нур-Султаном.",
+      "startMs": 13420.0,
+      "endMs": 14920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " В",
+      "startMs": 14920.0,
+      "endMs": 15000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " две",
+      "startMs": 15000.0,
+      "endMs": 15355.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " тысячи",
+      "startMs": 15355.0,
+      "endMs": 15710.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " двадцать",
+      "startMs": 15710.0,
+      "endMs": 16065.000000000002,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " втором",
+      "startMs": 16065.000000000002,
+      "endMs": 16420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вернули",
+      "startMs": 16420.0,
+      "endMs": 17120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " название",
+      "startMs": 17120.0,
+      "endMs": 17600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Астана.",
+      "startMs": 17600.0,
+      "endMs": 18840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Столица",
+      "startMs": 18840.0,
+      "endMs": 19480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " всё",
+      "startMs": 19480.0,
+      "endMs": 19840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " это",
+      "startMs": 19840.0,
+      "endMs": 20040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " время",
+      "startMs": 20040.0,
+      "endMs": 20360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " оставалась",
+      "startMs": 20360.0,
+      "endMs": 21200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 21200.0,
+      "endMs": 21320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " одном",
+      "startMs": 21320.0,
+      "endMs": 21480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " месте.",
+      "startMs": 21480.0,
+      "endMs": 22720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Какое",
+      "startMs": 22720.0,
+      "endMs": 23140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " имя",
+      "startMs": 23140.0,
+      "endMs": 23560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " осталось",
+      "startMs": 23560.0,
+      "endMs": 24140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 24140.0,
+      "endMs": 24280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " твоём",
+      "startMs": 24280.0,
+      "endMs": 24600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " атласе?",
+      "startMs": 24600.0,
+      "endMs": 25189.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 25.2,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

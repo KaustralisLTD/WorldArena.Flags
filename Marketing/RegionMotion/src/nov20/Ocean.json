@@ -1,0 +1,56 @@
+{
+  "en": {
+    "pick": "CHOOSE ONE",
+    "answer": "THE ANSWER",
+    "cta": "Play more — links on the channel",
+    "pair": {
+      "title": "The biggest ocean.\nPick one.",
+      "hint": "Which covers the largest area?",
+      "choices": [
+        "Atlantic",
+        "Indian",
+        "Pacific"
+      ],
+      "correct": 2,
+      "answer": "C · PACIFIC",
+      "explain": "The Pacific covers the most area.\nIt is also the deepest ocean.",
+      "label": "OCEANS"
+    }
+  },
+  "ru": {
+    "pick": "ВЫБЕРИ ОТВЕТ",
+    "answer": "ПРАВИЛЬНЫЙ ОТВЕТ",
+    "cta": "Играть дальше — ссылки на канале",
+    "pair": {
+      "title": "Самый большой\nокеан.",
+      "hint": "У какого наибольшая площадь?",
+      "choices": [
+        "Атлантический",
+        "Индийский",
+        "Тихий"
+      ],
+      "correct": 2,
+      "answer": "В · ТИХИЙ",
+      "explain": "Тихий — крупнейший по площади.\nОн же самый глубокий океан.",
+      "label": "ОКЕАНЫ"
+    }
+  },
+  "uk": {
+    "pick": "ОБЕРИ ВІДПОВІДЬ",
+    "answer": "ПРАВИЛЬНА ВІДПОВІДЬ",
+    "cta": "Грати далі — посилання на каналі",
+    "pair": {
+      "title": "Найбільший\nокеан.",
+      "hint": "Який має найбільшу площу?",
+      "choices": [
+        "Атлантичний",
+        "Індійський",
+        "Тихий"
+      ],
+      "correct": 2,
+      "answer": "В · ТИХИЙ",
+      "explain": "Тихий — найбільший за площею.\nВін же найглибший океан.",
+      "label": "ОКЕАНИ"
+    }
+  }
+}

@@ -1,0 +1,782 @@
+{
+  "id": "DecemberSpainAfricaEN",
+  "source_text": "Spain has an African border. Which two Spanish cities touch Morocco? The Canary Islands cannot solve this one. Ceuta and Melilla. Both are on the North African coast and have land borders with Morocco. An island nearby is a different clue: water separates it from the mainland. Here the question was specifically about a land border. Did you almost choose the islands?",
+  "transcript": "Spain has an African border. Which two Spanish cities touch Morocco? The Canary Islands cannot solve this one. Suta and Malila. Both are on the North African coast and have land borders with Morocco. An island nearby is a different clue. Water separates it from the mainland. Here the question was specifically about a land border.",
+  "word_similarity": 0.915,
+  "recognized_words": [
+    {
+      "text": "Spain",
+      "start": 0.0,
+      "end": 0.34,
+      "probability": 0.9610927700996399
+    },
+    {
+      "text": "has",
+      "start": 0.34,
+      "end": 0.66,
+      "probability": 0.9957489967346191
+    },
+    {
+      "text": "an",
+      "start": 0.66,
+      "end": 0.78,
+      "probability": 0.9945434331893921
+    },
+    {
+      "text": "African",
+      "start": 0.78,
+      "end": 1.12,
+      "probability": 0.9543716311454773
+    },
+    {
+      "text": "border.",
+      "start": 1.12,
+      "end": 1.54,
+      "probability": 0.9908894896507263
+    },
+    {
+      "text": "Which",
+      "start": 2.24,
+      "end": 2.38,
+      "probability": 0.9897026419639587
+    },
+    {
+      "text": "two",
+      "start": 2.38,
+      "end": 2.62,
+      "probability": 0.9484133720397949
+    },
+    {
+      "text": "Spanish",
+      "start": 2.62,
+      "end": 2.94,
+      "probability": 0.9925227761268616
+    },
+    {
+      "text": "cities",
+      "start": 2.94,
+      "end": 3.32,
+      "probability": 0.998840868473053
+    },
+    {
+      "text": "touch",
+      "start": 3.32,
+      "end": 3.64,
+      "probability": 0.9789232611656189
+    },
+    {
+      "text": "Morocco?",
+      "start": 3.64,
+      "end": 3.98,
+      "probability": 0.9872156381607056
+    },
+    {
+      "text": "The",
+      "start": 4.72,
+      "end": 4.82,
+      "probability": 0.9712551236152649
+    },
+    {
+      "text": "Canary",
+      "start": 4.82,
+      "end": 5.1,
+      "probability": 0.952170342206955
+    },
+    {
+      "text": "Islands",
+      "start": 5.1,
+      "end": 5.48,
+      "probability": 0.8421079516410828
+    },
+    {
+      "text": "cannot",
+      "start": 5.48,
+      "end": 5.74,
+      "probability": 0.9554049968719482
+    },
+    {
+      "text": "solve",
+      "start": 5.74,
+      "end": 6.14,
+      "probability": 0.9979052543640137
+    },
+    {
+      "text": "this",
+      "start": 6.14,
+      "end": 6.3,
+      "probability": 0.9972514510154724
+    },
+    {
+      "text": "one.",
+      "start": 6.3,
+      "end": 6.5,
+      "probability": 0.9946274161338806
+    },
+    {
+      "text": "Suta",
+      "start": 6.92,
+      "end": 7.28,
+      "probability": 0.5442730188369751
+    },
+    {
+      "text": "and",
+      "start": 7.28,
+      "end": 7.76,
+      "probability": 0.9661588072776794
+    },
+    {
+      "text": "Malila.",
+      "start": 7.76,
+      "end": 8.18,
+      "probability": 0.6264773905277252
+    },
+    {
+      "text": "Both",
+      "start": 8.8,
+      "end": 9.08,
+      "probability": 0.9914030432701111
+    },
+    {
+      "text": "are",
+      "start": 9.08,
+      "end": 9.36,
+      "probability": 0.9970644116401672
+    },
+    {
+      "text": "on",
+      "start": 9.36,
+      "end": 9.48,
+      "probability": 0.9970376491546631
+    },
+    {
+      "text": "the",
+      "start": 9.48,
+      "end": 9.58,
+      "probability": 0.9986592531204224
+    },
+    {
+      "text": "North",
+      "start": 9.58,
+      "end": 9.76,
+      "probability": 0.7287487983703613
+    },
+    {
+      "text": "African",
+      "start": 9.76,
+      "end": 10.08,
+      "probability": 0.9969319105148315
+    },
+    {
+      "text": "coast",
+      "start": 10.08,
+      "end": 10.44,
+      "probability": 0.9361898899078369
+    },
+    {
+      "text": "and",
+      "start": 10.44,
+      "end": 11.04,
+      "probability": 0.7516378164291382
+    },
+    {
+      "text": "have",
+      "start": 11.04,
+      "end": 11.28,
+      "probability": 0.997169554233551
+    },
+    {
+      "text": "land",
+      "start": 11.28,
+      "end": 11.52,
+      "probability": 0.9859566688537598
+    },
+    {
+      "text": "borders",
+      "start": 11.52,
+      "end": 11.8,
+      "probability": 0.9538416266441345
+    },
+    {
+      "text": "with",
+      "start": 11.8,
+      "end": 12.02,
+      "probability": 0.9972260594367981
+    },
+    {
+      "text": "Morocco.",
+      "start": 12.02,
+      "end": 12.36,
+      "probability": 0.9986400008201599
+    },
+    {
+      "text": "An",
+      "start": 13.0,
+      "end": 13.12,
+      "probability": 0.9624719619750977
+    },
+    {
+      "text": "island",
+      "start": 13.12,
+      "end": 13.44,
+      "probability": 0.9773361086845398
+    },
+    {
+      "text": "nearby",
+      "start": 13.44,
+      "end": 13.8,
+      "probability": 0.9917771816253662
+    },
+    {
+      "text": "is",
+      "start": 13.8,
+      "end": 14.0,
+      "probability": 0.9695972204208374
+    },
+    {
+      "text": "a",
+      "start": 14.0,
+      "end": 14.12,
+      "probability": 0.995006799697876
+    },
+    {
+      "text": "different",
+      "start": 14.12,
+      "end": 14.34,
+      "probability": 0.9994538426399231
+    },
+    {
+      "text": "clue.",
+      "start": 14.34,
+      "end": 14.62,
+      "probability": 0.984832227230072
+    },
+    {
+      "text": "Water",
+      "start": 15.04,
+      "end": 15.32,
+      "probability": 0.9861641526222229
+    },
+    {
+      "text": "separates",
+      "start": 15.32,
+      "end": 15.68,
+      "probability": 0.9951131939888
+    },
+    {
+      "text": "it",
+      "start": 15.68,
+      "end": 15.94,
+      "probability": 0.9949382543563843
+    },
+    {
+      "text": "from",
+      "start": 15.94,
+      "end": 16.08,
+      "probability": 0.9989959597587585
+    },
+    {
+      "text": "the",
+      "start": 16.08,
+      "end": 16.18,
+      "probability": 0.9788162708282471
+    },
+    {
+      "text": "mainland.",
+      "start": 16.18,
+      "end": 16.4,
+      "probability": 0.9968618154525757
+    },
+    {
+      "text": "Here",
+      "start": 16.4,
+      "end": 17.4,
+      "probability": 0.3935231864452362
+    },
+    {
+      "text": "the",
+      "start": 17.4,
+      "end": 17.56,
+      "probability": 0.8246635794639587
+    },
+    {
+      "text": "question",
+      "start": 17.56,
+      "end": 17.88,
+      "probability": 0.9986760020256042
+    },
+    {
+      "text": "was",
+      "start": 17.88,
+      "end": 18.1,
+      "probability": 0.9960551261901855
+    },
+    {
+      "text": "specifically",
+      "start": 18.1,
+      "end": 18.6,
+      "probability": 0.9944230914115906
+    },
+    {
+      "text": "about",
+      "start": 18.6,
+      "end": 18.94,
+      "probability": 0.9974620342254639
+    },
+    {
+      "text": "a",
+      "start": 18.94,
+      "end": 19.1,
+      "probability": 0.9875627756118774
+    },
+    {
+      "text": "land",
+      "start": 19.1,
+      "end": 19.3,
+      "probability": 0.9430955648422241
+    },
+    {
+      "text": "border.",
+      "start": 19.3,
+      "end": 19.52,
+      "probability": 0.9756261110305786
+    }
+  ],
+  "captions": [
+    {
+      "text": "Spain",
+      "startMs": 0.0,
+      "endMs": 340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " has",
+      "startMs": 340.0,
+      "endMs": 660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " an",
+      "startMs": 660.0,
+      "endMs": 780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " African",
+      "startMs": 780.0,
+      "endMs": 1120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " border.",
+      "startMs": 1120.0,
+      "endMs": 2240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Which",
+      "startMs": 2240.0,
+      "endMs": 2380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " two",
+      "startMs": 2380.0,
+      "endMs": 2620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Spanish",
+      "startMs": 2620.0,
+      "endMs": 2940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cities",
+      "startMs": 2940.0,
+      "endMs": 3320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " touch",
+      "startMs": 3320.0,
+      "endMs": 3640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Morocco?",
+      "startMs": 3640.0,
+      "endMs": 4720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 4720.0,
+      "endMs": 4820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Canary",
+      "startMs": 4820.0,
+      "endMs": 5100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Islands",
+      "startMs": 5100.0,
+      "endMs": 5480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cannot",
+      "startMs": 5480.0,
+      "endMs": 5740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " solve",
+      "startMs": 5740.0,
+      "endMs": 6140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " this",
+      "startMs": 6140.0,
+      "endMs": 6300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " one.",
+      "startMs": 6300.0,
+      "endMs": 6920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ceuta",
+      "startMs": 6920.0,
+      "endMs": 7280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 7280.0,
+      "endMs": 7760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Melilla.",
+      "startMs": 7760.0,
+      "endMs": 8800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Both",
+      "startMs": 8800.0,
+      "endMs": 9080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " are",
+      "startMs": 9080.0,
+      "endMs": 9360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 9360.0,
+      "endMs": 9480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 9480.0,
+      "endMs": 9580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " North",
+      "startMs": 9580.0,
+      "endMs": 9760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " African",
+      "startMs": 9760.0,
+      "endMs": 10080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " coast",
+      "startMs": 10080.0,
+      "endMs": 10440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 10440.0,
+      "endMs": 11040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " have",
+      "startMs": 11040.0,
+      "endMs": 11280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " land",
+      "startMs": 11280.0,
+      "endMs": 11520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " borders",
+      "startMs": 11520.0,
+      "endMs": 11800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " with",
+      "startMs": 11800.0,
+      "endMs": 12020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Morocco.",
+      "startMs": 12020.0,
+      "endMs": 13000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " An",
+      "startMs": 13000.0,
+      "endMs": 13120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " island",
+      "startMs": 13120.0,
+      "endMs": 13440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " nearby",
+      "startMs": 13440.0,
+      "endMs": 13800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 13800.0,
+      "endMs": 14000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 14000.0,
+      "endMs": 14120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " different",
+      "startMs": 14120.0,
+      "endMs": 14340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " clue:",
+      "startMs": 14340.0,
+      "endMs": 15040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " water",
+      "startMs": 15040.0,
+      "endMs": 15320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " separates",
+      "startMs": 15320.0,
+      "endMs": 15680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 15680.0,
+      "endMs": 15940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " from",
+      "startMs": 15940.0,
+      "endMs": 16079.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 16079.999999999998,
+      "endMs": 16180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " mainland.",
+      "startMs": 16180.0,
+      "endMs": 16400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Here",
+      "startMs": 16400.0,
+      "endMs": 17400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 17400.0,
+      "endMs": 17560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " question",
+      "startMs": 17560.0,
+      "endMs": 17880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " was",
+      "startMs": 17880.0,
+      "endMs": 18100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " specifically",
+      "startMs": 18100.0,
+      "endMs": 18600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " about",
+      "startMs": 18600.0,
+      "endMs": 18940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 18940.0,
+      "endMs": 19100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " land",
+      "startMs": 19100.0,
+      "endMs": 19300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " border.",
+      "startMs": 19300.0,
+      "endMs": 19400.000000000004,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Did",
+      "startMs": 19400.000000000004,
+      "endMs": 19500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 19500.0,
+      "endMs": 19600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " almost",
+      "startMs": 19600.0,
+      "endMs": 19700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " choose",
+      "startMs": 19700.0,
+      "endMs": 19800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 19800.0,
+      "endMs": 19900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " islands?",
+      "startMs": 19900.0,
+      "endMs": 19669.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 20.0,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

@@ -1,0 +1,487 @@
+{
+  "id": "DecemberOsloWestRU",
+  "source_text": "Какая столица западнее? Осло или Стокгольм? Оба города восточнее Гринвича, поэтому внимательно сравни числа. Осло. Осло — примерно одиннадцать градусов восточной долготы. Стокгольм — восемнадцать. Здесь меньшее число означает западнее. Сначала проверь, какую именно координату сравнивают. Не перевернул сравнение?",
+  "transcript": "Какая столица западнее? Осло или Стопгольм? Оба города Восточнее Гринвича, поэтому внимательно сравни числа. Осло примерно 11 градусов Восточной долготы. Стопгольм 18. Здесь меньшее число означает западнее. Сначала проверь, какую именно координату сравнивают. Мне перевернул сравнение.",
+  "word_similarity": 0.849,
+  "recognized_words": [
+    {
+      "text": "Какая",
+      "start": 0.0,
+      "end": 0.52,
+      "probability": 0.9289135336875916
+    },
+    {
+      "text": "столица",
+      "start": 0.52,
+      "end": 1.18,
+      "probability": 0.9721136291821798
+    },
+    {
+      "text": "западнее?",
+      "start": 1.18,
+      "end": 1.86,
+      "probability": 0.8594334125518799
+    },
+    {
+      "text": "Осло",
+      "start": 2.4,
+      "end": 2.88,
+      "probability": 0.7263267636299133
+    },
+    {
+      "text": "или",
+      "start": 2.88,
+      "end": 3.32,
+      "probability": 0.8477872610092163
+    },
+    {
+      "text": "Стопгольм?",
+      "start": 3.32,
+      "end": 4.02,
+      "probability": 0.8449636340141297
+    },
+    {
+      "text": "Оба",
+      "start": 4.54,
+      "end": 4.96,
+      "probability": 0.9526945948600769
+    },
+    {
+      "text": "города",
+      "start": 4.96,
+      "end": 5.34,
+      "probability": 0.9988011121749878
+    },
+    {
+      "text": "Восточнее",
+      "start": 5.34,
+      "end": 6.02,
+      "probability": 0.8722153604030609
+    },
+    {
+      "text": "Гринвича,",
+      "start": 6.02,
+      "end": 6.62,
+      "probability": 0.8336523771286011
+    },
+    {
+      "text": "поэтому",
+      "start": 7.04,
+      "end": 7.46,
+      "probability": 0.9931074976921082
+    },
+    {
+      "text": "внимательно",
+      "start": 7.46,
+      "end": 8.16,
+      "probability": 0.9941604733467102
+    },
+    {
+      "text": "сравни",
+      "start": 8.16,
+      "end": 8.64,
+      "probability": 0.9749694466590881
+    },
+    {
+      "text": "числа.",
+      "start": 8.64,
+      "end": 9.08,
+      "probability": 0.8373325169086456
+    },
+    {
+      "text": "Осло",
+      "start": 9.7,
+      "end": 10.26,
+      "probability": 0.9575789272785187
+    },
+    {
+      "text": "примерно",
+      "start": 10.26,
+      "end": 10.86,
+      "probability": 0.5691596865653992
+    },
+    {
+      "text": "11",
+      "start": 10.86,
+      "end": 11.58,
+      "probability": 0.9339389801025391
+    },
+    {
+      "text": "градусов",
+      "start": 11.58,
+      "end": 12.2,
+      "probability": 0.9789896607398987
+    },
+    {
+      "text": "Восточной",
+      "start": 12.2,
+      "end": 12.9,
+      "probability": 0.9392283111810684
+    },
+    {
+      "text": "долготы.",
+      "start": 12.9,
+      "end": 13.34,
+      "probability": 0.6993998984495798
+    },
+    {
+      "text": "Стопгольм",
+      "start": 13.96,
+      "end": 14.72,
+      "probability": 0.9894273281097412
+    },
+    {
+      "text": "18.",
+      "start": 14.72,
+      "end": 15.34,
+      "probability": 0.6060963869094849
+    },
+    {
+      "text": "Здесь",
+      "start": 16.56,
+      "end": 16.82,
+      "probability": 0.994835376739502
+    },
+    {
+      "text": "меньшее",
+      "start": 16.82,
+      "end": 17.48,
+      "probability": 0.9513120651245117
+    },
+    {
+      "text": "число",
+      "start": 17.48,
+      "end": 17.88,
+      "probability": 0.9989236891269684
+    },
+    {
+      "text": "означает",
+      "start": 17.88,
+      "end": 18.66,
+      "probability": 0.9920957684516907
+    },
+    {
+      "text": "западнее.",
+      "start": 18.66,
+      "end": 19.2,
+      "probability": 0.7766659557819366
+    },
+    {
+      "text": "Сначала",
+      "start": 19.9,
+      "end": 20.42,
+      "probability": 0.9947485625743866
+    },
+    {
+      "text": "проверь,",
+      "start": 20.42,
+      "end": 20.96,
+      "probability": 0.7081947177648544
+    },
+    {
+      "text": "какую",
+      "start": 20.96,
+      "end": 21.22,
+      "probability": 0.9551013112068176
+    },
+    {
+      "text": "именно",
+      "start": 21.22,
+      "end": 21.8,
+      "probability": 0.8953658938407898
+    },
+    {
+      "text": "координату",
+      "start": 21.8,
+      "end": 22.5,
+      "probability": 0.9463687837123871
+    },
+    {
+      "text": "сравнивают.",
+      "start": 22.5,
+      "end": 23.1,
+      "probability": 0.9854983538389206
+    },
+    {
+      "text": "Мне",
+      "start": 23.74,
+      "end": 23.96,
+      "probability": 0.8804043531417847
+    },
+    {
+      "text": "перевернул",
+      "start": 23.96,
+      "end": 24.5,
+      "probability": 0.9717038075129191
+    },
+    {
+      "text": "сравнение.",
+      "start": 24.5,
+      "end": 25.02,
+      "probability": 0.9795028368631998
+    }
+  ],
+  "captions": [
+    {
+      "text": "Какая",
+      "startMs": 0.0,
+      "endMs": 520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столица",
+      "startMs": 520.0,
+      "endMs": 1180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " западнее?",
+      "startMs": 1180.0,
+      "endMs": 2400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Осло",
+      "startMs": 2400.0,
+      "endMs": 2880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " или",
+      "startMs": 2880.0,
+      "endMs": 3320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Стокгольм?",
+      "startMs": 3320.0,
+      "endMs": 4540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Оба",
+      "startMs": 4540.0,
+      "endMs": 4960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " города",
+      "startMs": 4960.0,
+      "endMs": 5340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " восточнее",
+      "startMs": 5340.0,
+      "endMs": 6020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Гринвича,",
+      "startMs": 6020.0,
+      "endMs": 7040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " поэтому",
+      "startMs": 7040.0,
+      "endMs": 7460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " внимательно",
+      "startMs": 7460.0,
+      "endMs": 8160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сравни",
+      "startMs": 8160.0,
+      "endMs": 8640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " числа.",
+      "startMs": 8640.0,
+      "endMs": 9700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Осло.",
+      "startMs": 9700.0,
+      "endMs": 9980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Осло",
+      "startMs": 9980.0,
+      "endMs": 10260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " примерно",
+      "startMs": 10260.0,
+      "endMs": 10860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " одиннадцать",
+      "startMs": 10860.0,
+      "endMs": 11580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " градусов",
+      "startMs": 11580.0,
+      "endMs": 12200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " восточной",
+      "startMs": 12200.0,
+      "endMs": 12900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " долготы.",
+      "startMs": 12900.0,
+      "endMs": 13960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Стокгольм",
+      "startMs": 13960.0,
+      "endMs": 14650.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " восемнадцать.",
+      "startMs": 14650.0,
+      "endMs": 16560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Здесь",
+      "startMs": 16560.0,
+      "endMs": 16820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " меньшее",
+      "startMs": 16820.0,
+      "endMs": 17480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " число",
+      "startMs": 17480.0,
+      "endMs": 17880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " означает",
+      "startMs": 17880.0,
+      "endMs": 18660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " западнее.",
+      "startMs": 18660.0,
+      "endMs": 19900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Сначала",
+      "startMs": 19900.0,
+      "endMs": 20420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " проверь,",
+      "startMs": 20420.0,
+      "endMs": 20960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " какую",
+      "startMs": 20960.0,
+      "endMs": 21220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " именно",
+      "startMs": 21220.0,
+      "endMs": 21800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " координату",
+      "startMs": 21800.0,
+      "endMs": 22500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сравнивают.",
+      "startMs": 22500.0,
+      "endMs": 23740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Не",
+      "startMs": 23740.0,
+      "endMs": 23960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " перевернул",
+      "startMs": 23960.0,
+      "endMs": 24500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сравнение?",
+      "startMs": 24500.0,
+      "endMs": 25169.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 25.3,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

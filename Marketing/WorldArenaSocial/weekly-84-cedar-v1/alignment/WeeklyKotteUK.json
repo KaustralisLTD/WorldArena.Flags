@@ -1,0 +1,459 @@
+{
+  "id": "WeeklyKotteUK",
+  "source_text": "Коломбо — неповна відповідь. Де законодавча столиця Шрі-Ланки? У Котте. Там розташований парламент країни. Повна назва — Шрі-Джаяварденепура-Котте. Коломбо залишається торговельним центром і зберігає державні функції. Тому слово «законодавча» змінює відповідь. Покажи найсуворішому учаснику квізу.",
+  "transcript": "Коломбо не повна відповідь, де законодавча столиція Шриланке, у Котте, там розташований парламент країни. Повна назва Шрі джаєварденепура Котте. Коломбо залишається торговельним центром, і зберігає державні функції. Тому слово законодавча змінює відповідь. Покажи найсуворішому учаснику квізу.",
+  "word_similarity": 0.841,
+  "recognized_words": [
+    {
+      "text": "Коломбо",
+      "start": 0.0,
+      "end": 0.58,
+      "probability": 0.9456169207890829
+    },
+    {
+      "text": "не",
+      "start": 0.58,
+      "end": 1.34,
+      "probability": 0.5515022277832031
+    },
+    {
+      "text": "повна",
+      "start": 1.34,
+      "end": 1.9,
+      "probability": 0.9884841740131378
+    },
+    {
+      "text": "відповідь,",
+      "start": 1.9,
+      "end": 2.8,
+      "probability": 0.9806627482175827
+    },
+    {
+      "text": "де",
+      "start": 2.9,
+      "end": 3.26,
+      "probability": 0.9917446970939636
+    },
+    {
+      "text": "законодавча",
+      "start": 3.26,
+      "end": 4.16,
+      "probability": 0.9867510557174682
+    },
+    {
+      "text": "столиція",
+      "start": 4.16,
+      "end": 4.8,
+      "probability": 0.7826375812292099
+    },
+    {
+      "text": "Шриланке,",
+      "start": 4.8,
+      "end": 5.46,
+      "probability": 0.7482493996620179
+    },
+    {
+      "text": "у",
+      "start": 6.14,
+      "end": 6.28,
+      "probability": 0.930506706237793
+    },
+    {
+      "text": "Котте,",
+      "start": 6.28,
+      "end": 6.86,
+      "probability": 0.8970610102017721
+    },
+    {
+      "text": "там",
+      "start": 7.3,
+      "end": 7.52,
+      "probability": 0.9746408462524414
+    },
+    {
+      "text": "розташований",
+      "start": 7.52,
+      "end": 8.3,
+      "probability": 0.952010178565979
+    },
+    {
+      "text": "парламент",
+      "start": 8.3,
+      "end": 8.94,
+      "probability": 0.9853472113609314
+    },
+    {
+      "text": "країни.",
+      "start": 8.94,
+      "end": 9.4,
+      "probability": 0.9976820945739746
+    },
+    {
+      "text": "Повна",
+      "start": 9.94,
+      "end": 10.44,
+      "probability": 0.9320835868517557
+    },
+    {
+      "text": "назва",
+      "start": 10.44,
+      "end": 10.88,
+      "probability": 0.9344293177127838
+    },
+    {
+      "text": "Шрі",
+      "start": 10.88,
+      "end": 11.62,
+      "probability": 0.6261850297451019
+    },
+    {
+      "text": "джаєварденепура",
+      "start": 11.62,
+      "end": 12.58,
+      "probability": 0.7539271246641874
+    },
+    {
+      "text": "Котте.",
+      "start": 12.58,
+      "end": 13.18,
+      "probability": 0.9531669418017069
+    },
+    {
+      "text": "Коломбо",
+      "start": 13.78,
+      "end": 14.44,
+      "probability": 0.9942818880081177
+    },
+    {
+      "text": "залишається",
+      "start": 14.44,
+      "end": 15.54,
+      "probability": 0.9951640367507935
+    },
+    {
+      "text": "торговельним",
+      "start": 15.54,
+      "end": 16.24,
+      "probability": 0.9458068311214447
+    },
+    {
+      "text": "центром,",
+      "start": 16.24,
+      "end": 16.76,
+      "probability": 0.9450422525405884
+    },
+    {
+      "text": "і",
+      "start": 17.34,
+      "end": 17.42,
+      "probability": 0.3688493072986603
+    },
+    {
+      "text": "зберігає",
+      "start": 17.42,
+      "end": 18.02,
+      "probability": 0.8892827530701956
+    },
+    {
+      "text": "державні",
+      "start": 18.02,
+      "end": 18.62,
+      "probability": 0.9930286606152853
+    },
+    {
+      "text": "функції.",
+      "start": 18.62,
+      "end": 19.12,
+      "probability": 0.9899118542671204
+    },
+    {
+      "text": "Тому",
+      "start": 19.8,
+      "end": 20.1,
+      "probability": 0.9633942544460297
+    },
+    {
+      "text": "слово",
+      "start": 20.1,
+      "end": 20.54,
+      "probability": 0.7652536630630493
+    },
+    {
+      "text": "законодавча",
+      "start": 20.54,
+      "end": 21.7,
+      "probability": 0.8400571703910827
+    },
+    {
+      "text": "змінює",
+      "start": 21.7,
+      "end": 22.62,
+      "probability": 0.9407364279031754
+    },
+    {
+      "text": "відповідь.",
+      "start": 22.62,
+      "end": 23.36,
+      "probability": 0.9976241141557693
+    },
+    {
+      "text": "Покажи",
+      "start": 23.76,
+      "end": 24.26,
+      "probability": 0.9676714738210043
+    },
+    {
+      "text": "найсуворішому",
+      "start": 24.26,
+      "end": 25.68,
+      "probability": 0.9641150832176208
+    },
+    {
+      "text": "учаснику",
+      "start": 25.68,
+      "end": 26.4,
+      "probability": 0.9015686064958572
+    },
+    {
+      "text": "квізу.",
+      "start": 26.4,
+      "end": 26.84,
+      "probability": 0.8702005545298258
+    }
+  ],
+  "captions": [
+    {
+      "text": "Коломбо",
+      "startMs": 0.0,
+      "endMs": 580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " неповна",
+      "startMs": 580.0,
+      "endMs": 1900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " відповідь.",
+      "startMs": 1900.0,
+      "endMs": 2900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Де",
+      "startMs": 2900.0,
+      "endMs": 3260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " законодавча",
+      "startMs": 3260.0,
+      "endMs": 4160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столиця",
+      "startMs": 4160.0,
+      "endMs": 4810.000000000001,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Шрі-Ланки?",
+      "startMs": 4810.000000000001,
+      "endMs": 6140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " У",
+      "startMs": 6140.0,
+      "endMs": 6280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Котте.",
+      "startMs": 6280.0,
+      "endMs": 7300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Там",
+      "startMs": 7300.0,
+      "endMs": 7520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " розташований",
+      "startMs": 7520.0,
+      "endMs": 8300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " парламент",
+      "startMs": 8300.0,
+      "endMs": 8940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " країни.",
+      "startMs": 8940.0,
+      "endMs": 9940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Повна",
+      "startMs": 9940.0,
+      "endMs": 10440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " назва",
+      "startMs": 10440.0,
+      "endMs": 10880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Шрі-Джаяварденепура-Котте.",
+      "startMs": 10880.0,
+      "endMs": 13780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Коломбо",
+      "startMs": 13780.0,
+      "endMs": 14440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " залишається",
+      "startMs": 14440.0,
+      "endMs": 15540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " торговельним",
+      "startMs": 15540.0,
+      "endMs": 16239.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " центром",
+      "startMs": 16239.999999999998,
+      "endMs": 17340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " і",
+      "startMs": 17340.0,
+      "endMs": 17420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " зберігає",
+      "startMs": 17420.0,
+      "endMs": 18020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " державні",
+      "startMs": 18020.0,
+      "endMs": 18620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " функції.",
+      "startMs": 18620.0,
+      "endMs": 19800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Тому",
+      "startMs": 19800.0,
+      "endMs": 20100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " слово",
+      "startMs": 20100.0,
+      "endMs": 20540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " «законодавча»",
+      "startMs": 20540.0,
+      "endMs": 21700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " змінює",
+      "startMs": 21700.0,
+      "endMs": 22620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " відповідь.",
+      "startMs": 22620.0,
+      "endMs": 23760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Покажи",
+      "startMs": 23760.0,
+      "endMs": 24260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " найсуворішому",
+      "startMs": 24260.0,
+      "endMs": 25680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " учаснику",
+      "startMs": 25680.0,
+      "endMs": 26400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " квізу.",
+      "startMs": 26400.0,
+      "endMs": 26990.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 27.15,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

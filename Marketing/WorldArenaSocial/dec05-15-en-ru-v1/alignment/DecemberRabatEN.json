@@ -1,0 +1,743 @@
+{
+  "id": "DecemberRabatEN",
+  "source_text": "The famous name loses. Morocco’s capital: Rabat or Casablanca? A movie title is not a reliable map clue. Rabat. Casablanca is the country’s largest city and a major economic centre. Rabat is the capital. Fame, population and political role are three different things, even when one city dominates the name you remember first. Which name came to mind first?",
+  "transcript": "The famous name loses. Morocco's capital, Rabat or Casablanca. A movie title is not a reliable map clue. Rabat. Casablanca is the country's largest city and a major economic center. Rabat is the capital. Fame, population and political role are three different things, even when one city dominates the name you remember first.",
+  "word_similarity": 0.929,
+  "recognized_words": [
+    {
+      "text": "The",
+      "start": 0.0,
+      "end": 0.14,
+      "probability": 0.8753758668899536
+    },
+    {
+      "text": "famous",
+      "start": 0.14,
+      "end": 0.48,
+      "probability": 0.9000294208526611
+    },
+    {
+      "text": "name",
+      "start": 0.48,
+      "end": 0.9,
+      "probability": 0.9968228340148926
+    },
+    {
+      "text": "loses.",
+      "start": 0.9,
+      "end": 1.48,
+      "probability": 0.8988751769065857
+    },
+    {
+      "text": "Morocco's",
+      "start": 2.36,
+      "end": 2.84,
+      "probability": 0.7476820945739746
+    },
+    {
+      "text": "capital,",
+      "start": 2.84,
+      "end": 3.1,
+      "probability": 0.8848583698272705
+    },
+    {
+      "text": "Rabat",
+      "start": 3.5,
+      "end": 3.92,
+      "probability": 0.849329262971878
+    },
+    {
+      "text": "or",
+      "start": 3.92,
+      "end": 4.28,
+      "probability": 0.8433420062065125
+    },
+    {
+      "text": "Casablanca.",
+      "start": 4.28,
+      "end": 4.9,
+      "probability": 0.8686246871948242
+    },
+    {
+      "text": "A",
+      "start": 5.56,
+      "end": 5.68,
+      "probability": 0.9916238188743591
+    },
+    {
+      "text": "movie",
+      "start": 5.68,
+      "end": 5.86,
+      "probability": 0.9969447255134583
+    },
+    {
+      "text": "title",
+      "start": 5.86,
+      "end": 6.14,
+      "probability": 0.9978533387184143
+    },
+    {
+      "text": "is",
+      "start": 6.14,
+      "end": 6.4,
+      "probability": 0.9980568289756775
+    },
+    {
+      "text": "not",
+      "start": 6.4,
+      "end": 6.62,
+      "probability": 0.9954645037651062
+    },
+    {
+      "text": "a",
+      "start": 6.62,
+      "end": 6.78,
+      "probability": 0.997093915939331
+    },
+    {
+      "text": "reliable",
+      "start": 6.78,
+      "end": 7.14,
+      "probability": 0.9978322386741638
+    },
+    {
+      "text": "map",
+      "start": 7.14,
+      "end": 7.4,
+      "probability": 0.8792340159416199
+    },
+    {
+      "text": "clue.",
+      "start": 7.4,
+      "end": 7.64,
+      "probability": 0.995681881904602
+    },
+    {
+      "text": "Rabat.",
+      "start": 8.38,
+      "end": 8.76,
+      "probability": 0.9842714071273804
+    },
+    {
+      "text": "Casablanca",
+      "start": 9.3,
+      "end": 9.96,
+      "probability": 0.9974597245454788
+    },
+    {
+      "text": "is",
+      "start": 9.96,
+      "end": 10.1,
+      "probability": 0.9966878294944763
+    },
+    {
+      "text": "the",
+      "start": 10.1,
+      "end": 10.22,
+      "probability": 0.9980360865592957
+    },
+    {
+      "text": "country's",
+      "start": 10.22,
+      "end": 10.56,
+      "probability": 0.9967980682849884
+    },
+    {
+      "text": "largest",
+      "start": 10.56,
+      "end": 10.8,
+      "probability": 0.9994183778762817
+    },
+    {
+      "text": "city",
+      "start": 10.8,
+      "end": 11.14,
+      "probability": 0.9988034963607788
+    },
+    {
+      "text": "and",
+      "start": 11.14,
+      "end": 11.6,
+      "probability": 0.9241238832473755
+    },
+    {
+      "text": "a",
+      "start": 11.6,
+      "end": 11.72,
+      "probability": 0.9973587393760681
+    },
+    {
+      "text": "major",
+      "start": 11.72,
+      "end": 11.94,
+      "probability": 0.9995526671409607
+    },
+    {
+      "text": "economic",
+      "start": 11.94,
+      "end": 12.28,
+      "probability": 0.9987227320671082
+    },
+    {
+      "text": "center.",
+      "start": 12.28,
+      "end": 12.68,
+      "probability": 0.9538167119026184
+    },
+    {
+      "text": "Rabat",
+      "start": 13.4,
+      "end": 13.88,
+      "probability": 0.9961913228034973
+    },
+    {
+      "text": "is",
+      "start": 13.88,
+      "end": 14.1,
+      "probability": 0.9966542720794678
+    },
+    {
+      "text": "the",
+      "start": 14.1,
+      "end": 14.22,
+      "probability": 0.9993057250976562
+    },
+    {
+      "text": "capital.",
+      "start": 14.22,
+      "end": 14.52,
+      "probability": 0.9924145340919495
+    },
+    {
+      "text": "Fame,",
+      "start": 15.32,
+      "end": 15.7,
+      "probability": 0.9627885222434998
+    },
+    {
+      "text": "population",
+      "start": 16.02,
+      "end": 16.38,
+      "probability": 0.996742308139801
+    },
+    {
+      "text": "and",
+      "start": 16.38,
+      "end": 16.82,
+      "probability": 0.8612911701202393
+    },
+    {
+      "text": "political",
+      "start": 16.82,
+      "end": 17.1,
+      "probability": 0.9990887641906738
+    },
+    {
+      "text": "role",
+      "start": 17.1,
+      "end": 17.46,
+      "probability": 0.986348032951355
+    },
+    {
+      "text": "are",
+      "start": 17.46,
+      "end": 17.66,
+      "probability": 0.9984390139579773
+    },
+    {
+      "text": "three",
+      "start": 17.66,
+      "end": 17.92,
+      "probability": 0.9271360039710999
+    },
+    {
+      "text": "different",
+      "start": 17.92,
+      "end": 18.18,
+      "probability": 0.9993977546691895
+    },
+    {
+      "text": "things,",
+      "start": 18.18,
+      "end": 18.52,
+      "probability": 0.999267041683197
+    },
+    {
+      "text": "even",
+      "start": 19.0,
+      "end": 19.24,
+      "probability": 0.9959166646003723
+    },
+    {
+      "text": "when",
+      "start": 19.24,
+      "end": 19.44,
+      "probability": 0.9985198378562927
+    },
+    {
+      "text": "one",
+      "start": 19.44,
+      "end": 19.64,
+      "probability": 0.998242974281311
+    },
+    {
+      "text": "city",
+      "start": 19.64,
+      "end": 19.9,
+      "probability": 0.9992101192474365
+    },
+    {
+      "text": "dominates",
+      "start": 19.9,
+      "end": 20.42,
+      "probability": 0.9954374432563782
+    },
+    {
+      "text": "the",
+      "start": 20.42,
+      "end": 20.54,
+      "probability": 0.9992917776107788
+    },
+    {
+      "text": "name",
+      "start": 20.54,
+      "end": 20.72,
+      "probability": 0.999450147151947
+    },
+    {
+      "text": "you",
+      "start": 20.72,
+      "end": 20.84,
+      "probability": 0.9966097474098206
+    },
+    {
+      "text": "remember",
+      "start": 20.84,
+      "end": 21.06,
+      "probability": 0.9989989399909973
+    },
+    {
+      "text": "first.",
+      "start": 21.06,
+      "end": 21.4,
+      "probability": 0.9982483386993408
+    }
+  ],
+  "captions": [
+    {
+      "text": "The",
+      "startMs": 0.0,
+      "endMs": 140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " famous",
+      "startMs": 140.0,
+      "endMs": 480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " name",
+      "startMs": 480.0,
+      "endMs": 900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " loses.",
+      "startMs": 900.0,
+      "endMs": 2360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Morocco’s",
+      "startMs": 2360.0,
+      "endMs": 2840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital:",
+      "startMs": 2840.0,
+      "endMs": 3500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Rabat",
+      "startMs": 3500.0,
+      "endMs": 3920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " or",
+      "startMs": 3920.0,
+      "endMs": 4280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Casablanca?",
+      "startMs": 4280.0,
+      "endMs": 5560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " A",
+      "startMs": 5560.0,
+      "endMs": 5680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " movie",
+      "startMs": 5680.0,
+      "endMs": 5860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " title",
+      "startMs": 5860.0,
+      "endMs": 6140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 6140.0,
+      "endMs": 6400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " not",
+      "startMs": 6400.0,
+      "endMs": 6620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 6620.0,
+      "endMs": 6780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " reliable",
+      "startMs": 6780.0,
+      "endMs": 7140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " map",
+      "startMs": 7140.0,
+      "endMs": 7400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " clue.",
+      "startMs": 7400.0,
+      "endMs": 8380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Rabat.",
+      "startMs": 8380.0,
+      "endMs": 9300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Casablanca",
+      "startMs": 9300.0,
+      "endMs": 9960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 9960.0,
+      "endMs": 10100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 10100.0,
+      "endMs": 10220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " country’s",
+      "startMs": 10220.0,
+      "endMs": 10560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " largest",
+      "startMs": 10560.0,
+      "endMs": 10800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " city",
+      "startMs": 10800.0,
+      "endMs": 11140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 11140.0,
+      "endMs": 11600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 11600.0,
+      "endMs": 11720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " major",
+      "startMs": 11720.0,
+      "endMs": 11940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " economic",
+      "startMs": 11940.0,
+      "endMs": 12280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " centre.",
+      "startMs": 12280.0,
+      "endMs": 13400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Rabat",
+      "startMs": 13400.0,
+      "endMs": 13880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 13880.0,
+      "endMs": 14100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 14100.0,
+      "endMs": 14220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital.",
+      "startMs": 14220.0,
+      "endMs": 15320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Fame,",
+      "startMs": 15320.0,
+      "endMs": 16020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " population",
+      "startMs": 16020.0,
+      "endMs": 16379.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 16379.999999999998,
+      "endMs": 16820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " political",
+      "startMs": 16820.0,
+      "endMs": 17100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " role",
+      "startMs": 17100.0,
+      "endMs": 17460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " are",
+      "startMs": 17460.0,
+      "endMs": 17660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " three",
+      "startMs": 17660.0,
+      "endMs": 17920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " different",
+      "startMs": 17920.0,
+      "endMs": 18180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " things,",
+      "startMs": 18180.0,
+      "endMs": 19000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " even",
+      "startMs": 19000.0,
+      "endMs": 19240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " when",
+      "startMs": 19240.0,
+      "endMs": 19440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " one",
+      "startMs": 19440.0,
+      "endMs": 19640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " city",
+      "startMs": 19640.0,
+      "endMs": 19900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " dominates",
+      "startMs": 19900.0,
+      "endMs": 20420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 20420.0,
+      "endMs": 20540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " name",
+      "startMs": 20540.0,
+      "endMs": 20720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 20720.0,
+      "endMs": 20840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " remember",
+      "startMs": 20840.0,
+      "endMs": 21060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " first.",
+      "startMs": 21060.0,
+      "endMs": 21172.857142857145,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Which",
+      "startMs": 21172.857142857145,
+      "endMs": 21285.714285714286,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " name",
+      "startMs": 21285.714285714286,
+      "endMs": 21398.57142857143,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " came",
+      "startMs": 21398.57142857143,
+      "endMs": 21511.428571428572,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 21511.428571428572,
+      "endMs": 21624.285714285714,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " mind",
+      "startMs": 21624.285714285714,
+      "endMs": 21737.142857142855,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " first?",
+      "startMs": 21737.142857142855,
+      "endMs": 21549.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 21.85,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

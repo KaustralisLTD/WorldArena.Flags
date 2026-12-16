@@ -1,0 +1,56 @@
+{
+  "en": {
+    "pick": "CHOOSE ONE",
+    "answer": "THE ANSWER",
+    "cta": "Play more — links on the channel",
+    "pair": {
+      "title": "A 200 km fjord.\nWhich country?",
+      "hint": "Where is the Sognefjord?",
+      "choices": [
+        "Iceland",
+        "New Zealand",
+        "Norway"
+      ],
+      "correct": 2,
+      "answer": "C · NORWAY",
+      "explain": "Norway's longest fjord stretches\nmore than 200 kilometres inland.",
+      "label": "SOGNEFJORD"
+    }
+  },
+  "ru": {
+    "pick": "ВЫБЕРИ ОТВЕТ",
+    "answer": "ПРАВИЛЬНЫЙ ОТВЕТ",
+    "cta": "Играть дальше — ссылки на канале",
+    "pair": {
+      "title": "Фьорд на 200 км.\nВ какой стране?",
+      "hint": "Где находится Согне-фьорд?",
+      "choices": [
+        "Исландия",
+        "Новая Зеландия",
+        "Норвегия"
+      ],
+      "correct": 2,
+      "answer": "В · НОРВЕГИЯ",
+      "explain": "Самый длинный фьорд Норвегии\nуходит вглубь более чем на 200 км.",
+      "label": "СОГНЕ-ФЬОРД"
+    }
+  },
+  "uk": {
+    "pick": "ОБЕРИ ВІДПОВІДЬ",
+    "answer": "ПРАВИЛЬНА ВІДПОВІДЬ",
+    "cta": "Грати далі — посилання на каналі",
+    "pair": {
+      "title": "Фіорд на 200 км.\nУ якій країні?",
+      "hint": "Де розташований Согне-фіорд?",
+      "choices": [
+        "Ісландія",
+        "Нова Зеландія",
+        "Норвегія"
+      ],
+      "correct": 2,
+      "answer": "В · НОРВЕГІЯ",
+      "explain": "Найдовший фіорд Норвегії\nсягає вглиб більш ніж на 200 км.",
+      "label": "СОГНЕ-ФІОРД"
+    }
+  }
+}

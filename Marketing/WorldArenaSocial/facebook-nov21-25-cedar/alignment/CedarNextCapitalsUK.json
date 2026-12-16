@@ -1,0 +1,558 @@
+{
+  "id": "CedarNextCapitalsUK",
+  "source_text": "Дві столиці. Одна річка. Кіншаса й Браззавіль — в одній країні? Ні, це різні держави. Кіншаса — столиця Демократичної Республіки Конго. Браззавіль — Республіки Конго. Столиці розташовані на протилежних берегах річки Конго. Схожі назви легко переплутати. Збережи цю пару й перевір свої знання у грі.",
+  "transcript": "Дві столиці. Одна річка. Кіншаса і Бразавіль. В одній країні. Ні, це різні держави. Кіншаса столиція Демократичної Республіки Конго. Бразавіль Республіки Конго. Столиці, розташовані на протилежник берега фрічки Конго. Скожі назви легко переплутати. Збережить цю пару і перевіль свої знання у грі.",
+  "word_similarity": 0.738,
+  "recognized_words": [
+    {
+      "text": "Дві",
+      "start": 0.0,
+      "end": 0.38,
+      "probability": 0.9141621589660645
+    },
+    {
+      "text": "столиці.",
+      "start": 0.38,
+      "end": 1.04,
+      "probability": 0.9661497275034586
+    },
+    {
+      "text": "Одна",
+      "start": 1.52,
+      "end": 1.96,
+      "probability": 0.978521078824997
+    },
+    {
+      "text": "річка.",
+      "start": 1.96,
+      "end": 2.46,
+      "probability": 0.9698687593142191
+    },
+    {
+      "text": "Кіншаса",
+      "start": 3.12,
+      "end": 3.9,
+      "probability": 0.8942255735397339
+    },
+    {
+      "text": "і",
+      "start": 3.9,
+      "end": 4.26,
+      "probability": 0.9161080121994019
+    },
+    {
+      "text": "Бразавіль.",
+      "start": 4.26,
+      "end": 4.92,
+      "probability": 0.8051810711622238
+    },
+    {
+      "text": "В",
+      "start": 5.3,
+      "end": 5.46,
+      "probability": 0.9770062565803528
+    },
+    {
+      "text": "одній",
+      "start": 5.46,
+      "end": 5.78,
+      "probability": 0.981182336807251
+    },
+    {
+      "text": "країні.",
+      "start": 5.78,
+      "end": 6.18,
+      "probability": 0.9961199959119161
+    },
+    {
+      "text": "Ні,",
+      "start": 6.82,
+      "end": 7.22,
+      "probability": 0.9666810035705566
+    },
+    {
+      "text": "це",
+      "start": 7.58,
+      "end": 7.78,
+      "probability": 0.9738880395889282
+    },
+    {
+      "text": "різні",
+      "start": 7.78,
+      "end": 8.14,
+      "probability": 0.9902586738268534
+    },
+    {
+      "text": "держави.",
+      "start": 8.14,
+      "end": 8.72,
+      "probability": 0.9973161617914835
+    },
+    {
+      "text": "Кіншаса",
+      "start": 9.26,
+      "end": 10.06,
+      "probability": 0.9958447098731995
+    },
+    {
+      "text": "столиція",
+      "start": 10.48,
+      "end": 11.0,
+      "probability": 0.7899640649557114
+    },
+    {
+      "text": "Демократичної",
+      "start": 11.0,
+      "end": 11.78,
+      "probability": 0.8893207311630249
+    },
+    {
+      "text": "Республіки",
+      "start": 11.78,
+      "end": 12.36,
+      "probability": 0.9579316775004069
+    },
+    {
+      "text": "Конго.",
+      "start": 12.36,
+      "end": 12.78,
+      "probability": 0.8045833706855774
+    },
+    {
+      "text": "Бразавіль",
+      "start": 13.4,
+      "end": 14.18,
+      "probability": 0.9878227859735489
+    },
+    {
+      "text": "Республіки",
+      "start": 14.64,
+      "end": 15.28,
+      "probability": 0.9913606146971384
+    },
+    {
+      "text": "Конго.",
+      "start": 15.28,
+      "end": 15.78,
+      "probability": 0.9847919046878815
+    },
+    {
+      "text": "Столиці,",
+      "start": 16.4,
+      "end": 17.04,
+      "probability": 0.8875389993190765
+    },
+    {
+      "text": "розташовані",
+      "start": 17.42,
+      "end": 18.22,
+      "probability": 0.9824955701828003
+    },
+    {
+      "text": "на",
+      "start": 18.22,
+      "end": 18.64,
+      "probability": 0.9766198396682739
+    },
+    {
+      "text": "протилежник",
+      "start": 18.64,
+      "end": 19.32,
+      "probability": 0.9108783900737762
+    },
+    {
+      "text": "берега",
+      "start": 19.32,
+      "end": 19.76,
+      "probability": 0.9073902567227682
+    },
+    {
+      "text": "фрічки",
+      "start": 19.76,
+      "end": 20.2,
+      "probability": 0.8332453817129135
+    },
+    {
+      "text": "Конго.",
+      "start": 20.2,
+      "end": 20.62,
+      "probability": 0.9775926470756531
+    },
+    {
+      "text": "Скожі",
+      "start": 21.36,
+      "end": 21.98,
+      "probability": 0.8201786279678345
+    },
+    {
+      "text": "назви",
+      "start": 21.98,
+      "end": 22.44,
+      "probability": 0.8867164850234985
+    },
+    {
+      "text": "легко",
+      "start": 22.44,
+      "end": 23.02,
+      "probability": 0.2846328914165497
+    },
+    {
+      "text": "переплутати.",
+      "start": 23.02,
+      "end": 23.82,
+      "probability": 0.9834734797477722
+    },
+    {
+      "text": "Збережить",
+      "start": 24.46,
+      "end": 25.08,
+      "probability": 0.890266501903534
+    },
+    {
+      "text": "цю",
+      "start": 25.08,
+      "end": 25.28,
+      "probability": 0.9779933989048004
+    },
+    {
+      "text": "пару",
+      "start": 25.28,
+      "end": 25.56,
+      "probability": 0.5584929585456848
+    },
+    {
+      "text": "і",
+      "start": 25.56,
+      "end": 26.18,
+      "probability": 0.8763407468795776
+    },
+    {
+      "text": "перевіль",
+      "start": 26.18,
+      "end": 26.58,
+      "probability": 0.8538628816604614
+    },
+    {
+      "text": "свої",
+      "start": 26.58,
+      "end": 26.96,
+      "probability": 0.8568785786628723
+    },
+    {
+      "text": "знання",
+      "start": 26.96,
+      "end": 27.4,
+      "probability": 0.9879542887210846
+    },
+    {
+      "text": "у",
+      "start": 27.4,
+      "end": 27.64,
+      "probability": 0.8968122005462646
+    },
+    {
+      "text": "грі.",
+      "start": 27.64,
+      "end": 27.86,
+      "probability": 0.9492080807685852
+    }
+  ],
+  "captions": [
+    {
+      "text": "Дві",
+      "startMs": 0.0,
+      "endMs": 380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столиці.",
+      "startMs": 380.0,
+      "endMs": 1520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Одна",
+      "startMs": 1520.0,
+      "endMs": 1960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " річка.",
+      "startMs": 1960.0,
+      "endMs": 3120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Кіншаса",
+      "startMs": 3120.0,
+      "endMs": 3900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " й",
+      "startMs": 3900.0,
+      "endMs": 4410.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Браззавіль",
+      "startMs": 4410.0,
+      "endMs": 5300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 5300.0,
+      "endMs": 5460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " одній",
+      "startMs": 5460.0,
+      "endMs": 5780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " країні?",
+      "startMs": 5780.0,
+      "endMs": 6820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ні,",
+      "startMs": 6820.0,
+      "endMs": 7580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " це",
+      "startMs": 7580.0,
+      "endMs": 7780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " різні",
+      "startMs": 7780.0,
+      "endMs": 8140.000000000001,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " держави.",
+      "startMs": 8140.000000000001,
+      "endMs": 9260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Кіншаса",
+      "startMs": 9260.0,
+      "endMs": 10480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столиця",
+      "startMs": 10480.0,
+      "endMs": 11000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Демократичної",
+      "startMs": 11000.0,
+      "endMs": 11780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Республіки",
+      "startMs": 11780.0,
+      "endMs": 12360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Конго.",
+      "startMs": 12360.0,
+      "endMs": 13400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Браззавіль",
+      "startMs": 13400.0,
+      "endMs": 14640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Республіки",
+      "startMs": 14640.0,
+      "endMs": 15280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Конго.",
+      "startMs": 15280.0,
+      "endMs": 16400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Столиці",
+      "startMs": 16400.0,
+      "endMs": 17420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " розташовані",
+      "startMs": 17420.0,
+      "endMs": 18220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 18220.0,
+      "endMs": 18640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " протилежних",
+      "startMs": 18640.0,
+      "endMs": 19160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " берегах",
+      "startMs": 19160.0,
+      "endMs": 19680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " річки",
+      "startMs": 19680.0,
+      "endMs": 20200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Конго.",
+      "startMs": 20200.0,
+      "endMs": 21360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Схожі",
+      "startMs": 21360.0,
+      "endMs": 21980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " назви",
+      "startMs": 21980.0,
+      "endMs": 22440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " легко",
+      "startMs": 22440.0,
+      "endMs": 23020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " переплутати.",
+      "startMs": 23020.0,
+      "endMs": 24460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Збережи",
+      "startMs": 24460.0,
+      "endMs": 25080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " цю",
+      "startMs": 25080.0,
+      "endMs": 25280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " пару",
+      "startMs": 25280.0,
+      "endMs": 25560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " й",
+      "startMs": 25560.0,
+      "endMs": 26070.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " перевір",
+      "startMs": 26070.0,
+      "endMs": 26580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " свої",
+      "startMs": 26580.0,
+      "endMs": 26960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " знання",
+      "startMs": 26960.0,
+      "endMs": 27400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " у",
+      "startMs": 27400.0,
+      "endMs": 27640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " грі.",
+      "startMs": 27640.0,
+      "endMs": 28009.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 28.05,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

@@ -1,0 +1,138 @@
+{
+  "en": {
+    "label": "GEOGRAPHY CHALLENGE",
+    "pick": "Lock in your answer",
+    "answer": "THE ANSWER",
+    "cta": "Play the next round",
+    "bio": "Game links on our channel",
+    "shape": {
+      "title": "Three clues.\nOne country.",
+      "clues": [
+        "A boot-shaped peninsula",
+        "Its flag is green, white and red",
+        "Its capital is Rome"
+      ],
+      "result": "ITALY",
+      "explain": "The boot is the peninsula.\nRome is the capital."
+    },
+    "track": {
+      "title": "Which flag\nis Japan?",
+      "hint": "One detail changes everything.",
+      "result": "B · JAPAN",
+      "explain": "A red disc, a white field.\nBoth details matter."
+    },
+    "north": {
+      "title": "North to south.\nGet all three.",
+      "hint": "Rome · Stockholm · Madrid",
+      "cities": [
+        "Rome",
+        "Stockholm",
+        "Madrid"
+      ],
+      "result": "B → A → C",
+      "explain": "Stockholm → Rome → Madrid\nHigher N latitude = farther north."
+    }
+  },
+  "ru": {
+    "label": "ГЕОГРАФИЧЕСКИЙ КВИЗ",
+    "pick": "Выбери свой ответ",
+    "answer": "ОТВЕТ",
+    "cta": "Следующий раунд — в игре",
+    "bio": "Ссылки на игры — на канале",
+    "shape": {
+      "title": "Три подсказки.\nОдна страна.",
+      "clues": [
+        "Полуостров в форме сапога",
+        "Флаг: зелёный, белый, красный",
+        "Её столица — Рим"
+      ],
+      "result": "ИТАЛИЯ",
+      "explain": "«Сапог» — это полуостров.\nРим — столица страны."
+    },
+    "track": {
+      "title": "Где флаг\nЯпонии?",
+      "hint": "Одна деталь меняет всё.",
+      "result": "Б · ЯПОНИЯ",
+      "explain": "Красный круг, белый фон.\nВажны обе детали."
+    },
+    "north": {
+      "title": "С севера на юг.\nРасставь три.",
+      "hint": "Рим · Стокгольм · Мадрид",
+      "cities": [
+        "Рим",
+        "Стокгольм",
+        "Мадрид"
+      ],
+      "result": "Б → А → В",
+      "explain": "Стокгольм → Рим → Мадрид\nБольше северная широта — севернее."
+    }
+  },
+  "uk": {
+    "label": "ГЕОГРАФІЧНИЙ КВІЗ",
+    "pick": "Обери свою відповідь",
+    "answer": "ВІДПОВІДЬ",
+    "cta": "Наступний раунд — у грі",
+    "bio": "Посилання на ігри — на каналі",
+    "shape": {
+      "title": "Три підказки.\nОдна країна.",
+      "clues": [
+        "Півострів у формі чобота",
+        "Прапор: зелений, білий, червоний",
+        "Її столиця — Рим"
+      ],
+      "result": "ІТАЛІЯ",
+      "explain": "«Чобіт» — це півострів.\nРим — столиця країни."
+    },
+    "track": {
+      "title": "Де прапор\nЯпонії?",
+      "hint": "Одна деталь змінює все.",
+      "result": "Б · ЯПОНІЯ",
+      "explain": "Червоне коло, біле тло.\nВажливі обидві деталі."
+    },
+    "north": {
+      "title": "З півночі на південь.\nРозстав три.",
+      "hint": "Рим · Стокгольм · Мадрид",
+      "cities": [
+        "Рим",
+        "Стокгольм",
+        "Мадрид"
+      ],
+      "result": "Б → А → В",
+      "explain": "Стокгольм → Рим → Мадрид\nБільша північна широта — північніше."
+    }
+  },
+  "es": {
+    "label": "RETO DE GEOGRAFÍA",
+    "pick": "Elige tu respuesta",
+    "answer": "LA RESPUESTA",
+    "cta": "Juega la siguiente ronda",
+    "bio": "Enlaces a los juegos en el canal",
+    "shape": {
+      "title": "Tres pistas.\nUn país.",
+      "clues": [
+        "Una península con forma de bota",
+        "Bandera verde, blanca y roja",
+        "Su capital es Roma"
+      ],
+      "result": "ITALIA",
+      "explain": "La bota es la península.\nRoma es su capital."
+    },
+    "track": {
+      "title": "¿Cuál es\nla de Japón?",
+      "hint": "Un detalle lo cambia todo.",
+      "result": "B · JAPÓN",
+      "explain": "Un disco rojo y un fondo blanco.\nLos dos detalles importan."
+    },
+    "north": {
+      "title": "De norte a sur.\nOrdena las tres.",
+      "hint": "Roma · Estocolmo · Madrid",
+      "cities": [
+        "Roma",
+        "Estocolmo",
+        "Madrid"
+      ],
+      "result": "B → A → C",
+      "explain": "Estocolmo → Roma → Madrid\nMayor latitud N = más al norte."
+    }
+  }
+}

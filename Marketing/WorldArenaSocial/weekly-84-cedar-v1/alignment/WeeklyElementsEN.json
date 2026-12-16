@@ -1,0 +1,828 @@
+{
+  "id": "WeeklyElementsEN",
+  "source_text": "Ice and fire. One flag. Which country’s flag links blue, white and red to its landscape? The colours alone are not enough. Iceland. Notice the red cross inside the white cross. The flag’s designer connected the colours with mountain blue, ice and fire. Those familiar colours gain a very local meaning on an island shaped by glaciers and volcanoes. Did you picture Iceland before the reveal?",
+  "transcript": "Ice and fire. One flag. Which country's flag links blue, white, and red to its landscape? The colors alone are not enough. Iceland. Notice the red cross inside the white cross. The flag's designer connected the colors with mountain blue, ice, and fire. Those familiar colors gain a very local meaning on an island shaped by glaciers and volcanoes.",
+  "word_similarity": 0.896,
+  "recognized_words": [
+    {
+      "text": "Ice",
+      "start": 0.0,
+      "end": 0.24,
+      "probability": 0.66630619764328
+    },
+    {
+      "text": "and",
+      "start": 0.24,
+      "end": 0.8,
+      "probability": 0.8856163620948792
+    },
+    {
+      "text": "fire.",
+      "start": 0.8,
+      "end": 1.12,
+      "probability": 0.5343513488769531
+    },
+    {
+      "text": "One",
+      "start": 1.78,
+      "end": 2.16,
+      "probability": 0.9072571992874146
+    },
+    {
+      "text": "flag.",
+      "start": 2.16,
+      "end": 2.56,
+      "probability": 0.9384246468544006
+    },
+    {
+      "text": "Which",
+      "start": 3.3,
+      "end": 3.48,
+      "probability": 0.989520788192749
+    },
+    {
+      "text": "country's",
+      "start": 3.48,
+      "end": 3.92,
+      "probability": 0.9586657583713531
+    },
+    {
+      "text": "flag",
+      "start": 3.92,
+      "end": 4.16,
+      "probability": 0.9980114698410034
+    },
+    {
+      "text": "links",
+      "start": 4.16,
+      "end": 4.44,
+      "probability": 0.9880722761154175
+    },
+    {
+      "text": "blue,",
+      "start": 4.44,
+      "end": 4.78,
+      "probability": 0.9889321327209473
+    },
+    {
+      "text": "white,",
+      "start": 5.1,
+      "end": 5.3,
+      "probability": 0.9976708292961121
+    },
+    {
+      "text": "and",
+      "start": 5.5,
+      "end": 5.52,
+      "probability": 0.9974929094314575
+    },
+    {
+      "text": "red",
+      "start": 5.52,
+      "end": 5.78,
+      "probability": 0.9994428753852844
+    },
+    {
+      "text": "to",
+      "start": 5.78,
+      "end": 5.96,
+      "probability": 0.9975354671478271
+    },
+    {
+      "text": "its",
+      "start": 5.96,
+      "end": 6.1,
+      "probability": 0.9906037449836731
+    },
+    {
+      "text": "landscape?",
+      "start": 6.1,
+      "end": 6.52,
+      "probability": 0.998408854007721
+    },
+    {
+      "text": "The",
+      "start": 7.18,
+      "end": 7.32,
+      "probability": 0.9928295016288757
+    },
+    {
+      "text": "colors",
+      "start": 7.32,
+      "end": 7.56,
+      "probability": 0.9290066957473755
+    },
+    {
+      "text": "alone",
+      "start": 7.56,
+      "end": 7.92,
+      "probability": 0.9962679743766785
+    },
+    {
+      "text": "are",
+      "start": 7.92,
+      "end": 8.2,
+      "probability": 0.9961186647415161
+    },
+    {
+      "text": "not",
+      "start": 8.2,
+      "end": 8.42,
+      "probability": 0.9956613183021545
+    },
+    {
+      "text": "enough.",
+      "start": 8.42,
+      "end": 8.72,
+      "probability": 0.9996461868286133
+    },
+    {
+      "text": "Iceland.",
+      "start": 9.44,
+      "end": 9.78,
+      "probability": 0.9945297837257385
+    },
+    {
+      "text": "Notice",
+      "start": 10.4,
+      "end": 10.6,
+      "probability": 0.9918808341026306
+    },
+    {
+      "text": "the",
+      "start": 10.6,
+      "end": 10.84,
+      "probability": 0.997459352016449
+    },
+    {
+      "text": "red",
+      "start": 10.84,
+      "end": 11.04,
+      "probability": 0.8455461263656616
+    },
+    {
+      "text": "cross",
+      "start": 11.04,
+      "end": 11.38,
+      "probability": 0.9935091137886047
+    },
+    {
+      "text": "inside",
+      "start": 11.38,
+      "end": 12.1,
+      "probability": 0.9267939925193787
+    },
+    {
+      "text": "the",
+      "start": 12.1,
+      "end": 12.32,
+      "probability": 0.997435986995697
+    },
+    {
+      "text": "white",
+      "start": 12.32,
+      "end": 12.48,
+      "probability": 0.983546257019043
+    },
+    {
+      "text": "cross.",
+      "start": 12.48,
+      "end": 12.74,
+      "probability": 0.9980344176292419
+    },
+    {
+      "text": "The",
+      "start": 13.68,
+      "end": 13.8,
+      "probability": 0.9964123368263245
+    },
+    {
+      "text": "flag's",
+      "start": 13.8,
+      "end": 14.14,
+      "probability": 0.9396588206291199
+    },
+    {
+      "text": "designer",
+      "start": 14.14,
+      "end": 14.48,
+      "probability": 0.9955033659934998
+    },
+    {
+      "text": "connected",
+      "start": 14.48,
+      "end": 14.8,
+      "probability": 0.9970826506614685
+    },
+    {
+      "text": "the",
+      "start": 14.8,
+      "end": 15.04,
+      "probability": 0.9975584745407104
+    },
+    {
+      "text": "colors",
+      "start": 15.04,
+      "end": 15.3,
+      "probability": 0.9968962669372559
+    },
+    {
+      "text": "with",
+      "start": 15.3,
+      "end": 15.52,
+      "probability": 0.9898073077201843
+    },
+    {
+      "text": "mountain",
+      "start": 15.52,
+      "end": 15.78,
+      "probability": 0.974172055721283
+    },
+    {
+      "text": "blue,",
+      "start": 15.78,
+      "end": 16.06,
+      "probability": 0.9823519587516785
+    },
+    {
+      "text": "ice,",
+      "start": 16.54,
+      "end": 16.82,
+      "probability": 0.9975798726081848
+    },
+    {
+      "text": "and",
+      "start": 17.06,
+      "end": 17.22,
+      "probability": 0.9995796084403992
+    },
+    {
+      "text": "fire.",
+      "start": 17.22,
+      "end": 17.5,
+      "probability": 0.9992734789848328
+    },
+    {
+      "text": "Those",
+      "start": 18.48,
+      "end": 18.62,
+      "probability": 0.9953582882881165
+    },
+    {
+      "text": "familiar",
+      "start": 18.62,
+      "end": 18.94,
+      "probability": 0.9985652565956116
+    },
+    {
+      "text": "colors",
+      "start": 18.94,
+      "end": 19.34,
+      "probability": 0.9964105486869812
+    },
+    {
+      "text": "gain",
+      "start": 19.34,
+      "end": 19.58,
+      "probability": 0.9200710654258728
+    },
+    {
+      "text": "a",
+      "start": 19.58,
+      "end": 19.72,
+      "probability": 0.991319477558136
+    },
+    {
+      "text": "very",
+      "start": 19.72,
+      "end": 19.96,
+      "probability": 0.9966942071914673
+    },
+    {
+      "text": "local",
+      "start": 19.96,
+      "end": 20.26,
+      "probability": 0.9983028173446655
+    },
+    {
+      "text": "meaning",
+      "start": 20.26,
+      "end": 20.56,
+      "probability": 0.999502420425415
+    },
+    {
+      "text": "on",
+      "start": 20.56,
+      "end": 21.14,
+      "probability": 0.8599605560302734
+    },
+    {
+      "text": "an",
+      "start": 21.14,
+      "end": 21.24,
+      "probability": 0.9991734623908997
+    },
+    {
+      "text": "island",
+      "start": 21.24,
+      "end": 21.48,
+      "probability": 0.9877614974975586
+    },
+    {
+      "text": "shaped",
+      "start": 21.48,
+      "end": 21.78,
+      "probability": 0.9869635701179504
+    },
+    {
+      "text": "by",
+      "start": 21.78,
+      "end": 22.02,
+      "probability": 0.9994679093360901
+    },
+    {
+      "text": "glaciers",
+      "start": 22.02,
+      "end": 22.48,
+      "probability": 0.9985750019550323
+    },
+    {
+      "text": "and",
+      "start": 22.48,
+      "end": 22.88,
+      "probability": 0.9965800642967224
+    },
+    {
+      "text": "volcanoes.",
+      "start": 22.88,
+      "end": 23.12,
+      "probability": 0.9940580129623413
+    }
+  ],
+  "captions": [
+    {
+      "text": "Ice",
+      "startMs": 0.0,
+      "endMs": 240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 240.0,
+      "endMs": 800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " fire.",
+      "startMs": 800.0,
+      "endMs": 1780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " One",
+      "startMs": 1780.0,
+      "endMs": 2160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " flag.",
+      "startMs": 2160.0,
+      "endMs": 3300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Which",
+      "startMs": 3300.0,
+      "endMs": 3480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " country’s",
+      "startMs": 3480.0,
+      "endMs": 3920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " flag",
+      "startMs": 3920.0,
+      "endMs": 4160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " links",
+      "startMs": 4160.0,
+      "endMs": 4440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " blue,",
+      "startMs": 4440.0,
+      "endMs": 5100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " white",
+      "startMs": 5100.0,
+      "endMs": 5500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 5500.0,
+      "endMs": 5520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " red",
+      "startMs": 5520.0,
+      "endMs": 5780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 5780.0,
+      "endMs": 5960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " its",
+      "startMs": 5960.0,
+      "endMs": 6100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " landscape?",
+      "startMs": 6100.0,
+      "endMs": 7180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 7180.0,
+      "endMs": 7320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " colours",
+      "startMs": 7320.0,
+      "endMs": 7560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " alone",
+      "startMs": 7560.0,
+      "endMs": 7920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " are",
+      "startMs": 7920.0,
+      "endMs": 8200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " not",
+      "startMs": 8200.0,
+      "endMs": 8420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " enough.",
+      "startMs": 8420.0,
+      "endMs": 9440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Iceland.",
+      "startMs": 9440.0,
+      "endMs": 10400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Notice",
+      "startMs": 10400.0,
+      "endMs": 10600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 10600.0,
+      "endMs": 10840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " red",
+      "startMs": 10840.0,
+      "endMs": 11040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cross",
+      "startMs": 11040.0,
+      "endMs": 11380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " inside",
+      "startMs": 11380.0,
+      "endMs": 12100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 12100.0,
+      "endMs": 12320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " white",
+      "startMs": 12320.0,
+      "endMs": 12480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cross.",
+      "startMs": 12480.0,
+      "endMs": 13680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 13680.0,
+      "endMs": 13800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " flag’s",
+      "startMs": 13800.0,
+      "endMs": 14140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " designer",
+      "startMs": 14140.0,
+      "endMs": 14480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " connected",
+      "startMs": 14480.0,
+      "endMs": 14800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 14800.0,
+      "endMs": 15040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " colours",
+      "startMs": 15040.0,
+      "endMs": 15300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " with",
+      "startMs": 15300.0,
+      "endMs": 15520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " mountain",
+      "startMs": 15520.0,
+      "endMs": 15780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " blue,",
+      "startMs": 15780.0,
+      "endMs": 16540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ice",
+      "startMs": 16540.0,
+      "endMs": 17060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 17060.0,
+      "endMs": 17220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " fire.",
+      "startMs": 17220.0,
+      "endMs": 18480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Those",
+      "startMs": 18480.0,
+      "endMs": 18620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " familiar",
+      "startMs": 18620.0,
+      "endMs": 18940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " colours",
+      "startMs": 18940.0,
+      "endMs": 19340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " gain",
+      "startMs": 19340.0,
+      "endMs": 19580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 19580.0,
+      "endMs": 19720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " very",
+      "startMs": 19720.0,
+      "endMs": 19960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " local",
+      "startMs": 19960.0,
+      "endMs": 20260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " meaning",
+      "startMs": 20260.0,
+      "endMs": 20560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 20560.0,
+      "endMs": 21140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " an",
+      "startMs": 21140.0,
+      "endMs": 21240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " island",
+      "startMs": 21240.0,
+      "endMs": 21480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " shaped",
+      "startMs": 21480.0,
+      "endMs": 21780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " by",
+      "startMs": 21780.0,
+      "endMs": 22020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " glaciers",
+      "startMs": 22020.0,
+      "endMs": 22480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 22480.0,
+      "endMs": 22880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " volcanoes.",
+      "startMs": 22880.0,
+      "endMs": 23032.5,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Did",
+      "startMs": 23032.5,
+      "endMs": 23185.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 23185.0,
+      "endMs": 23337.5,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " picture",
+      "startMs": 23337.5,
+      "endMs": 23490.000000000004,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Iceland",
+      "startMs": 23490.000000000004,
+      "endMs": 23642.500000000004,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " before",
+      "startMs": 23642.500000000004,
+      "endMs": 23795.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 23795.0,
+      "endMs": 23947.5,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " reveal?",
+      "startMs": 23947.5,
+      "endMs": 23270.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 24.1,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

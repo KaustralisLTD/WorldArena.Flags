@@ -1,0 +1,808 @@
+{
+  "id": "WeeklyLongitudeEN",
+  "source_text": "Your map intuition lies. Which is further east: New York or Santiago, Chile? Forget north and south for a moment. Santiago is further east. Both cities are west of Greenwich. But Santiago is near seventy-one degrees west, while New York is near seventy-four. The smaller western longitude sits further east. South America is not directly underneath North America. Which city did you choose first?",
+  "transcript": "Your map intuition lies. Which is further east? New York or Santiago, Chile? Forget north and south for a moment. Santiago is further east. Both cities are west of Greenwich. But Santiago is near 71 degrees west, while New York is near 74. The smaller western longitude sits further east. South America is not directly underneath North America.",
+  "word_similarity": 0.918,
+  "recognized_words": [
+    {
+      "text": "Your",
+      "start": 0.0,
+      "end": 0.18,
+      "probability": 0.6826249361038208
+    },
+    {
+      "text": "map",
+      "start": 0.18,
+      "end": 0.44,
+      "probability": 0.9224874973297119
+    },
+    {
+      "text": "intuition",
+      "start": 0.44,
+      "end": 0.82,
+      "probability": 0.9753201603889465
+    },
+    {
+      "text": "lies.",
+      "start": 0.82,
+      "end": 1.32,
+      "probability": 0.9928569793701172
+    },
+    {
+      "text": "Which",
+      "start": 2.08,
+      "end": 2.2,
+      "probability": 0.982591450214386
+    },
+    {
+      "text": "is",
+      "start": 2.2,
+      "end": 2.36,
+      "probability": 0.9966375827789307
+    },
+    {
+      "text": "further",
+      "start": 2.36,
+      "end": 2.56,
+      "probability": 0.9630053043365479
+    },
+    {
+      "text": "east?",
+      "start": 2.56,
+      "end": 2.9,
+      "probability": 0.9023687243461609
+    },
+    {
+      "text": "New",
+      "start": 3.48,
+      "end": 3.6,
+      "probability": 0.9764140248298645
+    },
+    {
+      "text": "York",
+      "start": 3.6,
+      "end": 3.88,
+      "probability": 0.9842256307601929
+    },
+    {
+      "text": "or",
+      "start": 3.88,
+      "end": 4.18,
+      "probability": 0.8935258984565735
+    },
+    {
+      "text": "Santiago,",
+      "start": 4.18,
+      "end": 4.6,
+      "probability": 0.9972074627876282
+    },
+    {
+      "text": "Chile?",
+      "start": 4.82,
+      "end": 5.0,
+      "probability": 0.9912441968917847
+    },
+    {
+      "text": "Forget",
+      "start": 5.66,
+      "end": 5.86,
+      "probability": 0.9427289962768555
+    },
+    {
+      "text": "north",
+      "start": 5.86,
+      "end": 6.14,
+      "probability": 0.681154191493988
+    },
+    {
+      "text": "and",
+      "start": 6.14,
+      "end": 6.36,
+      "probability": 0.9964082837104797
+    },
+    {
+      "text": "south",
+      "start": 6.36,
+      "end": 6.6,
+      "probability": 0.9987150430679321
+    },
+    {
+      "text": "for",
+      "start": 6.6,
+      "end": 6.78,
+      "probability": 0.9978633522987366
+    },
+    {
+      "text": "a",
+      "start": 6.78,
+      "end": 6.86,
+      "probability": 0.9993657469749451
+    },
+    {
+      "text": "moment.",
+      "start": 6.86,
+      "end": 7.06,
+      "probability": 0.9987039566040039
+    },
+    {
+      "text": "Santiago",
+      "start": 7.56,
+      "end": 7.98,
+      "probability": 0.9956525564193726
+    },
+    {
+      "text": "is",
+      "start": 7.98,
+      "end": 8.4,
+      "probability": 0.9977763295173645
+    },
+    {
+      "text": "further",
+      "start": 8.4,
+      "end": 8.62,
+      "probability": 0.9909012317657471
+    },
+    {
+      "text": "east.",
+      "start": 8.62,
+      "end": 8.98,
+      "probability": 0.9943222999572754
+    },
+    {
+      "text": "Both",
+      "start": 9.7,
+      "end": 9.86,
+      "probability": 0.9945206642150879
+    },
+    {
+      "text": "cities",
+      "start": 9.86,
+      "end": 10.14,
+      "probability": 0.9980680346488953
+    },
+    {
+      "text": "are",
+      "start": 10.14,
+      "end": 10.42,
+      "probability": 0.9987150430679321
+    },
+    {
+      "text": "west",
+      "start": 10.42,
+      "end": 10.66,
+      "probability": 0.9716376066207886
+    },
+    {
+      "text": "of",
+      "start": 10.66,
+      "end": 10.78,
+      "probability": 0.9990725517272949
+    },
+    {
+      "text": "Greenwich.",
+      "start": 10.78,
+      "end": 11.16,
+      "probability": 0.9868648052215576
+    },
+    {
+      "text": "But",
+      "start": 11.78,
+      "end": 11.88,
+      "probability": 0.991363525390625
+    },
+    {
+      "text": "Santiago",
+      "start": 11.88,
+      "end": 12.26,
+      "probability": 0.9959755539894104
+    },
+    {
+      "text": "is",
+      "start": 12.26,
+      "end": 12.66,
+      "probability": 0.9988007545471191
+    },
+    {
+      "text": "near",
+      "start": 12.66,
+      "end": 12.8,
+      "probability": 0.9960216879844666
+    },
+    {
+      "text": "71",
+      "start": 12.8,
+      "end": 13.32,
+      "probability": 0.9706742763519287
+    },
+    {
+      "text": "degrees",
+      "start": 13.32,
+      "end": 13.54,
+      "probability": 0.7896796464920044
+    },
+    {
+      "text": "west,",
+      "start": 13.54,
+      "end": 13.94,
+      "probability": 0.9773081541061401
+    },
+    {
+      "text": "while",
+      "start": 14.46,
+      "end": 14.68,
+      "probability": 0.9942238926887512
+    },
+    {
+      "text": "New",
+      "start": 14.68,
+      "end": 14.86,
+      "probability": 0.9927587509155273
+    },
+    {
+      "text": "York",
+      "start": 14.86,
+      "end": 15.1,
+      "probability": 0.9969009160995483
+    },
+    {
+      "text": "is",
+      "start": 15.1,
+      "end": 15.38,
+      "probability": 0.9949758052825928
+    },
+    {
+      "text": "near",
+      "start": 15.38,
+      "end": 15.54,
+      "probability": 0.9968618154525757
+    },
+    {
+      "text": "74.",
+      "start": 15.54,
+      "end": 15.94,
+      "probability": 0.9930485486984253
+    },
+    {
+      "text": "The",
+      "start": 16.66,
+      "end": 16.86,
+      "probability": 0.9910224676132202
+    },
+    {
+      "text": "smaller",
+      "start": 16.86,
+      "end": 17.22,
+      "probability": 0.9968999624252319
+    },
+    {
+      "text": "western",
+      "start": 17.22,
+      "end": 17.52,
+      "probability": 0.8191936612129211
+    },
+    {
+      "text": "longitude",
+      "start": 17.52,
+      "end": 18.1,
+      "probability": 0.9677205085754395
+    },
+    {
+      "text": "sits",
+      "start": 18.1,
+      "end": 18.36,
+      "probability": 0.9974735379219055
+    },
+    {
+      "text": "further",
+      "start": 18.36,
+      "end": 18.68,
+      "probability": 0.9945993423461914
+    },
+    {
+      "text": "east.",
+      "start": 18.68,
+      "end": 19.04,
+      "probability": 0.9937492609024048
+    },
+    {
+      "text": "South",
+      "start": 19.64,
+      "end": 19.84,
+      "probability": 0.9952204823493958
+    },
+    {
+      "text": "America",
+      "start": 19.84,
+      "end": 20.1,
+      "probability": 0.981038510799408
+    },
+    {
+      "text": "is",
+      "start": 20.1,
+      "end": 20.48,
+      "probability": 0.9969413876533508
+    },
+    {
+      "text": "not",
+      "start": 20.48,
+      "end": 20.68,
+      "probability": 0.9976961016654968
+    },
+    {
+      "text": "directly",
+      "start": 20.68,
+      "end": 21.04,
+      "probability": 0.9993638396263123
+    },
+    {
+      "text": "underneath",
+      "start": 21.04,
+      "end": 21.46,
+      "probability": 0.9913855791091919
+    },
+    {
+      "text": "North",
+      "start": 21.46,
+      "end": 21.7,
+      "probability": 0.9678998589515686
+    },
+    {
+      "text": "America.",
+      "start": 21.7,
+      "end": 22.06,
+      "probability": 0.9934200644493103
+    }
+  ],
+  "captions": [
+    {
+      "text": "Your",
+      "startMs": 0.0,
+      "endMs": 180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " map",
+      "startMs": 180.0,
+      "endMs": 440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " intuition",
+      "startMs": 440.0,
+      "endMs": 820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " lies.",
+      "startMs": 820.0,
+      "endMs": 2080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Which",
+      "startMs": 2080.0,
+      "endMs": 2200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 2200.0,
+      "endMs": 2360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " further",
+      "startMs": 2360.0,
+      "endMs": 2560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " east:",
+      "startMs": 2560.0,
+      "endMs": 3480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " New",
+      "startMs": 3480.0,
+      "endMs": 3600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " York",
+      "startMs": 3600.0,
+      "endMs": 3880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " or",
+      "startMs": 3880.0,
+      "endMs": 4180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Santiago,",
+      "startMs": 4180.0,
+      "endMs": 4820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Chile?",
+      "startMs": 4820.0,
+      "endMs": 5660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Forget",
+      "startMs": 5660.0,
+      "endMs": 5860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " north",
+      "startMs": 5860.0,
+      "endMs": 6140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 6140.0,
+      "endMs": 6360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " south",
+      "startMs": 6360.0,
+      "endMs": 6600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " for",
+      "startMs": 6600.0,
+      "endMs": 6780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 6780.0,
+      "endMs": 6860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " moment.",
+      "startMs": 6860.0,
+      "endMs": 7560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Santiago",
+      "startMs": 7560.0,
+      "endMs": 7980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 7980.0,
+      "endMs": 8400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " further",
+      "startMs": 8400.0,
+      "endMs": 8620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " east.",
+      "startMs": 8620.0,
+      "endMs": 9700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Both",
+      "startMs": 9700.0,
+      "endMs": 9860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cities",
+      "startMs": 9860.0,
+      "endMs": 10140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " are",
+      "startMs": 10140.0,
+      "endMs": 10420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " west",
+      "startMs": 10420.0,
+      "endMs": 10660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 10660.0,
+      "endMs": 10780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Greenwich.",
+      "startMs": 10780.0,
+      "endMs": 11780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " But",
+      "startMs": 11780.0,
+      "endMs": 11880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Santiago",
+      "startMs": 11880.0,
+      "endMs": 12260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 12260.0,
+      "endMs": 12660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " near",
+      "startMs": 12660.0,
+      "endMs": 12800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " seventy-one",
+      "startMs": 12800.0,
+      "endMs": 13320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " degrees",
+      "startMs": 13320.0,
+      "endMs": 13540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " west,",
+      "startMs": 13540.0,
+      "endMs": 14460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " while",
+      "startMs": 14460.0,
+      "endMs": 14680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " New",
+      "startMs": 14680.0,
+      "endMs": 14860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " York",
+      "startMs": 14860.0,
+      "endMs": 15100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 15100.0,
+      "endMs": 15380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " near",
+      "startMs": 15380.0,
+      "endMs": 15540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " seventy-four.",
+      "startMs": 15540.0,
+      "endMs": 16660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 16660.0,
+      "endMs": 16860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " smaller",
+      "startMs": 16860.0,
+      "endMs": 17220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " western",
+      "startMs": 17220.0,
+      "endMs": 17520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " longitude",
+      "startMs": 17520.0,
+      "endMs": 18100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sits",
+      "startMs": 18100.0,
+      "endMs": 18360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " further",
+      "startMs": 18360.0,
+      "endMs": 18680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " east.",
+      "startMs": 18680.0,
+      "endMs": 19640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " South",
+      "startMs": 19640.0,
+      "endMs": 19840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " America",
+      "startMs": 19840.0,
+      "endMs": 20100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 20100.0,
+      "endMs": 20480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " not",
+      "startMs": 20480.0,
+      "endMs": 20680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " directly",
+      "startMs": 20680.0,
+      "endMs": 21040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " underneath",
+      "startMs": 21040.0,
+      "endMs": 21460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " North",
+      "startMs": 21460.0,
+      "endMs": 21700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " America.",
+      "startMs": 21700.0,
+      "endMs": 21800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Which",
+      "startMs": 21800.0,
+      "endMs": 21900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " city",
+      "startMs": 21900.0,
+      "endMs": 22000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " did",
+      "startMs": 22000.0,
+      "endMs": 22099.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 22099.999999999996,
+      "endMs": 22200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " choose",
+      "startMs": 22200.0,
+      "endMs": 22299.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " first?",
+      "startMs": 22299.999999999996,
+      "endMs": 22209.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 22.4,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

@@ -1,0 +1,178 @@
+{
+  "en": {
+    "pick": "PICK ONE",
+    "answer": "THE REVEAL",
+    "cta": "Play more — links on our channel",
+    "pair": {
+      "title": "Almost the\nsame name.",
+      "hint": "Ljubljana is the capital of…",
+      "choices": [
+        "Slovakia",
+        "Slovenia",
+        "Austria"
+      ],
+      "correct": 1,
+      "answer": "B · SLOVENIA",
+      "explain": "Slovenia → Ljubljana.\nSlovakia → Bratislava.",
+      "label": "LJUBLJANA"
+    },
+    "error": {
+      "title": "One label\nis wrong.",
+      "hint": "Find the incorrect country–region pair.",
+      "choices": [
+        "Japan → Asia",
+        "Brazil → Europe",
+        "Canada → North America"
+      ],
+      "correct": 1,
+      "answer": "B · BRAZIL",
+      "explain": "Brazil is in South America.\nThe other two pairs are correct.",
+      "label": "?  →  ?"
+    },
+    "form": {
+      "title": "Forget colour.\nLook at shape.",
+      "hint": "Which country has this flag outline?",
+      "choices": [
+        "Nepal",
+        "Japan",
+        "Switzerland"
+      ],
+      "correct": 0,
+      "answer": "A · NEPAL",
+      "explain": "Two joined triangular pennants.\nRecognisable even without colour.",
+      "label": "?"
+    }
+  },
+  "ru": {
+    "pick": "ВЫБЕРИ ОТВЕТ",
+    "answer": "РАЗБОР",
+    "cta": "Играть дальше — ссылки на канале",
+    "pair": {
+      "title": "Почти\nодинаковые.",
+      "hint": "Любляна — столица какой страны?",
+      "choices": [
+        "Словакия",
+        "Словения",
+        "Австрия"
+      ],
+      "correct": 1,
+      "answer": "Б · СЛОВЕНИЯ",
+      "explain": "Словения → Любляна.\nСловакия → Братислава.",
+      "label": "ЛЮБЛЯНА"
+    },
+    "error": {
+      "title": "Одна подпись\nневерная.",
+      "hint": "Найди ошибочную пару.",
+      "choices": [
+        "Япония → Азия",
+        "Бразилия → Европа",
+        "Канада → Сев. Америка"
+      ],
+      "correct": 1,
+      "answer": "Б · БРАЗИЛИЯ",
+      "explain": "Бразилия — в Южной Америке.\nОстальные две пары верны.",
+      "label": "?  →  ?"
+    },
+    "form": {
+      "title": "Без цвета.\nТолько форма.",
+      "hint": "Чей флаг имеет такой контур?",
+      "choices": [
+        "Непал",
+        "Япония",
+        "Швейцария"
+      ],
+      "correct": 0,
+      "answer": "А · НЕПАЛ",
+      "explain": "Два соединённых треугольника.\nФлаг узнаваем и без цвета.",
+      "label": "?"
+    },
+    "code": {
+      "title": "CH — это\nкакая страна?",
+      "hint": "Две буквы. Один неожиданный ответ.",
+      "choices": [
+        "Китай",
+        "Чили",
+        "Швейцария"
+      ],
+      "correct": 2,
+      "answer": "В · ШВЕЙЦАРИЯ",
+      "explain": "CH — Confoederatio Helvetica.\nЭто латинское название страны.",
+      "label": "CH"
+    }
+  },
+  "uk": {
+    "pick": "ОБЕРИ ВІДПОВІДЬ",
+    "answer": "ПОЯСНЕННЯ",
+    "cta": "Грати далі — посилання на каналі",
+    "pair": {
+      "title": "Майже\nоднакові.",
+      "hint": "Любляна — столиця якої країни?",
+      "choices": [
+        "Словаччина",
+        "Словенія",
+        "Австрія"
+      ],
+      "correct": 1,
+      "answer": "Б · СЛОВЕНІЯ",
+      "explain": "Словенія → Любляна.\nСловаччина → Братислава.",
+      "label": "ЛЮБЛЯНА"
+    },
+    "error": {
+      "title": "Один підпис\nхибний.",
+      "hint": "Знайди помилкову пару.",
+      "choices": [
+        "Японія → Азія",
+        "Бразилія → Європа",
+        "Канада → Півн. Америка"
+      ],
+      "correct": 1,
+      "answer": "Б · БРАЗИЛІЯ",
+      "explain": "Бразилія — у Південній Америці.\nІнші дві пари правильні.",
+      "label": "?  →  ?"
+    },
+    "form": {
+      "title": "Без кольору.\nЛише форма.",
+      "hint": "Чий прапор має такий контур?",
+      "choices": [
+        "Непал",
+        "Японія",
+        "Швейцарія"
+      ],
+      "correct": 0,
+      "answer": "А · НЕПАЛ",
+      "explain": "Два з’єднані трикутники.\nПрапор упізнаваний і без кольору.",
+      "label": "?"
+    },
+    "code": {
+      "title": "CH — це\nяка країна?",
+      "hint": "Дві літери. Одна несподівана відповідь.",
+      "choices": [
+        "Китай",
+        "Чилі",
+        "Швейцарія"
+      ],
+      "correct": 2,
+      "answer": "В · ШВЕЙЦАРІЯ",
+      "explain": "CH — Confoederatio Helvetica.\nЦе латинська назва країни.",
+      "label": "CH"
+    }
+  },
+  "es": {
+    "pick": "ELIGE UNA",
+    "answer": "LA RESPUESTA",
+    "cta": "Juega más — enlaces en el canal",
+    "code": {
+      "title": "CH: ¿qué\npaís es?",
+      "hint": "Dos letras. Una respuesta inesperada.",
+      "choices": [
+        "China",
+        "Chile",
+        "Suiza"
+      ],
+      "correct": 2,
+      "answer": "C · SUIZA",
+      "explain": "CH: Confoederatio Helvetica.\nEs el nombre latino de Suiza.",
+      "label": "CH"
+    }
+  }
+}

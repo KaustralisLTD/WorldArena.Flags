@@ -1,0 +1,818 @@
+{
+  "id": "WeeklyMapleES",
+  "source_text": "Cuenta las puntas. La hoja de arce de Canadá tiene once puntas. ¿Representa cada una a una provincia? No. Esas once puntas no cuentan provincias. El símbolo es la propia hoja de arce; su forma es un diseño estilizado. Es tentador inventar un significado para cada número de una bandera, pero una historia convincente no siempre es cierta. ¿Qué detalle desciframos después?",
+  "transcript": "Cuenta las puntas. La hoja de arce de Canadá tiene 11 puntas. ¿Representa cada una a una provincia? No. Esas 11 puntas no cuentan provincias. El símbolo es la propia hoja de arce. Su forma es un diseño estilizado. Es tentador inventar un significado para cada número de una bandera. Pero una historia convincente no siempre es cierta. ¿Qué detalle destiframos después?",
+  "word_similarity": 0.952,
+  "recognized_words": [
+    {
+      "text": "Cuenta",
+      "start": 0.0,
+      "end": 0.42,
+      "probability": 0.7806445062160492
+    },
+    {
+      "text": "las",
+      "start": 0.42,
+      "end": 0.9,
+      "probability": 0.4705502688884735
+    },
+    {
+      "text": "puntas.",
+      "start": 0.9,
+      "end": 1.48,
+      "probability": 0.9890326261520386
+    },
+    {
+      "text": "La",
+      "start": 2.04,
+      "end": 2.26,
+      "probability": 0.7509332299232483
+    },
+    {
+      "text": "hoja",
+      "start": 2.26,
+      "end": 2.5,
+      "probability": 0.8624806702136993
+    },
+    {
+      "text": "de",
+      "start": 2.5,
+      "end": 2.7,
+      "probability": 0.99757319688797
+    },
+    {
+      "text": "arce",
+      "start": 2.7,
+      "end": 2.92,
+      "probability": 0.6853978335857391
+    },
+    {
+      "text": "de",
+      "start": 2.92,
+      "end": 3.04,
+      "probability": 0.9967953562736511
+    },
+    {
+      "text": "Canadá",
+      "start": 3.04,
+      "end": 3.52,
+      "probability": 0.9863013327121735
+    },
+    {
+      "text": "tiene",
+      "start": 3.52,
+      "end": 4.04,
+      "probability": 0.9291158318519592
+    },
+    {
+      "text": "11",
+      "start": 4.04,
+      "end": 4.4,
+      "probability": 0.8466188907623291
+    },
+    {
+      "text": "puntas.",
+      "start": 4.4,
+      "end": 5.0,
+      "probability": 0.9954237639904022
+    },
+    {
+      "text": "¿Representa",
+      "start": 5.7,
+      "end": 6.32,
+      "probability": 0.955121174454689
+    },
+    {
+      "text": "cada",
+      "start": 6.32,
+      "end": 6.5,
+      "probability": 0.9950276017189026
+    },
+    {
+      "text": "una",
+      "start": 6.5,
+      "end": 6.84,
+      "probability": 0.9891257286071777
+    },
+    {
+      "text": "a",
+      "start": 6.84,
+      "end": 7.12,
+      "probability": 0.9244535565376282
+    },
+    {
+      "text": "una",
+      "start": 7.12,
+      "end": 7.24,
+      "probability": 0.9975167512893677
+    },
+    {
+      "text": "provincia?",
+      "start": 7.24,
+      "end": 7.78,
+      "probability": 0.9975888729095459
+    },
+    {
+      "text": "No.",
+      "start": 8.34,
+      "end": 8.64,
+      "probability": 0.9063091278076172
+    },
+    {
+      "text": "Esas",
+      "start": 9.4,
+      "end": 9.72,
+      "probability": 0.9884165227413177
+    },
+    {
+      "text": "11",
+      "start": 9.72,
+      "end": 9.96,
+      "probability": 0.9700663685798645
+    },
+    {
+      "text": "puntas",
+      "start": 9.96,
+      "end": 10.48,
+      "probability": 0.9956264495849609
+    },
+    {
+      "text": "no",
+      "start": 10.48,
+      "end": 10.82,
+      "probability": 0.9887657165527344
+    },
+    {
+      "text": "cuentan",
+      "start": 10.82,
+      "end": 11.22,
+      "probability": 0.9980646967887878
+    },
+    {
+      "text": "provincias.",
+      "start": 11.22,
+      "end": 11.72,
+      "probability": 0.9957429766654968
+    },
+    {
+      "text": "El",
+      "start": 12.36,
+      "end": 12.54,
+      "probability": 0.9877616167068481
+    },
+    {
+      "text": "símbolo",
+      "start": 12.54,
+      "end": 13.04,
+      "probability": 0.9982306758562723
+    },
+    {
+      "text": "es",
+      "start": 13.04,
+      "end": 13.2,
+      "probability": 0.9986856579780579
+    },
+    {
+      "text": "la",
+      "start": 13.2,
+      "end": 13.36,
+      "probability": 0.9952942728996277
+    },
+    {
+      "text": "propia",
+      "start": 13.36,
+      "end": 13.66,
+      "probability": 0.9990299940109253
+    },
+    {
+      "text": "hoja",
+      "start": 13.66,
+      "end": 14.0,
+      "probability": 0.9987050592899323
+    },
+    {
+      "text": "de",
+      "start": 14.0,
+      "end": 14.14,
+      "probability": 0.9990381002426147
+    },
+    {
+      "text": "arce.",
+      "start": 14.14,
+      "end": 14.42,
+      "probability": 0.9844779372215271
+    },
+    {
+      "text": "Su",
+      "start": 14.92,
+      "end": 15.06,
+      "probability": 0.98856121301651
+    },
+    {
+      "text": "forma",
+      "start": 15.06,
+      "end": 15.4,
+      "probability": 0.9994879961013794
+    },
+    {
+      "text": "es",
+      "start": 15.4,
+      "end": 15.56,
+      "probability": 0.9993975162506104
+    },
+    {
+      "text": "un",
+      "start": 15.56,
+      "end": 15.68,
+      "probability": 0.9987653493881226
+    },
+    {
+      "text": "diseño",
+      "start": 15.68,
+      "end": 16.06,
+      "probability": 0.998885989189148
+    },
+    {
+      "text": "estilizado.",
+      "start": 16.06,
+      "end": 16.66,
+      "probability": 0.9810670415560404
+    },
+    {
+      "text": "Es",
+      "start": 17.5,
+      "end": 17.78,
+      "probability": 0.21742494404315948
+    },
+    {
+      "text": "tentador",
+      "start": 17.78,
+      "end": 18.2,
+      "probability": 0.9968758523464203
+    },
+    {
+      "text": "inventar",
+      "start": 18.2,
+      "end": 18.68,
+      "probability": 0.9670288562774658
+    },
+    {
+      "text": "un",
+      "start": 18.68,
+      "end": 18.76,
+      "probability": 0.9957743287086487
+    },
+    {
+      "text": "significado",
+      "start": 18.76,
+      "end": 19.44,
+      "probability": 0.9994416534900665
+    },
+    {
+      "text": "para",
+      "start": 19.44,
+      "end": 19.94,
+      "probability": 0.9681996703147888
+    },
+    {
+      "text": "cada",
+      "start": 19.94,
+      "end": 20.16,
+      "probability": 0.9989724159240723
+    },
+    {
+      "text": "número",
+      "start": 20.16,
+      "end": 20.5,
+      "probability": 0.9940451383590698
+    },
+    {
+      "text": "de",
+      "start": 20.5,
+      "end": 20.72,
+      "probability": 0.9995836615562439
+    },
+    {
+      "text": "una",
+      "start": 20.72,
+      "end": 20.84,
+      "probability": 0.9983154535293579
+    },
+    {
+      "text": "bandera.",
+      "start": 20.84,
+      "end": 21.26,
+      "probability": 0.9955931007862091
+    },
+    {
+      "text": "Pero",
+      "start": 21.74,
+      "end": 22.02,
+      "probability": 0.9907950758934021
+    },
+    {
+      "text": "una",
+      "start": 22.02,
+      "end": 22.2,
+      "probability": 0.9940798878669739
+    },
+    {
+      "text": "historia",
+      "start": 22.2,
+      "end": 22.56,
+      "probability": 0.9970681071281433
+    },
+    {
+      "text": "convincente",
+      "start": 22.56,
+      "end": 23.3,
+      "probability": 0.9519568880399069
+    },
+    {
+      "text": "no",
+      "start": 23.3,
+      "end": 23.86,
+      "probability": 0.9680915474891663
+    },
+    {
+      "text": "siempre",
+      "start": 23.86,
+      "end": 24.22,
+      "probability": 0.9958792924880981
+    },
+    {
+      "text": "es",
+      "start": 24.22,
+      "end": 24.4,
+      "probability": 0.9923158884048462
+    },
+    {
+      "text": "cierta.",
+      "start": 24.4,
+      "end": 24.74,
+      "probability": 0.9916642904281616
+    },
+    {
+      "text": "¿Qué",
+      "start": 25.44,
+      "end": 25.66,
+      "probability": 0.9281965494155884
+    },
+    {
+      "text": "detalle",
+      "start": 25.66,
+      "end": 26.08,
+      "probability": 0.983961284160614
+    },
+    {
+      "text": "destiframos",
+      "start": 26.08,
+      "end": 26.66,
+      "probability": 0.8223528861999512
+    },
+    {
+      "text": "después?",
+      "start": 26.66,
+      "end": 26.98,
+      "probability": 0.9980345368385315
+    }
+  ],
+  "captions": [
+    {
+      "text": "Cuenta",
+      "startMs": 0.0,
+      "endMs": 420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " las",
+      "startMs": 420.0,
+      "endMs": 900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " puntas.",
+      "startMs": 900.0,
+      "endMs": 2040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " La",
+      "startMs": 2040.0,
+      "endMs": 2260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " hoja",
+      "startMs": 2260.0,
+      "endMs": 2500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 2500.0,
+      "endMs": 2700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " arce",
+      "startMs": 2700.0,
+      "endMs": 2920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 2920.0,
+      "endMs": 3040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Canadá",
+      "startMs": 3040.0,
+      "endMs": 3520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tiene",
+      "startMs": 3520.0,
+      "endMs": 4040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " once",
+      "startMs": 4040.0,
+      "endMs": 4400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " puntas.",
+      "startMs": 4400.0,
+      "endMs": 5700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Representa",
+      "startMs": 5700.0,
+      "endMs": 6320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cada",
+      "startMs": 6320.0,
+      "endMs": 6500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " una",
+      "startMs": 6500.0,
+      "endMs": 6840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 6840.0,
+      "endMs": 7120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " una",
+      "startMs": 7120.0,
+      "endMs": 7240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " provincia?",
+      "startMs": 7240.0,
+      "endMs": 8340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " No.",
+      "startMs": 8340.0,
+      "endMs": 9400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Esas",
+      "startMs": 9400.0,
+      "endMs": 9720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " once",
+      "startMs": 9720.0,
+      "endMs": 9960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " puntas",
+      "startMs": 9960.0,
+      "endMs": 10480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " no",
+      "startMs": 10480.0,
+      "endMs": 10820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cuentan",
+      "startMs": 10820.0,
+      "endMs": 11220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " provincias.",
+      "startMs": 11220.0,
+      "endMs": 12360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " El",
+      "startMs": 12360.0,
+      "endMs": 12540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " símbolo",
+      "startMs": 12540.0,
+      "endMs": 13040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " es",
+      "startMs": 13040.0,
+      "endMs": 13200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 13200.0,
+      "endMs": 13360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " propia",
+      "startMs": 13360.0,
+      "endMs": 13660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " hoja",
+      "startMs": 13660.0,
+      "endMs": 14000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 14000.0,
+      "endMs": 14140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " arce;",
+      "startMs": 14140.0,
+      "endMs": 14920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " su",
+      "startMs": 14920.0,
+      "endMs": 15060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " forma",
+      "startMs": 15060.0,
+      "endMs": 15400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " es",
+      "startMs": 15400.0,
+      "endMs": 15560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " un",
+      "startMs": 15560.0,
+      "endMs": 15680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " diseño",
+      "startMs": 15680.0,
+      "endMs": 16059.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " estilizado.",
+      "startMs": 16059.999999999998,
+      "endMs": 17500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Es",
+      "startMs": 17500.0,
+      "endMs": 17780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tentador",
+      "startMs": 17780.0,
+      "endMs": 18200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " inventar",
+      "startMs": 18200.0,
+      "endMs": 18680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " un",
+      "startMs": 18680.0,
+      "endMs": 18760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " significado",
+      "startMs": 18760.0,
+      "endMs": 19440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " para",
+      "startMs": 19440.0,
+      "endMs": 19940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cada",
+      "startMs": 19940.0,
+      "endMs": 20160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " número",
+      "startMs": 20160.0,
+      "endMs": 20500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 20500.0,
+      "endMs": 20720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " una",
+      "startMs": 20720.0,
+      "endMs": 20840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " bandera,",
+      "startMs": 20840.0,
+      "endMs": 21740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pero",
+      "startMs": 21740.0,
+      "endMs": 22020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " una",
+      "startMs": 22020.0,
+      "endMs": 22200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " historia",
+      "startMs": 22200.0,
+      "endMs": 22560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " convincente",
+      "startMs": 22560.0,
+      "endMs": 23300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " no",
+      "startMs": 23300.0,
+      "endMs": 23860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " siempre",
+      "startMs": 23860.0,
+      "endMs": 24220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " es",
+      "startMs": 24220.0,
+      "endMs": 24400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cierta.",
+      "startMs": 24400.0,
+      "endMs": 25440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Qué",
+      "startMs": 25440.0,
+      "endMs": 25660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " detalle",
+      "startMs": 25660.0,
+      "endMs": 26080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " desciframos",
+      "startMs": 26080.0,
+      "endMs": 26660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " después?",
+      "startMs": 26660.0,
+      "endMs": 27130.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 27.4,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

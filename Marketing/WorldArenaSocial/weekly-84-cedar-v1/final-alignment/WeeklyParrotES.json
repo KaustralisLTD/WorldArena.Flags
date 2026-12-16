@@ -1,0 +1,805 @@
+{
+  "id": "WeeklyParrotES",
+  "source_text": "¿Morado en una bandera? Mira el pequeño pájaro del centro. ¿Qué país puso este color tan poco habitual en su bandera? Dominica. Es el loro sisserou. Su pecho morado forma parte del diseño, y las diez estrellas verdes representan las diez parroquias de la isla. No confundas Dominica con la República Dominicana: son países diferentes. Envíalo a quien siempre los confunde.",
+  "transcript": "Morado en una bandera? Mira el pequeño pájaro del centro. ¿Qué país puso este color tan poco habitual en su bandera? Dominica. Es el oro sícero. Su pecho morado forma parte del diseño. Y las 10 estrellas verdes representan las 10 parroquias de la isla. No confundas Dominica con la República Dominicana. Son países diferentes. Enviálo a quien siempre los confunde.",
+  "word_similarity": 0.918,
+  "recognized_words": [
+    {
+      "text": "Morado",
+      "start": 0.0,
+      "end": 0.52,
+      "probability": 0.7257988452911377
+    },
+    {
+      "text": "en",
+      "start": 0.52,
+      "end": 0.94,
+      "probability": 0.8032975196838379
+    },
+    {
+      "text": "una",
+      "start": 0.94,
+      "end": 1.14,
+      "probability": 0.9967867136001587
+    },
+    {
+      "text": "bandera?",
+      "start": 1.14,
+      "end": 1.58,
+      "probability": 0.9958545565605164
+    },
+    {
+      "text": "Mira",
+      "start": 2.2,
+      "end": 2.7,
+      "probability": 0.7302218675613403
+    },
+    {
+      "text": "el",
+      "start": 2.7,
+      "end": 2.88,
+      "probability": 0.9846497178077698
+    },
+    {
+      "text": "pequeño",
+      "start": 2.88,
+      "end": 3.26,
+      "probability": 0.9700029492378235
+    },
+    {
+      "text": "pájaro",
+      "start": 3.26,
+      "end": 3.76,
+      "probability": 0.9914884169896444
+    },
+    {
+      "text": "del",
+      "start": 3.76,
+      "end": 3.94,
+      "probability": 0.9963282942771912
+    },
+    {
+      "text": "centro.",
+      "start": 3.94,
+      "end": 4.28,
+      "probability": 0.9812905192375183
+    },
+    {
+      "text": "¿Qué",
+      "start": 5.14,
+      "end": 5.36,
+      "probability": 0.909497082233429
+    },
+    {
+      "text": "país",
+      "start": 5.36,
+      "end": 5.7,
+      "probability": 0.9977524876594543
+    },
+    {
+      "text": "puso",
+      "start": 5.7,
+      "end": 6.1,
+      "probability": 0.9977726936340332
+    },
+    {
+      "text": "este",
+      "start": 6.1,
+      "end": 6.32,
+      "probability": 0.9841623306274414
+    },
+    {
+      "text": "color",
+      "start": 6.32,
+      "end": 6.6,
+      "probability": 0.9976404905319214
+    },
+    {
+      "text": "tan",
+      "start": 6.6,
+      "end": 6.86,
+      "probability": 0.8671866059303284
+    },
+    {
+      "text": "poco",
+      "start": 6.86,
+      "end": 7.12,
+      "probability": 0.9975920915603638
+    },
+    {
+      "text": "habitual",
+      "start": 7.12,
+      "end": 7.48,
+      "probability": 0.9989768266677856
+    },
+    {
+      "text": "en",
+      "start": 7.48,
+      "end": 7.7,
+      "probability": 0.9972932934761047
+    },
+    {
+      "text": "su",
+      "start": 7.7,
+      "end": 7.82,
+      "probability": 0.9965397119522095
+    },
+    {
+      "text": "bandera?",
+      "start": 7.82,
+      "end": 8.22,
+      "probability": 0.9993011057376862
+    },
+    {
+      "text": "Dominica.",
+      "start": 8.76,
+      "end": 9.42,
+      "probability": 0.7682611048221588
+    },
+    {
+      "text": "Es",
+      "start": 10.16,
+      "end": 10.42,
+      "probability": 0.5031805634498596
+    },
+    {
+      "text": "el",
+      "start": 10.42,
+      "end": 10.52,
+      "probability": 0.8997613191604614
+    },
+    {
+      "text": "oro",
+      "start": 10.52,
+      "end": 10.76,
+      "probability": 0.4849942624568939
+    },
+    {
+      "text": "sícero.",
+      "start": 10.76,
+      "end": 11.28,
+      "probability": 0.5101689149936041
+    },
+    {
+      "text": "Su",
+      "start": 11.92,
+      "end": 12.18,
+      "probability": 0.9901857376098633
+    },
+    {
+      "text": "pecho",
+      "start": 12.18,
+      "end": 12.5,
+      "probability": 0.9971712827682495
+    },
+    {
+      "text": "morado",
+      "start": 12.5,
+      "end": 12.92,
+      "probability": 0.9933360517024994
+    },
+    {
+      "text": "forma",
+      "start": 12.92,
+      "end": 13.5,
+      "probability": 0.9469885230064392
+    },
+    {
+      "text": "parte",
+      "start": 13.5,
+      "end": 13.86,
+      "probability": 0.9998815059661865
+    },
+    {
+      "text": "del",
+      "start": 13.86,
+      "end": 14.1,
+      "probability": 0.9970556497573853
+    },
+    {
+      "text": "diseño.",
+      "start": 14.1,
+      "end": 14.6,
+      "probability": 0.9964512884616852
+    },
+    {
+      "text": "Y",
+      "start": 15.2,
+      "end": 15.48,
+      "probability": 0.9862586259841919
+    },
+    {
+      "text": "las",
+      "start": 15.48,
+      "end": 15.66,
+      "probability": 0.9950320720672607
+    },
+    {
+      "text": "10",
+      "start": 15.66,
+      "end": 15.86,
+      "probability": 0.7579528093338013
+    },
+    {
+      "text": "estrellas",
+      "start": 15.86,
+      "end": 16.42,
+      "probability": 0.941884179910024
+    },
+    {
+      "text": "verdes",
+      "start": 16.42,
+      "end": 16.86,
+      "probability": 0.9972863495349884
+    },
+    {
+      "text": "representan",
+      "start": 16.86,
+      "end": 17.82,
+      "probability": 0.8940847218036652
+    },
+    {
+      "text": "las",
+      "start": 17.82,
+      "end": 17.98,
+      "probability": 0.9950290322303772
+    },
+    {
+      "text": "10",
+      "start": 17.98,
+      "end": 18.24,
+      "probability": 0.9521254301071167
+    },
+    {
+      "text": "parroquias",
+      "start": 18.24,
+      "end": 18.78,
+      "probability": 0.9412359446287155
+    },
+    {
+      "text": "de",
+      "start": 18.78,
+      "end": 18.92,
+      "probability": 0.9962673783302307
+    },
+    {
+      "text": "la",
+      "start": 18.92,
+      "end": 19.02,
+      "probability": 0.9955422282218933
+    },
+    {
+      "text": "isla.",
+      "start": 19.02,
+      "end": 19.32,
+      "probability": 0.9882063567638397
+    },
+    {
+      "text": "No",
+      "start": 20.04,
+      "end": 20.42,
+      "probability": 0.9398387670516968
+    },
+    {
+      "text": "confundas",
+      "start": 20.42,
+      "end": 21.02,
+      "probability": 0.9975488980611166
+    },
+    {
+      "text": "Dominica",
+      "start": 21.02,
+      "end": 21.56,
+      "probability": 0.9438663423061371
+    },
+    {
+      "text": "con",
+      "start": 21.56,
+      "end": 21.76,
+      "probability": 0.9968704581260681
+    },
+    {
+      "text": "la",
+      "start": 21.76,
+      "end": 21.88,
+      "probability": 0.9962553977966309
+    },
+    {
+      "text": "República",
+      "start": 21.88,
+      "end": 22.22,
+      "probability": 0.907529354095459
+    },
+    {
+      "text": "Dominicana.",
+      "start": 22.22,
+      "end": 22.86,
+      "probability": 0.9933041334152222
+    },
+    {
+      "text": "Son",
+      "start": 23.46,
+      "end": 23.72,
+      "probability": 0.9853432178497314
+    },
+    {
+      "text": "países",
+      "start": 23.72,
+      "end": 24.1,
+      "probability": 0.998428463935852
+    },
+    {
+      "text": "diferentes.",
+      "start": 24.1,
+      "end": 24.48,
+      "probability": 0.999165415763855
+    },
+    {
+      "text": "Enviálo",
+      "start": 25.58,
+      "end": 26.1,
+      "probability": 0.785190537571907
+    },
+    {
+      "text": "a",
+      "start": 26.1,
+      "end": 26.24,
+      "probability": 0.9862556457519531
+    },
+    {
+      "text": "quien",
+      "start": 26.24,
+      "end": 26.32,
+      "probability": 0.9518907070159912
+    },
+    {
+      "text": "siempre",
+      "start": 26.32,
+      "end": 26.76,
+      "probability": 0.9977352619171143
+    },
+    {
+      "text": "los",
+      "start": 26.76,
+      "end": 26.94,
+      "probability": 0.9807978272438049
+    },
+    {
+      "text": "confunde.",
+      "start": 26.94,
+      "end": 27.38,
+      "probability": 0.9940237700939178
+    }
+  ],
+  "captions": [
+    {
+      "text": "¿Morado",
+      "startMs": 0.0,
+      "endMs": 520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 520.0,
+      "endMs": 940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " una",
+      "startMs": 940.0,
+      "endMs": 1140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " bandera?",
+      "startMs": 1140.0,
+      "endMs": 2200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Mira",
+      "startMs": 2200.0,
+      "endMs": 2700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 2700.0,
+      "endMs": 2880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pequeño",
+      "startMs": 2880.0,
+      "endMs": 3260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pájaro",
+      "startMs": 3260.0,
+      "endMs": 3760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " del",
+      "startMs": 3760.0,
+      "endMs": 3940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " centro.",
+      "startMs": 3940.0,
+      "endMs": 5140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Qué",
+      "startMs": 5140.0,
+      "endMs": 5360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " país",
+      "startMs": 5360.0,
+      "endMs": 5700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " puso",
+      "startMs": 5700.0,
+      "endMs": 6100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " este",
+      "startMs": 6100.0,
+      "endMs": 6320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " color",
+      "startMs": 6320.0,
+      "endMs": 6600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tan",
+      "startMs": 6600.0,
+      "endMs": 6860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " poco",
+      "startMs": 6860.0,
+      "endMs": 7120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " habitual",
+      "startMs": 7120.0,
+      "endMs": 7480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 7480.0,
+      "endMs": 7700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " su",
+      "startMs": 7700.0,
+      "endMs": 7820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " bandera?",
+      "startMs": 7820.0,
+      "endMs": 8760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Dominica.",
+      "startMs": 8760.0,
+      "endMs": 10160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Es",
+      "startMs": 10160.0,
+      "endMs": 10420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 10420.0,
+      "endMs": 10520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " loro",
+      "startMs": 10520.0,
+      "endMs": 10899.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sisserou.",
+      "startMs": 10899.999999999998,
+      "endMs": 11920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Su",
+      "startMs": 11920.0,
+      "endMs": 12180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pecho",
+      "startMs": 12180.0,
+      "endMs": 12500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " morado",
+      "startMs": 12500.0,
+      "endMs": 12920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " forma",
+      "startMs": 12920.0,
+      "endMs": 13500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " parte",
+      "startMs": 13500.0,
+      "endMs": 13860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " del",
+      "startMs": 13860.0,
+      "endMs": 14100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " diseño,",
+      "startMs": 14100.0,
+      "endMs": 15200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 15200.0,
+      "endMs": 15480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " las",
+      "startMs": 15480.0,
+      "endMs": 15660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " diez",
+      "startMs": 15660.0,
+      "endMs": 15860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " estrellas",
+      "startMs": 15860.0,
+      "endMs": 16420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " verdes",
+      "startMs": 16420.0,
+      "endMs": 16860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " representan",
+      "startMs": 16860.0,
+      "endMs": 17820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " las",
+      "startMs": 17820.0,
+      "endMs": 17980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " diez",
+      "startMs": 17980.0,
+      "endMs": 18240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " parroquias",
+      "startMs": 18240.0,
+      "endMs": 18780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 18780.0,
+      "endMs": 18920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 18920.0,
+      "endMs": 19020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " isla.",
+      "startMs": 19020.0,
+      "endMs": 20040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " No",
+      "startMs": 20040.0,
+      "endMs": 20420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " confundas",
+      "startMs": 20420.0,
+      "endMs": 21020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Dominica",
+      "startMs": 21020.0,
+      "endMs": 21560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " con",
+      "startMs": 21560.0,
+      "endMs": 21760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 21760.0,
+      "endMs": 21880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " República",
+      "startMs": 21880.0,
+      "endMs": 22220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Dominicana:",
+      "startMs": 22220.0,
+      "endMs": 23460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " son",
+      "startMs": 23460.0,
+      "endMs": 23720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " países",
+      "startMs": 23720.0,
+      "endMs": 24100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " diferentes.",
+      "startMs": 24100.0,
+      "endMs": 25580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Envíalo",
+      "startMs": 25580.0,
+      "endMs": 26100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 26100.0,
+      "endMs": 26240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " quien",
+      "startMs": 26240.0,
+      "endMs": 26320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " siempre",
+      "startMs": 26320.0,
+      "endMs": 26760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " los",
+      "startMs": 26760.0,
+      "endMs": 26940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " confunde.",
+      "startMs": 26940.0,
+      "endMs": 27600.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 27.6,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

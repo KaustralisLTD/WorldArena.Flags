@@ -1,0 +1,701 @@
+{
+  "id": "CedarNextCapitalsRU",
+  "source_text": "Две столицы. Одна река. Эти города смотрят друг на друга через Конго. Они в одной стране? Нет. Киншаса и Браззавиль — столицы разных государств. Киншаса — столица Демократической Республики Конго. Браззавиль — Республики Конго. Похожие названия стран, но разные столицы на противоположных берегах. Какую пару ты раньше путал? Сохрани эту подсказку и проверь столицы в игре.",
+  "transcript": "Две столицы. Одна река. Эти города смотрят друг на друга через Конго. Они в одной стране? Нет. Киншаса и Бразовиль столицы разных государств. Киншаса столица Демократической Республики Конго. Бразовиль Республики Конго. Похожие названия стран, но разные столицы на противоположных берегах. Какую пару ты раньше путал? Сохрани эту подсказку и проверь столицы в игре.",
+  "word_similarity": 0.962,
+  "recognized_words": [
+    {
+      "text": "Две",
+      "start": 0.0,
+      "end": 0.4,
+      "probability": 0.7555313110351562
+    },
+    {
+      "text": "столицы.",
+      "start": 0.4,
+      "end": 1.04,
+      "probability": 0.9941802422205607
+    },
+    {
+      "text": "Одна",
+      "start": 1.54,
+      "end": 1.98,
+      "probability": 0.9943210780620575
+    },
+    {
+      "text": "река.",
+      "start": 1.98,
+      "end": 2.34,
+      "probability": 0.9628437459468842
+    },
+    {
+      "text": "Эти",
+      "start": 2.94,
+      "end": 3.16,
+      "probability": 0.9722057580947876
+    },
+    {
+      "text": "города",
+      "start": 3.16,
+      "end": 3.4,
+      "probability": 0.9775955080986023
+    },
+    {
+      "text": "смотрят",
+      "start": 3.4,
+      "end": 4.04,
+      "probability": 0.9952210485935211
+    },
+    {
+      "text": "друг",
+      "start": 4.04,
+      "end": 4.2,
+      "probability": 0.9942557215690613
+    },
+    {
+      "text": "на",
+      "start": 4.2,
+      "end": 4.4,
+      "probability": 0.958444356918335
+    },
+    {
+      "text": "друга",
+      "start": 4.4,
+      "end": 4.62,
+      "probability": 0.9243394732475281
+    },
+    {
+      "text": "через",
+      "start": 4.62,
+      "end": 4.96,
+      "probability": 0.9906314611434937
+    },
+    {
+      "text": "Конго.",
+      "start": 4.96,
+      "end": 5.5,
+      "probability": 0.5824361443519592
+    },
+    {
+      "text": "Они",
+      "start": 5.96,
+      "end": 6.18,
+      "probability": 0.9133623838424683
+    },
+    {
+      "text": "в",
+      "start": 6.18,
+      "end": 6.34,
+      "probability": 0.9791616201400757
+    },
+    {
+      "text": "одной",
+      "start": 6.34,
+      "end": 6.58,
+      "probability": 0.9984524250030518
+    },
+    {
+      "text": "стране?",
+      "start": 6.58,
+      "end": 7.02,
+      "probability": 0.9866087138652802
+    },
+    {
+      "text": "Нет.",
+      "start": 7.52,
+      "end": 7.78,
+      "probability": 0.9740650057792664
+    },
+    {
+      "text": "Киншаса",
+      "start": 8.4,
+      "end": 9.04,
+      "probability": 0.6945312321186066
+    },
+    {
+      "text": "и",
+      "start": 9.04,
+      "end": 9.2,
+      "probability": 0.987664520740509
+    },
+    {
+      "text": "Бразовиль",
+      "start": 9.2,
+      "end": 9.68,
+      "probability": 0.9020972847938538
+    },
+    {
+      "text": "столицы",
+      "start": 10.06,
+      "end": 10.52,
+      "probability": 0.9880977869033813
+    },
+    {
+      "text": "разных",
+      "start": 10.52,
+      "end": 10.82,
+      "probability": 0.9983212351799011
+    },
+    {
+      "text": "государств.",
+      "start": 10.82,
+      "end": 11.6,
+      "probability": 0.9973916113376617
+    },
+    {
+      "text": "Киншаса",
+      "start": 11.94,
+      "end": 12.64,
+      "probability": 0.9901368260383606
+    },
+    {
+      "text": "столица",
+      "start": 12.9,
+      "end": 13.36,
+      "probability": 0.7983317573865255
+    },
+    {
+      "text": "Демократической",
+      "start": 13.36,
+      "end": 14.14,
+      "probability": 0.9431930422782898
+    },
+    {
+      "text": "Республики",
+      "start": 14.14,
+      "end": 14.74,
+      "probability": 0.916623055934906
+    },
+    {
+      "text": "Конго.",
+      "start": 14.74,
+      "end": 15.14,
+      "probability": 0.9395224153995514
+    },
+    {
+      "text": "Бразовиль",
+      "start": 15.46,
+      "end": 16.06,
+      "probability": 0.9965150952339172
+    },
+    {
+      "text": "Республики",
+      "start": 16.46,
+      "end": 16.96,
+      "probability": 0.8901405781507492
+    },
+    {
+      "text": "Конго.",
+      "start": 16.96,
+      "end": 17.36,
+      "probability": 0.9729523062705994
+    },
+    {
+      "text": "Похожие",
+      "start": 17.82,
+      "end": 18.36,
+      "probability": 0.8912594169378281
+    },
+    {
+      "text": "названия",
+      "start": 18.36,
+      "end": 18.86,
+      "probability": 0.9566822052001953
+    },
+    {
+      "text": "стран,",
+      "start": 18.86,
+      "end": 19.2,
+      "probability": 0.8877003788948059
+    },
+    {
+      "text": "но",
+      "start": 19.58,
+      "end": 19.76,
+      "probability": 0.9958672523498535
+    },
+    {
+      "text": "разные",
+      "start": 19.76,
+      "end": 20.1,
+      "probability": 0.9702528119087219
+    },
+    {
+      "text": "столицы",
+      "start": 20.1,
+      "end": 20.74,
+      "probability": 0.9940183361371359
+    },
+    {
+      "text": "на",
+      "start": 20.74,
+      "end": 21.08,
+      "probability": 0.9146963357925415
+    },
+    {
+      "text": "противоположных",
+      "start": 21.08,
+      "end": 21.84,
+      "probability": 0.9976450443267822
+    },
+    {
+      "text": "берегах.",
+      "start": 21.84,
+      "end": 22.3,
+      "probability": 0.9977443218231201
+    },
+    {
+      "text": "Какую",
+      "start": 22.86,
+      "end": 23.32,
+      "probability": 0.9835093021392822
+    },
+    {
+      "text": "пару",
+      "start": 23.32,
+      "end": 23.64,
+      "probability": 0.9637466669082642
+    },
+    {
+      "text": "ты",
+      "start": 23.64,
+      "end": 23.84,
+      "probability": 0.9937583208084106
+    },
+    {
+      "text": "раньше",
+      "start": 23.84,
+      "end": 24.14,
+      "probability": 0.9884124398231506
+    },
+    {
+      "text": "путал?",
+      "start": 24.14,
+      "end": 24.56,
+      "probability": 0.9933566451072693
+    },
+    {
+      "text": "Сохрани",
+      "start": 25.06,
+      "end": 25.56,
+      "probability": 0.9740278124809265
+    },
+    {
+      "text": "эту",
+      "start": 25.56,
+      "end": 25.84,
+      "probability": 0.9956759810447693
+    },
+    {
+      "text": "подсказку",
+      "start": 25.84,
+      "end": 26.48,
+      "probability": 0.9935494363307953
+    },
+    {
+      "text": "и",
+      "start": 26.48,
+      "end": 26.88,
+      "probability": 0.9367886781692505
+    },
+    {
+      "text": "проверь",
+      "start": 26.88,
+      "end": 27.2,
+      "probability": 0.7114249020814896
+    },
+    {
+      "text": "столицы",
+      "start": 27.2,
+      "end": 27.7,
+      "probability": 0.9745347499847412
+    },
+    {
+      "text": "в",
+      "start": 27.7,
+      "end": 27.8,
+      "probability": 0.9985600113868713
+    },
+    {
+      "text": "игре.",
+      "start": 27.8,
+      "end": 28.1,
+      "probability": 0.9985654652118683
+    }
+  ],
+  "captions": [
+    {
+      "text": "Две",
+      "startMs": 0.0,
+      "endMs": 400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столицы.",
+      "startMs": 400.0,
+      "endMs": 1540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Одна",
+      "startMs": 1540.0,
+      "endMs": 1980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " река.",
+      "startMs": 1980.0,
+      "endMs": 2940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Эти",
+      "startMs": 2940.0,
+      "endMs": 3160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " города",
+      "startMs": 3160.0,
+      "endMs": 3400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " смотрят",
+      "startMs": 3400.0,
+      "endMs": 4040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " друг",
+      "startMs": 4040.0,
+      "endMs": 4200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 4200.0,
+      "endMs": 4400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " друга",
+      "startMs": 4400.0,
+      "endMs": 4620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " через",
+      "startMs": 4620.0,
+      "endMs": 4960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Конго.",
+      "startMs": 4960.0,
+      "endMs": 5960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Они",
+      "startMs": 5960.0,
+      "endMs": 6180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 6180.0,
+      "endMs": 6340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " одной",
+      "startMs": 6340.0,
+      "endMs": 6580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " стране?",
+      "startMs": 6580.0,
+      "endMs": 7520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Нет.",
+      "startMs": 7520.0,
+      "endMs": 8400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Киншаса",
+      "startMs": 8400.0,
+      "endMs": 9040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 9040.0,
+      "endMs": 9200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Браззавиль",
+      "startMs": 9200.0,
+      "endMs": 10060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столицы",
+      "startMs": 10060.0,
+      "endMs": 10520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " разных",
+      "startMs": 10520.0,
+      "endMs": 10820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " государств.",
+      "startMs": 10820.0,
+      "endMs": 11940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Киншаса",
+      "startMs": 11940.0,
+      "endMs": 12900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столица",
+      "startMs": 12900.0,
+      "endMs": 13360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Демократической",
+      "startMs": 13360.0,
+      "endMs": 14140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Республики",
+      "startMs": 14140.0,
+      "endMs": 14740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Конго.",
+      "startMs": 14740.0,
+      "endMs": 15460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Браззавиль",
+      "startMs": 15460.0,
+      "endMs": 16460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Республики",
+      "startMs": 16460.0,
+      "endMs": 16960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Конго.",
+      "startMs": 16960.0,
+      "endMs": 17820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Похожие",
+      "startMs": 17820.0,
+      "endMs": 18360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " названия",
+      "startMs": 18360.0,
+      "endMs": 18860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " стран,",
+      "startMs": 18860.0,
+      "endMs": 19580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " но",
+      "startMs": 19580.0,
+      "endMs": 19760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " разные",
+      "startMs": 19760.0,
+      "endMs": 20100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столицы",
+      "startMs": 20100.0,
+      "endMs": 20740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 20740.0,
+      "endMs": 21080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " противоположных",
+      "startMs": 21080.0,
+      "endMs": 21840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " берегах.",
+      "startMs": 21840.0,
+      "endMs": 22860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Какую",
+      "startMs": 22860.0,
+      "endMs": 23320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " пару",
+      "startMs": 23320.0,
+      "endMs": 23640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ты",
+      "startMs": 23640.0,
+      "endMs": 23840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " раньше",
+      "startMs": 23840.0,
+      "endMs": 24140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " путал?",
+      "startMs": 24140.0,
+      "endMs": 25060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Сохрани",
+      "startMs": 25060.0,
+      "endMs": 25560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " эту",
+      "startMs": 25560.0,
+      "endMs": 25840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " подсказку",
+      "startMs": 25840.0,
+      "endMs": 26480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 26480.0,
+      "endMs": 26880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " проверь",
+      "startMs": 26880.0,
+      "endMs": 27200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столицы",
+      "startMs": 27200.0,
+      "endMs": 27700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 27700.0,
+      "endMs": 27800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " игре.",
+      "startMs": 27800.0,
+      "endMs": 28250.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 28.65,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

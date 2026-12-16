@@ -1,0 +1,766 @@
+{
+  "id": "DiscoveryCedarBledES",
+  "source_text": "¿Suiza? Mira otra vez. La iglesia en la isla es la pista. ¿Suiza, Eslovenia o Austria? Eslovenia. Es el lago Bled. La iglesia está en una isla en medio del lago. Las montañas solas podrían engañarte. La pista útil es la combinación de la isla y su iglesia. ¿Qué detalle te ayudó? Prueba otro país desde nuestro canal.",
+  "transcript": "Suiza. Mira otra vez. La iglesia en la isla es la pista. Suiza. Eslovenia. O Austria. Eslovenia. Es el lago Bled. La iglesia está en una isla en medio del lago. Las montañas solas podrían engañarte. La pista útil es la combinación de la isla y su iglesia. ¿Qué detalle te ayudó? Prueba otro país desde nuestro canal.",
+  "word_similarity": 1.0,
+  "recognized_words": [
+    {
+      "text": "Suiza.",
+      "start": 0.0,
+      "end": 0.52,
+      "probability": 0.7905415892601013
+    },
+    {
+      "text": "Mira",
+      "start": 0.88,
+      "end": 1.4,
+      "probability": 0.783747136592865
+    },
+    {
+      "text": "otra",
+      "start": 1.4,
+      "end": 1.66,
+      "probability": 0.9985234141349792
+    },
+    {
+      "text": "vez.",
+      "start": 1.66,
+      "end": 2.0,
+      "probability": 0.9994565844535828
+    },
+    {
+      "text": "La",
+      "start": 2.78,
+      "end": 2.88,
+      "probability": 0.9403092861175537
+    },
+    {
+      "text": "iglesia",
+      "start": 2.88,
+      "end": 3.28,
+      "probability": 0.9110815227031708
+    },
+    {
+      "text": "en",
+      "start": 3.28,
+      "end": 3.4,
+      "probability": 0.996364176273346
+    },
+    {
+      "text": "la",
+      "start": 3.4,
+      "end": 3.52,
+      "probability": 0.9939960241317749
+    },
+    {
+      "text": "isla",
+      "start": 3.52,
+      "end": 3.82,
+      "probability": 0.9865125417709351
+    },
+    {
+      "text": "es",
+      "start": 3.82,
+      "end": 3.98,
+      "probability": 0.987064003944397
+    },
+    {
+      "text": "la",
+      "start": 3.98,
+      "end": 4.1,
+      "probability": 0.9757319092750549
+    },
+    {
+      "text": "pista.",
+      "start": 4.1,
+      "end": 4.34,
+      "probability": 0.9887092709541321
+    },
+    {
+      "text": "Suiza.",
+      "start": 5.12,
+      "end": 5.66,
+      "probability": 0.9393675029277802
+    },
+    {
+      "text": "Eslovenia.",
+      "start": 5.98,
+      "end": 6.56,
+      "probability": 0.9637192189693451
+    },
+    {
+      "text": "O",
+      "start": 6.74,
+      "end": 6.78,
+      "probability": 0.9008228182792664
+    },
+    {
+      "text": "Austria.",
+      "start": 6.78,
+      "end": 7.1,
+      "probability": 0.8706083297729492
+    },
+    {
+      "text": "Eslovenia.",
+      "start": 8.1,
+      "end": 8.78,
+      "probability": 0.9880329370498657
+    },
+    {
+      "text": "Es",
+      "start": 9.16,
+      "end": 9.42,
+      "probability": 0.9729645252227783
+    },
+    {
+      "text": "el",
+      "start": 9.42,
+      "end": 9.58,
+      "probability": 0.9717588424682617
+    },
+    {
+      "text": "lago",
+      "start": 9.58,
+      "end": 9.82,
+      "probability": 0.808609277009964
+    },
+    {
+      "text": "Bled.",
+      "start": 9.82,
+      "end": 10.06,
+      "probability": 0.9178467392921448
+    },
+    {
+      "text": "La",
+      "start": 10.5,
+      "end": 10.88,
+      "probability": 0.9853118658065796
+    },
+    {
+      "text": "iglesia",
+      "start": 10.88,
+      "end": 11.22,
+      "probability": 0.9768023192882538
+    },
+    {
+      "text": "está",
+      "start": 11.22,
+      "end": 11.52,
+      "probability": 0.9935930371284485
+    },
+    {
+      "text": "en",
+      "start": 11.52,
+      "end": 11.7,
+      "probability": 0.9986870884895325
+    },
+    {
+      "text": "una",
+      "start": 11.7,
+      "end": 11.84,
+      "probability": 0.9950863718986511
+    },
+    {
+      "text": "isla",
+      "start": 11.84,
+      "end": 12.18,
+      "probability": 0.9993568956851959
+    },
+    {
+      "text": "en",
+      "start": 12.18,
+      "end": 12.4,
+      "probability": 0.9882045984268188
+    },
+    {
+      "text": "medio",
+      "start": 12.4,
+      "end": 12.66,
+      "probability": 0.9979537725448608
+    },
+    {
+      "text": "del",
+      "start": 12.66,
+      "end": 12.84,
+      "probability": 0.9981167316436768
+    },
+    {
+      "text": "lago.",
+      "start": 12.84,
+      "end": 13.14,
+      "probability": 0.9982509613037109
+    },
+    {
+      "text": "Las",
+      "start": 13.92,
+      "end": 14.1,
+      "probability": 0.9932565689086914
+    },
+    {
+      "text": "montañas",
+      "start": 14.1,
+      "end": 14.62,
+      "probability": 0.9974953929583231
+    },
+    {
+      "text": "solas",
+      "start": 14.62,
+      "end": 14.96,
+      "probability": 0.9926616251468658
+    },
+    {
+      "text": "podrían",
+      "start": 14.96,
+      "end": 15.36,
+      "probability": 0.9966650009155273
+    },
+    {
+      "text": "engañarte.",
+      "start": 15.36,
+      "end": 15.86,
+      "probability": 0.9960493644078573
+    },
+    {
+      "text": "La",
+      "start": 16.5,
+      "end": 16.7,
+      "probability": 0.9897604584693909
+    },
+    {
+      "text": "pista",
+      "start": 16.7,
+      "end": 16.98,
+      "probability": 0.9829334020614624
+    },
+    {
+      "text": "útil",
+      "start": 16.98,
+      "end": 17.32,
+      "probability": 0.9932489395141602
+    },
+    {
+      "text": "es",
+      "start": 17.32,
+      "end": 17.74,
+      "probability": 0.9633764624595642
+    },
+    {
+      "text": "la",
+      "start": 17.74,
+      "end": 17.84,
+      "probability": 0.9983620047569275
+    },
+    {
+      "text": "combinación",
+      "start": 17.84,
+      "end": 18.42,
+      "probability": 0.9968520104885101
+    },
+    {
+      "text": "de",
+      "start": 18.42,
+      "end": 18.6,
+      "probability": 0.9971389770507812
+    },
+    {
+      "text": "la",
+      "start": 18.6,
+      "end": 18.74,
+      "probability": 0.9928648471832275
+    },
+    {
+      "text": "isla",
+      "start": 18.74,
+      "end": 19.08,
+      "probability": 0.9943858981132507
+    },
+    {
+      "text": "y",
+      "start": 19.08,
+      "end": 19.34,
+      "probability": 0.9954879879951477
+    },
+    {
+      "text": "su",
+      "start": 19.34,
+      "end": 19.46,
+      "probability": 0.9965364933013916
+    },
+    {
+      "text": "iglesia.",
+      "start": 19.46,
+      "end": 19.84,
+      "probability": 0.994316041469574
+    },
+    {
+      "text": "¿Qué",
+      "start": 20.76,
+      "end": 21.08,
+      "probability": 0.8617073893547058
+    },
+    {
+      "text": "detalle",
+      "start": 21.08,
+      "end": 21.48,
+      "probability": 0.9900707006454468
+    },
+    {
+      "text": "te",
+      "start": 21.48,
+      "end": 21.64,
+      "probability": 0.9947576522827148
+    },
+    {
+      "text": "ayudó?",
+      "start": 21.64,
+      "end": 22.0,
+      "probability": 0.7870736122131348
+    },
+    {
+      "text": "Prueba",
+      "start": 22.66,
+      "end": 23.04,
+      "probability": 0.8842670520146688
+    },
+    {
+      "text": "otro",
+      "start": 23.04,
+      "end": 23.36,
+      "probability": 0.43676134943962097
+    },
+    {
+      "text": "país",
+      "start": 23.36,
+      "end": 23.88,
+      "probability": 0.994200587272644
+    },
+    {
+      "text": "desde",
+      "start": 23.88,
+      "end": 24.44,
+      "probability": 0.9102698564529419
+    },
+    {
+      "text": "nuestro",
+      "start": 24.44,
+      "end": 24.74,
+      "probability": 0.9847754836082458
+    },
+    {
+      "text": "canal.",
+      "start": 24.74,
+      "end": 25.14,
+      "probability": 0.9985949397087097
+    }
+  ],
+  "captions": [
+    {
+      "text": "¿Suiza?",
+      "startMs": 0.0,
+      "endMs": 880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Mira",
+      "startMs": 880.0,
+      "endMs": 1400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " otra",
+      "startMs": 1400.0,
+      "endMs": 1660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " vez.",
+      "startMs": 1660.0,
+      "endMs": 2780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " La",
+      "startMs": 2780.0,
+      "endMs": 2880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " iglesia",
+      "startMs": 2880.0,
+      "endMs": 3280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 3280.0,
+      "endMs": 3400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 3400.0,
+      "endMs": 3520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " isla",
+      "startMs": 3520.0,
+      "endMs": 3820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " es",
+      "startMs": 3820.0,
+      "endMs": 3980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 3980.0,
+      "endMs": 4100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pista.",
+      "startMs": 4100.0,
+      "endMs": 5120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Suiza,",
+      "startMs": 5120.0,
+      "endMs": 5980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Eslovenia",
+      "startMs": 5980.0,
+      "endMs": 6740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " o",
+      "startMs": 6740.0,
+      "endMs": 6780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Austria?",
+      "startMs": 6780.0,
+      "endMs": 8100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Eslovenia.",
+      "startMs": 8100.0,
+      "endMs": 9160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Es",
+      "startMs": 9160.0,
+      "endMs": 9420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 9420.0,
+      "endMs": 9580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " lago",
+      "startMs": 9580.0,
+      "endMs": 9820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Bled.",
+      "startMs": 9820.0,
+      "endMs": 10500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " La",
+      "startMs": 10500.0,
+      "endMs": 10880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " iglesia",
+      "startMs": 10880.0,
+      "endMs": 11220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " está",
+      "startMs": 11220.0,
+      "endMs": 11520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 11520.0,
+      "endMs": 11700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " una",
+      "startMs": 11700.0,
+      "endMs": 11840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " isla",
+      "startMs": 11840.0,
+      "endMs": 12180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 12180.0,
+      "endMs": 12400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " medio",
+      "startMs": 12400.0,
+      "endMs": 12660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " del",
+      "startMs": 12660.0,
+      "endMs": 12840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " lago.",
+      "startMs": 12840.0,
+      "endMs": 13920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Las",
+      "startMs": 13920.0,
+      "endMs": 14100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " montañas",
+      "startMs": 14100.0,
+      "endMs": 14620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " solas",
+      "startMs": 14620.0,
+      "endMs": 14960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " podrían",
+      "startMs": 14960.0,
+      "endMs": 15360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " engañarte.",
+      "startMs": 15360.0,
+      "endMs": 16500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " La",
+      "startMs": 16500.0,
+      "endMs": 16700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pista",
+      "startMs": 16700.0,
+      "endMs": 16980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " útil",
+      "startMs": 16980.0,
+      "endMs": 17320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " es",
+      "startMs": 17320.0,
+      "endMs": 17740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 17740.0,
+      "endMs": 17840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " combinación",
+      "startMs": 17840.0,
+      "endMs": 18420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 18420.0,
+      "endMs": 18600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 18600.0,
+      "endMs": 18740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " isla",
+      "startMs": 18740.0,
+      "endMs": 19080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 19080.0,
+      "endMs": 19340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " su",
+      "startMs": 19340.0,
+      "endMs": 19460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " iglesia.",
+      "startMs": 19460.0,
+      "endMs": 20760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Qué",
+      "startMs": 20760.0,
+      "endMs": 21080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " detalle",
+      "startMs": 21080.0,
+      "endMs": 21480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " te",
+      "startMs": 21480.0,
+      "endMs": 21640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ayudó?",
+      "startMs": 21640.0,
+      "endMs": 22660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Prueba",
+      "startMs": 22660.0,
+      "endMs": 23040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " otro",
+      "startMs": 23040.0,
+      "endMs": 23360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " país",
+      "startMs": 23360.0,
+      "endMs": 23880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " desde",
+      "startMs": 23880.0,
+      "endMs": 24440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " nuestro",
+      "startMs": 24440.0,
+      "endMs": 24740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " canal.",
+      "startMs": 24740.0,
+      "endMs": 25290.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 25.6,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

@@ -1,0 +1,597 @@
+{
+  "id": "DecemberDragonRU",
+  "source_text": "Это не птица. На флаге белый дракон. Посмотри на жёлтую и оранжевую половины: какую страну они обозначают? Это Бутан. В лапах дракона драгоценности. Силуэт, два цвета и маленькие детали вместе дают ответ. Не нужно угадывать по одному цвету: сравни весь рисунок. Что помогло тебе угадать?",
+  "transcript": "Это не птица. На флаге белый дракон. Посмотри на желтую и оранжевую половины. Какую страну они обозначают? Это бутан. В лапах дракона драгоценности. Силуэт, два цвета и маленькие детали вместе дают ответ. Не нужно угадывать по одному цвету. Сравни весь рисунок. Что помогло тебе угадать?",
+  "word_similarity": 1.0,
+  "recognized_words": [
+    {
+      "text": "Это",
+      "start": 0.0,
+      "end": 0.44,
+      "probability": 0.681782066822052
+    },
+    {
+      "text": "не",
+      "start": 0.44,
+      "end": 0.66,
+      "probability": 0.9775292873382568
+    },
+    {
+      "text": "птица.",
+      "start": 0.66,
+      "end": 1.2,
+      "probability": 0.9956087470054626
+    },
+    {
+      "text": "На",
+      "start": 1.66,
+      "end": 1.86,
+      "probability": 0.9251092076301575
+    },
+    {
+      "text": "флаге",
+      "start": 1.86,
+      "end": 2.4,
+      "probability": 0.9910610715548197
+    },
+    {
+      "text": "белый",
+      "start": 2.4,
+      "end": 2.82,
+      "probability": 0.7657354176044464
+    },
+    {
+      "text": "дракон.",
+      "start": 2.82,
+      "end": 3.3,
+      "probability": 0.9857779542605082
+    },
+    {
+      "text": "Посмотри",
+      "start": 3.72,
+      "end": 4.2,
+      "probability": 0.9952971339225769
+    },
+    {
+      "text": "на",
+      "start": 4.2,
+      "end": 4.36,
+      "probability": 0.989729642868042
+    },
+    {
+      "text": "желтую",
+      "start": 4.36,
+      "end": 4.9,
+      "probability": 0.9046229918797811
+    },
+    {
+      "text": "и",
+      "start": 4.9,
+      "end": 5.06,
+      "probability": 0.9950957298278809
+    },
+    {
+      "text": "оранжевую",
+      "start": 5.06,
+      "end": 5.6,
+      "probability": 0.984125292301178
+    },
+    {
+      "text": "половины.",
+      "start": 5.6,
+      "end": 6.06,
+      "probability": 0.9326288998126984
+    },
+    {
+      "text": "Какую",
+      "start": 6.6,
+      "end": 6.96,
+      "probability": 0.9743475019931793
+    },
+    {
+      "text": "страну",
+      "start": 6.96,
+      "end": 7.5,
+      "probability": 0.996568888425827
+    },
+    {
+      "text": "они",
+      "start": 7.5,
+      "end": 7.72,
+      "probability": 0.9940635561943054
+    },
+    {
+      "text": "обозначают?",
+      "start": 7.72,
+      "end": 8.42,
+      "probability": 0.9958791583776474
+    },
+    {
+      "text": "Это",
+      "start": 8.9,
+      "end": 9.14,
+      "probability": 0.968529224395752
+    },
+    {
+      "text": "бутан.",
+      "start": 9.14,
+      "end": 9.58,
+      "probability": 0.8525872826576233
+    },
+    {
+      "text": "В",
+      "start": 10.02,
+      "end": 10.1,
+      "probability": 0.9887827038764954
+    },
+    {
+      "text": "лапах",
+      "start": 10.1,
+      "end": 10.42,
+      "probability": 0.9891483386357626
+    },
+    {
+      "text": "дракона",
+      "start": 10.42,
+      "end": 10.92,
+      "probability": 0.9932645161946615
+    },
+    {
+      "text": "драгоценности.",
+      "start": 10.92,
+      "end": 11.96,
+      "probability": 0.8570714592933655
+    },
+    {
+      "text": "Силуэт,",
+      "start": 12.42,
+      "end": 12.98,
+      "probability": 0.9357286393642426
+    },
+    {
+      "text": "два",
+      "start": 13.2,
+      "end": 13.44,
+      "probability": 0.867169976234436
+    },
+    {
+      "text": "цвета",
+      "start": 13.44,
+      "end": 14.08,
+      "probability": 0.9908120632171631
+    },
+    {
+      "text": "и",
+      "start": 14.08,
+      "end": 14.32,
+      "probability": 0.7207915782928467
+    },
+    {
+      "text": "маленькие",
+      "start": 14.32,
+      "end": 14.84,
+      "probability": 0.986485481262207
+    },
+    {
+      "text": "детали",
+      "start": 14.84,
+      "end": 15.34,
+      "probability": 0.9978921115398407
+    },
+    {
+      "text": "вместе",
+      "start": 15.34,
+      "end": 15.86,
+      "probability": 0.8318410515785217
+    },
+    {
+      "text": "дают",
+      "start": 15.86,
+      "end": 16.36,
+      "probability": 0.9937824010848999
+    },
+    {
+      "text": "ответ.",
+      "start": 16.36,
+      "end": 16.7,
+      "probability": 0.9993019104003906
+    },
+    {
+      "text": "Не",
+      "start": 17.12,
+      "end": 17.36,
+      "probability": 0.960171103477478
+    },
+    {
+      "text": "нужно",
+      "start": 17.36,
+      "end": 17.64,
+      "probability": 0.9963829517364502
+    },
+    {
+      "text": "угадывать",
+      "start": 17.64,
+      "end": 18.22,
+      "probability": 0.9936823844909668
+    },
+    {
+      "text": "по",
+      "start": 18.22,
+      "end": 18.38,
+      "probability": 0.9982805252075195
+    },
+    {
+      "text": "одному",
+      "start": 18.38,
+      "end": 18.68,
+      "probability": 0.9924996793270111
+    },
+    {
+      "text": "цвету.",
+      "start": 18.68,
+      "end": 19.16,
+      "probability": 0.9934509098529816
+    },
+    {
+      "text": "Сравни",
+      "start": 19.58,
+      "end": 20.08,
+      "probability": 0.9730492432912191
+    },
+    {
+      "text": "весь",
+      "start": 20.08,
+      "end": 20.42,
+      "probability": 0.998337984085083
+    },
+    {
+      "text": "рисунок.",
+      "start": 20.42,
+      "end": 21.02,
+      "probability": 0.9961628715197245
+    },
+    {
+      "text": "Что",
+      "start": 21.46,
+      "end": 21.74,
+      "probability": 0.9743956327438354
+    },
+    {
+      "text": "помогло",
+      "start": 21.74,
+      "end": 22.26,
+      "probability": 0.9939013123512268
+    },
+    {
+      "text": "тебе",
+      "start": 22.26,
+      "end": 22.44,
+      "probability": 0.9958469271659851
+    },
+    {
+      "text": "угадать?",
+      "start": 22.44,
+      "end": 22.96,
+      "probability": 0.9974193374315897
+    }
+  ],
+  "captions": [
+    {
+      "text": "Это",
+      "startMs": 0.0,
+      "endMs": 440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 440.0,
+      "endMs": 660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " птица.",
+      "startMs": 660.0,
+      "endMs": 1660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " На",
+      "startMs": 1660.0,
+      "endMs": 1860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " флаге",
+      "startMs": 1860.0,
+      "endMs": 2400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " белый",
+      "startMs": 2400.0,
+      "endMs": 2820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " дракон.",
+      "startMs": 2820.0,
+      "endMs": 3720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Посмотри",
+      "startMs": 3720.0,
+      "endMs": 4200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 4200.0,
+      "endMs": 4360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " жёлтую",
+      "startMs": 4360.0,
+      "endMs": 4900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 4900.0,
+      "endMs": 5060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " оранжевую",
+      "startMs": 5060.0,
+      "endMs": 5600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " половины:",
+      "startMs": 5600.0,
+      "endMs": 6600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " какую",
+      "startMs": 6600.0,
+      "endMs": 6960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " страну",
+      "startMs": 6960.0,
+      "endMs": 7500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " они",
+      "startMs": 7500.0,
+      "endMs": 7720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " обозначают?",
+      "startMs": 7720.0,
+      "endMs": 8900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Это",
+      "startMs": 8900.0,
+      "endMs": 9140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Бутан.",
+      "startMs": 9140.0,
+      "endMs": 10020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " В",
+      "startMs": 10020.0,
+      "endMs": 10100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " лапах",
+      "startMs": 10100.0,
+      "endMs": 10420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " дракона",
+      "startMs": 10420.0,
+      "endMs": 10920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " драгоценности.",
+      "startMs": 10920.0,
+      "endMs": 12420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Силуэт,",
+      "startMs": 12420.0,
+      "endMs": 13200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " два",
+      "startMs": 13200.0,
+      "endMs": 13440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " цвета",
+      "startMs": 13440.0,
+      "endMs": 14080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 14080.0,
+      "endMs": 14320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " маленькие",
+      "startMs": 14320.0,
+      "endMs": 14840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " детали",
+      "startMs": 14840.0,
+      "endMs": 15340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вместе",
+      "startMs": 15340.0,
+      "endMs": 15860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " дают",
+      "startMs": 15860.0,
+      "endMs": 16360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ответ.",
+      "startMs": 16360.0,
+      "endMs": 17120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Не",
+      "startMs": 17120.0,
+      "endMs": 17360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " нужно",
+      "startMs": 17360.0,
+      "endMs": 17640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " угадывать",
+      "startMs": 17640.0,
+      "endMs": 18220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " по",
+      "startMs": 18220.0,
+      "endMs": 18380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " одному",
+      "startMs": 18380.0,
+      "endMs": 18680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " цвету:",
+      "startMs": 18680.0,
+      "endMs": 19580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сравни",
+      "startMs": 19580.0,
+      "endMs": 20080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " весь",
+      "startMs": 20080.0,
+      "endMs": 20420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " рисунок.",
+      "startMs": 20420.0,
+      "endMs": 21460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Что",
+      "startMs": 21460.0,
+      "endMs": 21740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " помогло",
+      "startMs": 21740.0,
+      "endMs": 22260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " тебе",
+      "startMs": 22260.0,
+      "endMs": 22440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " угадать?",
+      "startMs": 22440.0,
+      "endMs": 23500.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 23.5,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

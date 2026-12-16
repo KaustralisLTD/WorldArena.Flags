@@ -1,0 +1,824 @@
+{
+  "id": "CedarNextFlagES",
+  "source_text": "Al revés, cambia el mensaje. ¿Qué país cambia el significado de su bandera al darle la vuelta? Mira los colores. Filipinas. Azul arriba significa tiempo de paz. Rojo arriba indica tiempo de guerra. Así se coloca la bandera horizontal en un mástil. No tiene por qué ser un error de impresión. Mírala otra vez: ¿cuál reconociste? Prueba otras banderas en el enlace.",
+  "transcript": "Al revés, cambia el mensaje. ¿Qué país cambia el significado de su bandera al darle la vuelta? Mira los colores. Filipinas. Azura arriba significa tiempo de paz. Drojo arriba indica tiempo de guerra. Así se coloca la bandera horizontal en un mástil. No tiene por qué ser un error de impresión. Mira la otra vez. ¿Cuál reconociste? Prueba otras banderas en el enlace.",
+  "word_similarity": 0.944,
+  "recognized_words": [
+    {
+      "text": "Al",
+      "start": 0.0,
+      "end": 0.16,
+      "probability": 0.8561302423477173
+    },
+    {
+      "text": "revés,",
+      "start": 0.16,
+      "end": 0.58,
+      "probability": 0.9972656965255737
+    },
+    {
+      "text": "cambia",
+      "start": 0.92,
+      "end": 1.3,
+      "probability": 0.787794679403305
+    },
+    {
+      "text": "el",
+      "start": 1.3,
+      "end": 1.38,
+      "probability": 0.9979200959205627
+    },
+    {
+      "text": "mensaje.",
+      "start": 1.38,
+      "end": 1.86,
+      "probability": 0.9990834891796112
+    },
+    {
+      "text": "¿Qué",
+      "start": 2.4,
+      "end": 2.48,
+      "probability": 0.9425796270370483
+    },
+    {
+      "text": "país",
+      "start": 2.48,
+      "end": 2.8,
+      "probability": 0.9929157495498657
+    },
+    {
+      "text": "cambia",
+      "start": 2.8,
+      "end": 3.22,
+      "probability": 0.9540709555149078
+    },
+    {
+      "text": "el",
+      "start": 3.22,
+      "end": 3.3,
+      "probability": 0.9975560903549194
+    },
+    {
+      "text": "significado",
+      "start": 3.3,
+      "end": 3.86,
+      "probability": 0.999371737241745
+    },
+    {
+      "text": "de",
+      "start": 3.86,
+      "end": 3.96,
+      "probability": 0.9991205334663391
+    },
+    {
+      "text": "su",
+      "start": 3.96,
+      "end": 4.08,
+      "probability": 0.9959946870803833
+    },
+    {
+      "text": "bandera",
+      "start": 4.08,
+      "end": 4.46,
+      "probability": 0.9951370656490326
+    },
+    {
+      "text": "al",
+      "start": 4.46,
+      "end": 4.7,
+      "probability": 0.9617950320243835
+    },
+    {
+      "text": "darle",
+      "start": 4.7,
+      "end": 4.88,
+      "probability": 0.9951625466346741
+    },
+    {
+      "text": "la",
+      "start": 4.88,
+      "end": 5.04,
+      "probability": 0.9985657334327698
+    },
+    {
+      "text": "vuelta?",
+      "start": 5.04,
+      "end": 5.28,
+      "probability": 0.9983494281768799
+    },
+    {
+      "text": "Mira",
+      "start": 5.84,
+      "end": 6.1,
+      "probability": 0.6254135370254517
+    },
+    {
+      "text": "los",
+      "start": 6.1,
+      "end": 6.3,
+      "probability": 0.9671329855918884
+    },
+    {
+      "text": "colores.",
+      "start": 6.3,
+      "end": 6.72,
+      "probability": 0.9987049698829651
+    },
+    {
+      "text": "Filipinas.",
+      "start": 7.08,
+      "end": 7.64,
+      "probability": 0.9371698498725891
+    },
+    {
+      "text": "Azura",
+      "start": 8.18,
+      "end": 8.52,
+      "probability": 0.837116539478302
+    },
+    {
+      "text": "arriba",
+      "start": 8.52,
+      "end": 8.72,
+      "probability": 0.9317998290061951
+    },
+    {
+      "text": "significa",
+      "start": 8.72,
+      "end": 9.04,
+      "probability": 0.993012011051178
+    },
+    {
+      "text": "tiempo",
+      "start": 9.04,
+      "end": 9.58,
+      "probability": 0.7932589650154114
+    },
+    {
+      "text": "de",
+      "start": 9.58,
+      "end": 9.8,
+      "probability": 0.9966620206832886
+    },
+    {
+      "text": "paz.",
+      "start": 9.8,
+      "end": 9.98,
+      "probability": 0.9848406910896301
+    },
+    {
+      "text": "Drojo",
+      "start": 10.54,
+      "end": 10.96,
+      "probability": 0.7240731567144394
+    },
+    {
+      "text": "arriba",
+      "start": 10.96,
+      "end": 11.24,
+      "probability": 0.9982921481132507
+    },
+    {
+      "text": "indica",
+      "start": 11.24,
+      "end": 11.76,
+      "probability": 0.9800224304199219
+    },
+    {
+      "text": "tiempo",
+      "start": 11.76,
+      "end": 12.08,
+      "probability": 0.9832112789154053
+    },
+    {
+      "text": "de",
+      "start": 12.08,
+      "end": 12.26,
+      "probability": 0.9984385371208191
+    },
+    {
+      "text": "guerra.",
+      "start": 12.26,
+      "end": 12.5,
+      "probability": 0.9971207976341248
+    },
+    {
+      "text": "Así",
+      "start": 13.12,
+      "end": 13.4,
+      "probability": 0.9906907081604004
+    },
+    {
+      "text": "se",
+      "start": 13.4,
+      "end": 13.6,
+      "probability": 0.9932261109352112
+    },
+    {
+      "text": "coloca",
+      "start": 13.6,
+      "end": 13.88,
+      "probability": 0.9952576756477356
+    },
+    {
+      "text": "la",
+      "start": 13.88,
+      "end": 14.06,
+      "probability": 0.989445149898529
+    },
+    {
+      "text": "bandera",
+      "start": 14.06,
+      "end": 14.4,
+      "probability": 0.9988511204719543
+    },
+    {
+      "text": "horizontal",
+      "start": 14.4,
+      "end": 14.94,
+      "probability": 0.9970182180404663
+    },
+    {
+      "text": "en",
+      "start": 14.94,
+      "end": 15.22,
+      "probability": 0.9838106632232666
+    },
+    {
+      "text": "un",
+      "start": 15.22,
+      "end": 15.32,
+      "probability": 0.9968550205230713
+    },
+    {
+      "text": "mástil.",
+      "start": 15.32,
+      "end": 15.72,
+      "probability": 0.9152552684148153
+    },
+    {
+      "text": "No",
+      "start": 16.26,
+      "end": 16.48,
+      "probability": 0.9417303204536438
+    },
+    {
+      "text": "tiene",
+      "start": 16.48,
+      "end": 16.7,
+      "probability": 0.9988307356834412
+    },
+    {
+      "text": "por",
+      "start": 16.7,
+      "end": 16.88,
+      "probability": 0.8949705958366394
+    },
+    {
+      "text": "qué",
+      "start": 16.88,
+      "end": 17.0,
+      "probability": 0.8917757272720337
+    },
+    {
+      "text": "ser",
+      "start": 17.0,
+      "end": 17.18,
+      "probability": 0.9739853143692017
+    },
+    {
+      "text": "un",
+      "start": 17.18,
+      "end": 17.28,
+      "probability": 0.9947053790092468
+    },
+    {
+      "text": "error",
+      "start": 17.28,
+      "end": 17.52,
+      "probability": 0.9960681200027466
+    },
+    {
+      "text": "de",
+      "start": 17.52,
+      "end": 17.68,
+      "probability": 0.9980702996253967
+    },
+    {
+      "text": "impresión.",
+      "start": 17.68,
+      "end": 18.16,
+      "probability": 0.997303694486618
+    },
+    {
+      "text": "Mira",
+      "start": 18.72,
+      "end": 19.0,
+      "probability": 0.7056010961532593
+    },
+    {
+      "text": "la",
+      "start": 19.0,
+      "end": 19.14,
+      "probability": 0.9596774578094482
+    },
+    {
+      "text": "otra",
+      "start": 19.14,
+      "end": 19.32,
+      "probability": 0.99920254945755
+    },
+    {
+      "text": "vez.",
+      "start": 19.32,
+      "end": 19.6,
+      "probability": 0.9992396831512451
+    },
+    {
+      "text": "¿Cuál",
+      "start": 20.08,
+      "end": 20.24,
+      "probability": 0.9213389754295349
+    },
+    {
+      "text": "reconociste?",
+      "start": 20.24,
+      "end": 20.82,
+      "probability": 0.7860502749681473
+    },
+    {
+      "text": "Prueba",
+      "start": 21.4,
+      "end": 21.66,
+      "probability": 0.9217071731885275
+    },
+    {
+      "text": "otras",
+      "start": 21.66,
+      "end": 21.86,
+      "probability": 0.9826207756996155
+    },
+    {
+      "text": "banderas",
+      "start": 21.86,
+      "end": 22.36,
+      "probability": 0.9956873655319214
+    },
+    {
+      "text": "en",
+      "start": 22.36,
+      "end": 22.66,
+      "probability": 0.9920696020126343
+    },
+    {
+      "text": "el",
+      "start": 22.66,
+      "end": 22.76,
+      "probability": 0.9767931699752808
+    },
+    {
+      "text": "enlace.",
+      "start": 22.76,
+      "end": 23.04,
+      "probability": 0.9954698979854584
+    }
+  ],
+  "captions": [
+    {
+      "text": "Al",
+      "startMs": 0.0,
+      "endMs": 160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " revés,",
+      "startMs": 160.0,
+      "endMs": 920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cambia",
+      "startMs": 920.0,
+      "endMs": 1300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 1300.0,
+      "endMs": 1380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " mensaje.",
+      "startMs": 1380.0,
+      "endMs": 2400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Qué",
+      "startMs": 2400.0,
+      "endMs": 2480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " país",
+      "startMs": 2480.0,
+      "endMs": 2800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cambia",
+      "startMs": 2800.0,
+      "endMs": 3220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 3220.0,
+      "endMs": 3300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " significado",
+      "startMs": 3300.0,
+      "endMs": 3860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 3860.0,
+      "endMs": 3960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " su",
+      "startMs": 3960.0,
+      "endMs": 4080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " bandera",
+      "startMs": 4080.0,
+      "endMs": 4460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " al",
+      "startMs": 4460.0,
+      "endMs": 4700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " darle",
+      "startMs": 4700.0,
+      "endMs": 4880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 4880.0,
+      "endMs": 5040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " vuelta?",
+      "startMs": 5040.0,
+      "endMs": 5840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Mira",
+      "startMs": 5840.0,
+      "endMs": 6100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " los",
+      "startMs": 6100.0,
+      "endMs": 6300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " colores.",
+      "startMs": 6300.0,
+      "endMs": 7080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Filipinas.",
+      "startMs": 7080.0,
+      "endMs": 8180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Azul",
+      "startMs": 8180.0,
+      "endMs": 8520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " arriba",
+      "startMs": 8520.0,
+      "endMs": 8720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " significa",
+      "startMs": 8720.0,
+      "endMs": 9040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tiempo",
+      "startMs": 9040.0,
+      "endMs": 9580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 9580.0,
+      "endMs": 9800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " paz.",
+      "startMs": 9800.0,
+      "endMs": 10540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Rojo",
+      "startMs": 10540.0,
+      "endMs": 10960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " arriba",
+      "startMs": 10960.0,
+      "endMs": 11240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " indica",
+      "startMs": 11240.0,
+      "endMs": 11760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tiempo",
+      "startMs": 11760.0,
+      "endMs": 12080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 12080.0,
+      "endMs": 12260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " guerra.",
+      "startMs": 12260.0,
+      "endMs": 13120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Así",
+      "startMs": 13120.0,
+      "endMs": 13400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " se",
+      "startMs": 13400.0,
+      "endMs": 13600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " coloca",
+      "startMs": 13600.0,
+      "endMs": 13880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 13880.0,
+      "endMs": 14060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " bandera",
+      "startMs": 14060.0,
+      "endMs": 14400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " horizontal",
+      "startMs": 14400.0,
+      "endMs": 14940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 14940.0,
+      "endMs": 15220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " un",
+      "startMs": 15220.0,
+      "endMs": 15320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " mástil.",
+      "startMs": 15320.0,
+      "endMs": 16260.000000000002,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " No",
+      "startMs": 16260.000000000002,
+      "endMs": 16480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tiene",
+      "startMs": 16480.0,
+      "endMs": 16700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " por",
+      "startMs": 16700.0,
+      "endMs": 16880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " qué",
+      "startMs": 16880.0,
+      "endMs": 17000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ser",
+      "startMs": 17000.0,
+      "endMs": 17180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " un",
+      "startMs": 17180.0,
+      "endMs": 17280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " error",
+      "startMs": 17280.0,
+      "endMs": 17520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 17520.0,
+      "endMs": 17680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " impresión.",
+      "startMs": 17680.0,
+      "endMs": 18720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Mírala",
+      "startMs": 18720.0,
+      "endMs": 19140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " otra",
+      "startMs": 19140.0,
+      "endMs": 19320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " vez:",
+      "startMs": 19320.0,
+      "endMs": 20080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿cuál",
+      "startMs": 20080.0,
+      "endMs": 20240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " reconociste?",
+      "startMs": 20240.0,
+      "endMs": 21400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Prueba",
+      "startMs": 21400.0,
+      "endMs": 21660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " otras",
+      "startMs": 21660.0,
+      "endMs": 21860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " banderas",
+      "startMs": 21860.0,
+      "endMs": 22360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 22360.0,
+      "endMs": 22660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 22660.0,
+      "endMs": 22760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " enlace.",
+      "startMs": 22760.0,
+      "endMs": 23189.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 23.4,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

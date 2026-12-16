@@ -1,0 +1,857 @@
+{
+  "id": "DecemberSeoulEN",
+  "source_text": "Swap these and you lose. Seoul and Pyongyang: which is the capital of South Korea? Pick before the names move. Seoul. Pyongyang is the capital of North Korea. The two cities belong to different states on the same peninsula. Place their labels north and south first; that spatial memory is stronger than treating them as two disconnected names. Could you place both without the labels?",
+  "transcript": "Swap these and you lose. Seoul and Pyongyang. Which is the capital of South Korea? Pick before the names move. Seoul. Pyongyang is the capital of North Korea. The two cities belong to different states on the same peninsula. Place their labels North and South first. That spatial memory is stronger than treating them as two disconnected names. Could you place both without the labels?",
+  "word_similarity": 1.0,
+  "recognized_words": [
+    {
+      "text": "Swap",
+      "start": 0.0,
+      "end": 0.6,
+      "probability": 0.9280036687850952
+    },
+    {
+      "text": "these",
+      "start": 0.6,
+      "end": 0.88,
+      "probability": 0.9627935290336609
+    },
+    {
+      "text": "and",
+      "start": 0.88,
+      "end": 1.14,
+      "probability": 0.9594922065734863
+    },
+    {
+      "text": "you",
+      "start": 1.14,
+      "end": 1.26,
+      "probability": 0.9966045618057251
+    },
+    {
+      "text": "lose.",
+      "start": 1.26,
+      "end": 1.58,
+      "probability": 0.9700223803520203
+    },
+    {
+      "text": "Seoul",
+      "start": 2.3,
+      "end": 2.8,
+      "probability": 0.9286457896232605
+    },
+    {
+      "text": "and",
+      "start": 2.8,
+      "end": 3.06,
+      "probability": 0.9788216352462769
+    },
+    {
+      "text": "Pyongyang.",
+      "start": 3.06,
+      "end": 3.56,
+      "probability": 0.9816094636917114
+    },
+    {
+      "text": "Which",
+      "start": 4.12,
+      "end": 4.36,
+      "probability": 0.9946830868721008
+    },
+    {
+      "text": "is",
+      "start": 4.36,
+      "end": 4.54,
+      "probability": 0.9979434609413147
+    },
+    {
+      "text": "the",
+      "start": 4.54,
+      "end": 4.66,
+      "probability": 0.9968181848526001
+    },
+    {
+      "text": "capital",
+      "start": 4.66,
+      "end": 4.94,
+      "probability": 0.993123471736908
+    },
+    {
+      "text": "of",
+      "start": 4.94,
+      "end": 5.18,
+      "probability": 0.9991143345832825
+    },
+    {
+      "text": "South",
+      "start": 5.18,
+      "end": 5.4,
+      "probability": 0.982807993888855
+    },
+    {
+      "text": "Korea?",
+      "start": 5.4,
+      "end": 5.72,
+      "probability": 0.9976187348365784
+    },
+    {
+      "text": "Pick",
+      "start": 6.5,
+      "end": 6.8,
+      "probability": 0.9709149599075317
+    },
+    {
+      "text": "before",
+      "start": 6.8,
+      "end": 7.12,
+      "probability": 0.9759969711303711
+    },
+    {
+      "text": "the",
+      "start": 7.12,
+      "end": 7.32,
+      "probability": 0.9957181811332703
+    },
+    {
+      "text": "names",
+      "start": 7.32,
+      "end": 7.56,
+      "probability": 0.9934657216072083
+    },
+    {
+      "text": "move.",
+      "start": 7.56,
+      "end": 7.84,
+      "probability": 0.996364951133728
+    },
+    {
+      "text": "Seoul.",
+      "start": 8.66,
+      "end": 9.2,
+      "probability": 0.992279052734375
+    },
+    {
+      "text": "Pyongyang",
+      "start": 9.9,
+      "end": 10.46,
+      "probability": 0.9984907706578573
+    },
+    {
+      "text": "is",
+      "start": 10.46,
+      "end": 10.64,
+      "probability": 0.9979196190834045
+    },
+    {
+      "text": "the",
+      "start": 10.64,
+      "end": 10.74,
+      "probability": 0.9991624355316162
+    },
+    {
+      "text": "capital",
+      "start": 10.74,
+      "end": 11.02,
+      "probability": 0.994548499584198
+    },
+    {
+      "text": "of",
+      "start": 11.02,
+      "end": 11.2,
+      "probability": 0.9990150928497314
+    },
+    {
+      "text": "North",
+      "start": 11.2,
+      "end": 11.4,
+      "probability": 0.9926814436912537
+    },
+    {
+      "text": "Korea.",
+      "start": 11.4,
+      "end": 11.72,
+      "probability": 0.9988893866539001
+    },
+    {
+      "text": "The",
+      "start": 12.52,
+      "end": 12.64,
+      "probability": 0.9959088563919067
+    },
+    {
+      "text": "two",
+      "start": 12.64,
+      "end": 12.86,
+      "probability": 0.9931480288505554
+    },
+    {
+      "text": "cities",
+      "start": 12.86,
+      "end": 13.14,
+      "probability": 0.9975559711456299
+    },
+    {
+      "text": "belong",
+      "start": 13.14,
+      "end": 13.46,
+      "probability": 0.9784696102142334
+    },
+    {
+      "text": "to",
+      "start": 13.46,
+      "end": 13.7,
+      "probability": 0.9987205862998962
+    },
+    {
+      "text": "different",
+      "start": 13.7,
+      "end": 13.98,
+      "probability": 0.9985063672065735
+    },
+    {
+      "text": "states",
+      "start": 13.98,
+      "end": 14.3,
+      "probability": 0.9802489876747131
+    },
+    {
+      "text": "on",
+      "start": 14.3,
+      "end": 14.48,
+      "probability": 0.9456950426101685
+    },
+    {
+      "text": "the",
+      "start": 14.48,
+      "end": 14.6,
+      "probability": 0.9986336827278137
+    },
+    {
+      "text": "same",
+      "start": 14.6,
+      "end": 14.82,
+      "probability": 0.9985429048538208
+    },
+    {
+      "text": "peninsula.",
+      "start": 14.82,
+      "end": 15.26,
+      "probability": 0.9825474619865417
+    },
+    {
+      "text": "Place",
+      "start": 16.02,
+      "end": 16.32,
+      "probability": 0.9966691136360168
+    },
+    {
+      "text": "their",
+      "start": 16.32,
+      "end": 16.54,
+      "probability": 0.9953061938285828
+    },
+    {
+      "text": "labels",
+      "start": 16.54,
+      "end": 16.84,
+      "probability": 0.9973368048667908
+    },
+    {
+      "text": "North",
+      "start": 16.84,
+      "end": 17.14,
+      "probability": 0.5600069165229797
+    },
+    {
+      "text": "and",
+      "start": 17.14,
+      "end": 17.36,
+      "probability": 0.9925512075424194
+    },
+    {
+      "text": "South",
+      "start": 17.36,
+      "end": 17.64,
+      "probability": 0.9943915009498596
+    },
+    {
+      "text": "first.",
+      "start": 17.64,
+      "end": 17.9,
+      "probability": 0.9563804268836975
+    },
+    {
+      "text": "That",
+      "start": 18.7,
+      "end": 18.94,
+      "probability": 0.9959428906440735
+    },
+    {
+      "text": "spatial",
+      "start": 18.94,
+      "end": 19.34,
+      "probability": 0.9615885615348816
+    },
+    {
+      "text": "memory",
+      "start": 19.34,
+      "end": 19.68,
+      "probability": 0.999194324016571
+    },
+    {
+      "text": "is",
+      "start": 19.68,
+      "end": 19.86,
+      "probability": 0.9985962510108948
+    },
+    {
+      "text": "stronger",
+      "start": 19.86,
+      "end": 20.22,
+      "probability": 0.9989529848098755
+    },
+    {
+      "text": "than",
+      "start": 20.22,
+      "end": 20.46,
+      "probability": 0.9964028596878052
+    },
+    {
+      "text": "treating",
+      "start": 20.46,
+      "end": 20.72,
+      "probability": 0.9981791973114014
+    },
+    {
+      "text": "them",
+      "start": 20.72,
+      "end": 20.94,
+      "probability": 0.9983751773834229
+    },
+    {
+      "text": "as",
+      "start": 20.94,
+      "end": 21.08,
+      "probability": 0.9973536729812622
+    },
+    {
+      "text": "two",
+      "start": 21.08,
+      "end": 21.3,
+      "probability": 0.9900752902030945
+    },
+    {
+      "text": "disconnected",
+      "start": 21.3,
+      "end": 21.74,
+      "probability": 0.9931952953338623
+    },
+    {
+      "text": "names.",
+      "start": 21.74,
+      "end": 22.2,
+      "probability": 0.9980999827384949
+    },
+    {
+      "text": "Could",
+      "start": 22.98,
+      "end": 23.32,
+      "probability": 0.9891036748886108
+    },
+    {
+      "text": "you",
+      "start": 23.32,
+      "end": 23.52,
+      "probability": 0.9993107318878174
+    },
+    {
+      "text": "place",
+      "start": 23.52,
+      "end": 23.8,
+      "probability": 0.9962484240531921
+    },
+    {
+      "text": "both",
+      "start": 23.8,
+      "end": 24.1,
+      "probability": 0.9974901676177979
+    },
+    {
+      "text": "without",
+      "start": 24.1,
+      "end": 24.46,
+      "probability": 0.9847381114959717
+    },
+    {
+      "text": "the",
+      "start": 24.46,
+      "end": 24.68,
+      "probability": 0.9988552331924438
+    },
+    {
+      "text": "labels?",
+      "start": 24.68,
+      "end": 24.92,
+      "probability": 0.9990693926811218
+    }
+  ],
+  "captions": [
+    {
+      "text": "Swap",
+      "startMs": 0.0,
+      "endMs": 600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " these",
+      "startMs": 600.0,
+      "endMs": 880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 880.0,
+      "endMs": 1140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 1140.0,
+      "endMs": 1260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " lose.",
+      "startMs": 1260.0,
+      "endMs": 2300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Seoul",
+      "startMs": 2300.0,
+      "endMs": 2800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 2800.0,
+      "endMs": 3060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Pyongyang:",
+      "startMs": 3060.0,
+      "endMs": 4120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " which",
+      "startMs": 4120.0,
+      "endMs": 4360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 4360.0,
+      "endMs": 4540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 4540.0,
+      "endMs": 4660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital",
+      "startMs": 4660.0,
+      "endMs": 4940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 4940.0,
+      "endMs": 5180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " South",
+      "startMs": 5180.0,
+      "endMs": 5400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Korea?",
+      "startMs": 5400.0,
+      "endMs": 6500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Pick",
+      "startMs": 6500.0,
+      "endMs": 6800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " before",
+      "startMs": 6800.0,
+      "endMs": 7120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 7120.0,
+      "endMs": 7320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " names",
+      "startMs": 7320.0,
+      "endMs": 7560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " move.",
+      "startMs": 7560.0,
+      "endMs": 8660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Seoul.",
+      "startMs": 8660.0,
+      "endMs": 9900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Pyongyang",
+      "startMs": 9900.0,
+      "endMs": 10460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 10460.0,
+      "endMs": 10640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 10640.0,
+      "endMs": 10740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital",
+      "startMs": 10740.0,
+      "endMs": 11020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 11020.0,
+      "endMs": 11200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " North",
+      "startMs": 11200.0,
+      "endMs": 11400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Korea.",
+      "startMs": 11400.0,
+      "endMs": 12520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 12520.0,
+      "endMs": 12640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " two",
+      "startMs": 12640.0,
+      "endMs": 12860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cities",
+      "startMs": 12860.0,
+      "endMs": 13140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " belong",
+      "startMs": 13140.0,
+      "endMs": 13460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 13460.0,
+      "endMs": 13700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " different",
+      "startMs": 13700.0,
+      "endMs": 13980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " states",
+      "startMs": 13980.0,
+      "endMs": 14300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 14300.0,
+      "endMs": 14480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 14480.0,
+      "endMs": 14600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " same",
+      "startMs": 14600.0,
+      "endMs": 14820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " peninsula.",
+      "startMs": 14820.0,
+      "endMs": 16020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Place",
+      "startMs": 16020.0,
+      "endMs": 16320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " their",
+      "startMs": 16320.0,
+      "endMs": 16540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " labels",
+      "startMs": 16540.0,
+      "endMs": 16840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " north",
+      "startMs": 16840.0,
+      "endMs": 17140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 17140.0,
+      "endMs": 17360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " south",
+      "startMs": 17360.0,
+      "endMs": 17640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " first;",
+      "startMs": 17640.0,
+      "endMs": 18700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " that",
+      "startMs": 18700.0,
+      "endMs": 18940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " spatial",
+      "startMs": 18940.0,
+      "endMs": 19340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " memory",
+      "startMs": 19340.0,
+      "endMs": 19680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 19680.0,
+      "endMs": 19860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " stronger",
+      "startMs": 19860.0,
+      "endMs": 20220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " than",
+      "startMs": 20220.0,
+      "endMs": 20460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " treating",
+      "startMs": 20460.0,
+      "endMs": 20720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " them",
+      "startMs": 20720.0,
+      "endMs": 20940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " as",
+      "startMs": 20940.0,
+      "endMs": 21080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " two",
+      "startMs": 21080.0,
+      "endMs": 21300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " disconnected",
+      "startMs": 21300.0,
+      "endMs": 21740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " names.",
+      "startMs": 21740.0,
+      "endMs": 22980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Could",
+      "startMs": 22980.0,
+      "endMs": 23320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 23320.0,
+      "endMs": 23520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " place",
+      "startMs": 23520.0,
+      "endMs": 23800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " both",
+      "startMs": 23800.0,
+      "endMs": 24100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " without",
+      "startMs": 24100.0,
+      "endMs": 24460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 24460.0,
+      "endMs": 24680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " labels?",
+      "startMs": 24680.0,
+      "endMs": 25070.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 25.55,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

@@ -1,0 +1,686 @@
+{
+  "id": "DecemberSinaiRU",
+  "source_text": "Египет — не только Африка. Часть страны находится на другом континенте. Покажешь её, пока карта не подсказала ответ? Это Синайский полуостров, в Азии. Основная территория Египта лежит в Африке. Синай расположен по другую сторону Суэцкого раздела. Получается, одна страна пересекает принятую границу частей света. Ты выбрал правильную сторону?",
+  "transcript": "Египет? Не только Африка, часть страны находится на другом континенте. Покажешь ее, пока карта не подсказала ответ. Это Синайский полуостров, в Азии. Основная территория Египта лежит в Африке. Синай расположен по другую сторону Суэцкого раздела. Получается, одна страна пересекает принятую границу частей света. Редактор субтитров О .Голубкина",
+  "word_similarity": 0.927,
+  "recognized_words": [
+    {
+      "text": "Египет?",
+      "start": 0.0,
+      "end": 0.66,
+      "probability": 0.9048674553632736
+    },
+    {
+      "text": "Не",
+      "start": 1.1,
+      "end": 1.26,
+      "probability": 0.8952890038490295
+    },
+    {
+      "text": "только",
+      "start": 1.26,
+      "end": 1.6,
+      "probability": 0.9955387711524963
+    },
+    {
+      "text": "Африка,",
+      "start": 1.6,
+      "end": 2.16,
+      "probability": 0.9801161587238312
+    },
+    {
+      "text": "часть",
+      "start": 2.48,
+      "end": 2.8,
+      "probability": 0.9857812523841858
+    },
+    {
+      "text": "страны",
+      "start": 2.8,
+      "end": 3.28,
+      "probability": 0.9980129301548004
+    },
+    {
+      "text": "находится",
+      "start": 3.28,
+      "end": 3.62,
+      "probability": 0.950416088104248
+    },
+    {
+      "text": "на",
+      "start": 3.62,
+      "end": 3.92,
+      "probability": 0.9931159615516663
+    },
+    {
+      "text": "другом",
+      "start": 3.92,
+      "end": 4.28,
+      "probability": 0.9960880279541016
+    },
+    {
+      "text": "континенте.",
+      "start": 4.28,
+      "end": 5.0,
+      "probability": 0.9895168244838715
+    },
+    {
+      "text": "Покажешь",
+      "start": 5.38,
+      "end": 6.06,
+      "probability": 0.9910746514797211
+    },
+    {
+      "text": "ее,",
+      "start": 6.06,
+      "end": 6.36,
+      "probability": 0.5877695083618164
+    },
+    {
+      "text": "пока",
+      "start": 6.64,
+      "end": 6.84,
+      "probability": 0.9975917339324951
+    },
+    {
+      "text": "карта",
+      "start": 6.84,
+      "end": 7.26,
+      "probability": 0.9666123986244202
+    },
+    {
+      "text": "не",
+      "start": 7.26,
+      "end": 7.38,
+      "probability": 0.9974029660224915
+    },
+    {
+      "text": "подсказала",
+      "start": 7.38,
+      "end": 7.92,
+      "probability": 0.9962535053491592
+    },
+    {
+      "text": "ответ.",
+      "start": 7.92,
+      "end": 8.22,
+      "probability": 0.9989961981773376
+    },
+    {
+      "text": "Это",
+      "start": 8.98,
+      "end": 9.28,
+      "probability": 0.9300152063369751
+    },
+    {
+      "text": "Синайский",
+      "start": 9.28,
+      "end": 9.88,
+      "probability": 0.770336739718914
+    },
+    {
+      "text": "полуостров,",
+      "start": 9.88,
+      "end": 10.64,
+      "probability": 0.9715446352958679
+    },
+    {
+      "text": "в",
+      "start": 10.86,
+      "end": 11.02,
+      "probability": 0.7267717123031616
+    },
+    {
+      "text": "Азии.",
+      "start": 11.02,
+      "end": 11.34,
+      "probability": 0.9791323145230612
+    },
+    {
+      "text": "Основная",
+      "start": 11.96,
+      "end": 12.5,
+      "probability": 0.9965612292289734
+    },
+    {
+      "text": "территория",
+      "start": 12.5,
+      "end": 13.04,
+      "probability": 0.9979329307874044
+    },
+    {
+      "text": "Египта",
+      "start": 13.04,
+      "end": 13.6,
+      "probability": 0.9694095999002457
+    },
+    {
+      "text": "лежит",
+      "start": 13.6,
+      "end": 14.3,
+      "probability": 0.9784672260284424
+    },
+    {
+      "text": "в",
+      "start": 14.3,
+      "end": 14.44,
+      "probability": 0.9989641904830933
+    },
+    {
+      "text": "Африке.",
+      "start": 14.44,
+      "end": 14.76,
+      "probability": 0.9513789117336273
+    },
+    {
+      "text": "Синай",
+      "start": 15.3,
+      "end": 15.7,
+      "probability": 0.948517640431722
+    },
+    {
+      "text": "расположен",
+      "start": 15.7,
+      "end": 16.3,
+      "probability": 0.9866564273834229
+    },
+    {
+      "text": "по",
+      "start": 16.3,
+      "end": 16.42,
+      "probability": 0.9787513017654419
+    },
+    {
+      "text": "другую",
+      "start": 16.42,
+      "end": 16.82,
+      "probability": 0.9791991114616394
+    },
+    {
+      "text": "сторону",
+      "start": 16.82,
+      "end": 17.26,
+      "probability": 0.996733546257019
+    },
+    {
+      "text": "Суэцкого",
+      "start": 17.26,
+      "end": 18.12,
+      "probability": 0.6983009099960327
+    },
+    {
+      "text": "раздела.",
+      "start": 18.12,
+      "end": 18.66,
+      "probability": 0.9947606921195984
+    },
+    {
+      "text": "Получается,",
+      "start": 19.28,
+      "end": 19.96,
+      "probability": 0.9984207352002462
+    },
+    {
+      "text": "одна",
+      "start": 20.34,
+      "end": 20.58,
+      "probability": 0.9924606680870056
+    },
+    {
+      "text": "страна",
+      "start": 20.58,
+      "end": 21.14,
+      "probability": 0.9963248074054718
+    },
+    {
+      "text": "пересекает",
+      "start": 21.14,
+      "end": 21.72,
+      "probability": 0.9956348091363907
+    },
+    {
+      "text": "принятую",
+      "start": 21.72,
+      "end": 22.3,
+      "probability": 0.9937395850817362
+    },
+    {
+      "text": "границу",
+      "start": 22.3,
+      "end": 22.78,
+      "probability": 0.9911799430847168
+    },
+    {
+      "text": "частей",
+      "start": 22.78,
+      "end": 23.18,
+      "probability": 0.915116161108017
+    },
+    {
+      "text": "света.",
+      "start": 23.18,
+      "end": 23.56,
+      "probability": 0.9310136139392853
+    },
+    {
+      "text": "Редактор",
+      "start": 24.18,
+      "end": 24.68,
+      "probability": 0.573294467991218
+    },
+    {
+      "text": "субтитров",
+      "start": 24.68,
+      "end": 24.68,
+      "probability": 0.9964105606079101
+    },
+    {
+      "text": "О",
+      "start": 24.68,
+      "end": 24.68,
+      "probability": 0.11775468289852142
+    },
+    {
+      "text": ".Голубкина",
+      "start": 24.68,
+      "end": 24.68,
+      "probability": 0.8753942300875982
+    }
+  ],
+  "captions": [
+    {
+      "text": "Египет",
+      "startMs": 0.0,
+      "endMs": 1100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 1100.0,
+      "endMs": 1260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " только",
+      "startMs": 1260.0,
+      "endMs": 1600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Африка.",
+      "startMs": 1600.0,
+      "endMs": 2480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Часть",
+      "startMs": 2480.0,
+      "endMs": 2800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " страны",
+      "startMs": 2800.0,
+      "endMs": 3280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " находится",
+      "startMs": 3280.0,
+      "endMs": 3620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 3620.0,
+      "endMs": 3920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " другом",
+      "startMs": 3920.0,
+      "endMs": 4280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " континенте.",
+      "startMs": 4280.0,
+      "endMs": 5380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Покажешь",
+      "startMs": 5380.0,
+      "endMs": 6060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " её,",
+      "startMs": 6060.0,
+      "endMs": 6640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " пока",
+      "startMs": 6640.0,
+      "endMs": 6840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " карта",
+      "startMs": 6840.0,
+      "endMs": 7260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 7260.0,
+      "endMs": 7380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " подсказала",
+      "startMs": 7380.0,
+      "endMs": 7920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ответ?",
+      "startMs": 7920.0,
+      "endMs": 8980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Это",
+      "startMs": 8980.0,
+      "endMs": 9280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Синайский",
+      "startMs": 9280.0,
+      "endMs": 9880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " полуостров,",
+      "startMs": 9880.0,
+      "endMs": 10860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 10860.0,
+      "endMs": 11020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Азии.",
+      "startMs": 11020.0,
+      "endMs": 11960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Основная",
+      "startMs": 11960.0,
+      "endMs": 12500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " территория",
+      "startMs": 12500.0,
+      "endMs": 13040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Египта",
+      "startMs": 13040.0,
+      "endMs": 13600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " лежит",
+      "startMs": 13600.0,
+      "endMs": 14300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 14300.0,
+      "endMs": 14440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Африке.",
+      "startMs": 14440.0,
+      "endMs": 15300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Синай",
+      "startMs": 15300.0,
+      "endMs": 15700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " расположен",
+      "startMs": 15700.0,
+      "endMs": 16300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " по",
+      "startMs": 16300.0,
+      "endMs": 16420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " другую",
+      "startMs": 16420.0,
+      "endMs": 16820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сторону",
+      "startMs": 16820.0,
+      "endMs": 17260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Суэцкого",
+      "startMs": 17260.0,
+      "endMs": 18120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " раздела.",
+      "startMs": 18120.0,
+      "endMs": 19280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Получается,",
+      "startMs": 19280.0,
+      "endMs": 20340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " одна",
+      "startMs": 20340.0,
+      "endMs": 20580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " страна",
+      "startMs": 20580.0,
+      "endMs": 21140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " пересекает",
+      "startMs": 21140.0,
+      "endMs": 21720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " принятую",
+      "startMs": 21720.0,
+      "endMs": 22300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " границу",
+      "startMs": 22300.0,
+      "endMs": 22780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " частей",
+      "startMs": 22780.0,
+      "endMs": 23180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " света.",
+      "startMs": 23180.0,
+      "endMs": 24280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Государственные",
+      "startMs": 24280.0,
+      "endMs": 25080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " границы",
+      "startMs": 25080.0,
+      "endMs": 25640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 25640.0,
+      "endMs": 26080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " границы",
+      "startMs": 26080.0,
+      "endMs": 26560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " континентов",
+      "startMs": 26560.0,
+      "endMs": 27200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 27200.0,
+      "endMs": 27700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " обязаны",
+      "startMs": 27700.0,
+      "endMs": 28160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " совпадать.",
+      "startMs": 28160.0,
+      "endMs": 28720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ты",
+      "startMs": 28720.0,
+      "endMs": 28869.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " выбрал",
+      "startMs": 28869.999999999996,
+      "endMs": 29020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " правильную",
+      "startMs": 29020.0,
+      "endMs": 29170.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сторону?",
+      "startMs": 29170.0,
+      "endMs": 29350.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 24.71,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening.",
+  "edit": {
+    "removed_sentence": "Государственные границы и границы континентов не обязаны совпадать.",
+    "cut_start": 24.18,
+    "cut_end": 28.82,
+    "match": 1.0,
+    "tempo": 1
+  }
+}

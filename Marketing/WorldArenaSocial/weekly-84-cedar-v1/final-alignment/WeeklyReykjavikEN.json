@@ -1,0 +1,889 @@
+{
+  "id": "WeeklyReykjavikEN",
+  "source_text": "North has a winner. Oslo, Helsinki or Reykjavík: which national capital is furthest north? Snow is not a reliable clue. Reykjavík, in Iceland. At about sixty-four degrees north, it is the northernmost capital of a sovereign state. That last phrase matters: administrative centres of territories are a different category. The biggest-looking number on the latitude scale wins this northern race. Did you choose a Scandinavian mainland city?",
+  "transcript": "North has a winner. Oslo, Helsinki or Reykjavik. Which national capital is furthest north? Snow is not a reliable clue. Reykjavik in Iceland. At about 64 degrees north, it is the northernmost capital of a sovereign state. That last phrase matters. Administrative centers of territories are a different category. The biggest looking number on the latitude scale wins this northern race. Did you choose a Scandinavian mainland city?",
+  "word_similarity": 0.919,
+  "recognized_words": [
+    {
+      "text": "North",
+      "start": 0.0,
+      "end": 0.26,
+      "probability": 0.7882347702980042
+    },
+    {
+      "text": "has",
+      "start": 0.26,
+      "end": 0.56,
+      "probability": 0.9822381138801575
+    },
+    {
+      "text": "a",
+      "start": 0.56,
+      "end": 0.68,
+      "probability": 0.9953616261482239
+    },
+    {
+      "text": "winner.",
+      "start": 0.68,
+      "end": 0.86,
+      "probability": 0.9904820919036865
+    },
+    {
+      "text": "Oslo,",
+      "start": 1.42,
+      "end": 1.86,
+      "probability": 0.9751669764518738
+    },
+    {
+      "text": "Helsinki",
+      "start": 2.0,
+      "end": 2.36,
+      "probability": 0.9991252720355988
+    },
+    {
+      "text": "or",
+      "start": 2.36,
+      "end": 2.58,
+      "probability": 0.8249747157096863
+    },
+    {
+      "text": "Reykjavik.",
+      "start": 2.58,
+      "end": 3.06,
+      "probability": 0.8727025985717773
+    },
+    {
+      "text": "Which",
+      "start": 3.54,
+      "end": 3.72,
+      "probability": 0.9784160852432251
+    },
+    {
+      "text": "national",
+      "start": 3.72,
+      "end": 4.04,
+      "probability": 0.9714412689208984
+    },
+    {
+      "text": "capital",
+      "start": 4.04,
+      "end": 4.46,
+      "probability": 0.9822912216186523
+    },
+    {
+      "text": "is",
+      "start": 4.46,
+      "end": 4.66,
+      "probability": 0.9981210827827454
+    },
+    {
+      "text": "furthest",
+      "start": 4.66,
+      "end": 5.0,
+      "probability": 0.9024853706359863
+    },
+    {
+      "text": "north?",
+      "start": 5.0,
+      "end": 5.22,
+      "probability": 0.896724283695221
+    },
+    {
+      "text": "Snow",
+      "start": 5.78,
+      "end": 6.04,
+      "probability": 0.8961214423179626
+    },
+    {
+      "text": "is",
+      "start": 6.04,
+      "end": 6.26,
+      "probability": 0.996345579624176
+    },
+    {
+      "text": "not",
+      "start": 6.26,
+      "end": 6.42,
+      "probability": 0.9980270266532898
+    },
+    {
+      "text": "a",
+      "start": 6.42,
+      "end": 6.52,
+      "probability": 0.9933221936225891
+    },
+    {
+      "text": "reliable",
+      "start": 6.52,
+      "end": 6.86,
+      "probability": 0.9996353387832642
+    },
+    {
+      "text": "clue.",
+      "start": 6.86,
+      "end": 7.16,
+      "probability": 0.9949764013290405
+    },
+    {
+      "text": "Reykjavik",
+      "start": 7.68,
+      "end": 8.2,
+      "probability": 0.9960268616676331
+    },
+    {
+      "text": "in",
+      "start": 8.2,
+      "end": 8.34,
+      "probability": 0.7397788763046265
+    },
+    {
+      "text": "Iceland.",
+      "start": 8.34,
+      "end": 8.58,
+      "probability": 0.9940495491027832
+    },
+    {
+      "text": "At",
+      "start": 9.18,
+      "end": 9.28,
+      "probability": 0.9935165643692017
+    },
+    {
+      "text": "about",
+      "start": 9.28,
+      "end": 9.44,
+      "probability": 0.9982130527496338
+    },
+    {
+      "text": "64",
+      "start": 9.44,
+      "end": 9.92,
+      "probability": 0.9768392443656921
+    },
+    {
+      "text": "degrees",
+      "start": 9.92,
+      "end": 10.18,
+      "probability": 0.8254093527793884
+    },
+    {
+      "text": "north,",
+      "start": 10.18,
+      "end": 10.52,
+      "probability": 0.9487466216087341
+    },
+    {
+      "text": "it",
+      "start": 10.96,
+      "end": 11.08,
+      "probability": 0.9937392473220825
+    },
+    {
+      "text": "is",
+      "start": 11.08,
+      "end": 11.2,
+      "probability": 0.9984279870986938
+    },
+    {
+      "text": "the",
+      "start": 11.2,
+      "end": 11.32,
+      "probability": 0.9958534240722656
+    },
+    {
+      "text": "northernmost",
+      "start": 11.32,
+      "end": 11.84,
+      "probability": 0.9730795621871948
+    },
+    {
+      "text": "capital",
+      "start": 11.84,
+      "end": 12.18,
+      "probability": 0.9950055480003357
+    },
+    {
+      "text": "of",
+      "start": 12.18,
+      "end": 12.44,
+      "probability": 0.9984959363937378
+    },
+    {
+      "text": "a",
+      "start": 12.44,
+      "end": 12.54,
+      "probability": 0.9966217279434204
+    },
+    {
+      "text": "sovereign",
+      "start": 12.54,
+      "end": 12.82,
+      "probability": 0.996821403503418
+    },
+    {
+      "text": "state.",
+      "start": 12.82,
+      "end": 13.14,
+      "probability": 0.989994466304779
+    },
+    {
+      "text": "That",
+      "start": 13.78,
+      "end": 13.96,
+      "probability": 0.9866956472396851
+    },
+    {
+      "text": "last",
+      "start": 13.96,
+      "end": 14.18,
+      "probability": 0.9988798499107361
+    },
+    {
+      "text": "phrase",
+      "start": 14.18,
+      "end": 14.4,
+      "probability": 0.995203971862793
+    },
+    {
+      "text": "matters.",
+      "start": 14.4,
+      "end": 14.72,
+      "probability": 0.997795820236206
+    },
+    {
+      "text": "Administrative",
+      "start": 15.3,
+      "end": 15.84,
+      "probability": 0.9790416955947876
+    },
+    {
+      "text": "centers",
+      "start": 15.84,
+      "end": 16.04,
+      "probability": 0.6704345345497131
+    },
+    {
+      "text": "of",
+      "start": 16.04,
+      "end": 16.28,
+      "probability": 0.9988865256309509
+    },
+    {
+      "text": "territories",
+      "start": 16.28,
+      "end": 16.76,
+      "probability": 0.9929795861244202
+    },
+    {
+      "text": "are",
+      "start": 16.76,
+      "end": 17.04,
+      "probability": 0.9982226490974426
+    },
+    {
+      "text": "a",
+      "start": 17.04,
+      "end": 17.12,
+      "probability": 0.9920153617858887
+    },
+    {
+      "text": "different",
+      "start": 17.12,
+      "end": 17.38,
+      "probability": 0.9983391761779785
+    },
+    {
+      "text": "category.",
+      "start": 17.38,
+      "end": 17.76,
+      "probability": 0.9992707371711731
+    },
+    {
+      "text": "The",
+      "start": 18.46,
+      "end": 18.56,
+      "probability": 0.996547520160675
+    },
+    {
+      "text": "biggest",
+      "start": 18.56,
+      "end": 18.86,
+      "probability": 0.9975709319114685
+    },
+    {
+      "text": "looking",
+      "start": 18.86,
+      "end": 19.08,
+      "probability": 0.796958863735199
+    },
+    {
+      "text": "number",
+      "start": 19.08,
+      "end": 19.38,
+      "probability": 0.9966272115707397
+    },
+    {
+      "text": "on",
+      "start": 19.38,
+      "end": 19.52,
+      "probability": 0.9984215497970581
+    },
+    {
+      "text": "the",
+      "start": 19.52,
+      "end": 19.6,
+      "probability": 0.9880455136299133
+    },
+    {
+      "text": "latitude",
+      "start": 19.6,
+      "end": 19.82,
+      "probability": 0.9660318493843079
+    },
+    {
+      "text": "scale",
+      "start": 19.82,
+      "end": 20.22,
+      "probability": 0.9980204105377197
+    },
+    {
+      "text": "wins",
+      "start": 20.22,
+      "end": 20.8,
+      "probability": 0.9247708916664124
+    },
+    {
+      "text": "this",
+      "start": 20.8,
+      "end": 21.06,
+      "probability": 0.9965044260025024
+    },
+    {
+      "text": "northern",
+      "start": 21.06,
+      "end": 21.32,
+      "probability": 0.8791977763175964
+    },
+    {
+      "text": "race.",
+      "start": 21.32,
+      "end": 21.62,
+      "probability": 0.9985976815223694
+    },
+    {
+      "text": "Did",
+      "start": 22.16,
+      "end": 22.28,
+      "probability": 0.9962706565856934
+    },
+    {
+      "text": "you",
+      "start": 22.28,
+      "end": 22.44,
+      "probability": 0.9995183944702148
+    },
+    {
+      "text": "choose",
+      "start": 22.44,
+      "end": 22.72,
+      "probability": 0.9842101335525513
+    },
+    {
+      "text": "a",
+      "start": 22.72,
+      "end": 22.84,
+      "probability": 0.980474591255188
+    },
+    {
+      "text": "Scandinavian",
+      "start": 22.84,
+      "end": 23.38,
+      "probability": 0.998238205909729
+    },
+    {
+      "text": "mainland",
+      "start": 23.38,
+      "end": 23.62,
+      "probability": 0.9930464625358582
+    },
+    {
+      "text": "city?",
+      "start": 23.62,
+      "end": 23.98,
+      "probability": 0.9973083734512329
+    }
+  ],
+  "captions": [
+    {
+      "text": "North",
+      "startMs": 0.0,
+      "endMs": 260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " has",
+      "startMs": 260.0,
+      "endMs": 560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 560.0,
+      "endMs": 680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " winner.",
+      "startMs": 680.0,
+      "endMs": 1420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Oslo,",
+      "startMs": 1420.0,
+      "endMs": 2000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Helsinki",
+      "startMs": 2000.0,
+      "endMs": 2360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " or",
+      "startMs": 2360.0,
+      "endMs": 2580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Reykjavík:",
+      "startMs": 2580.0,
+      "endMs": 3540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " which",
+      "startMs": 3540.0,
+      "endMs": 3720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " national",
+      "startMs": 3720.0,
+      "endMs": 4040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital",
+      "startMs": 4040.0,
+      "endMs": 4460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 4460.0,
+      "endMs": 4660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " furthest",
+      "startMs": 4660.0,
+      "endMs": 5000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " north?",
+      "startMs": 5000.0,
+      "endMs": 5780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Snow",
+      "startMs": 5780.0,
+      "endMs": 6040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 6040.0,
+      "endMs": 6260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " not",
+      "startMs": 6260.0,
+      "endMs": 6420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 6420.0,
+      "endMs": 6520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " reliable",
+      "startMs": 6520.0,
+      "endMs": 6860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " clue.",
+      "startMs": 6860.0,
+      "endMs": 7680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Reykjavík,",
+      "startMs": 7680.0,
+      "endMs": 8200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 8200.0,
+      "endMs": 8340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Iceland.",
+      "startMs": 8340.0,
+      "endMs": 9180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " At",
+      "startMs": 9180.0,
+      "endMs": 9280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " about",
+      "startMs": 9280.0,
+      "endMs": 9440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sixty-four",
+      "startMs": 9440.0,
+      "endMs": 9920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " degrees",
+      "startMs": 9920.0,
+      "endMs": 10180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " north,",
+      "startMs": 10180.0,
+      "endMs": 10960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 10960.0,
+      "endMs": 11080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 11080.0,
+      "endMs": 11200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 11200.0,
+      "endMs": 11320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " northernmost",
+      "startMs": 11320.0,
+      "endMs": 11840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital",
+      "startMs": 11840.0,
+      "endMs": 12180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 12180.0,
+      "endMs": 12440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 12440.0,
+      "endMs": 12540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sovereign",
+      "startMs": 12540.0,
+      "endMs": 12820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " state.",
+      "startMs": 12820.0,
+      "endMs": 13780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " That",
+      "startMs": 13780.0,
+      "endMs": 13960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " last",
+      "startMs": 13960.0,
+      "endMs": 14180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " phrase",
+      "startMs": 14180.0,
+      "endMs": 14400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " matters:",
+      "startMs": 14400.0,
+      "endMs": 15300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " administrative",
+      "startMs": 15300.0,
+      "endMs": 15840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " centres",
+      "startMs": 15840.0,
+      "endMs": 16040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 16040.0,
+      "endMs": 16280.000000000002,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " territories",
+      "startMs": 16280.000000000002,
+      "endMs": 16760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " are",
+      "startMs": 16760.0,
+      "endMs": 17040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 17040.0,
+      "endMs": 17120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " different",
+      "startMs": 17120.0,
+      "endMs": 17380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " category.",
+      "startMs": 17380.0,
+      "endMs": 18460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 18460.0,
+      "endMs": 18560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " biggest-looking",
+      "startMs": 18560.0,
+      "endMs": 19080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " number",
+      "startMs": 19080.0,
+      "endMs": 19380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 19380.0,
+      "endMs": 19520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 19520.0,
+      "endMs": 19600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " latitude",
+      "startMs": 19600.0,
+      "endMs": 19820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " scale",
+      "startMs": 19820.0,
+      "endMs": 20220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " wins",
+      "startMs": 20220.0,
+      "endMs": 20800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " this",
+      "startMs": 20800.0,
+      "endMs": 21060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " northern",
+      "startMs": 21060.0,
+      "endMs": 21320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " race.",
+      "startMs": 21320.0,
+      "endMs": 22160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Did",
+      "startMs": 22160.0,
+      "endMs": 22280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 22280.0,
+      "endMs": 22440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " choose",
+      "startMs": 22440.0,
+      "endMs": 22720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 22720.0,
+      "endMs": 22840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Scandinavian",
+      "startMs": 22840.0,
+      "endMs": 23380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " mainland",
+      "startMs": 23380.0,
+      "endMs": 23620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " city?",
+      "startMs": 23620.0,
+      "endMs": 24600.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 24.6,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

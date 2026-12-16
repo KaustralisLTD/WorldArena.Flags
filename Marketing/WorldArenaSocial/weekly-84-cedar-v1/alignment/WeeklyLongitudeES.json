@@ -1,0 +1,742 @@
+{
+  "id": "WeeklyLongitudeES",
+  "source_text": "Tu intuición te engaña. ¿Qué ciudad está más al este: Nueva York o Santiago de Chile? Santiago, aunque parezca raro. Ambas están al oeste de Greenwich. Santiago está a unos setenta y un grados de longitud occidental; Nueva York, a setenta y cuatro. Santiago está más cerca del meridiano cero: por eso queda más al este. ¿Cuál elegiste?",
+  "transcript": "Tu intuición te engaña. ¿Qué ciudad está más al este? Nueva York o Santiago de Chile? Santiago, aunque parezca raro. Ambas están al oeste de Greenwich. Santiago está a unos 71 grados de longitud occidental. Nueva York a 74. Santiago está más cerca del meridiano cero. Por eso queda más al este. ¿Cuál elegiste?",
+  "word_similarity": 0.929,
+  "recognized_words": [
+    {
+      "text": "Tu",
+      "start": 0.0,
+      "end": 0.14,
+      "probability": 0.26471439003944397
+    },
+    {
+      "text": "intuición",
+      "start": 0.14,
+      "end": 0.74,
+      "probability": 0.9715818762779236
+    },
+    {
+      "text": "te",
+      "start": 0.74,
+      "end": 0.98,
+      "probability": 0.9789831638336182
+    },
+    {
+      "text": "engaña.",
+      "start": 0.98,
+      "end": 1.42,
+      "probability": 0.9333411852518717
+    },
+    {
+      "text": "¿Qué",
+      "start": 2.02,
+      "end": 2.14,
+      "probability": 0.9134944379329681
+    },
+    {
+      "text": "ciudad",
+      "start": 2.14,
+      "end": 2.46,
+      "probability": 0.9990929365158081
+    },
+    {
+      "text": "está",
+      "start": 2.46,
+      "end": 2.78,
+      "probability": 0.98870450258255
+    },
+    {
+      "text": "más",
+      "start": 2.78,
+      "end": 2.94,
+      "probability": 0.9826388359069824
+    },
+    {
+      "text": "al",
+      "start": 2.94,
+      "end": 3.08,
+      "probability": 0.9667761325836182
+    },
+    {
+      "text": "este?",
+      "start": 3.08,
+      "end": 3.3,
+      "probability": 0.8149338364601135
+    },
+    {
+      "text": "Nueva",
+      "start": 3.74,
+      "end": 4.04,
+      "probability": 0.9630259573459625
+    },
+    {
+      "text": "York",
+      "start": 4.04,
+      "end": 4.32,
+      "probability": 0.9976667165756226
+    },
+    {
+      "text": "o",
+      "start": 4.32,
+      "end": 4.72,
+      "probability": 0.6626150608062744
+    },
+    {
+      "text": "Santiago",
+      "start": 4.72,
+      "end": 5.1,
+      "probability": 0.9938856959342957
+    },
+    {
+      "text": "de",
+      "start": 5.1,
+      "end": 5.34,
+      "probability": 0.9915032386779785
+    },
+    {
+      "text": "Chile?",
+      "start": 5.34,
+      "end": 5.56,
+      "probability": 0.9948198199272156
+    },
+    {
+      "text": "Santiago,",
+      "start": 6.16,
+      "end": 6.66,
+      "probability": 0.9846738576889038
+    },
+    {
+      "text": "aunque",
+      "start": 7.16,
+      "end": 7.38,
+      "probability": 0.994988203048706
+    },
+    {
+      "text": "parezca",
+      "start": 7.38,
+      "end": 7.82,
+      "probability": 0.9838903745015463
+    },
+    {
+      "text": "raro.",
+      "start": 7.82,
+      "end": 8.12,
+      "probability": 0.9962665140628815
+    },
+    {
+      "text": "Ambas",
+      "start": 8.64,
+      "end": 8.96,
+      "probability": 0.8822292983531952
+    },
+    {
+      "text": "están",
+      "start": 8.96,
+      "end": 9.24,
+      "probability": 0.9949901700019836
+    },
+    {
+      "text": "al",
+      "start": 9.24,
+      "end": 9.42,
+      "probability": 0.9593866467475891
+    },
+    {
+      "text": "oeste",
+      "start": 9.42,
+      "end": 9.7,
+      "probability": 0.9218346178531647
+    },
+    {
+      "text": "de",
+      "start": 9.7,
+      "end": 9.86,
+      "probability": 0.9942163228988647
+    },
+    {
+      "text": "Greenwich.",
+      "start": 9.86,
+      "end": 10.24,
+      "probability": 0.9682242274284363
+    },
+    {
+      "text": "Santiago",
+      "start": 10.76,
+      "end": 11.24,
+      "probability": 0.999138355255127
+    },
+    {
+      "text": "está",
+      "start": 11.24,
+      "end": 11.56,
+      "probability": 0.9967071413993835
+    },
+    {
+      "text": "a",
+      "start": 11.56,
+      "end": 11.82,
+      "probability": 0.9925833940505981
+    },
+    {
+      "text": "unos",
+      "start": 11.82,
+      "end": 11.98,
+      "probability": 0.9975747466087341
+    },
+    {
+      "text": "71",
+      "start": 11.98,
+      "end": 12.48,
+      "probability": 0.9763368368148804
+    },
+    {
+      "text": "grados",
+      "start": 12.48,
+      "end": 13.04,
+      "probability": 0.8697870373725891
+    },
+    {
+      "text": "de",
+      "start": 13.04,
+      "end": 13.12,
+      "probability": 0.9989659786224365
+    },
+    {
+      "text": "longitud",
+      "start": 13.12,
+      "end": 13.42,
+      "probability": 0.96396803855896
+    },
+    {
+      "text": "occidental.",
+      "start": 13.42,
+      "end": 14.02,
+      "probability": 0.9737379848957062
+    },
+    {
+      "text": "Nueva",
+      "start": 14.54,
+      "end": 14.86,
+      "probability": 0.9982157945632935
+    },
+    {
+      "text": "York",
+      "start": 14.86,
+      "end": 15.16,
+      "probability": 0.9971541166305542
+    },
+    {
+      "text": "a",
+      "start": 15.16,
+      "end": 15.56,
+      "probability": 0.8701226711273193
+    },
+    {
+      "text": "74.",
+      "start": 15.56,
+      "end": 16.0,
+      "probability": 0.9969208240509033
+    },
+    {
+      "text": "Santiago",
+      "start": 16.72,
+      "end": 17.28,
+      "probability": 0.9980645775794983
+    },
+    {
+      "text": "está",
+      "start": 17.28,
+      "end": 17.54,
+      "probability": 0.9966915845870972
+    },
+    {
+      "text": "más",
+      "start": 17.54,
+      "end": 17.74,
+      "probability": 0.9985041618347168
+    },
+    {
+      "text": "cerca",
+      "start": 17.74,
+      "end": 17.98,
+      "probability": 0.998211145401001
+    },
+    {
+      "text": "del",
+      "start": 17.98,
+      "end": 18.2,
+      "probability": 0.9937729239463806
+    },
+    {
+      "text": "meridiano",
+      "start": 18.2,
+      "end": 18.62,
+      "probability": 0.860753337542216
+    },
+    {
+      "text": "cero.",
+      "start": 18.62,
+      "end": 18.94,
+      "probability": 0.8955094218254089
+    },
+    {
+      "text": "Por",
+      "start": 19.4,
+      "end": 19.6,
+      "probability": 0.9873120784759521
+    },
+    {
+      "text": "eso",
+      "start": 19.6,
+      "end": 19.82,
+      "probability": 0.9984172582626343
+    },
+    {
+      "text": "queda",
+      "start": 19.82,
+      "end": 20.32,
+      "probability": 0.5295858383178711
+    },
+    {
+      "text": "más",
+      "start": 20.32,
+      "end": 20.58,
+      "probability": 0.9983789920806885
+    },
+    {
+      "text": "al",
+      "start": 20.58,
+      "end": 20.76,
+      "probability": 0.9831218123435974
+    },
+    {
+      "text": "este.",
+      "start": 20.76,
+      "end": 20.96,
+      "probability": 0.9597075581550598
+    },
+    {
+      "text": "¿Cuál",
+      "start": 21.5,
+      "end": 21.76,
+      "probability": 0.9555777708689371
+    },
+    {
+      "text": "elegiste?",
+      "start": 21.76,
+      "end": 22.18,
+      "probability": 0.9358396530151367
+    }
+  ],
+  "captions": [
+    {
+      "text": "Tu",
+      "startMs": 0.0,
+      "endMs": 140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " intuición",
+      "startMs": 140.0,
+      "endMs": 740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " te",
+      "startMs": 740.0,
+      "endMs": 980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " engaña.",
+      "startMs": 980.0,
+      "endMs": 2020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Qué",
+      "startMs": 2020.0,
+      "endMs": 2140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ciudad",
+      "startMs": 2140.0,
+      "endMs": 2460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " está",
+      "startMs": 2460.0,
+      "endMs": 2780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " más",
+      "startMs": 2780.0,
+      "endMs": 2940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " al",
+      "startMs": 2940.0,
+      "endMs": 3080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " este:",
+      "startMs": 3080.0,
+      "endMs": 3740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Nueva",
+      "startMs": 3740.0,
+      "endMs": 4040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " York",
+      "startMs": 4040.0,
+      "endMs": 4320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " o",
+      "startMs": 4320.0,
+      "endMs": 4720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Santiago",
+      "startMs": 4720.0,
+      "endMs": 5100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 5100.0,
+      "endMs": 5340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Chile?",
+      "startMs": 5340.0,
+      "endMs": 6160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Santiago,",
+      "startMs": 6160.0,
+      "endMs": 7160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " aunque",
+      "startMs": 7160.0,
+      "endMs": 7380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " parezca",
+      "startMs": 7380.0,
+      "endMs": 7820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " raro.",
+      "startMs": 7820.0,
+      "endMs": 8640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ambas",
+      "startMs": 8640.0,
+      "endMs": 8960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " están",
+      "startMs": 8960.0,
+      "endMs": 9240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " al",
+      "startMs": 9240.0,
+      "endMs": 9420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " oeste",
+      "startMs": 9420.0,
+      "endMs": 9700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 9700.0,
+      "endMs": 9860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Greenwich.",
+      "startMs": 9860.0,
+      "endMs": 10760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Santiago",
+      "startMs": 10760.0,
+      "endMs": 11240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " está",
+      "startMs": 11240.0,
+      "endMs": 11560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 11560.0,
+      "endMs": 11820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " unos",
+      "startMs": 11820.0,
+      "endMs": 11980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " setenta",
+      "startMs": 11980.0,
+      "endMs": 12146.666666666666,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 12146.666666666666,
+      "endMs": 12313.333333333334,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " un",
+      "startMs": 12313.333333333334,
+      "endMs": 12480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " grados",
+      "startMs": 12480.0,
+      "endMs": 13040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 13040.0,
+      "endMs": 13120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " longitud",
+      "startMs": 13120.0,
+      "endMs": 13420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " occidental;",
+      "startMs": 13420.0,
+      "endMs": 14540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Nueva",
+      "startMs": 14540.0,
+      "endMs": 14860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " York,",
+      "startMs": 14860.0,
+      "endMs": 15160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 15160.0,
+      "endMs": 15560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " setenta",
+      "startMs": 15560.0,
+      "endMs": 15706.666666666668,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 15706.666666666668,
+      "endMs": 15853.333333333334,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cuatro.",
+      "startMs": 15853.333333333334,
+      "endMs": 16720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Santiago",
+      "startMs": 16720.0,
+      "endMs": 17280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " está",
+      "startMs": 17280.0,
+      "endMs": 17540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " más",
+      "startMs": 17540.0,
+      "endMs": 17740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cerca",
+      "startMs": 17740.0,
+      "endMs": 17980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " del",
+      "startMs": 17980.0,
+      "endMs": 18200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " meridiano",
+      "startMs": 18200.0,
+      "endMs": 18620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cero:",
+      "startMs": 18620.0,
+      "endMs": 19400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " por",
+      "startMs": 19400.0,
+      "endMs": 19600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " eso",
+      "startMs": 19600.0,
+      "endMs": 19820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " queda",
+      "startMs": 19820.0,
+      "endMs": 20320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " más",
+      "startMs": 20320.0,
+      "endMs": 20580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " al",
+      "startMs": 20580.0,
+      "endMs": 20760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " este.",
+      "startMs": 20760.0,
+      "endMs": 21500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Cuál",
+      "startMs": 21500.0,
+      "endMs": 21760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " elegiste?",
+      "startMs": 21760.0,
+      "endMs": 22330.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 22.35,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

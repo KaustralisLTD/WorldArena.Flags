@@ -1,0 +1,844 @@
+{
+  "id": "CedarNextCapitalsES",
+  "source_text": "Dos capitales. Un río. Estas ciudades se miran a través del Congo. ¿Están en el mismo país? No. Kinshasa y Brazzaville son capitales de países distintos. Kinshasa es la capital de la República Democrática del Congo. Brazzaville, de la República del Congo. Nombres parecidos, pero dos países frente a frente. ¿Cuál confundías? Guarda esta pareja y pon a prueba tus capitales en el enlace.",
+  "transcript": "dos capitales. Un río. Estas ciudades se miran a través del Congo. ¿Están en el mismo país? No. Kinshasa y Brazaville son capitales de países distintos. Kinshasa es la capitán de la República Democrática del Congo. Brazaville, de la República del Congo. Nombres parecidos, pero dos países frente a frente. ¿Cuál confundías? Guarda esta pareja y pon a prueba tus capitales en el enlace.",
+  "word_similarity": 0.953,
+  "recognized_words": [
+    {
+      "text": "dos",
+      "start": 0.0,
+      "end": 0.3,
+      "probability": 0.24262666702270508
+    },
+    {
+      "text": "capitales.",
+      "start": 0.3,
+      "end": 1.18,
+      "probability": 0.9667760133743286
+    },
+    {
+      "text": "Un",
+      "start": 1.54,
+      "end": 1.76,
+      "probability": 0.7361335158348083
+    },
+    {
+      "text": "río.",
+      "start": 1.76,
+      "end": 2.1,
+      "probability": 0.9680826365947723
+    },
+    {
+      "text": "Estas",
+      "start": 2.66,
+      "end": 3.0,
+      "probability": 0.9519335627555847
+    },
+    {
+      "text": "ciudades",
+      "start": 3.0,
+      "end": 3.4,
+      "probability": 0.9964056015014648
+    },
+    {
+      "text": "se",
+      "start": 3.4,
+      "end": 3.6,
+      "probability": 0.9968847632408142
+    },
+    {
+      "text": "miran",
+      "start": 3.6,
+      "end": 3.98,
+      "probability": 0.9960423707962036
+    },
+    {
+      "text": "a",
+      "start": 3.98,
+      "end": 4.16,
+      "probability": 0.992926299571991
+    },
+    {
+      "text": "través",
+      "start": 4.16,
+      "end": 4.46,
+      "probability": 0.9862834215164185
+    },
+    {
+      "text": "del",
+      "start": 4.46,
+      "end": 4.66,
+      "probability": 0.9948112964630127
+    },
+    {
+      "text": "Congo.",
+      "start": 4.66,
+      "end": 5.0,
+      "probability": 0.8975446820259094
+    },
+    {
+      "text": "¿Están",
+      "start": 5.64,
+      "end": 5.96,
+      "probability": 0.9371927181879679
+    },
+    {
+      "text": "en",
+      "start": 5.96,
+      "end": 6.1,
+      "probability": 0.9980167150497437
+    },
+    {
+      "text": "el",
+      "start": 6.1,
+      "end": 6.2,
+      "probability": 0.9990228414535522
+    },
+    {
+      "text": "mismo",
+      "start": 6.2,
+      "end": 6.44,
+      "probability": 0.9985148310661316
+    },
+    {
+      "text": "país?",
+      "start": 6.44,
+      "end": 6.74,
+      "probability": 0.9972776770591736
+    },
+    {
+      "text": "No.",
+      "start": 7.32,
+      "end": 7.56,
+      "probability": 0.928511381149292
+    },
+    {
+      "text": "Kinshasa",
+      "start": 8.2,
+      "end": 8.78,
+      "probability": 0.8581040725111961
+    },
+    {
+      "text": "y",
+      "start": 8.78,
+      "end": 9.08,
+      "probability": 0.9899174571037292
+    },
+    {
+      "text": "Brazaville",
+      "start": 9.08,
+      "end": 9.58,
+      "probability": 0.6496679931879044
+    },
+    {
+      "text": "son",
+      "start": 9.58,
+      "end": 10.1,
+      "probability": 0.8030481934547424
+    },
+    {
+      "text": "capitales",
+      "start": 10.1,
+      "end": 10.76,
+      "probability": 0.9958414733409882
+    },
+    {
+      "text": "de",
+      "start": 10.76,
+      "end": 10.88,
+      "probability": 0.9996488094329834
+    },
+    {
+      "text": "países",
+      "start": 10.88,
+      "end": 11.22,
+      "probability": 0.9983726143836975
+    },
+    {
+      "text": "distintos.",
+      "start": 11.22,
+      "end": 11.7,
+      "probability": 0.9917798638343811
+    },
+    {
+      "text": "Kinshasa",
+      "start": 12.5,
+      "end": 13.12,
+      "probability": 0.9960950762033463
+    },
+    {
+      "text": "es",
+      "start": 13.12,
+      "end": 13.4,
+      "probability": 0.9935573935508728
+    },
+    {
+      "text": "la",
+      "start": 13.4,
+      "end": 13.54,
+      "probability": 0.9913172721862793
+    },
+    {
+      "text": "capitán",
+      "start": 13.54,
+      "end": 13.96,
+      "probability": 0.8055358529090881
+    },
+    {
+      "text": "de",
+      "start": 13.96,
+      "end": 14.1,
+      "probability": 0.9990346431732178
+    },
+    {
+      "text": "la",
+      "start": 14.1,
+      "end": 14.2,
+      "probability": 0.9898613691329956
+    },
+    {
+      "text": "República",
+      "start": 14.2,
+      "end": 14.62,
+      "probability": 0.969109833240509
+    },
+    {
+      "text": "Democrática",
+      "start": 14.62,
+      "end": 15.32,
+      "probability": 0.9796450138092041
+    },
+    {
+      "text": "del",
+      "start": 15.32,
+      "end": 15.54,
+      "probability": 0.9869330525398254
+    },
+    {
+      "text": "Congo.",
+      "start": 15.54,
+      "end": 15.84,
+      "probability": 0.9918797612190247
+    },
+    {
+      "text": "Brazaville,",
+      "start": 16.4,
+      "end": 17.04,
+      "probability": 0.9838533699512482
+    },
+    {
+      "text": "de",
+      "start": 17.42,
+      "end": 17.5,
+      "probability": 0.9864327311515808
+    },
+    {
+      "text": "la",
+      "start": 17.5,
+      "end": 17.6,
+      "probability": 0.985711395740509
+    },
+    {
+      "text": "República",
+      "start": 17.6,
+      "end": 18.0,
+      "probability": 0.9740735292434692
+    },
+    {
+      "text": "del",
+      "start": 18.0,
+      "end": 18.28,
+      "probability": 0.9816741943359375
+    },
+    {
+      "text": "Congo.",
+      "start": 18.28,
+      "end": 18.62,
+      "probability": 0.9899790287017822
+    },
+    {
+      "text": "Nombres",
+      "start": 19.24,
+      "end": 19.6,
+      "probability": 0.9514150023460388
+    },
+    {
+      "text": "parecidos,",
+      "start": 19.6,
+      "end": 20.16,
+      "probability": 0.9983171820640564
+    },
+    {
+      "text": "pero",
+      "start": 20.64,
+      "end": 20.86,
+      "probability": 0.9960827827453613
+    },
+    {
+      "text": "dos",
+      "start": 20.86,
+      "end": 21.12,
+      "probability": 0.9744488000869751
+    },
+    {
+      "text": "países",
+      "start": 21.12,
+      "end": 21.58,
+      "probability": 0.9986831545829773
+    },
+    {
+      "text": "frente",
+      "start": 21.58,
+      "end": 21.88,
+      "probability": 0.9957809448242188
+    },
+    {
+      "text": "a",
+      "start": 21.88,
+      "end": 22.04,
+      "probability": 0.9902132153511047
+    },
+    {
+      "text": "frente.",
+      "start": 22.04,
+      "end": 22.3,
+      "probability": 0.9993459582328796
+    },
+    {
+      "text": "¿Cuál",
+      "start": 23.0,
+      "end": 23.22,
+      "probability": 0.9640013575553894
+    },
+    {
+      "text": "confundías?",
+      "start": 23.22,
+      "end": 23.8,
+      "probability": 0.9813965161641439
+    },
+    {
+      "text": "Guarda",
+      "start": 24.42,
+      "end": 24.88,
+      "probability": 0.9030784964561462
+    },
+    {
+      "text": "esta",
+      "start": 24.88,
+      "end": 25.06,
+      "probability": 0.9682183265686035
+    },
+    {
+      "text": "pareja",
+      "start": 25.06,
+      "end": 25.5,
+      "probability": 0.9952784776687622
+    },
+    {
+      "text": "y",
+      "start": 25.5,
+      "end": 25.94,
+      "probability": 0.9486417770385742
+    },
+    {
+      "text": "pon",
+      "start": 25.94,
+      "end": 26.14,
+      "probability": 0.28984370827674866
+    },
+    {
+      "text": "a",
+      "start": 26.14,
+      "end": 26.24,
+      "probability": 0.6495399475097656
+    },
+    {
+      "text": "prueba",
+      "start": 26.24,
+      "end": 26.5,
+      "probability": 0.9948552846908569
+    },
+    {
+      "text": "tus",
+      "start": 26.5,
+      "end": 26.68,
+      "probability": 0.9591386914253235
+    },
+    {
+      "text": "capitales",
+      "start": 26.68,
+      "end": 27.32,
+      "probability": 0.9951697885990143
+    },
+    {
+      "text": "en",
+      "start": 27.32,
+      "end": 27.42,
+      "probability": 0.9990302324295044
+    },
+    {
+      "text": "el",
+      "start": 27.42,
+      "end": 27.52,
+      "probability": 0.9975984692573547
+    },
+    {
+      "text": "enlace.",
+      "start": 27.52,
+      "end": 27.82,
+      "probability": 0.9921711385250092
+    }
+  ],
+  "captions": [
+    {
+      "text": "Dos",
+      "startMs": 0.0,
+      "endMs": 300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capitales.",
+      "startMs": 300.0,
+      "endMs": 1540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Un",
+      "startMs": 1540.0,
+      "endMs": 1760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " río.",
+      "startMs": 1760.0,
+      "endMs": 2660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Estas",
+      "startMs": 2660.0,
+      "endMs": 3000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ciudades",
+      "startMs": 3000.0,
+      "endMs": 3400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " se",
+      "startMs": 3400.0,
+      "endMs": 3600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " miran",
+      "startMs": 3600.0,
+      "endMs": 3980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 3980.0,
+      "endMs": 4160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " través",
+      "startMs": 4160.0,
+      "endMs": 4460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " del",
+      "startMs": 4460.0,
+      "endMs": 4660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Congo.",
+      "startMs": 4660.0,
+      "endMs": 5640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Están",
+      "startMs": 5640.0,
+      "endMs": 5960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 5960.0,
+      "endMs": 6100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 6100.0,
+      "endMs": 6200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " mismo",
+      "startMs": 6200.0,
+      "endMs": 6440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " país?",
+      "startMs": 6440.0,
+      "endMs": 7320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " No.",
+      "startMs": 7320.0,
+      "endMs": 8200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Kinshasa",
+      "startMs": 8200.0,
+      "endMs": 8780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 8780.0,
+      "endMs": 9080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Brazzaville",
+      "startMs": 9080.0,
+      "endMs": 9580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " son",
+      "startMs": 9580.0,
+      "endMs": 10100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capitales",
+      "startMs": 10100.0,
+      "endMs": 10760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 10760.0,
+      "endMs": 10880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " países",
+      "startMs": 10880.0,
+      "endMs": 11220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " distintos.",
+      "startMs": 11220.0,
+      "endMs": 12500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Kinshasa",
+      "startMs": 12500.0,
+      "endMs": 13120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " es",
+      "startMs": 13120.0,
+      "endMs": 13400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 13400.0,
+      "endMs": 13540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital",
+      "startMs": 13540.0,
+      "endMs": 13960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 13960.0,
+      "endMs": 14100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 14100.0,
+      "endMs": 14200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " República",
+      "startMs": 14200.0,
+      "endMs": 14620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Democrática",
+      "startMs": 14620.0,
+      "endMs": 15320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " del",
+      "startMs": 15320.0,
+      "endMs": 15540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Congo.",
+      "startMs": 15540.0,
+      "endMs": 16400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Brazzaville,",
+      "startMs": 16400.0,
+      "endMs": 17420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 17420.0,
+      "endMs": 17500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 17500.0,
+      "endMs": 17600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " República",
+      "startMs": 17600.0,
+      "endMs": 18000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " del",
+      "startMs": 18000.0,
+      "endMs": 18280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Congo.",
+      "startMs": 18280.0,
+      "endMs": 19240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Nombres",
+      "startMs": 19240.0,
+      "endMs": 19600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " parecidos,",
+      "startMs": 19600.0,
+      "endMs": 20640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pero",
+      "startMs": 20640.0,
+      "endMs": 20860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " dos",
+      "startMs": 20860.0,
+      "endMs": 21120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " países",
+      "startMs": 21120.0,
+      "endMs": 21580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " frente",
+      "startMs": 21580.0,
+      "endMs": 21880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 21880.0,
+      "endMs": 22040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " frente.",
+      "startMs": 22040.0,
+      "endMs": 23000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Cuál",
+      "startMs": 23000.0,
+      "endMs": 23220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " confundías?",
+      "startMs": 23220.0,
+      "endMs": 24420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Guarda",
+      "startMs": 24420.0,
+      "endMs": 24880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " esta",
+      "startMs": 24880.0,
+      "endMs": 25060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pareja",
+      "startMs": 25060.0,
+      "endMs": 25500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 25500.0,
+      "endMs": 25940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pon",
+      "startMs": 25940.0,
+      "endMs": 26140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 26140.0,
+      "endMs": 26240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " prueba",
+      "startMs": 26240.0,
+      "endMs": 26500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tus",
+      "startMs": 26500.0,
+      "endMs": 26680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capitales",
+      "startMs": 26680.0,
+      "endMs": 27320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 27320.0,
+      "endMs": 27420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 27420.0,
+      "endMs": 27520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " enlace.",
+      "startMs": 27520.0,
+      "endMs": 27970.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 28.05,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

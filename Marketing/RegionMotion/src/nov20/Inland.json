@@ -1,0 +1,56 @@
+{
+  "en": {
+    "pick": "CHOOSE ONE",
+    "answer": "THE ANSWER",
+    "cta": "Play more — links on the channel",
+    "pair": {
+      "title": "Landlocked.\nTwice over.",
+      "hint": "Which country has only landlocked neighbours?",
+      "choices": [
+        "Uzbekistan",
+        "Mongolia",
+        "Paraguay"
+      ],
+      "correct": 0,
+      "answer": "A · UZBEKISTAN",
+      "explain": "Uzbekistan has no ocean coastline.\nNeither do any of its neighbours.",
+      "label": "TWO BORDERS"
+    }
+  },
+  "ru": {
+    "pick": "ВЫБЕРИ ОТВЕТ",
+    "answer": "ПРАВИЛЬНЫЙ ОТВЕТ",
+    "cta": "Играть дальше — ссылки на канале",
+    "pair": {
+      "title": "Без моря.\nИ соседи тоже.",
+      "hint": "Какая страна дважды без выхода к морю?",
+      "choices": [
+        "Узбекистан",
+        "Монголия",
+        "Парагвай"
+      ],
+      "correct": 0,
+      "answer": "А · УЗБЕКИСТАН",
+      "explain": "Узбекистан не имеет выхода к океану.\nУ всех его соседей его тоже нет.",
+      "label": "ДВЕ ГРАНИЦЫ"
+    }
+  },
+  "uk": {
+    "pick": "ОБЕРИ ВІДПОВІДЬ",
+    "answer": "ПРАВИЛЬНА ВІДПОВІДЬ",
+    "cta": "Грати далі — посилання на каналі",
+    "pair": {
+      "title": "Без моря.\nІ сусіди теж.",
+      "hint": "Яка країна двічі без виходу до моря?",
+      "choices": [
+        "Узбекистан",
+        "Монголія",
+        "Парагвай"
+      ],
+      "correct": 0,
+      "answer": "А · УЗБЕКИСТАН",
+      "explain": "Узбекистан не має виходу до океану.\nУ всіх його сусідів його теж немає.",
+      "label": "ДВА КОРДОНИ"
+    }
+  }
+}

@@ -87,3 +87,6 @@ Server/*diagnostics.txt
 worldarena/deployment/*.tar.gz
 web/public/sw.js
 web/public/workbox-*.js
+
+# Local website checks containing live player details
+/scrollcraft/builds/*/live-player-profile.png

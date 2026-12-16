@@ -1,0 +1,647 @@
+{
+  "id": "WeeklyElementsRU",
+  "source_text": "Лёд и огонь. Флаг. Какая страна связала синий, белый и красный со своей природой? Исландия. Красный крест расположен внутри белого. Автор флага связывал цвета с синевой гор, льдом и огнём. Знакомая палитра получила местный смысл на острове ледников и вулканов. Рисунок помогает прочитать историю. Угадал до ответа?",
+  "transcript": "Лёд и огонь. Флаг. Какая страна связала синий, белый и красный со своей природой? Исландия. Красный крест расположен внутри белого. Автор флага связывал цвета с синевой гор, льдом и огнём. Знакомая палитра получила местный смысл на острове ледников и вулканов. Рисунок помогает прочитать историю. Угадал до ответа. Редактор субтитров Н .Закомолдина",
+  "word_similarity": 0.959,
+  "recognized_words": [
+    {
+      "text": "Лёд",
+      "start": 0.0,
+      "end": 0.48,
+      "probability": 0.6878639757633209
+    },
+    {
+      "text": "и",
+      "start": 0.48,
+      "end": 0.66,
+      "probability": 0.9557858109474182
+    },
+    {
+      "text": "огонь.",
+      "start": 0.66,
+      "end": 1.12,
+      "probability": 0.8682216703891754
+    },
+    {
+      "text": "Флаг.",
+      "start": 1.54,
+      "end": 1.9,
+      "probability": 0.9623980522155762
+    },
+    {
+      "text": "Какая",
+      "start": 2.4,
+      "end": 2.84,
+      "probability": 0.9765080511569977
+    },
+    {
+      "text": "страна",
+      "start": 2.84,
+      "end": 3.32,
+      "probability": 0.9947469532489777
+    },
+    {
+      "text": "связала",
+      "start": 3.32,
+      "end": 3.76,
+      "probability": 0.9725936353206635
+    },
+    {
+      "text": "синий,",
+      "start": 3.76,
+      "end": 4.18,
+      "probability": 0.7310375869274139
+    },
+    {
+      "text": "белый",
+      "start": 4.22,
+      "end": 4.56,
+      "probability": 0.9888821244239807
+    },
+    {
+      "text": "и",
+      "start": 4.56,
+      "end": 4.68,
+      "probability": 0.9469509720802307
+    },
+    {
+      "text": "красный",
+      "start": 4.68,
+      "end": 5.08,
+      "probability": 0.9971318542957306
+    },
+    {
+      "text": "со",
+      "start": 5.08,
+      "end": 5.46,
+      "probability": 0.9081902503967285
+    },
+    {
+      "text": "своей",
+      "start": 5.46,
+      "end": 5.8,
+      "probability": 0.9977265000343323
+    },
+    {
+      "text": "природой?",
+      "start": 5.8,
+      "end": 6.36,
+      "probability": 0.9682523806889852
+    },
+    {
+      "text": "Исландия.",
+      "start": 6.82,
+      "end": 7.5,
+      "probability": 0.9331818670034409
+    },
+    {
+      "text": "Красный",
+      "start": 8.04,
+      "end": 8.54,
+      "probability": 0.9884949922561646
+    },
+    {
+      "text": "крест",
+      "start": 8.54,
+      "end": 8.9,
+      "probability": 0.9693267643451691
+    },
+    {
+      "text": "расположен",
+      "start": 8.9,
+      "end": 9.72,
+      "probability": 0.9690995613733927
+    },
+    {
+      "text": "внутри",
+      "start": 9.72,
+      "end": 9.96,
+      "probability": 0.9949536919593811
+    },
+    {
+      "text": "белого.",
+      "start": 9.96,
+      "end": 10.54,
+      "probability": 0.9416621029376984
+    },
+    {
+      "text": "Автор",
+      "start": 11.12,
+      "end": 11.6,
+      "probability": 0.9669165015220642
+    },
+    {
+      "text": "флага",
+      "start": 11.6,
+      "end": 12.06,
+      "probability": 0.9826586445172628
+    },
+    {
+      "text": "связывал",
+      "start": 12.06,
+      "end": 12.78,
+      "probability": 0.9941911896069845
+    },
+    {
+      "text": "цвета",
+      "start": 12.78,
+      "end": 13.28,
+      "probability": 0.998778223991394
+    },
+    {
+      "text": "с",
+      "start": 13.28,
+      "end": 13.56,
+      "probability": 0.9680169224739075
+    },
+    {
+      "text": "синевой",
+      "start": 13.56,
+      "end": 13.94,
+      "probability": 0.8034163117408752
+    },
+    {
+      "text": "гор,",
+      "start": 13.94,
+      "end": 14.26,
+      "probability": 0.9810246229171753
+    },
+    {
+      "text": "льдом",
+      "start": 14.72,
+      "end": 15.08,
+      "probability": 0.9961743801832199
+    },
+    {
+      "text": "и",
+      "start": 15.08,
+      "end": 15.46,
+      "probability": 0.9280405640602112
+    },
+    {
+      "text": "огнём.",
+      "start": 15.46,
+      "end": 15.84,
+      "probability": 0.8690890471140543
+    },
+    {
+      "text": "Знакомая",
+      "start": 16.52,
+      "end": 17.16,
+      "probability": 0.9890172878901163
+    },
+    {
+      "text": "палитра",
+      "start": 17.16,
+      "end": 17.6,
+      "probability": 0.948151687781016
+    },
+    {
+      "text": "получила",
+      "start": 17.6,
+      "end": 18.28,
+      "probability": 0.9873513579368591
+    },
+    {
+      "text": "местный",
+      "start": 18.28,
+      "end": 18.68,
+      "probability": 0.9937290847301483
+    },
+    {
+      "text": "смысл",
+      "start": 18.68,
+      "end": 19.06,
+      "probability": 0.9964827497800192
+    },
+    {
+      "text": "на",
+      "start": 19.06,
+      "end": 19.24,
+      "probability": 0.9982243180274963
+    },
+    {
+      "text": "острове",
+      "start": 19.24,
+      "end": 19.74,
+      "probability": 0.9879690607388815
+    },
+    {
+      "text": "ледников",
+      "start": 19.74,
+      "end": 20.14,
+      "probability": 0.7577046155929565
+    },
+    {
+      "text": "и",
+      "start": 20.14,
+      "end": 20.52,
+      "probability": 0.9924605488777161
+    },
+    {
+      "text": "вулканов.",
+      "start": 20.52,
+      "end": 21.0,
+      "probability": 0.9869650602340698
+    },
+    {
+      "text": "Рисунок",
+      "start": 21.66,
+      "end": 22.2,
+      "probability": 0.9717617928981781
+    },
+    {
+      "text": "помогает",
+      "start": 22.2,
+      "end": 22.7,
+      "probability": 0.9978941679000854
+    },
+    {
+      "text": "прочитать",
+      "start": 22.7,
+      "end": 23.22,
+      "probability": 0.9939418832461039
+    },
+    {
+      "text": "историю.",
+      "start": 23.22,
+      "end": 23.72,
+      "probability": 0.999387800693512
+    },
+    {
+      "text": "Угадал",
+      "start": 24.26,
+      "end": 24.76,
+      "probability": 0.9938561767339706
+    },
+    {
+      "text": "до",
+      "start": 24.76,
+      "end": 24.88,
+      "probability": 0.9289848804473877
+    },
+    {
+      "text": "ответа.",
+      "start": 24.88,
+      "end": 25.28,
+      "probability": 0.9949592351913452
+    },
+    {
+      "text": "Редактор",
+      "start": 25.28,
+      "end": 25.4,
+      "probability": 0.5971603321377188
+    },
+    {
+      "text": "субтитров",
+      "start": 25.4,
+      "end": 25.42,
+      "probability": 0.9967391490936279
+    },
+    {
+      "text": "Н",
+      "start": 25.42,
+      "end": 25.42,
+      "probability": 0.19018970429897308
+    },
+    {
+      "text": ".Закомолдина",
+      "start": 25.42,
+      "end": 25.42,
+      "probability": 0.8856344989367894
+    }
+  ],
+  "captions": [
+    {
+      "text": "Лёд",
+      "startMs": 0.0,
+      "endMs": 480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 480.0,
+      "endMs": 660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " огонь.",
+      "startMs": 660.0,
+      "endMs": 1540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Флаг.",
+      "startMs": 1540.0,
+      "endMs": 2400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Какая",
+      "startMs": 2400.0,
+      "endMs": 2840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " страна",
+      "startMs": 2840.0,
+      "endMs": 3320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " связала",
+      "startMs": 3320.0,
+      "endMs": 3760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " синий,",
+      "startMs": 3760.0,
+      "endMs": 4220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " белый",
+      "startMs": 4220.0,
+      "endMs": 4560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 4560.0,
+      "endMs": 4680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " красный",
+      "startMs": 4680.0,
+      "endMs": 5080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " со",
+      "startMs": 5080.0,
+      "endMs": 5460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " своей",
+      "startMs": 5460.0,
+      "endMs": 5800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " природой?",
+      "startMs": 5800.0,
+      "endMs": 6820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Исландия.",
+      "startMs": 6820.0,
+      "endMs": 8039.999999999999,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Красный",
+      "startMs": 8039.999999999999,
+      "endMs": 8540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " крест",
+      "startMs": 8540.0,
+      "endMs": 8900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " расположен",
+      "startMs": 8900.0,
+      "endMs": 9720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " внутри",
+      "startMs": 9720.0,
+      "endMs": 9960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " белого.",
+      "startMs": 9960.0,
+      "endMs": 11120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Автор",
+      "startMs": 11120.0,
+      "endMs": 11600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " флага",
+      "startMs": 11600.0,
+      "endMs": 12060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " связывал",
+      "startMs": 12060.0,
+      "endMs": 12780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " цвета",
+      "startMs": 12780.0,
+      "endMs": 13280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " с",
+      "startMs": 13280.0,
+      "endMs": 13560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " синевой",
+      "startMs": 13560.0,
+      "endMs": 13940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " гор,",
+      "startMs": 13940.0,
+      "endMs": 14720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " льдом",
+      "startMs": 14720.0,
+      "endMs": 15080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 15080.0,
+      "endMs": 15460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " огнём.",
+      "startMs": 15460.0,
+      "endMs": 16520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Знакомая",
+      "startMs": 16520.0,
+      "endMs": 17160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " палитра",
+      "startMs": 17160.0,
+      "endMs": 17600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " получила",
+      "startMs": 17600.0,
+      "endMs": 18280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " местный",
+      "startMs": 18280.0,
+      "endMs": 18680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " смысл",
+      "startMs": 18680.0,
+      "endMs": 19060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 19060.0,
+      "endMs": 19240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " острове",
+      "startMs": 19240.0,
+      "endMs": 19740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ледников",
+      "startMs": 19740.0,
+      "endMs": 20140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 20140.0,
+      "endMs": 20520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вулканов.",
+      "startMs": 20520.0,
+      "endMs": 21660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Рисунок",
+      "startMs": 21660.0,
+      "endMs": 22200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " помогает",
+      "startMs": 22200.0,
+      "endMs": 22700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " прочитать",
+      "startMs": 22700.0,
+      "endMs": 23220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " историю.",
+      "startMs": 23220.0,
+      "endMs": 24260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Угадал",
+      "startMs": 24260.0,
+      "endMs": 24760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " до",
+      "startMs": 24760.0,
+      "endMs": 24880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ответа?",
+      "startMs": 24880.0,
+      "endMs": 25450.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 25.45,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

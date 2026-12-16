@@ -1,0 +1,788 @@
+{
+  "id": "DecemberLisbonWestEN",
+  "source_text": "London loses west. Which capital is further west: London or Lisbon? Ignore how far north each one looks. Lisbon. Lisbon sits around nine degrees west, while London is close to the prime meridian. North and south use latitude; east and west use longitude. Mixing those two directions is what makes this comparison feel harder than it is. Who would pick London instantly?",
+  "transcript": "London loses west. Which capital is further west? London or Lisbon? Ignore how far north each one looks. Lisbon. Lisbon sits around 9 degrees west, while London is close to the prime meridian. North and south use latitude, east and west use longitude. Mixing those two directions is what makes this comparison feel harder than it is.",
+  "word_similarity": 0.941,
+  "recognized_words": [
+    {
+      "text": "London",
+      "start": 0.0,
+      "end": 0.3,
+      "probability": 0.813092827796936
+    },
+    {
+      "text": "loses",
+      "start": 0.3,
+      "end": 0.62,
+      "probability": 0.9226059317588806
+    },
+    {
+      "text": "west.",
+      "start": 0.62,
+      "end": 0.98,
+      "probability": 0.8228893280029297
+    },
+    {
+      "text": "Which",
+      "start": 1.82,
+      "end": 1.98,
+      "probability": 0.9513925313949585
+    },
+    {
+      "text": "capital",
+      "start": 1.98,
+      "end": 2.36,
+      "probability": 0.9161142110824585
+    },
+    {
+      "text": "is",
+      "start": 2.36,
+      "end": 2.58,
+      "probability": 0.9980595707893372
+    },
+    {
+      "text": "further",
+      "start": 2.58,
+      "end": 2.8,
+      "probability": 0.9873914122581482
+    },
+    {
+      "text": "west?",
+      "start": 2.8,
+      "end": 3.1,
+      "probability": 0.9907853603363037
+    },
+    {
+      "text": "London",
+      "start": 3.58,
+      "end": 3.88,
+      "probability": 0.9882946014404297
+    },
+    {
+      "text": "or",
+      "start": 3.88,
+      "end": 4.3,
+      "probability": 0.9158828854560852
+    },
+    {
+      "text": "Lisbon?",
+      "start": 4.3,
+      "end": 4.66,
+      "probability": 0.9878218472003937
+    },
+    {
+      "text": "Ignore",
+      "start": 5.4,
+      "end": 5.68,
+      "probability": 0.9839518368244171
+    },
+    {
+      "text": "how",
+      "start": 5.68,
+      "end": 5.84,
+      "probability": 0.9965426325798035
+    },
+    {
+      "text": "far",
+      "start": 5.84,
+      "end": 6.02,
+      "probability": 0.9983189702033997
+    },
+    {
+      "text": "north",
+      "start": 6.02,
+      "end": 6.32,
+      "probability": 0.9393454790115356
+    },
+    {
+      "text": "each",
+      "start": 6.32,
+      "end": 6.48,
+      "probability": 0.9993796348571777
+    },
+    {
+      "text": "one",
+      "start": 6.48,
+      "end": 6.64,
+      "probability": 0.9979438185691833
+    },
+    {
+      "text": "looks.",
+      "start": 6.64,
+      "end": 6.88,
+      "probability": 0.9975495934486389
+    },
+    {
+      "text": "Lisbon.",
+      "start": 7.48,
+      "end": 7.84,
+      "probability": 0.9955524504184723
+    },
+    {
+      "text": "Lisbon",
+      "start": 8.34,
+      "end": 8.82,
+      "probability": 0.9983810484409332
+    },
+    {
+      "text": "sits",
+      "start": 8.82,
+      "end": 8.98,
+      "probability": 0.9961802959442139
+    },
+    {
+      "text": "around",
+      "start": 8.98,
+      "end": 9.26,
+      "probability": 0.9950724244117737
+    },
+    {
+      "text": "9",
+      "start": 9.26,
+      "end": 9.56,
+      "probability": 0.8988860845565796
+    },
+    {
+      "text": "degrees",
+      "start": 9.56,
+      "end": 9.76,
+      "probability": 0.5753185153007507
+    },
+    {
+      "text": "west,",
+      "start": 9.76,
+      "end": 10.18,
+      "probability": 0.9805359840393066
+    },
+    {
+      "text": "while",
+      "start": 10.54,
+      "end": 10.72,
+      "probability": 0.9963424801826477
+    },
+    {
+      "text": "London",
+      "start": 10.72,
+      "end": 11.02,
+      "probability": 0.9961042404174805
+    },
+    {
+      "text": "is",
+      "start": 11.02,
+      "end": 11.2,
+      "probability": 0.9980785846710205
+    },
+    {
+      "text": "close",
+      "start": 11.2,
+      "end": 11.4,
+      "probability": 0.9939106702804565
+    },
+    {
+      "text": "to",
+      "start": 11.4,
+      "end": 11.58,
+      "probability": 0.9993521571159363
+    },
+    {
+      "text": "the",
+      "start": 11.58,
+      "end": 11.66,
+      "probability": 0.9976620674133301
+    },
+    {
+      "text": "prime",
+      "start": 11.66,
+      "end": 11.86,
+      "probability": 0.4313170611858368
+    },
+    {
+      "text": "meridian.",
+      "start": 11.86,
+      "end": 12.22,
+      "probability": 0.9471668004989624
+    },
+    {
+      "text": "North",
+      "start": 12.8,
+      "end": 13.04,
+      "probability": 0.9601346254348755
+    },
+    {
+      "text": "and",
+      "start": 13.04,
+      "end": 13.2,
+      "probability": 0.9952446818351746
+    },
+    {
+      "text": "south",
+      "start": 13.2,
+      "end": 13.46,
+      "probability": 0.9288033246994019
+    },
+    {
+      "text": "use",
+      "start": 13.46,
+      "end": 13.66,
+      "probability": 0.9887231588363647
+    },
+    {
+      "text": "latitude,",
+      "start": 13.66,
+      "end": 13.96,
+      "probability": 0.9920699000358582
+    },
+    {
+      "text": "east",
+      "start": 14.62,
+      "end": 14.78,
+      "probability": 0.9646914005279541
+    },
+    {
+      "text": "and",
+      "start": 14.78,
+      "end": 14.94,
+      "probability": 0.9972589015960693
+    },
+    {
+      "text": "west",
+      "start": 14.94,
+      "end": 15.18,
+      "probability": 0.9973650574684143
+    },
+    {
+      "text": "use",
+      "start": 15.18,
+      "end": 15.4,
+      "probability": 0.9830570816993713
+    },
+    {
+      "text": "longitude.",
+      "start": 15.4,
+      "end": 15.88,
+      "probability": 0.9923641979694366
+    },
+    {
+      "text": "Mixing",
+      "start": 16.58,
+      "end": 16.92,
+      "probability": 0.9935044646263123
+    },
+    {
+      "text": "those",
+      "start": 16.92,
+      "end": 17.06,
+      "probability": 0.993128776550293
+    },
+    {
+      "text": "two",
+      "start": 17.06,
+      "end": 17.2,
+      "probability": 0.9822340607643127
+    },
+    {
+      "text": "directions",
+      "start": 17.2,
+      "end": 17.56,
+      "probability": 0.9942856431007385
+    },
+    {
+      "text": "is",
+      "start": 17.56,
+      "end": 17.76,
+      "probability": 0.9974937438964844
+    },
+    {
+      "text": "what",
+      "start": 17.76,
+      "end": 17.9,
+      "probability": 0.9992420673370361
+    },
+    {
+      "text": "makes",
+      "start": 17.9,
+      "end": 18.12,
+      "probability": 0.9972553849220276
+    },
+    {
+      "text": "this",
+      "start": 18.12,
+      "end": 18.26,
+      "probability": 0.9971634745597839
+    },
+    {
+      "text": "comparison",
+      "start": 18.26,
+      "end": 18.68,
+      "probability": 0.9987943172454834
+    },
+    {
+      "text": "feel",
+      "start": 18.68,
+      "end": 18.96,
+      "probability": 0.9967697858810425
+    },
+    {
+      "text": "harder",
+      "start": 18.96,
+      "end": 19.24,
+      "probability": 0.9932467937469482
+    },
+    {
+      "text": "than",
+      "start": 19.24,
+      "end": 19.44,
+      "probability": 0.995762050151825
+    },
+    {
+      "text": "it",
+      "start": 19.44,
+      "end": 19.54,
+      "probability": 0.998581051826477
+    },
+    {
+      "text": "is.",
+      "start": 19.54,
+      "end": 19.74,
+      "probability": 0.9987146854400635
+    }
+  ],
+  "captions": [
+    {
+      "text": "London",
+      "startMs": 0.0,
+      "endMs": 300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " loses",
+      "startMs": 300.0,
+      "endMs": 620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " west.",
+      "startMs": 620.0,
+      "endMs": 1820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Which",
+      "startMs": 1820.0,
+      "endMs": 1980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital",
+      "startMs": 1980.0,
+      "endMs": 2360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 2360.0,
+      "endMs": 2580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " further",
+      "startMs": 2580.0,
+      "endMs": 2800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " west:",
+      "startMs": 2800.0,
+      "endMs": 3580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " London",
+      "startMs": 3580.0,
+      "endMs": 3880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " or",
+      "startMs": 3880.0,
+      "endMs": 4300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Lisbon?",
+      "startMs": 4300.0,
+      "endMs": 5400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ignore",
+      "startMs": 5400.0,
+      "endMs": 5680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " how",
+      "startMs": 5680.0,
+      "endMs": 5840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " far",
+      "startMs": 5840.0,
+      "endMs": 6020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " north",
+      "startMs": 6020.0,
+      "endMs": 6320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " each",
+      "startMs": 6320.0,
+      "endMs": 6480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " one",
+      "startMs": 6480.0,
+      "endMs": 6640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " looks.",
+      "startMs": 6640.0,
+      "endMs": 7480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Lisbon.",
+      "startMs": 7480.0,
+      "endMs": 8340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Lisbon",
+      "startMs": 8340.0,
+      "endMs": 8820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sits",
+      "startMs": 8820.0,
+      "endMs": 8980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " around",
+      "startMs": 8980.0,
+      "endMs": 9260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " nine",
+      "startMs": 9260.0,
+      "endMs": 9560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " degrees",
+      "startMs": 9560.0,
+      "endMs": 9760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " west,",
+      "startMs": 9760.0,
+      "endMs": 10540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " while",
+      "startMs": 10540.0,
+      "endMs": 10720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " London",
+      "startMs": 10720.0,
+      "endMs": 11020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 11020.0,
+      "endMs": 11200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " close",
+      "startMs": 11200.0,
+      "endMs": 11400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 11400.0,
+      "endMs": 11580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 11580.0,
+      "endMs": 11660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " prime",
+      "startMs": 11660.0,
+      "endMs": 11860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " meridian.",
+      "startMs": 11860.0,
+      "endMs": 12800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " North",
+      "startMs": 12800.0,
+      "endMs": 13040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 13040.0,
+      "endMs": 13200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " south",
+      "startMs": 13200.0,
+      "endMs": 13460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " use",
+      "startMs": 13460.0,
+      "endMs": 13660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " latitude;",
+      "startMs": 13660.0,
+      "endMs": 14620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " east",
+      "startMs": 14620.0,
+      "endMs": 14780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 14780.0,
+      "endMs": 14940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " west",
+      "startMs": 14940.0,
+      "endMs": 15180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " use",
+      "startMs": 15180.0,
+      "endMs": 15400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " longitude.",
+      "startMs": 15400.0,
+      "endMs": 16580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Mixing",
+      "startMs": 16580.0,
+      "endMs": 16920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " those",
+      "startMs": 16920.0,
+      "endMs": 17060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " two",
+      "startMs": 17060.0,
+      "endMs": 17200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " directions",
+      "startMs": 17200.0,
+      "endMs": 17560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 17560.0,
+      "endMs": 17760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " what",
+      "startMs": 17760.0,
+      "endMs": 17900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " makes",
+      "startMs": 17900.0,
+      "endMs": 18120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " this",
+      "startMs": 18120.0,
+      "endMs": 18260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " comparison",
+      "startMs": 18260.0,
+      "endMs": 18680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " feel",
+      "startMs": 18680.0,
+      "endMs": 18960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " harder",
+      "startMs": 18960.0,
+      "endMs": 19240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " than",
+      "startMs": 19240.0,
+      "endMs": 19440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 19440.0,
+      "endMs": 19540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is.",
+      "startMs": 19540.0,
+      "endMs": 19666.666666666664,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Who",
+      "startMs": 19666.666666666664,
+      "endMs": 19793.333333333332,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " would",
+      "startMs": 19793.333333333332,
+      "endMs": 19920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pick",
+      "startMs": 19920.0,
+      "endMs": 20046.666666666668,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " London",
+      "startMs": 20046.666666666668,
+      "endMs": 20173.333333333332,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " instantly?",
+      "startMs": 20173.333333333332,
+      "endMs": 19889.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 20.3,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

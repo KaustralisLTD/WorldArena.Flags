@@ -1,0 +1,577 @@
+{
+  "id": "CedarNextScaleUK",
+  "source_text": "Карта обманює очі. Африка й Гренландія здаються однаковими. Вони рівні? Ні. Африка приблизно в чотирнадцять разів більша. Карта Меркатора розтягує території біля полюсів. Тому північна Гренландія здається величезною. Розмір на карті не дорівнює справжній площі. Твоя перша відповідь змінилася? Покажи це знавцю географії.",
+  "transcript": "Карта обманює очі, африка і Гренландія здаються однаковими. Вони рівні? Ні. Африка приблизно в 14 разів більша. Карта меркатора розтягує території біля полюсів. Тому північна Гренландія здається величезною. Розмір на карті не дорівнює справжній площі. Твоя перша відковість змінилася? Покажи це з навцю географії.",
+  "word_similarity": 0.897,
+  "recognized_words": [
+    {
+      "text": "Карта",
+      "start": 0.0,
+      "end": 0.46,
+      "probability": 0.8669922351837158
+    },
+    {
+      "text": "обманює",
+      "start": 0.46,
+      "end": 1.44,
+      "probability": 0.9845735728740692
+    },
+    {
+      "text": "очі,",
+      "start": 1.44,
+      "end": 2.0,
+      "probability": 0.979156881570816
+    },
+    {
+      "text": "африка",
+      "start": 2.5,
+      "end": 3.0,
+      "probability": 0.800734668970108
+    },
+    {
+      "text": "і",
+      "start": 3.0,
+      "end": 3.1,
+      "probability": 0.8260200619697571
+    },
+    {
+      "text": "Гренландія",
+      "start": 3.1,
+      "end": 3.74,
+      "probability": 0.916223657131195
+    },
+    {
+      "text": "здаються",
+      "start": 3.74,
+      "end": 4.54,
+      "probability": 0.9155545979738235
+    },
+    {
+      "text": "однаковими.",
+      "start": 4.54,
+      "end": 5.22,
+      "probability": 0.9831806570291519
+    },
+    {
+      "text": "Вони",
+      "start": 5.74,
+      "end": 6.08,
+      "probability": 0.9925826787948608
+    },
+    {
+      "text": "рівні?",
+      "start": 6.08,
+      "end": 6.46,
+      "probability": 0.9918548067410787
+    },
+    {
+      "text": "Ні.",
+      "start": 7.06,
+      "end": 7.4,
+      "probability": 0.8982197642326355
+    },
+    {
+      "text": "Африка",
+      "start": 8.06,
+      "end": 8.6,
+      "probability": 0.9854991137981415
+    },
+    {
+      "text": "приблизно",
+      "start": 8.6,
+      "end": 9.26,
+      "probability": 0.9889816840489706
+    },
+    {
+      "text": "в",
+      "start": 9.26,
+      "end": 9.32,
+      "probability": 0.9718230962753296
+    },
+    {
+      "text": "14",
+      "start": 9.32,
+      "end": 9.98,
+      "probability": 0.9244049787521362
+    },
+    {
+      "text": "разів",
+      "start": 9.98,
+      "end": 10.44,
+      "probability": 0.9864611923694611
+    },
+    {
+      "text": "більша.",
+      "start": 10.44,
+      "end": 10.88,
+      "probability": 0.8915786445140839
+    },
+    {
+      "text": "Карта",
+      "start": 11.56,
+      "end": 12.0,
+      "probability": 0.9890803098678589
+    },
+    {
+      "text": "меркатора",
+      "start": 12.0,
+      "end": 12.62,
+      "probability": 0.8597330649693807
+    },
+    {
+      "text": "розтягує",
+      "start": 12.62,
+      "end": 13.54,
+      "probability": 0.950268492102623
+    },
+    {
+      "text": "території",
+      "start": 13.54,
+      "end": 14.12,
+      "probability": 0.9927320927381516
+    },
+    {
+      "text": "біля",
+      "start": 14.12,
+      "end": 14.36,
+      "probability": 0.9786131183306376
+    },
+    {
+      "text": "полюсів.",
+      "start": 14.36,
+      "end": 14.88,
+      "probability": 0.8840914964675903
+    },
+    {
+      "text": "Тому",
+      "start": 15.58,
+      "end": 15.94,
+      "probability": 0.9879665970802307
+    },
+    {
+      "text": "північна",
+      "start": 15.94,
+      "end": 16.78,
+      "probability": 0.8754399061203003
+    },
+    {
+      "text": "Гренландія",
+      "start": 16.78,
+      "end": 17.48,
+      "probability": 0.9871945738792419
+    },
+    {
+      "text": "здається",
+      "start": 17.48,
+      "end": 18.28,
+      "probability": 0.9641573876142502
+    },
+    {
+      "text": "величезною.",
+      "start": 18.28,
+      "end": 19.12,
+      "probability": 0.9681067705154419
+    },
+    {
+      "text": "Розмір",
+      "start": 19.76,
+      "end": 20.24,
+      "probability": 0.8423319905996323
+    },
+    {
+      "text": "на",
+      "start": 20.24,
+      "end": 20.4,
+      "probability": 0.8479207754135132
+    },
+    {
+      "text": "карті",
+      "start": 20.4,
+      "end": 20.86,
+      "probability": 0.9254555106163025
+    },
+    {
+      "text": "не",
+      "start": 20.86,
+      "end": 21.28,
+      "probability": 0.8998839259147644
+    },
+    {
+      "text": "дорівнює",
+      "start": 21.28,
+      "end": 21.82,
+      "probability": 0.8218678534030914
+    },
+    {
+      "text": "справжній",
+      "start": 21.82,
+      "end": 22.38,
+      "probability": 0.9327641576528549
+    },
+    {
+      "text": "площі.",
+      "start": 22.38,
+      "end": 22.82,
+      "probability": 0.9797569215297699
+    },
+    {
+      "text": "Твоя",
+      "start": 23.52,
+      "end": 23.84,
+      "probability": 0.9933311740557352
+    },
+    {
+      "text": "перша",
+      "start": 23.84,
+      "end": 24.26,
+      "probability": 0.987403005361557
+    },
+    {
+      "text": "відковість",
+      "start": 24.26,
+      "end": 24.72,
+      "probability": 0.7023422345519066
+    },
+    {
+      "text": "змінилася?",
+      "start": 24.72,
+      "end": 25.32,
+      "probability": 0.9010001420974731
+    },
+    {
+      "text": "Покажи",
+      "start": 26.04,
+      "end": 26.48,
+      "probability": 0.7758937974770864
+    },
+    {
+      "text": "це",
+      "start": 26.48,
+      "end": 26.82,
+      "probability": 0.9798974394798279
+    },
+    {
+      "text": "з",
+      "start": 26.82,
+      "end": 27.22,
+      "probability": 0.7204654812812805
+    },
+    {
+      "text": "навцю",
+      "start": 27.22,
+      "end": 27.54,
+      "probability": 0.7385193705558777
+    },
+    {
+      "text": "географії.",
+      "start": 27.54,
+      "end": 28.28,
+      "probability": 0.9864983111619949
+    }
+  ],
+  "captions": [
+    {
+      "text": "Карта",
+      "startMs": 0.0,
+      "endMs": 460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " обманює",
+      "startMs": 460.0,
+      "endMs": 1440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " очі.",
+      "startMs": 1440.0,
+      "endMs": 2500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Африка",
+      "startMs": 2500.0,
+      "endMs": 3000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " й",
+      "startMs": 3000.0,
+      "endMs": 3100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Гренландія",
+      "startMs": 3100.0,
+      "endMs": 3740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " здаються",
+      "startMs": 3740.0,
+      "endMs": 4540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " однаковими.",
+      "startMs": 4540.0,
+      "endMs": 5740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Вони",
+      "startMs": 5740.0,
+      "endMs": 6080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " рівні?",
+      "startMs": 6080.0,
+      "endMs": 7060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ні.",
+      "startMs": 7060.0,
+      "endMs": 8060.000000000001,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Африка",
+      "startMs": 8060.000000000001,
+      "endMs": 8600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " приблизно",
+      "startMs": 8600.0,
+      "endMs": 9260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 9260.0,
+      "endMs": 9320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " чотирнадцять",
+      "startMs": 9320.0,
+      "endMs": 9980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " разів",
+      "startMs": 9980.0,
+      "endMs": 10440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " більша.",
+      "startMs": 10440.0,
+      "endMs": 11560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Карта",
+      "startMs": 11560.0,
+      "endMs": 12000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Меркатора",
+      "startMs": 12000.0,
+      "endMs": 12620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " розтягує",
+      "startMs": 12620.0,
+      "endMs": 13540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " території",
+      "startMs": 13540.0,
+      "endMs": 14120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " біля",
+      "startMs": 14120.0,
+      "endMs": 14360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " полюсів.",
+      "startMs": 14360.0,
+      "endMs": 15580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Тому",
+      "startMs": 15580.0,
+      "endMs": 15940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " північна",
+      "startMs": 15940.0,
+      "endMs": 16780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Гренландія",
+      "startMs": 16780.0,
+      "endMs": 17480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " здається",
+      "startMs": 17480.0,
+      "endMs": 18280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " величезною.",
+      "startMs": 18280.0,
+      "endMs": 19760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Розмір",
+      "startMs": 19760.0,
+      "endMs": 20240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 20240.0,
+      "endMs": 20400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " карті",
+      "startMs": 20400.0,
+      "endMs": 20860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 20860.0,
+      "endMs": 21280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " дорівнює",
+      "startMs": 21280.0,
+      "endMs": 21820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " справжній",
+      "startMs": 21820.0,
+      "endMs": 22380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " площі.",
+      "startMs": 22380.0,
+      "endMs": 23520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Твоя",
+      "startMs": 23520.0,
+      "endMs": 23840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " перша",
+      "startMs": 23840.0,
+      "endMs": 24260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " відповідь",
+      "startMs": 24260.0,
+      "endMs": 24720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " змінилася?",
+      "startMs": 24720.0,
+      "endMs": 26040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Покажи",
+      "startMs": 26040.0,
+      "endMs": 26480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " це",
+      "startMs": 26480.0,
+      "endMs": 26820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " знавцю",
+      "startMs": 26820.0,
+      "endMs": 27540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " географії.",
+      "startMs": 27540.0,
+      "endMs": 28430.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 28.5,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

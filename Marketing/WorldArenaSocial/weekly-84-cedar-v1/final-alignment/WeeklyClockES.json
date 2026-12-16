@@ -1,0 +1,753 @@
+{
+  "id": "WeeklyClockES",
+  "source_text": "País enorme. Una hora. China se extiende muchísimo de este a oeste. ¿Cuántos husos horarios oficiales utiliza? Solo uno: la hora estándar de China, ocho horas por delante del tiempo universal coordinado. Pero el sol no sigue esa norma. El mediodía solar llega más tarde al oeste que al este, aunque los relojes oficiales marquen lo mismo.",
+  "transcript": "país enorme. Una hora. China se extiende muchísimo, de este a oeste. ¿Cuántos usos horarios oficiales utiliza? Solo uno. La hora estándar de China. Ocho horas por delante del tiempo universal coordinado. Pero el sol no sigue esa norma. El mediodía solar yera más tarde al oeste que al este. Aunque los relojes oficiales marquen lo mismo.",
+  "word_similarity": 0.965,
+  "recognized_words": [
+    {
+      "text": "país",
+      "start": 0.0,
+      "end": 0.36,
+      "probability": 0.48633062839508057
+    },
+    {
+      "text": "enorme.",
+      "start": 0.36,
+      "end": 0.84,
+      "probability": 0.9009754061698914
+    },
+    {
+      "text": "Una",
+      "start": 1.38,
+      "end": 1.62,
+      "probability": 0.8660224676132202
+    },
+    {
+      "text": "hora.",
+      "start": 1.62,
+      "end": 1.86,
+      "probability": 0.9612046480178833
+    },
+    {
+      "text": "China",
+      "start": 2.38,
+      "end": 2.66,
+      "probability": 0.9766358733177185
+    },
+    {
+      "text": "se",
+      "start": 2.66,
+      "end": 2.84,
+      "probability": 0.9971508383750916
+    },
+    {
+      "text": "extiende",
+      "start": 2.84,
+      "end": 3.2,
+      "probability": 0.9934750497341156
+    },
+    {
+      "text": "muchísimo,",
+      "start": 3.2,
+      "end": 3.64,
+      "probability": 0.9928997755050659
+    },
+    {
+      "text": "de",
+      "start": 4.0,
+      "end": 4.08,
+      "probability": 0.9703913331031799
+    },
+    {
+      "text": "este",
+      "start": 4.08,
+      "end": 4.34,
+      "probability": 0.8649255633354187
+    },
+    {
+      "text": "a",
+      "start": 4.34,
+      "end": 4.6,
+      "probability": 0.8392582535743713
+    },
+    {
+      "text": "oeste.",
+      "start": 4.6,
+      "end": 4.9,
+      "probability": 0.8244481384754181
+    },
+    {
+      "text": "¿Cuántos",
+      "start": 5.58,
+      "end": 5.96,
+      "probability": 0.954910472035408
+    },
+    {
+      "text": "usos",
+      "start": 5.96,
+      "end": 6.26,
+      "probability": 0.9355489015579224
+    },
+    {
+      "text": "horarios",
+      "start": 6.26,
+      "end": 6.6,
+      "probability": 0.9277747571468353
+    },
+    {
+      "text": "oficiales",
+      "start": 6.6,
+      "end": 7.2,
+      "probability": 0.9994794428348541
+    },
+    {
+      "text": "utiliza?",
+      "start": 7.2,
+      "end": 7.62,
+      "probability": 0.966703325510025
+    },
+    {
+      "text": "Solo",
+      "start": 8.18,
+      "end": 8.46,
+      "probability": 0.4843969941139221
+    },
+    {
+      "text": "uno.",
+      "start": 8.46,
+      "end": 8.74,
+      "probability": 0.8889245986938477
+    },
+    {
+      "text": "La",
+      "start": 9.32,
+      "end": 9.52,
+      "probability": 0.937595009803772
+    },
+    {
+      "text": "hora",
+      "start": 9.52,
+      "end": 9.68,
+      "probability": 0.9177399277687073
+    },
+    {
+      "text": "estándar",
+      "start": 9.68,
+      "end": 10.18,
+      "probability": 0.9564282695452372
+    },
+    {
+      "text": "de",
+      "start": 10.18,
+      "end": 10.3,
+      "probability": 0.9900368452072144
+    },
+    {
+      "text": "China.",
+      "start": 10.3,
+      "end": 10.54,
+      "probability": 0.9722281098365784
+    },
+    {
+      "text": "Ocho",
+      "start": 11.04,
+      "end": 11.3,
+      "probability": 0.7461265325546265
+    },
+    {
+      "text": "horas",
+      "start": 11.3,
+      "end": 11.5,
+      "probability": 0.9977464079856873
+    },
+    {
+      "text": "por",
+      "start": 11.5,
+      "end": 11.68,
+      "probability": 0.998728334903717
+    },
+    {
+      "text": "delante",
+      "start": 11.68,
+      "end": 12.06,
+      "probability": 0.9963047206401825
+    },
+    {
+      "text": "del",
+      "start": 12.06,
+      "end": 12.26,
+      "probability": 0.9752714037895203
+    },
+    {
+      "text": "tiempo",
+      "start": 12.26,
+      "end": 12.54,
+      "probability": 0.9809737801551819
+    },
+    {
+      "text": "universal",
+      "start": 12.54,
+      "end": 13.02,
+      "probability": 0.9940352439880371
+    },
+    {
+      "text": "coordinado.",
+      "start": 13.02,
+      "end": 13.6,
+      "probability": 0.9818845093250275
+    },
+    {
+      "text": "Pero",
+      "start": 14.28,
+      "end": 14.48,
+      "probability": 0.9799290299415588
+    },
+    {
+      "text": "el",
+      "start": 14.48,
+      "end": 14.64,
+      "probability": 0.9963035583496094
+    },
+    {
+      "text": "sol",
+      "start": 14.64,
+      "end": 14.84,
+      "probability": 0.7038853168487549
+    },
+    {
+      "text": "no",
+      "start": 14.84,
+      "end": 15.24,
+      "probability": 0.8108025193214417
+    },
+    {
+      "text": "sigue",
+      "start": 15.24,
+      "end": 15.5,
+      "probability": 0.997498095035553
+    },
+    {
+      "text": "esa",
+      "start": 15.5,
+      "end": 15.72,
+      "probability": 0.9948712587356567
+    },
+    {
+      "text": "norma.",
+      "start": 15.72,
+      "end": 16.06,
+      "probability": 0.9486195743083954
+    },
+    {
+      "text": "El",
+      "start": 16.6,
+      "end": 16.76,
+      "probability": 0.987825334072113
+    },
+    {
+      "text": "mediodía",
+      "start": 16.76,
+      "end": 17.2,
+      "probability": 0.882304052511851
+    },
+    {
+      "text": "solar",
+      "start": 17.2,
+      "end": 17.44,
+      "probability": 0.9956992864608765
+    },
+    {
+      "text": "yera",
+      "start": 17.44,
+      "end": 17.78,
+      "probability": 0.5055323541164398
+    },
+    {
+      "text": "más",
+      "start": 17.78,
+      "end": 17.92,
+      "probability": 0.9805209636688232
+    },
+    {
+      "text": "tarde",
+      "start": 17.92,
+      "end": 18.2,
+      "probability": 0.9996362924575806
+    },
+    {
+      "text": "al",
+      "start": 18.2,
+      "end": 18.36,
+      "probability": 0.8713067173957825
+    },
+    {
+      "text": "oeste",
+      "start": 18.36,
+      "end": 18.68,
+      "probability": 0.9887130856513977
+    },
+    {
+      "text": "que",
+      "start": 18.68,
+      "end": 18.84,
+      "probability": 0.9940447211265564
+    },
+    {
+      "text": "al",
+      "start": 18.84,
+      "end": 18.94,
+      "probability": 0.9970831274986267
+    },
+    {
+      "text": "este.",
+      "start": 18.94,
+      "end": 19.16,
+      "probability": 0.7773079872131348
+    },
+    {
+      "text": "Aunque",
+      "start": 19.72,
+      "end": 19.96,
+      "probability": 0.9816739559173584
+    },
+    {
+      "text": "los",
+      "start": 19.96,
+      "end": 20.2,
+      "probability": 0.9947729706764221
+    },
+    {
+      "text": "relojes",
+      "start": 20.2,
+      "end": 20.56,
+      "probability": 0.9562945564587911
+    },
+    {
+      "text": "oficiales",
+      "start": 20.56,
+      "end": 21.18,
+      "probability": 0.9980219006538391
+    },
+    {
+      "text": "marquen",
+      "start": 21.18,
+      "end": 21.66,
+      "probability": 0.8728985587755839
+    },
+    {
+      "text": "lo",
+      "start": 21.66,
+      "end": 21.76,
+      "probability": 0.9986144304275513
+    },
+    {
+      "text": "mismo.",
+      "start": 21.76,
+      "end": 21.98,
+      "probability": 0.9985040426254272
+    }
+  ],
+  "captions": [
+    {
+      "text": "País",
+      "startMs": 0.0,
+      "endMs": 360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " enorme.",
+      "startMs": 360.0,
+      "endMs": 1380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Una",
+      "startMs": 1380.0,
+      "endMs": 1620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " hora.",
+      "startMs": 1620.0,
+      "endMs": 2380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " China",
+      "startMs": 2380.0,
+      "endMs": 2660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " se",
+      "startMs": 2660.0,
+      "endMs": 2840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " extiende",
+      "startMs": 2840.0,
+      "endMs": 3200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " muchísimo",
+      "startMs": 3200.0,
+      "endMs": 4000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 4000.0,
+      "endMs": 4080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " este",
+      "startMs": 4080.0,
+      "endMs": 4340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 4340.0,
+      "endMs": 4600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " oeste.",
+      "startMs": 4600.0,
+      "endMs": 5580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Cuántos",
+      "startMs": 5580.0,
+      "endMs": 5960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " husos",
+      "startMs": 5960.0,
+      "endMs": 6260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " horarios",
+      "startMs": 6260.0,
+      "endMs": 6600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " oficiales",
+      "startMs": 6600.0,
+      "endMs": 7200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " utiliza?",
+      "startMs": 7200.0,
+      "endMs": 8180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Solo",
+      "startMs": 8180.0,
+      "endMs": 8460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " uno:",
+      "startMs": 8460.0,
+      "endMs": 9320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 9320.0,
+      "endMs": 9520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " hora",
+      "startMs": 9520.0,
+      "endMs": 9680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " estándar",
+      "startMs": 9680.0,
+      "endMs": 10180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 10180.0,
+      "endMs": 10300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " China,",
+      "startMs": 10300.0,
+      "endMs": 11040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ocho",
+      "startMs": 11040.0,
+      "endMs": 11300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " horas",
+      "startMs": 11300.0,
+      "endMs": 11500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " por",
+      "startMs": 11500.0,
+      "endMs": 11680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " delante",
+      "startMs": 11680.0,
+      "endMs": 12060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " del",
+      "startMs": 12060.0,
+      "endMs": 12260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tiempo",
+      "startMs": 12260.0,
+      "endMs": 12540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " universal",
+      "startMs": 12540.0,
+      "endMs": 13020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " coordinado.",
+      "startMs": 13020.0,
+      "endMs": 14280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Pero",
+      "startMs": 14280.0,
+      "endMs": 14480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 14480.0,
+      "endMs": 14640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sol",
+      "startMs": 14640.0,
+      "endMs": 14840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " no",
+      "startMs": 14840.0,
+      "endMs": 15240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sigue",
+      "startMs": 15240.0,
+      "endMs": 15500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " esa",
+      "startMs": 15500.0,
+      "endMs": 15720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " norma.",
+      "startMs": 15720.0,
+      "endMs": 16600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " El",
+      "startMs": 16600.0,
+      "endMs": 16760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " mediodía",
+      "startMs": 16760.0,
+      "endMs": 17200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " solar",
+      "startMs": 17200.0,
+      "endMs": 17440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " llega",
+      "startMs": 17440.0,
+      "endMs": 17780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " más",
+      "startMs": 17780.0,
+      "endMs": 17920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tarde",
+      "startMs": 17920.0,
+      "endMs": 18200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " al",
+      "startMs": 18200.0,
+      "endMs": 18360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " oeste",
+      "startMs": 18360.0,
+      "endMs": 18680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " que",
+      "startMs": 18680.0,
+      "endMs": 18840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " al",
+      "startMs": 18840.0,
+      "endMs": 18940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " este,",
+      "startMs": 18940.0,
+      "endMs": 19720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " aunque",
+      "startMs": 19720.0,
+      "endMs": 19960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " los",
+      "startMs": 19960.0,
+      "endMs": 20200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " relojes",
+      "startMs": 20200.0,
+      "endMs": 20560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " oficiales",
+      "startMs": 20560.0,
+      "endMs": 21180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " marquen",
+      "startMs": 21180.0,
+      "endMs": 21660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " lo",
+      "startMs": 21660.0,
+      "endMs": 21760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " mismo.",
+      "startMs": 21760.0,
+      "endMs": 22250.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 22.25,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

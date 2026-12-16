@@ -1,0 +1,597 @@
+{
+  "id": "WeeklyParrotRU",
+  "source_text": "Фиолетовый на флаге? Какая страна поместила в центр своего флага этого необычного попугая? Доминика. Это попугай сиссеру. Его грудка фиолетовая, а десять зелёных звёзд обозначают десять приходов острова. Не путай Доминику с Доминиканской Республикой: это разные государства с похожими названиями. Покажи тому, кто их путает.",
+  "transcript": "Фиолетовый на флаге? Какая страна поместила в центр своего флага этого необычного попугая? Доминика. Это попугай Сиссеру. Его грудка фиолетовая, а 10 зеленых звезд обозначают 10 приходов острова. Не путай Доминику с Доминиканской республикой. Это разные государства с похожими названиями. Покажи тому, кто их путает.",
+  "word_similarity": 0.956,
+  "recognized_words": [
+    {
+      "text": "Фиолетовый",
+      "start": 0.0,
+      "end": 0.76,
+      "probability": 0.8684038639068603
+    },
+    {
+      "text": "на",
+      "start": 0.76,
+      "end": 0.9,
+      "probability": 0.9555820822715759
+    },
+    {
+      "text": "флаге?",
+      "start": 0.9,
+      "end": 1.36,
+      "probability": 0.9835821191469828
+    },
+    {
+      "text": "Какая",
+      "start": 1.86,
+      "end": 2.32,
+      "probability": 0.9716318845748901
+    },
+    {
+      "text": "страна",
+      "start": 2.32,
+      "end": 2.8,
+      "probability": 0.9958317875862122
+    },
+    {
+      "text": "поместила",
+      "start": 2.8,
+      "end": 3.34,
+      "probability": 0.9936510721842448
+    },
+    {
+      "text": "в",
+      "start": 3.34,
+      "end": 3.44,
+      "probability": 0.9980685114860535
+    },
+    {
+      "text": "центр",
+      "start": 3.44,
+      "end": 3.7,
+      "probability": 0.9179901480674744
+    },
+    {
+      "text": "своего",
+      "start": 3.7,
+      "end": 4.0,
+      "probability": 0.9893815517425537
+    },
+    {
+      "text": "флага",
+      "start": 4.0,
+      "end": 4.72,
+      "probability": 0.9936101039250692
+    },
+    {
+      "text": "этого",
+      "start": 4.72,
+      "end": 5.12,
+      "probability": 0.96168452501297
+    },
+    {
+      "text": "необычного",
+      "start": 5.12,
+      "end": 5.78,
+      "probability": 0.9966869801282883
+    },
+    {
+      "text": "попугая?",
+      "start": 5.78,
+      "end": 6.36,
+      "probability": 0.8878706296284994
+    },
+    {
+      "text": "Доминика.",
+      "start": 6.94,
+      "end": 7.66,
+      "probability": 0.8126630187034607
+    },
+    {
+      "text": "Это",
+      "start": 8.12,
+      "end": 8.42,
+      "probability": 0.8768079876899719
+    },
+    {
+      "text": "попугай",
+      "start": 8.42,
+      "end": 8.94,
+      "probability": 0.9738463759422302
+    },
+    {
+      "text": "Сиссеру.",
+      "start": 8.94,
+      "end": 9.66,
+      "probability": 0.6141364127397537
+    },
+    {
+      "text": "Его",
+      "start": 10.16,
+      "end": 10.4,
+      "probability": 0.9843240976333618
+    },
+    {
+      "text": "грудка",
+      "start": 10.4,
+      "end": 10.84,
+      "probability": 0.982809046904246
+    },
+    {
+      "text": "фиолетовая,",
+      "start": 10.84,
+      "end": 11.58,
+      "probability": 0.961225175857544
+    },
+    {
+      "text": "а",
+      "start": 11.94,
+      "end": 12.06,
+      "probability": 0.9804777503013611
+    },
+    {
+      "text": "10",
+      "start": 12.06,
+      "end": 12.46,
+      "probability": 0.7496919631958008
+    },
+    {
+      "text": "зеленых",
+      "start": 12.46,
+      "end": 13.2,
+      "probability": 0.9093513488769531
+    },
+    {
+      "text": "звезд",
+      "start": 13.2,
+      "end": 13.58,
+      "probability": 0.9508984982967377
+    },
+    {
+      "text": "обозначают",
+      "start": 13.58,
+      "end": 14.48,
+      "probability": 0.9790152013301849
+    },
+    {
+      "text": "10",
+      "start": 14.48,
+      "end": 14.88,
+      "probability": 0.9202417135238647
+    },
+    {
+      "text": "приходов",
+      "start": 14.88,
+      "end": 15.48,
+      "probability": 0.8344095647335052
+    },
+    {
+      "text": "острова.",
+      "start": 15.48,
+      "end": 15.98,
+      "probability": 0.9775720834732056
+    },
+    {
+      "text": "Не",
+      "start": 16.58,
+      "end": 16.76,
+      "probability": 0.9723816514015198
+    },
+    {
+      "text": "путай",
+      "start": 16.76,
+      "end": 17.1,
+      "probability": 0.9944908618927002
+    },
+    {
+      "text": "Доминику",
+      "start": 17.1,
+      "end": 17.64,
+      "probability": 0.8990818381309509
+    },
+    {
+      "text": "с",
+      "start": 17.64,
+      "end": 18.02,
+      "probability": 0.9926337599754333
+    },
+    {
+      "text": "Доминиканской",
+      "start": 18.02,
+      "end": 18.7,
+      "probability": 0.9636876285076141
+    },
+    {
+      "text": "республикой.",
+      "start": 18.7,
+      "end": 19.32,
+      "probability": 0.8798757344484329
+    },
+    {
+      "text": "Это",
+      "start": 19.78,
+      "end": 20.02,
+      "probability": 0.9956061244010925
+    },
+    {
+      "text": "разные",
+      "start": 20.02,
+      "end": 20.4,
+      "probability": 0.9788975715637207
+    },
+    {
+      "text": "государства",
+      "start": 20.4,
+      "end": 21.18,
+      "probability": 0.9936676621437073
+    },
+    {
+      "text": "с",
+      "start": 21.18,
+      "end": 21.54,
+      "probability": 0.9012865424156189
+    },
+    {
+      "text": "похожими",
+      "start": 21.54,
+      "end": 22.06,
+      "probability": 0.9822934865951538
+    },
+    {
+      "text": "названиями.",
+      "start": 22.06,
+      "end": 22.78,
+      "probability": 0.9918298125267029
+    },
+    {
+      "text": "Покажи",
+      "start": 23.18,
+      "end": 23.64,
+      "probability": 0.9911419351895651
+    },
+    {
+      "text": "тому,",
+      "start": 23.64,
+      "end": 23.92,
+      "probability": 0.9776595234870911
+    },
+    {
+      "text": "кто",
+      "start": 24.22,
+      "end": 24.4,
+      "probability": 0.9978379607200623
+    },
+    {
+      "text": "их",
+      "start": 24.4,
+      "end": 24.6,
+      "probability": 0.9992976188659668
+    },
+    {
+      "text": "путает.",
+      "start": 24.6,
+      "end": 24.98,
+      "probability": 0.9828180074691772
+    }
+  ],
+  "captions": [
+    {
+      "text": "Фиолетовый",
+      "startMs": 0.0,
+      "endMs": 760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 760.0,
+      "endMs": 900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " флаге?",
+      "startMs": 900.0,
+      "endMs": 1860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Какая",
+      "startMs": 1860.0,
+      "endMs": 2320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " страна",
+      "startMs": 2320.0,
+      "endMs": 2800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " поместила",
+      "startMs": 2800.0,
+      "endMs": 3340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 3340.0,
+      "endMs": 3440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " центр",
+      "startMs": 3440.0,
+      "endMs": 3700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " своего",
+      "startMs": 3700.0,
+      "endMs": 4000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " флага",
+      "startMs": 4000.0,
+      "endMs": 4720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " этого",
+      "startMs": 4720.0,
+      "endMs": 5120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " необычного",
+      "startMs": 5120.0,
+      "endMs": 5780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " попугая?",
+      "startMs": 5780.0,
+      "endMs": 6940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Доминика.",
+      "startMs": 6940.0,
+      "endMs": 8119.999999999999,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Это",
+      "startMs": 8119.999999999999,
+      "endMs": 8420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " попугай",
+      "startMs": 8420.0,
+      "endMs": 8940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сиссеру.",
+      "startMs": 8940.0,
+      "endMs": 10160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Его",
+      "startMs": 10160.0,
+      "endMs": 10400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " грудка",
+      "startMs": 10400.0,
+      "endMs": 10840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " фиолетовая,",
+      "startMs": 10840.0,
+      "endMs": 11940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " а",
+      "startMs": 11940.0,
+      "endMs": 12060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " десять",
+      "startMs": 12060.0,
+      "endMs": 12460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " зелёных",
+      "startMs": 12460.0,
+      "endMs": 13200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " звёзд",
+      "startMs": 13200.0,
+      "endMs": 13580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " обозначают",
+      "startMs": 13580.0,
+      "endMs": 14480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " десять",
+      "startMs": 14480.0,
+      "endMs": 14880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " приходов",
+      "startMs": 14880.0,
+      "endMs": 15480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " острова.",
+      "startMs": 15480.0,
+      "endMs": 16580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Не",
+      "startMs": 16580.0,
+      "endMs": 16760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " путай",
+      "startMs": 16760.0,
+      "endMs": 17100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Доминику",
+      "startMs": 17100.0,
+      "endMs": 17640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " с",
+      "startMs": 17640.0,
+      "endMs": 18020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Доминиканской",
+      "startMs": 18020.0,
+      "endMs": 18700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Республикой:",
+      "startMs": 18700.0,
+      "endMs": 19780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " это",
+      "startMs": 19780.0,
+      "endMs": 20020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " разные",
+      "startMs": 20020.0,
+      "endMs": 20400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " государства",
+      "startMs": 20400.0,
+      "endMs": 21180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " с",
+      "startMs": 21180.0,
+      "endMs": 21540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " похожими",
+      "startMs": 21540.0,
+      "endMs": 22060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " названиями.",
+      "startMs": 22060.0,
+      "endMs": 23180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Покажи",
+      "startMs": 23180.0,
+      "endMs": 23640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " тому,",
+      "startMs": 23640.0,
+      "endMs": 24220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " кто",
+      "startMs": 24220.0,
+      "endMs": 24400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " их",
+      "startMs": 24400.0,
+      "endMs": 24600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " путает.",
+      "startMs": 24600.0,
+      "endMs": 25130.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 25.2,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

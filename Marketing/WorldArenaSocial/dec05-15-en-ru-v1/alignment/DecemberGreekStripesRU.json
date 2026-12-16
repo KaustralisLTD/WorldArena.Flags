@@ -1,0 +1,597 @@
+{
+  "id": "DecemberGreekStripesRU",
+  "source_text": "Крест мешает считать. Сколько синих и белых полос на флаге Греции: восемь, девять или десять? Девять. Пять синих и четыре белых полосы. Крест в верхнем углу не добавляет ещё одну горизонтальную полосу. Считай сверху вниз, не пропуская частично закрытые полосы. Угол сбил тебя со счёта?",
+  "transcript": "Крест мешает считать. Сколько синих и белых полос на флаге Греции? 8, 9 или 10? 9, 5 синих и 4 белых полосы. Крест в верхнем углу не добавляет еще одну перезонтальную полосу. Считай сверху вниз, не пропускай частично закрытые полосы. Угол сбил тебя со счета.",
+  "word_similarity": 0.822,
+  "recognized_words": [
+    {
+      "text": "Крест",
+      "start": 0.0,
+      "end": 0.42,
+      "probability": 0.9108754197756449
+    },
+    {
+      "text": "мешает",
+      "start": 0.42,
+      "end": 1.16,
+      "probability": 0.9847693741321564
+    },
+    {
+      "text": "считать.",
+      "start": 1.16,
+      "end": 1.66,
+      "probability": 0.9958418607711792
+    },
+    {
+      "text": "Сколько",
+      "start": 2.04,
+      "end": 2.56,
+      "probability": 0.9734674394130707
+    },
+    {
+      "text": "синих",
+      "start": 2.56,
+      "end": 3.06,
+      "probability": 0.6871243417263031
+    },
+    {
+      "text": "и",
+      "start": 3.06,
+      "end": 3.18,
+      "probability": 0.9912219047546387
+    },
+    {
+      "text": "белых",
+      "start": 3.18,
+      "end": 3.42,
+      "probability": 0.9986420571804047
+    },
+    {
+      "text": "полос",
+      "start": 3.42,
+      "end": 3.82,
+      "probability": 0.9963935911655426
+    },
+    {
+      "text": "на",
+      "start": 3.82,
+      "end": 4.22,
+      "probability": 0.8077031373977661
+    },
+    {
+      "text": "флаге",
+      "start": 4.22,
+      "end": 4.56,
+      "probability": 0.9897497892379761
+    },
+    {
+      "text": "Греции?",
+      "start": 4.56,
+      "end": 4.9,
+      "probability": 0.8988518913586935
+    },
+    {
+      "text": "8,",
+      "start": 5.4,
+      "end": 5.7,
+      "probability": 0.5817625522613525
+    },
+    {
+      "text": "9",
+      "start": 6.04,
+      "end": 6.54,
+      "probability": 0.9671072363853455
+    },
+    {
+      "text": "или",
+      "start": 6.54,
+      "end": 7.06,
+      "probability": 0.8835238218307495
+    },
+    {
+      "text": "10?",
+      "start": 7.06,
+      "end": 7.38,
+      "probability": 0.995314359664917
+    },
+    {
+      "text": "9,",
+      "start": 7.94,
+      "end": 8.34,
+      "probability": 0.9637895226478577
+    },
+    {
+      "text": "5",
+      "start": 8.74,
+      "end": 9.18,
+      "probability": 0.9869564771652222
+    },
+    {
+      "text": "синих",
+      "start": 9.18,
+      "end": 9.74,
+      "probability": 0.8283387422561646
+    },
+    {
+      "text": "и",
+      "start": 9.74,
+      "end": 10.08,
+      "probability": 0.9680435061454773
+    },
+    {
+      "text": "4",
+      "start": 10.08,
+      "end": 10.36,
+      "probability": 0.9857256412506104
+    },
+    {
+      "text": "белых",
+      "start": 10.36,
+      "end": 10.78,
+      "probability": 0.9861389398574829
+    },
+    {
+      "text": "полосы.",
+      "start": 10.78,
+      "end": 11.26,
+      "probability": 0.9988558888435364
+    },
+    {
+      "text": "Крест",
+      "start": 11.74,
+      "end": 12.16,
+      "probability": 0.9957408706347147
+    },
+    {
+      "text": "в",
+      "start": 12.16,
+      "end": 12.26,
+      "probability": 0.9717605113983154
+    },
+    {
+      "text": "верхнем",
+      "start": 12.26,
+      "end": 12.56,
+      "probability": 0.9745089411735535
+    },
+    {
+      "text": "углу",
+      "start": 12.56,
+      "end": 12.88,
+      "probability": 0.9985838532447815
+    },
+    {
+      "text": "не",
+      "start": 12.88,
+      "end": 13.26,
+      "probability": 0.9619260430335999
+    },
+    {
+      "text": "добавляет",
+      "start": 13.26,
+      "end": 13.86,
+      "probability": 0.9855615893999735
+    },
+    {
+      "text": "еще",
+      "start": 13.86,
+      "end": 14.08,
+      "probability": 0.8310686349868774
+    },
+    {
+      "text": "одну",
+      "start": 14.08,
+      "end": 14.38,
+      "probability": 0.9968088269233704
+    },
+    {
+      "text": "перезонтальную",
+      "start": 14.38,
+      "end": 15.02,
+      "probability": 0.8729596853256225
+    },
+    {
+      "text": "полосу.",
+      "start": 15.02,
+      "end": 15.58,
+      "probability": 0.996358593304952
+    },
+    {
+      "text": "Считай",
+      "start": 16.04,
+      "end": 16.48,
+      "probability": 0.9929187496503195
+    },
+    {
+      "text": "сверху",
+      "start": 16.48,
+      "end": 16.94,
+      "probability": 0.9953925013542175
+    },
+    {
+      "text": "вниз,",
+      "start": 16.94,
+      "end": 17.16,
+      "probability": 0.9821200966835022
+    },
+    {
+      "text": "не",
+      "start": 17.64,
+      "end": 17.74,
+      "probability": 0.9974815249443054
+    },
+    {
+      "text": "пропускай",
+      "start": 17.74,
+      "end": 18.34,
+      "probability": 0.7464460829893748
+    },
+    {
+      "text": "частично",
+      "start": 18.34,
+      "end": 18.86,
+      "probability": 0.9840400218963623
+    },
+    {
+      "text": "закрытые",
+      "start": 18.86,
+      "end": 19.32,
+      "probability": 0.8938001394271851
+    },
+    {
+      "text": "полосы.",
+      "start": 19.32,
+      "end": 19.8,
+      "probability": 0.9995965162913004
+    },
+    {
+      "text": "Угол",
+      "start": 20.38,
+      "end": 20.72,
+      "probability": 0.9690192143122355
+    },
+    {
+      "text": "сбил",
+      "start": 20.72,
+      "end": 21.04,
+      "probability": 0.9923723638057709
+    },
+    {
+      "text": "тебя",
+      "start": 21.04,
+      "end": 21.22,
+      "probability": 0.9878737330436707
+    },
+    {
+      "text": "со",
+      "start": 21.22,
+      "end": 21.38,
+      "probability": 0.8226780891418457
+    },
+    {
+      "text": "счета.",
+      "start": 21.38,
+      "end": 21.66,
+      "probability": 0.9906323254108429
+    }
+  ],
+  "captions": [
+    {
+      "text": "Крест",
+      "startMs": 0.0,
+      "endMs": 420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " мешает",
+      "startMs": 420.0,
+      "endMs": 1160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " считать.",
+      "startMs": 1160.0,
+      "endMs": 2040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Сколько",
+      "startMs": 2040.0,
+      "endMs": 2560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " синих",
+      "startMs": 2560.0,
+      "endMs": 3060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 3060.0,
+      "endMs": 3180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " белых",
+      "startMs": 3180.0,
+      "endMs": 3420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " полос",
+      "startMs": 3420.0,
+      "endMs": 3820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 3820.0,
+      "endMs": 4220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " флаге",
+      "startMs": 4220.0,
+      "endMs": 4560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Греции:",
+      "startMs": 4560.0,
+      "endMs": 5400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " восемь,",
+      "startMs": 5400.0,
+      "endMs": 5970.000000000001,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " девять",
+      "startMs": 5970.000000000001,
+      "endMs": 6540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " или",
+      "startMs": 6540.0,
+      "endMs": 7060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " десять?",
+      "startMs": 7060.0,
+      "endMs": 7766.666666666667,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Девять.",
+      "startMs": 7766.666666666667,
+      "endMs": 8473.333333333332,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Пять",
+      "startMs": 8473.333333333332,
+      "endMs": 9180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " синих",
+      "startMs": 9180.0,
+      "endMs": 9740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 9740.0,
+      "endMs": 10080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " четыре",
+      "startMs": 10080.0,
+      "endMs": 10360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " белых",
+      "startMs": 10360.0,
+      "endMs": 10780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " полосы.",
+      "startMs": 10780.0,
+      "endMs": 11740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Крест",
+      "startMs": 11740.0,
+      "endMs": 12160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 12160.0,
+      "endMs": 12260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " верхнем",
+      "startMs": 12260.0,
+      "endMs": 12560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " углу",
+      "startMs": 12560.0,
+      "endMs": 12880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 12880.0,
+      "endMs": 13260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " добавляет",
+      "startMs": 13260.0,
+      "endMs": 13860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ещё",
+      "startMs": 13860.0,
+      "endMs": 14080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " одну",
+      "startMs": 14080.0,
+      "endMs": 14380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " горизонтальную",
+      "startMs": 14380.0,
+      "endMs": 15020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " полосу.",
+      "startMs": 15020.0,
+      "endMs": 16040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Считай",
+      "startMs": 16040.0,
+      "endMs": 16480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сверху",
+      "startMs": 16480.0,
+      "endMs": 16940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вниз,",
+      "startMs": 16940.0,
+      "endMs": 17640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 17640.0,
+      "endMs": 17740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " пропуская",
+      "startMs": 17740.0,
+      "endMs": 18340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " частично",
+      "startMs": 18340.0,
+      "endMs": 18860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " закрытые",
+      "startMs": 18860.0,
+      "endMs": 19320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " полосы.",
+      "startMs": 19320.0,
+      "endMs": 20380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Угол",
+      "startMs": 20380.0,
+      "endMs": 20720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сбил",
+      "startMs": 20720.0,
+      "endMs": 21040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " тебя",
+      "startMs": 21040.0,
+      "endMs": 21220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " со",
+      "startMs": 21220.0,
+      "endMs": 21380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " счёта?",
+      "startMs": 21380.0,
+      "endMs": 21810.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 21.9,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

@@ -1,0 +1,56 @@
+{
+  "en": {
+    "pick": "CHOOSE ONE",
+    "answer": "THE ANSWER",
+    "cta": "Play more — links on the channel",
+    "pair": {
+      "title": "One country.\nOne neighbour.",
+      "hint": "Which country surrounds Lesotho?",
+      "choices": [
+        "South Africa",
+        "Mozambique",
+        "Botswana"
+      ],
+      "correct": 0,
+      "answer": "A · SOUTH AFRICA",
+      "explain": "Lesotho is an independent country.\nSouth Africa surrounds it entirely.",
+      "label": "LESOTHO"
+    }
+  },
+  "ru": {
+    "pick": "ВЫБЕРИ ОТВЕТ",
+    "answer": "ПРАВИЛЬНЫЙ ОТВЕТ",
+    "cta": "Играть дальше — ссылки на канале",
+    "pair": {
+      "title": "Страна внутри\nдругой страны.",
+      "hint": "Кто полностью окружает Лесото?",
+      "choices": [
+        "ЮАР",
+        "Мозамбик",
+        "Ботсвана"
+      ],
+      "correct": 0,
+      "answer": "А · ЮАР",
+      "explain": "Лесото — независимая страна.\nСо всех сторон её окружает ЮАР.",
+      "label": "ЛЕСОТО"
+    }
+  },
+  "uk": {
+    "pick": "ОБЕРИ ВІДПОВІДЬ",
+    "answer": "ПРАВИЛЬНА ВІДПОВІДЬ",
+    "cta": "Грати далі — посилання на каналі",
+    "pair": {
+      "title": "Країна всередині\nіншої країни.",
+      "hint": "Хто повністю оточує Лесото?",
+      "choices": [
+        "ПАР",
+        "Мозамбік",
+        "Ботсвана"
+      ],
+      "correct": 0,
+      "answer": "А · ПАР",
+      "explain": "Лесото — незалежна країна.\nЗ усіх боків її оточує ПАР.",
+      "label": "ЛЕСОТО"
+    }
+  }
+}

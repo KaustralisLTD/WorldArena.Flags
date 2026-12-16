@@ -1,0 +1,56 @@
+{
+  "en": {
+    "pick": "CHOOSE ONE",
+    "answer": "THE ANSWER",
+    "cta": "Play more — links on the channel",
+    "pair": {
+      "title": "Samarkand.\nFind the country.",
+      "hint": "A historic Silk Road crossroads.",
+      "choices": [
+        "Uzbekistan",
+        "Türkiye",
+        "Iran"
+      ],
+      "correct": 0,
+      "answer": "A · UZBEKISTAN",
+      "explain": "Samarkand is in Uzbekistan.\nA crossroads of Central Asian cultures.",
+      "label": "SAMARKAND"
+    }
+  },
+  "ru": {
+    "pick": "ВЫБЕРИ ОТВЕТ",
+    "answer": "ПРАВИЛЬНЫЙ ОТВЕТ",
+    "cta": "Играть дальше — ссылки на канале",
+    "pair": {
+      "title": "Самарканд.\nНазови страну.",
+      "hint": "Перекрёсток Великого шёлкового пути.",
+      "choices": [
+        "Узбекистан",
+        "Турция",
+        "Иран"
+      ],
+      "correct": 0,
+      "answer": "А · УЗБЕКИСТАН",
+      "explain": "Самарканд находится в Узбекистане.\nЗдесь встречались культуры Азии.",
+      "label": "САМАРКАНД"
+    }
+  },
+  "uk": {
+    "pick": "ОБЕРИ ВІДПОВІДЬ",
+    "answer": "ПРАВИЛЬНА ВІДПОВІДЬ",
+    "cta": "Грати далі — посилання на каналі",
+    "pair": {
+      "title": "Самарканд.\nНазви країну.",
+      "hint": "Перехрестя Великого шовкового шляху.",
+      "choices": [
+        "Узбекистан",
+        "Туреччина",
+        "Іран"
+      ],
+      "correct": 0,
+      "answer": "А · УЗБЕКИСТАН",
+      "explain": "Самарканд розташований в Узбекистані.\nТут зустрічалися культури Азії.",
+      "label": "САМАРКАНД"
+    }
+  }
+}

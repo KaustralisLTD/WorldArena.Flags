@@ -1,0 +1,805 @@
+{
+  "id": "CedarNextSummitEN",
+  "source_text": "Everest loses this round. Which mountain peak is farthest from the centre of the Earth? Think before choosing. Chimborazo, in Ecuador. Not Everest. Earth bulges at the equator. That gives Chimborazo a head start. Everest still wins for height above sea level. Change the starting point, change the winner. Which measurement did you imagine? Challenge a friend with the same question.",
+  "transcript": "Everest loses this round. Which mountain peak is farthest from the center of the earth? Think before choosing. Chimborazo in Ecuador. Not Everest. Earth bulges at the equator. That gives Chimborazo a head start. Everest still wins for height above sea level. Change the starting point. Change the winner. Which measurement did you imagine? Challenge a friend with the same question.",
+  "word_similarity": 0.984,
+  "recognized_words": [
+    {
+      "text": "Everest",
+      "start": 0.0,
+      "end": 0.28,
+      "probability": 0.4537624418735504
+    },
+    {
+      "text": "loses",
+      "start": 0.28,
+      "end": 0.86,
+      "probability": 0.9596698880195618
+    },
+    {
+      "text": "this",
+      "start": 0.86,
+      "end": 1.16,
+      "probability": 0.9897670149803162
+    },
+    {
+      "text": "round.",
+      "start": 1.16,
+      "end": 1.52,
+      "probability": 0.9971381425857544
+    },
+    {
+      "text": "Which",
+      "start": 2.36,
+      "end": 2.36,
+      "probability": 0.9597737789154053
+    },
+    {
+      "text": "mountain",
+      "start": 2.36,
+      "end": 2.64,
+      "probability": 0.9517901539802551
+    },
+    {
+      "text": "peak",
+      "start": 2.64,
+      "end": 2.92,
+      "probability": 0.9881651401519775
+    },
+    {
+      "text": "is",
+      "start": 2.92,
+      "end": 3.16,
+      "probability": 0.9936000108718872
+    },
+    {
+      "text": "farthest",
+      "start": 3.16,
+      "end": 3.56,
+      "probability": 0.9887091517448425
+    },
+    {
+      "text": "from",
+      "start": 3.56,
+      "end": 3.74,
+      "probability": 0.9964725375175476
+    },
+    {
+      "text": "the",
+      "start": 3.74,
+      "end": 3.86,
+      "probability": 0.9919906258583069
+    },
+    {
+      "text": "center",
+      "start": 3.86,
+      "end": 4.08,
+      "probability": 0.9448761940002441
+    },
+    {
+      "text": "of",
+      "start": 4.08,
+      "end": 4.28,
+      "probability": 0.9988679885864258
+    },
+    {
+      "text": "the",
+      "start": 4.28,
+      "end": 4.4,
+      "probability": 0.9945131540298462
+    },
+    {
+      "text": "earth?",
+      "start": 4.4,
+      "end": 4.58,
+      "probability": 0.7200877070426941
+    },
+    {
+      "text": "Think",
+      "start": 5.54,
+      "end": 6.04,
+      "probability": 0.9701579213142395
+    },
+    {
+      "text": "before",
+      "start": 6.04,
+      "end": 6.3,
+      "probability": 0.993986964225769
+    },
+    {
+      "text": "choosing.",
+      "start": 6.3,
+      "end": 6.66,
+      "probability": 0.998658299446106
+    },
+    {
+      "text": "Chimborazo",
+      "start": 7.5,
+      "end": 8.0,
+      "probability": 0.9215940088033676
+    },
+    {
+      "text": "in",
+      "start": 8.0,
+      "end": 8.44,
+      "probability": 0.5758824944496155
+    },
+    {
+      "text": "Ecuador.",
+      "start": 8.44,
+      "end": 8.76,
+      "probability": 0.9641931653022766
+    },
+    {
+      "text": "Not",
+      "start": 9.46,
+      "end": 9.54,
+      "probability": 0.9898130297660828
+    },
+    {
+      "text": "Everest.",
+      "start": 9.54,
+      "end": 9.92,
+      "probability": 0.9899532198905945
+    },
+    {
+      "text": "Earth",
+      "start": 10.72,
+      "end": 11.04,
+      "probability": 0.9950626492500305
+    },
+    {
+      "text": "bulges",
+      "start": 11.04,
+      "end": 11.48,
+      "probability": 0.9523467421531677
+    },
+    {
+      "text": "at",
+      "start": 11.48,
+      "end": 11.66,
+      "probability": 0.9975795149803162
+    },
+    {
+      "text": "the",
+      "start": 11.66,
+      "end": 11.76,
+      "probability": 0.9945914149284363
+    },
+    {
+      "text": "equator.",
+      "start": 11.76,
+      "end": 12.0,
+      "probability": 0.9602310061454773
+    },
+    {
+      "text": "That",
+      "start": 12.82,
+      "end": 12.98,
+      "probability": 0.9954797029495239
+    },
+    {
+      "text": "gives",
+      "start": 12.98,
+      "end": 13.18,
+      "probability": 0.9958354234695435
+    },
+    {
+      "text": "Chimborazo",
+      "start": 13.18,
+      "end": 13.8,
+      "probability": 0.9730688482522964
+    },
+    {
+      "text": "a",
+      "start": 13.8,
+      "end": 13.98,
+      "probability": 0.9948468208312988
+    },
+    {
+      "text": "head",
+      "start": 13.98,
+      "end": 14.14,
+      "probability": 0.9972597360610962
+    },
+    {
+      "text": "start.",
+      "start": 14.14,
+      "end": 14.4,
+      "probability": 0.8126137852668762
+    },
+    {
+      "text": "Everest",
+      "start": 14.9,
+      "end": 15.1,
+      "probability": 0.992588222026825
+    },
+    {
+      "text": "still",
+      "start": 15.1,
+      "end": 15.42,
+      "probability": 0.9981107711791992
+    },
+    {
+      "text": "wins",
+      "start": 15.42,
+      "end": 15.66,
+      "probability": 0.9969850182533264
+    },
+    {
+      "text": "for",
+      "start": 15.66,
+      "end": 15.84,
+      "probability": 0.995032787322998
+    },
+    {
+      "text": "height",
+      "start": 15.84,
+      "end": 16.02,
+      "probability": 0.9330330491065979
+    },
+    {
+      "text": "above",
+      "start": 16.02,
+      "end": 16.2,
+      "probability": 0.9873879551887512
+    },
+    {
+      "text": "sea",
+      "start": 16.2,
+      "end": 16.42,
+      "probability": 0.996623158454895
+    },
+    {
+      "text": "level.",
+      "start": 16.42,
+      "end": 16.66,
+      "probability": 0.9884131550788879
+    },
+    {
+      "text": "Change",
+      "start": 17.14,
+      "end": 17.46,
+      "probability": 0.9914312362670898
+    },
+    {
+      "text": "the",
+      "start": 17.46,
+      "end": 17.64,
+      "probability": 0.996895432472229
+    },
+    {
+      "text": "starting",
+      "start": 17.64,
+      "end": 17.86,
+      "probability": 0.999326229095459
+    },
+    {
+      "text": "point.",
+      "start": 17.86,
+      "end": 18.16,
+      "probability": 0.9990597367286682
+    },
+    {
+      "text": "Change",
+      "start": 18.72,
+      "end": 18.82,
+      "probability": 0.9939077496528625
+    },
+    {
+      "text": "the",
+      "start": 18.82,
+      "end": 19.0,
+      "probability": 0.9994131326675415
+    },
+    {
+      "text": "winner.",
+      "start": 19.0,
+      "end": 19.16,
+      "probability": 0.9964300990104675
+    },
+    {
+      "text": "Which",
+      "start": 19.7,
+      "end": 19.86,
+      "probability": 0.9614307284355164
+    },
+    {
+      "text": "measurement",
+      "start": 19.86,
+      "end": 20.2,
+      "probability": 0.998259961605072
+    },
+    {
+      "text": "did",
+      "start": 20.2,
+      "end": 20.42,
+      "probability": 0.9982576966285706
+    },
+    {
+      "text": "you",
+      "start": 20.42,
+      "end": 20.56,
+      "probability": 0.9995811581611633
+    },
+    {
+      "text": "imagine?",
+      "start": 20.56,
+      "end": 20.82,
+      "probability": 0.9931401610374451
+    },
+    {
+      "text": "Challenge",
+      "start": 21.54,
+      "end": 21.94,
+      "probability": 0.9744016528129578
+    },
+    {
+      "text": "a",
+      "start": 21.94,
+      "end": 22.12,
+      "probability": 0.9911565780639648
+    },
+    {
+      "text": "friend",
+      "start": 22.12,
+      "end": 22.3,
+      "probability": 0.9981830716133118
+    },
+    {
+      "text": "with",
+      "start": 22.3,
+      "end": 22.46,
+      "probability": 0.9991351962089539
+    },
+    {
+      "text": "the",
+      "start": 22.46,
+      "end": 22.58,
+      "probability": 0.9974549412727356
+    },
+    {
+      "text": "same",
+      "start": 22.58,
+      "end": 22.76,
+      "probability": 0.999302864074707
+    },
+    {
+      "text": "question.",
+      "start": 22.76,
+      "end": 23.1,
+      "probability": 0.998431384563446
+    }
+  ],
+  "captions": [
+    {
+      "text": "Everest",
+      "startMs": 0.0,
+      "endMs": 280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " loses",
+      "startMs": 280.0,
+      "endMs": 860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " this",
+      "startMs": 860.0,
+      "endMs": 1160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " round.",
+      "startMs": 1160.0,
+      "endMs": 2360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Which",
+      "startMs": 2360.0,
+      "endMs": 2360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " mountain",
+      "startMs": 2360.0,
+      "endMs": 2640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " peak",
+      "startMs": 2640.0,
+      "endMs": 2920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 2920.0,
+      "endMs": 3160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " farthest",
+      "startMs": 3160.0,
+      "endMs": 3560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " from",
+      "startMs": 3560.0,
+      "endMs": 3740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 3740.0,
+      "endMs": 3860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " centre",
+      "startMs": 3860.0,
+      "endMs": 4080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 4080.0,
+      "endMs": 4280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 4280.0,
+      "endMs": 4400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Earth?",
+      "startMs": 4400.0,
+      "endMs": 5540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Think",
+      "startMs": 5540.0,
+      "endMs": 6040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " before",
+      "startMs": 6040.0,
+      "endMs": 6300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " choosing.",
+      "startMs": 6300.0,
+      "endMs": 7500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Chimborazo,",
+      "startMs": 7500.0,
+      "endMs": 8000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 8000.0,
+      "endMs": 8440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ecuador.",
+      "startMs": 8440.0,
+      "endMs": 9460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Not",
+      "startMs": 9460.0,
+      "endMs": 9540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Everest.",
+      "startMs": 9540.0,
+      "endMs": 10720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Earth",
+      "startMs": 10720.0,
+      "endMs": 11040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " bulges",
+      "startMs": 11040.0,
+      "endMs": 11480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " at",
+      "startMs": 11480.0,
+      "endMs": 11660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 11660.0,
+      "endMs": 11760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " equator.",
+      "startMs": 11760.0,
+      "endMs": 12820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " That",
+      "startMs": 12820.0,
+      "endMs": 12980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " gives",
+      "startMs": 12980.0,
+      "endMs": 13180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Chimborazo",
+      "startMs": 13180.0,
+      "endMs": 13800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 13800.0,
+      "endMs": 13980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " head",
+      "startMs": 13980.0,
+      "endMs": 14140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " start.",
+      "startMs": 14140.0,
+      "endMs": 14900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Everest",
+      "startMs": 14900.0,
+      "endMs": 15100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " still",
+      "startMs": 15100.0,
+      "endMs": 15420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " wins",
+      "startMs": 15420.0,
+      "endMs": 15660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " for",
+      "startMs": 15660.0,
+      "endMs": 15840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " height",
+      "startMs": 15840.0,
+      "endMs": 16020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " above",
+      "startMs": 16020.0,
+      "endMs": 16200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sea",
+      "startMs": 16200.0,
+      "endMs": 16420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " level.",
+      "startMs": 16420.0,
+      "endMs": 17140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Change",
+      "startMs": 17140.0,
+      "endMs": 17460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 17460.0,
+      "endMs": 17640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " starting",
+      "startMs": 17640.0,
+      "endMs": 17860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " point,",
+      "startMs": 17860.0,
+      "endMs": 18720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " change",
+      "startMs": 18720.0,
+      "endMs": 18820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 18820.0,
+      "endMs": 19000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " winner.",
+      "startMs": 19000.0,
+      "endMs": 19700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Which",
+      "startMs": 19700.0,
+      "endMs": 19860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " measurement",
+      "startMs": 19860.0,
+      "endMs": 20200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " did",
+      "startMs": 20200.0,
+      "endMs": 20420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 20420.0,
+      "endMs": 20560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " imagine?",
+      "startMs": 20560.0,
+      "endMs": 21540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Challenge",
+      "startMs": 21540.0,
+      "endMs": 21940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 21940.0,
+      "endMs": 22120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " friend",
+      "startMs": 22120.0,
+      "endMs": 22300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " with",
+      "startMs": 22300.0,
+      "endMs": 22460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 22460.0,
+      "endMs": 22580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " same",
+      "startMs": 22580.0,
+      "endMs": 22760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " question.",
+      "startMs": 22760.0,
+      "endMs": 23250.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 23.35,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

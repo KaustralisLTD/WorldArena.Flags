@@ -1,0 +1,792 @@
+{
+  "id": "DiscoveryCedarNameEN",
+  "source_text": "You know this country. But can you recognise its own name? Hungary, Finland, or Poland? Hungary. This is what the country is called in Hungarian. A country’s local name can look completely different in another language. Budapest is its capital. The unfamiliar word was the trap, not an unfamiliar country. Did you recognise it? Leave your country’s local name below.",
+  "transcript": "You know this country. But can you recognize its own name? Hungary, Finland or Poland? Hungary. This is what the country is called in Hungarian. A country's local name can look completely different in another language. Budapest is its capital. The unfamiliar word was the trap, not an unfamiliar country. Did you recognize it? Leave your country's local name below.",
+  "word_similarity": 0.967,
+  "recognized_words": [
+    {
+      "text": "You",
+      "start": 0.0,
+      "end": 0.26,
+      "probability": 0.8263006806373596
+    },
+    {
+      "text": "know",
+      "start": 0.26,
+      "end": 0.56,
+      "probability": 0.9914910197257996
+    },
+    {
+      "text": "this",
+      "start": 0.56,
+      "end": 0.8,
+      "probability": 0.9973621964454651
+    },
+    {
+      "text": "country.",
+      "start": 0.8,
+      "end": 1.16,
+      "probability": 0.9973773956298828
+    },
+    {
+      "text": "But",
+      "start": 1.62,
+      "end": 1.82,
+      "probability": 0.9835106134414673
+    },
+    {
+      "text": "can",
+      "start": 1.82,
+      "end": 1.96,
+      "probability": 0.9877641797065735
+    },
+    {
+      "text": "you",
+      "start": 1.96,
+      "end": 2.08,
+      "probability": 0.999367892742157
+    },
+    {
+      "text": "recognize",
+      "start": 2.08,
+      "end": 2.46,
+      "probability": 0.9582246541976929
+    },
+    {
+      "text": "its",
+      "start": 2.46,
+      "end": 2.74,
+      "probability": 0.9542505145072937
+    },
+    {
+      "text": "own",
+      "start": 2.74,
+      "end": 2.92,
+      "probability": 0.9968744516372681
+    },
+    {
+      "text": "name?",
+      "start": 2.92,
+      "end": 3.18,
+      "probability": 0.997967541217804
+    },
+    {
+      "text": "Hungary,",
+      "start": 3.78,
+      "end": 4.02,
+      "probability": 0.9838500022888184
+    },
+    {
+      "text": "Finland",
+      "start": 4.52,
+      "end": 4.76,
+      "probability": 0.9987789988517761
+    },
+    {
+      "text": "or",
+      "start": 4.76,
+      "end": 5.38,
+      "probability": 0.46642160415649414
+    },
+    {
+      "text": "Poland?",
+      "start": 5.38,
+      "end": 5.66,
+      "probability": 0.9984608888626099
+    },
+    {
+      "text": "Hungary.",
+      "start": 6.44,
+      "end": 6.76,
+      "probability": 0.9748939871788025
+    },
+    {
+      "text": "This",
+      "start": 7.48,
+      "end": 7.66,
+      "probability": 0.9920931458473206
+    },
+    {
+      "text": "is",
+      "start": 7.66,
+      "end": 7.78,
+      "probability": 0.9986057877540588
+    },
+    {
+      "text": "what",
+      "start": 7.78,
+      "end": 7.92,
+      "probability": 0.999371349811554
+    },
+    {
+      "text": "the",
+      "start": 7.92,
+      "end": 8.0,
+      "probability": 0.997478187084198
+    },
+    {
+      "text": "country",
+      "start": 8.0,
+      "end": 8.22,
+      "probability": 0.9983970522880554
+    },
+    {
+      "text": "is",
+      "start": 8.22,
+      "end": 8.38,
+      "probability": 0.996039867401123
+    },
+    {
+      "text": "called",
+      "start": 8.38,
+      "end": 8.6,
+      "probability": 0.9991681575775146
+    },
+    {
+      "text": "in",
+      "start": 8.6,
+      "end": 8.78,
+      "probability": 0.9936182498931885
+    },
+    {
+      "text": "Hungarian.",
+      "start": 8.78,
+      "end": 9.08,
+      "probability": 0.930035412311554
+    },
+    {
+      "text": "A",
+      "start": 9.96,
+      "end": 10.06,
+      "probability": 0.9853510856628418
+    },
+    {
+      "text": "country's",
+      "start": 10.06,
+      "end": 10.44,
+      "probability": 0.996772289276123
+    },
+    {
+      "text": "local",
+      "start": 10.44,
+      "end": 10.64,
+      "probability": 0.9985485672950745
+    },
+    {
+      "text": "name",
+      "start": 10.64,
+      "end": 10.94,
+      "probability": 0.9993459582328796
+    },
+    {
+      "text": "can",
+      "start": 10.94,
+      "end": 11.08,
+      "probability": 0.9982627034187317
+    },
+    {
+      "text": "look",
+      "start": 11.08,
+      "end": 11.24,
+      "probability": 0.9982430934906006
+    },
+    {
+      "text": "completely",
+      "start": 11.24,
+      "end": 11.64,
+      "probability": 0.9984631538391113
+    },
+    {
+      "text": "different",
+      "start": 11.64,
+      "end": 12.06,
+      "probability": 0.9993987083435059
+    },
+    {
+      "text": "in",
+      "start": 12.06,
+      "end": 12.42,
+      "probability": 0.9876483678817749
+    },
+    {
+      "text": "another",
+      "start": 12.42,
+      "end": 12.66,
+      "probability": 0.9972877502441406
+    },
+    {
+      "text": "language.",
+      "start": 12.66,
+      "end": 13.02,
+      "probability": 0.9993700385093689
+    },
+    {
+      "text": "Budapest",
+      "start": 13.88,
+      "end": 14.44,
+      "probability": 0.9849929412206014
+    },
+    {
+      "text": "is",
+      "start": 14.44,
+      "end": 14.88,
+      "probability": 0.972834050655365
+    },
+    {
+      "text": "its",
+      "start": 14.88,
+      "end": 15.02,
+      "probability": 0.9934439659118652
+    },
+    {
+      "text": "capital.",
+      "start": 15.02,
+      "end": 15.38,
+      "probability": 0.995090126991272
+    },
+    {
+      "text": "The",
+      "start": 16.16,
+      "end": 16.24,
+      "probability": 0.9934622049331665
+    },
+    {
+      "text": "unfamiliar",
+      "start": 16.24,
+      "end": 16.66,
+      "probability": 0.9829675555229187
+    },
+    {
+      "text": "word",
+      "start": 16.66,
+      "end": 17.12,
+      "probability": 0.9986227750778198
+    },
+    {
+      "text": "was",
+      "start": 17.12,
+      "end": 17.3,
+      "probability": 0.9986099004745483
+    },
+    {
+      "text": "the",
+      "start": 17.3,
+      "end": 17.44,
+      "probability": 0.8055148124694824
+    },
+    {
+      "text": "trap,",
+      "start": 17.44,
+      "end": 17.68,
+      "probability": 0.6169154644012451
+    },
+    {
+      "text": "not",
+      "start": 18.22,
+      "end": 18.42,
+      "probability": 0.9911743402481079
+    },
+    {
+      "text": "an",
+      "start": 18.42,
+      "end": 18.56,
+      "probability": 0.9958052635192871
+    },
+    {
+      "text": "unfamiliar",
+      "start": 18.56,
+      "end": 18.88,
+      "probability": 0.9974420070648193
+    },
+    {
+      "text": "country.",
+      "start": 18.88,
+      "end": 19.36,
+      "probability": 0.9986684322357178
+    },
+    {
+      "text": "Did",
+      "start": 20.0,
+      "end": 20.14,
+      "probability": 0.9955055713653564
+    },
+    {
+      "text": "you",
+      "start": 20.14,
+      "end": 20.26,
+      "probability": 0.9995834231376648
+    },
+    {
+      "text": "recognize",
+      "start": 20.26,
+      "end": 20.58,
+      "probability": 0.9980865716934204
+    },
+    {
+      "text": "it?",
+      "start": 20.58,
+      "end": 20.86,
+      "probability": 0.9994487166404724
+    },
+    {
+      "text": "Leave",
+      "start": 21.56,
+      "end": 22.0,
+      "probability": 0.9662749767303467
+    },
+    {
+      "text": "your",
+      "start": 22.0,
+      "end": 22.18,
+      "probability": 0.9984826445579529
+    },
+    {
+      "text": "country's",
+      "start": 22.18,
+      "end": 22.66,
+      "probability": 0.9978398978710175
+    },
+    {
+      "text": "local",
+      "start": 22.66,
+      "end": 22.86,
+      "probability": 0.9990562796592712
+    },
+    {
+      "text": "name",
+      "start": 22.86,
+      "end": 23.26,
+      "probability": 0.9994705319404602
+    },
+    {
+      "text": "below.",
+      "start": 23.26,
+      "end": 23.54,
+      "probability": 0.9969070553779602
+    }
+  ],
+  "captions": [
+    {
+      "text": "You",
+      "startMs": 0.0,
+      "endMs": 260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " know",
+      "startMs": 260.0,
+      "endMs": 560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " this",
+      "startMs": 560.0,
+      "endMs": 800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " country.",
+      "startMs": 800.0,
+      "endMs": 1620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " But",
+      "startMs": 1620.0,
+      "endMs": 1820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " can",
+      "startMs": 1820.0,
+      "endMs": 1960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 1960.0,
+      "endMs": 2080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " recognise",
+      "startMs": 2080.0,
+      "endMs": 2460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " its",
+      "startMs": 2460.0,
+      "endMs": 2740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " own",
+      "startMs": 2740.0,
+      "endMs": 2920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " name?",
+      "startMs": 2920.0,
+      "endMs": 3780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Hungary,",
+      "startMs": 3780.0,
+      "endMs": 4520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Finland,",
+      "startMs": 4520.0,
+      "endMs": 4760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " or",
+      "startMs": 4760.0,
+      "endMs": 5380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Poland?",
+      "startMs": 5380.0,
+      "endMs": 6440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Hungary.",
+      "startMs": 6440.0,
+      "endMs": 7480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " This",
+      "startMs": 7480.0,
+      "endMs": 7660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 7660.0,
+      "endMs": 7780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " what",
+      "startMs": 7780.0,
+      "endMs": 7920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 7920.0,
+      "endMs": 8000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " country",
+      "startMs": 8000.0,
+      "endMs": 8220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 8220.0,
+      "endMs": 8380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " called",
+      "startMs": 8380.0,
+      "endMs": 8600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 8600.0,
+      "endMs": 8780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Hungarian.",
+      "startMs": 8780.0,
+      "endMs": 9960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " A",
+      "startMs": 9960.0,
+      "endMs": 10060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " country’s",
+      "startMs": 10060.0,
+      "endMs": 10440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " local",
+      "startMs": 10440.0,
+      "endMs": 10640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " name",
+      "startMs": 10640.0,
+      "endMs": 10940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " can",
+      "startMs": 10940.0,
+      "endMs": 11080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " look",
+      "startMs": 11080.0,
+      "endMs": 11240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " completely",
+      "startMs": 11240.0,
+      "endMs": 11640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " different",
+      "startMs": 11640.0,
+      "endMs": 12060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 12060.0,
+      "endMs": 12420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " another",
+      "startMs": 12420.0,
+      "endMs": 12660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " language.",
+      "startMs": 12660.0,
+      "endMs": 13880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Budapest",
+      "startMs": 13880.0,
+      "endMs": 14440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 14440.0,
+      "endMs": 14880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " its",
+      "startMs": 14880.0,
+      "endMs": 15020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital.",
+      "startMs": 15020.0,
+      "endMs": 16160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 16160.0,
+      "endMs": 16239.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " unfamiliar",
+      "startMs": 16239.999999999998,
+      "endMs": 16660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " word",
+      "startMs": 16660.0,
+      "endMs": 17120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " was",
+      "startMs": 17120.0,
+      "endMs": 17300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 17300.0,
+      "endMs": 17440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " trap,",
+      "startMs": 17440.0,
+      "endMs": 18220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " not",
+      "startMs": 18220.0,
+      "endMs": 18420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " an",
+      "startMs": 18420.0,
+      "endMs": 18560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " unfamiliar",
+      "startMs": 18560.0,
+      "endMs": 18880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " country.",
+      "startMs": 18880.0,
+      "endMs": 20000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Did",
+      "startMs": 20000.0,
+      "endMs": 20140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 20140.0,
+      "endMs": 20260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " recognise",
+      "startMs": 20260.0,
+      "endMs": 20580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " it?",
+      "startMs": 20580.0,
+      "endMs": 21560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Leave",
+      "startMs": 21560.0,
+      "endMs": 22000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " your",
+      "startMs": 22000.0,
+      "endMs": 22180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " country’s",
+      "startMs": 22180.0,
+      "endMs": 22660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " local",
+      "startMs": 22660.0,
+      "endMs": 22860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " name",
+      "startMs": 22860.0,
+      "endMs": 23260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " below.",
+      "startMs": 23260.0,
+      "endMs": 23689.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 23.9,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

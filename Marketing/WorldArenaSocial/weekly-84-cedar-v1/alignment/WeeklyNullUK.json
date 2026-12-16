@@ -1,0 +1,521 @@
+{
+  "id": "WeeklyNullUK",
+  "source_text": "Цей острів вигадали. Нуль широти й нуль довготи. У цій точці суходіл чи вода? Вода. Нульового острова насправді немає. Це перетин екватора й нульового меридіана в Атлантиці. Помилки обробки географічних даних іноді відправляють сюди зовсім інші адреси. Тебе б назва ошукала?",
+  "transcript": "Цей острів вигадали ноль широти і ноль довготи. У цій точці суходіл чи вода? Вода. Нулювого острова насправді немає. Це перетин екватора і нулювого мередіана в Атлантиці. Помилки обробки географічних даних іноді відправляють сюди зовсім інші адреси.",
+  "word_similarity": 0.769,
+  "recognized_words": [
+    {
+      "text": "Цей",
+      "start": 0.0,
+      "end": 0.3,
+      "probability": 0.8442996740341187
+    },
+    {
+      "text": "острів",
+      "start": 0.3,
+      "end": 0.92,
+      "probability": 0.9697525203227997
+    },
+    {
+      "text": "вигадали",
+      "start": 0.92,
+      "end": 1.68,
+      "probability": 0.923883244395256
+    },
+    {
+      "text": "ноль",
+      "start": 1.68,
+      "end": 2.8,
+      "probability": 0.47540586441755295
+    },
+    {
+      "text": "широти",
+      "start": 2.8,
+      "end": 3.44,
+      "probability": 0.8629309336344401
+    },
+    {
+      "text": "і",
+      "start": 3.44,
+      "end": 3.76,
+      "probability": 0.9089524149894714
+    },
+    {
+      "text": "ноль",
+      "start": 3.76,
+      "end": 4.12,
+      "probability": 0.9730194807052612
+    },
+    {
+      "text": "довготи.",
+      "start": 4.12,
+      "end": 4.58,
+      "probability": 0.9772853851318359
+    },
+    {
+      "text": "У",
+      "start": 5.3,
+      "end": 5.5,
+      "probability": 0.9467986822128296
+    },
+    {
+      "text": "цій",
+      "start": 5.5,
+      "end": 5.74,
+      "probability": 0.9972050189971924
+    },
+    {
+      "text": "точці",
+      "start": 5.74,
+      "end": 6.22,
+      "probability": 0.9883570969104767
+    },
+    {
+      "text": "суходіл",
+      "start": 6.22,
+      "end": 6.98,
+      "probability": 0.805926725268364
+    },
+    {
+      "text": "чи",
+      "start": 6.98,
+      "end": 7.36,
+      "probability": 0.9830544590950012
+    },
+    {
+      "text": "вода?",
+      "start": 7.36,
+      "end": 7.86,
+      "probability": 0.9967463314533234
+    },
+    {
+      "text": "Вода.",
+      "start": 8.26,
+      "end": 8.58,
+      "probability": 0.9819956719875336
+    },
+    {
+      "text": "Нулювого",
+      "start": 9.34,
+      "end": 9.88,
+      "probability": 0.770678448677063
+    },
+    {
+      "text": "острова",
+      "start": 9.88,
+      "end": 10.38,
+      "probability": 0.9868905246257782
+    },
+    {
+      "text": "насправді",
+      "start": 10.38,
+      "end": 10.92,
+      "probability": 0.9666435837745666
+    },
+    {
+      "text": "немає.",
+      "start": 10.92,
+      "end": 11.32,
+      "probability": 0.9277544319629669
+    },
+    {
+      "text": "Це",
+      "start": 11.84,
+      "end": 12.08,
+      "probability": 0.9864910840988159
+    },
+    {
+      "text": "перетин",
+      "start": 12.08,
+      "end": 12.6,
+      "probability": 0.9629286328951517
+    },
+    {
+      "text": "екватора",
+      "start": 12.6,
+      "end": 13.2,
+      "probability": 0.947444349527359
+    },
+    {
+      "text": "і",
+      "start": 13.2,
+      "end": 13.62,
+      "probability": 0.9434750080108643
+    },
+    {
+      "text": "нулювого",
+      "start": 13.62,
+      "end": 14.1,
+      "probability": 0.8875108242034913
+    },
+    {
+      "text": "мередіана",
+      "start": 14.1,
+      "end": 14.7,
+      "probability": 0.8960003107786179
+    },
+    {
+      "text": "в",
+      "start": 14.7,
+      "end": 14.98,
+      "probability": 0.9694492816925049
+    },
+    {
+      "text": "Атлантиці.",
+      "start": 14.98,
+      "end": 15.56,
+      "probability": 0.9160951018333435
+    },
+    {
+      "text": "Помилки",
+      "start": 16.3,
+      "end": 16.84,
+      "probability": 0.7765156924724579
+    },
+    {
+      "text": "обробки",
+      "start": 16.84,
+      "end": 17.44,
+      "probability": 0.9904648264249166
+    },
+    {
+      "text": "географічних",
+      "start": 17.44,
+      "end": 18.14,
+      "probability": 0.9922717213630676
+    },
+    {
+      "text": "даних",
+      "start": 18.14,
+      "end": 18.68,
+      "probability": 0.6862251460552216
+    },
+    {
+      "text": "іноді",
+      "start": 18.68,
+      "end": 19.52,
+      "probability": 0.9876853028933207
+    },
+    {
+      "text": "відправляють",
+      "start": 19.52,
+      "end": 20.26,
+      "probability": 0.9904505759477615
+    },
+    {
+      "text": "сюди",
+      "start": 20.26,
+      "end": 20.62,
+      "probability": 0.9951421320438385
+    },
+    {
+      "text": "зовсім",
+      "start": 20.62,
+      "end": 21.4,
+      "probability": 0.9957935611406962
+    },
+    {
+      "text": "інші",
+      "start": 21.4,
+      "end": 21.8,
+      "probability": 0.9945526321729025
+    },
+    {
+      "text": "адреси.",
+      "start": 21.8,
+      "end": 22.3,
+      "probability": 0.9960087388753891
+    }
+  ],
+  "captions": [
+    {
+      "text": "Цей",
+      "startMs": 0.0,
+      "endMs": 300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " острів",
+      "startMs": 300.0,
+      "endMs": 920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вигадали.",
+      "startMs": 920.0,
+      "endMs": 1680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Нуль",
+      "startMs": 1680.0,
+      "endMs": 2800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " широти",
+      "startMs": 2800.0,
+      "endMs": 3440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " й",
+      "startMs": 3440.0,
+      "endMs": 3780.0000000000005,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " нуль",
+      "startMs": 3780.0000000000005,
+      "endMs": 4120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " довготи.",
+      "startMs": 4120.0,
+      "endMs": 5300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " У",
+      "startMs": 5300.0,
+      "endMs": 5500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " цій",
+      "startMs": 5500.0,
+      "endMs": 5740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " точці",
+      "startMs": 5740.0,
+      "endMs": 6220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " суходіл",
+      "startMs": 6220.0,
+      "endMs": 6980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " чи",
+      "startMs": 6980.0,
+      "endMs": 7360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вода?",
+      "startMs": 7360.0,
+      "endMs": 8260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Вода.",
+      "startMs": 8260.0,
+      "endMs": 9340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Нульового",
+      "startMs": 9340.0,
+      "endMs": 9880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " острова",
+      "startMs": 9880.0,
+      "endMs": 10380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " насправді",
+      "startMs": 10380.0,
+      "endMs": 10920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " немає.",
+      "startMs": 10920.0,
+      "endMs": 11840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Це",
+      "startMs": 11840.0,
+      "endMs": 12080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " перетин",
+      "startMs": 12080.0,
+      "endMs": 12600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " екватора",
+      "startMs": 12600.0,
+      "endMs": 13200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " й",
+      "startMs": 13200.0,
+      "endMs": 13700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " нульового",
+      "startMs": 13700.0,
+      "endMs": 14200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " меридіана",
+      "startMs": 14200.0,
+      "endMs": 14700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 14700.0,
+      "endMs": 14980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Атлантиці.",
+      "startMs": 14980.0,
+      "endMs": 16300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Помилки",
+      "startMs": 16300.0,
+      "endMs": 16840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " обробки",
+      "startMs": 16840.0,
+      "endMs": 17440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " географічних",
+      "startMs": 17440.0,
+      "endMs": 18140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " даних",
+      "startMs": 18140.0,
+      "endMs": 18680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " іноді",
+      "startMs": 18680.0,
+      "endMs": 19520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " відправляють",
+      "startMs": 19520.0,
+      "endMs": 20260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сюди",
+      "startMs": 20260.0,
+      "endMs": 20620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " зовсім",
+      "startMs": 20620.0,
+      "endMs": 21400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " інші",
+      "startMs": 21400.0,
+      "endMs": 21800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " адреси.",
+      "startMs": 21800.0,
+      "endMs": 21980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Тебе",
+      "startMs": 21980.0,
+      "endMs": 22160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " б",
+      "startMs": 22160.0,
+      "endMs": 22340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " назва",
+      "startMs": 22340.0,
+      "endMs": 22520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ошукала?",
+      "startMs": 22520.0,
+      "endMs": 22450.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 22.7,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

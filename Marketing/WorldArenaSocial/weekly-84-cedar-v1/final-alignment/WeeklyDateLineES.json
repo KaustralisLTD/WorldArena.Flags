@@ -1,0 +1,727 @@
+{
+  "id": "WeeklyDateLineES",
+  "source_text": "Mañana está al lado. Estas dos islas son vecinas. ¿Cómo pueden tener fechas distintas en el calendario? Las islas Diómedes están a ambos lados de la línea internacional de cambio de fecha. La pequeña pertenece a Estados Unidos y la grande a Rusia. Las separa poca agua, pero entre ellas pasa esa frontera del calendario.",
+  "transcript": "Mañana está al lado. Estas dos islas son vecinas. ¿Cómo pueden tener fechas distintas en el calendario? Las islas diómedes están a ambos lados de la línea internacional de cambio de fecha. La pequeña pertenece a Estados Unidos y la grande a Rusia. La separa poca agua, pero entre ellas pasa esa frontera del calendario.",
+  "word_similarity": 0.982,
+  "recognized_words": [
+    {
+      "text": "Mañana",
+      "start": 0.0,
+      "end": 0.6,
+      "probability": 0.8556227087974548
+    },
+    {
+      "text": "está",
+      "start": 0.6,
+      "end": 1.4,
+      "probability": 0.8817414045333862
+    },
+    {
+      "text": "al",
+      "start": 1.4,
+      "end": 1.82,
+      "probability": 0.9851648807525635
+    },
+    {
+      "text": "lado.",
+      "start": 1.82,
+      "end": 2.08,
+      "probability": 0.9963527917861938
+    },
+    {
+      "text": "Estas",
+      "start": 2.78,
+      "end": 3.12,
+      "probability": 0.9954718351364136
+    },
+    {
+      "text": "dos",
+      "start": 3.12,
+      "end": 3.28,
+      "probability": 0.9940156936645508
+    },
+    {
+      "text": "islas",
+      "start": 3.28,
+      "end": 3.66,
+      "probability": 0.9862183034420013
+    },
+    {
+      "text": "son",
+      "start": 3.66,
+      "end": 4.2,
+      "probability": 0.9836345911026001
+    },
+    {
+      "text": "vecinas.",
+      "start": 4.2,
+      "end": 4.72,
+      "probability": 0.9940756261348724
+    },
+    {
+      "text": "¿Cómo",
+      "start": 5.44,
+      "end": 5.64,
+      "probability": 0.9592804610729218
+    },
+    {
+      "text": "pueden",
+      "start": 5.64,
+      "end": 5.98,
+      "probability": 0.996523916721344
+    },
+    {
+      "text": "tener",
+      "start": 5.98,
+      "end": 6.3,
+      "probability": 0.9990333318710327
+    },
+    {
+      "text": "fechas",
+      "start": 6.3,
+      "end": 6.62,
+      "probability": 0.997769832611084
+    },
+    {
+      "text": "distintas",
+      "start": 6.62,
+      "end": 7.24,
+      "probability": 0.9985993206501007
+    },
+    {
+      "text": "en",
+      "start": 7.24,
+      "end": 7.36,
+      "probability": 0.998625636100769
+    },
+    {
+      "text": "el",
+      "start": 7.36,
+      "end": 7.48,
+      "probability": 0.9964892864227295
+    },
+    {
+      "text": "calendario?",
+      "start": 7.48,
+      "end": 8.0,
+      "probability": 0.9893323481082916
+    },
+    {
+      "text": "Las",
+      "start": 8.94,
+      "end": 9.18,
+      "probability": 0.9862274527549744
+    },
+    {
+      "text": "islas",
+      "start": 9.18,
+      "end": 9.52,
+      "probability": 0.9932971298694611
+    },
+    {
+      "text": "diómedes",
+      "start": 9.52,
+      "end": 10.2,
+      "probability": 0.8373683840036392
+    },
+    {
+      "text": "están",
+      "start": 10.2,
+      "end": 10.86,
+      "probability": 0.9768558740615845
+    },
+    {
+      "text": "a",
+      "start": 10.86,
+      "end": 11.02,
+      "probability": 0.996431827545166
+    },
+    {
+      "text": "ambos",
+      "start": 11.02,
+      "end": 11.26,
+      "probability": 0.9995898604393005
+    },
+    {
+      "text": "lados",
+      "start": 11.26,
+      "end": 11.56,
+      "probability": 0.9978296160697937
+    },
+    {
+      "text": "de",
+      "start": 11.56,
+      "end": 11.78,
+      "probability": 0.9980693459510803
+    },
+    {
+      "text": "la",
+      "start": 11.78,
+      "end": 11.86,
+      "probability": 0.9973260164260864
+    },
+    {
+      "text": "línea",
+      "start": 11.86,
+      "end": 12.1,
+      "probability": 0.9618390202522278
+    },
+    {
+      "text": "internacional",
+      "start": 12.1,
+      "end": 12.78,
+      "probability": 0.9953293800354004
+    },
+    {
+      "text": "de",
+      "start": 12.78,
+      "end": 13.3,
+      "probability": 0.9801019430160522
+    },
+    {
+      "text": "cambio",
+      "start": 13.3,
+      "end": 13.6,
+      "probability": 0.998278021812439
+    },
+    {
+      "text": "de",
+      "start": 13.6,
+      "end": 13.78,
+      "probability": 0.9976986050605774
+    },
+    {
+      "text": "fecha.",
+      "start": 13.78,
+      "end": 14.14,
+      "probability": 0.9980632662773132
+    },
+    {
+      "text": "La",
+      "start": 15.04,
+      "end": 15.24,
+      "probability": 0.996549129486084
+    },
+    {
+      "text": "pequeña",
+      "start": 15.24,
+      "end": 15.6,
+      "probability": 0.9930617213249207
+    },
+    {
+      "text": "pertenece",
+      "start": 15.6,
+      "end": 16.3,
+      "probability": 0.9956222772598267
+    },
+    {
+      "text": "a",
+      "start": 16.3,
+      "end": 16.4,
+      "probability": 0.9992013573646545
+    },
+    {
+      "text": "Estados",
+      "start": 16.4,
+      "end": 16.7,
+      "probability": 0.8882262110710144
+    },
+    {
+      "text": "Unidos",
+      "start": 16.7,
+      "end": 17.08,
+      "probability": 0.9988143444061279
+    },
+    {
+      "text": "y",
+      "start": 17.08,
+      "end": 17.74,
+      "probability": 0.9673897624015808
+    },
+    {
+      "text": "la",
+      "start": 17.74,
+      "end": 17.86,
+      "probability": 0.9732456803321838
+    },
+    {
+      "text": "grande",
+      "start": 17.86,
+      "end": 18.16,
+      "probability": 0.974067747592926
+    },
+    {
+      "text": "a",
+      "start": 18.16,
+      "end": 18.3,
+      "probability": 0.9946106672286987
+    },
+    {
+      "text": "Rusia.",
+      "start": 18.3,
+      "end": 18.56,
+      "probability": 0.9956627488136292
+    },
+    {
+      "text": "La",
+      "start": 19.38,
+      "end": 19.64,
+      "probability": 0.8686482310295105
+    },
+    {
+      "text": "separa",
+      "start": 19.64,
+      "end": 20.04,
+      "probability": 0.9903520047664642
+    },
+    {
+      "text": "poca",
+      "start": 20.04,
+      "end": 20.4,
+      "probability": 0.7766745686531067
+    },
+    {
+      "text": "agua,",
+      "start": 20.4,
+      "end": 20.66,
+      "probability": 0.9971599578857422
+    },
+    {
+      "text": "pero",
+      "start": 21.08,
+      "end": 21.34,
+      "probability": 0.9962813258171082
+    },
+    {
+      "text": "entre",
+      "start": 21.34,
+      "end": 21.58,
+      "probability": 0.9698842167854309
+    },
+    {
+      "text": "ellas",
+      "start": 21.58,
+      "end": 21.84,
+      "probability": 0.9988868832588196
+    },
+    {
+      "text": "pasa",
+      "start": 21.84,
+      "end": 22.18,
+      "probability": 0.9784612059593201
+    },
+    {
+      "text": "esa",
+      "start": 22.18,
+      "end": 22.46,
+      "probability": 0.9865641593933105
+    },
+    {
+      "text": "frontera",
+      "start": 22.46,
+      "end": 22.94,
+      "probability": 0.9915503660837809
+    },
+    {
+      "text": "del",
+      "start": 22.94,
+      "end": 23.1,
+      "probability": 0.9866379499435425
+    },
+    {
+      "text": "calendario.",
+      "start": 23.1,
+      "end": 23.72,
+      "probability": 0.9915928244590759
+    }
+  ],
+  "captions": [
+    {
+      "text": "Mañana",
+      "startMs": 0.0,
+      "endMs": 600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " está",
+      "startMs": 600.0,
+      "endMs": 1400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " al",
+      "startMs": 1400.0,
+      "endMs": 1820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " lado.",
+      "startMs": 1820.0,
+      "endMs": 2780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Estas",
+      "startMs": 2780.0,
+      "endMs": 3120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " dos",
+      "startMs": 3120.0,
+      "endMs": 3280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " islas",
+      "startMs": 3280.0,
+      "endMs": 3660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " son",
+      "startMs": 3660.0,
+      "endMs": 4200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " vecinas.",
+      "startMs": 4200.0,
+      "endMs": 5440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Cómo",
+      "startMs": 5440.0,
+      "endMs": 5640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pueden",
+      "startMs": 5640.0,
+      "endMs": 5980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tener",
+      "startMs": 5980.0,
+      "endMs": 6300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " fechas",
+      "startMs": 6300.0,
+      "endMs": 6620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " distintas",
+      "startMs": 6620.0,
+      "endMs": 7240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 7240.0,
+      "endMs": 7360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 7360.0,
+      "endMs": 7480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " calendario?",
+      "startMs": 7480.0,
+      "endMs": 8940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Las",
+      "startMs": 8940.0,
+      "endMs": 9180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " islas",
+      "startMs": 9180.0,
+      "endMs": 9520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Diómedes",
+      "startMs": 9520.0,
+      "endMs": 10200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " están",
+      "startMs": 10200.0,
+      "endMs": 10860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 10860.0,
+      "endMs": 11020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ambos",
+      "startMs": 11020.0,
+      "endMs": 11260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " lados",
+      "startMs": 11260.0,
+      "endMs": 11560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 11560.0,
+      "endMs": 11780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 11780.0,
+      "endMs": 11860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " línea",
+      "startMs": 11860.0,
+      "endMs": 12100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " internacional",
+      "startMs": 12100.0,
+      "endMs": 12780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 12780.0,
+      "endMs": 13300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cambio",
+      "startMs": 13300.0,
+      "endMs": 13600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 13600.0,
+      "endMs": 13780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " fecha.",
+      "startMs": 13780.0,
+      "endMs": 15040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " La",
+      "startMs": 15040.0,
+      "endMs": 15240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pequeña",
+      "startMs": 15240.0,
+      "endMs": 15600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pertenece",
+      "startMs": 15600.0,
+      "endMs": 16300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 16300.0,
+      "endMs": 16400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Estados",
+      "startMs": 16400.0,
+      "endMs": 16700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Unidos",
+      "startMs": 16700.0,
+      "endMs": 17080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 17080.0,
+      "endMs": 17740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 17740.0,
+      "endMs": 17860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " grande",
+      "startMs": 17860.0,
+      "endMs": 18160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 18160.0,
+      "endMs": 18300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Rusia.",
+      "startMs": 18300.0,
+      "endMs": 19380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Las",
+      "startMs": 19380.0,
+      "endMs": 19640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " separa",
+      "startMs": 19640.0,
+      "endMs": 20040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " poca",
+      "startMs": 20040.0,
+      "endMs": 20400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " agua,",
+      "startMs": 20400.0,
+      "endMs": 21080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pero",
+      "startMs": 21080.0,
+      "endMs": 21340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " entre",
+      "startMs": 21340.0,
+      "endMs": 21580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ellas",
+      "startMs": 21580.0,
+      "endMs": 21840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " pasa",
+      "startMs": 21840.0,
+      "endMs": 22180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " esa",
+      "startMs": 22180.0,
+      "endMs": 22460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " frontera",
+      "startMs": 22460.0,
+      "endMs": 22940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " del",
+      "startMs": 22940.0,
+      "endMs": 23100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " calendario.",
+      "startMs": 23100.0,
+      "endMs": 24150.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 24.15,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

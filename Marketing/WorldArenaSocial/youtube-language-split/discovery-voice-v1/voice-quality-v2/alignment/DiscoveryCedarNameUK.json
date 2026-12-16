@@ -1,0 +1,649 @@
+{
+  "id": "DiscoveryCedarNameUK",
+  "source_text": "Ти знаєш цю країну. А впізнаєш її власну назву? Угорщина, Фінляндія чи Польща? Це Угорщина. Так країна називається угорською мовою. Місцева назва країни може зовсім не нагадувати звичну для нас. Її столиця — Будапешт. Пасткою було незнайоме слово, а не незнайома країна. Упізнав назву? Напиши, як називають твою країну вдома.",
+  "transcript": "Ти знаєш цю країну, а впізнаєш її власну назву Угорщина, Фінляндія чи Польща. Це Угорщина. Так країна називається Угорською мовою. Місцева назва країни може зовсім не нагадувати звичну для нас. Її столиця Будапешт. Пасткою було незнайоме слово, а не незнайома країна. Попізнав назву? Напиши, як називають твою країну вдома.",
+  "word_similarity": 0.98,
+  "recognized_words": [
+    {
+      "text": "Ти",
+      "start": 0.0,
+      "end": 0.74,
+      "probability": 0.7600864470005035
+    },
+    {
+      "text": "знаєш",
+      "start": 0.74,
+      "end": 1.18,
+      "probability": 0.9845761060714722
+    },
+    {
+      "text": "цю",
+      "start": 1.18,
+      "end": 1.3,
+      "probability": 0.9733312726020813
+    },
+    {
+      "text": "країну,",
+      "start": 1.3,
+      "end": 1.8,
+      "probability": 0.9973575075467428
+    },
+    {
+      "text": "а",
+      "start": 2.2,
+      "end": 2.38,
+      "probability": 0.9827859997749329
+    },
+    {
+      "text": "впізнаєш",
+      "start": 2.38,
+      "end": 2.94,
+      "probability": 0.8911279082298279
+    },
+    {
+      "text": "її",
+      "start": 2.94,
+      "end": 3.16,
+      "probability": 0.9842677116394043
+    },
+    {
+      "text": "власну",
+      "start": 3.16,
+      "end": 3.64,
+      "probability": 0.9888054927190145
+    },
+    {
+      "text": "назву",
+      "start": 3.64,
+      "end": 4.28,
+      "probability": 0.8319124281406403
+    },
+    {
+      "text": "Угорщина,",
+      "start": 4.6,
+      "end": 5.2,
+      "probability": 0.9275775402784348
+    },
+    {
+      "text": "Фінляндія",
+      "start": 5.56,
+      "end": 6.18,
+      "probability": 0.9801741361618042
+    },
+    {
+      "text": "чи",
+      "start": 6.18,
+      "end": 6.6,
+      "probability": 0.9057507514953613
+    },
+    {
+      "text": "Польща.",
+      "start": 6.6,
+      "end": 7.26,
+      "probability": 0.8342438638210297
+    },
+    {
+      "text": "Це",
+      "start": 7.8,
+      "end": 8.02,
+      "probability": 0.9577476382255554
+    },
+    {
+      "text": "Угорщина.",
+      "start": 8.02,
+      "end": 8.8,
+      "probability": 0.9566914588212967
+    },
+    {
+      "text": "Так",
+      "start": 9.34,
+      "end": 9.46,
+      "probability": 0.9779476523399353
+    },
+    {
+      "text": "країна",
+      "start": 9.46,
+      "end": 9.98,
+      "probability": 0.9830541213353475
+    },
+    {
+      "text": "називається",
+      "start": 9.98,
+      "end": 10.62,
+      "probability": 0.9959068447351456
+    },
+    {
+      "text": "Угорською",
+      "start": 10.62,
+      "end": 11.24,
+      "probability": 0.8716638922691345
+    },
+    {
+      "text": "мовою.",
+      "start": 11.24,
+      "end": 11.66,
+      "probability": 0.9809056719144186
+    },
+    {
+      "text": "Місцева",
+      "start": 12.48,
+      "end": 13.1,
+      "probability": 0.9057517498731613
+    },
+    {
+      "text": "назва",
+      "start": 13.1,
+      "end": 13.4,
+      "probability": 0.8997792303562164
+    },
+    {
+      "text": "країни",
+      "start": 13.4,
+      "end": 13.86,
+      "probability": 0.9940985838572184
+    },
+    {
+      "text": "може",
+      "start": 13.86,
+      "end": 14.52,
+      "probability": 0.8061094880104065
+    },
+    {
+      "text": "зовсім",
+      "start": 14.52,
+      "end": 14.96,
+      "probability": 0.8886322180430094
+    },
+    {
+      "text": "не",
+      "start": 14.96,
+      "end": 15.1,
+      "probability": 0.9936771988868713
+    },
+    {
+      "text": "нагадувати",
+      "start": 15.1,
+      "end": 15.56,
+      "probability": 0.992709755897522
+    },
+    {
+      "text": "звичну",
+      "start": 15.56,
+      "end": 16.06,
+      "probability": 0.8893718719482422
+    },
+    {
+      "text": "для",
+      "start": 16.06,
+      "end": 16.22,
+      "probability": 0.9969179630279541
+    },
+    {
+      "text": "нас.",
+      "start": 16.22,
+      "end": 16.44,
+      "probability": 0.9992817044258118
+    },
+    {
+      "text": "Її",
+      "start": 17.26,
+      "end": 17.56,
+      "probability": 0.9517555236816406
+    },
+    {
+      "text": "столиця",
+      "start": 17.56,
+      "end": 18.14,
+      "probability": 0.9263964692751566
+    },
+    {
+      "text": "Будапешт.",
+      "start": 18.54,
+      "end": 19.1,
+      "probability": 0.9542353302240372
+    },
+    {
+      "text": "Пасткою",
+      "start": 19.58,
+      "end": 20.26,
+      "probability": 0.9663585424423218
+    },
+    {
+      "text": "було",
+      "start": 20.26,
+      "end": 20.46,
+      "probability": 0.9845743775367737
+    },
+    {
+      "text": "незнайоме",
+      "start": 20.46,
+      "end": 21.2,
+      "probability": 0.834892737865448
+    },
+    {
+      "text": "слово,",
+      "start": 21.2,
+      "end": 21.46,
+      "probability": 0.9840267896652222
+    },
+    {
+      "text": "а",
+      "start": 21.96,
+      "end": 22.06,
+      "probability": 0.9412057399749756
+    },
+    {
+      "text": "не",
+      "start": 22.06,
+      "end": 22.16,
+      "probability": 0.9885692596435547
+    },
+    {
+      "text": "незнайома",
+      "start": 22.16,
+      "end": 22.74,
+      "probability": 0.9868338942527771
+    },
+    {
+      "text": "країна.",
+      "start": 22.74,
+      "end": 23.16,
+      "probability": 0.9991848866144816
+    },
+    {
+      "text": "Попізнав",
+      "start": 23.68,
+      "end": 24.28,
+      "probability": 0.8266183495521545
+    },
+    {
+      "text": "назву?",
+      "start": 24.28,
+      "end": 24.76,
+      "probability": 0.7691967487335205
+    },
+    {
+      "text": "Напиши,",
+      "start": 25.3,
+      "end": 25.86,
+      "probability": 0.9755582014719645
+    },
+    {
+      "text": "як",
+      "start": 26.04,
+      "end": 26.32,
+      "probability": 0.97544926404953
+    },
+    {
+      "text": "називають",
+      "start": 26.32,
+      "end": 26.84,
+      "probability": 0.8545064727465311
+    },
+    {
+      "text": "твою",
+      "start": 26.84,
+      "end": 27.18,
+      "probability": 0.8974221646785736
+    },
+    {
+      "text": "країну",
+      "start": 27.18,
+      "end": 27.62,
+      "probability": 0.9969183007876078
+    },
+    {
+      "text": "вдома.",
+      "start": 27.62,
+      "end": 28.08,
+      "probability": 0.9128614465395609
+    }
+  ],
+  "captions": [
+    {
+      "text": "Ти",
+      "startMs": 0.0,
+      "endMs": 740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " знаєш",
+      "startMs": 740.0,
+      "endMs": 1180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " цю",
+      "startMs": 1180.0,
+      "endMs": 1300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " країну.",
+      "startMs": 1300.0,
+      "endMs": 2200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " А",
+      "startMs": 2200.0,
+      "endMs": 2380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " впізнаєш",
+      "startMs": 2380.0,
+      "endMs": 2940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " її",
+      "startMs": 2940.0,
+      "endMs": 3160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " власну",
+      "startMs": 3160.0,
+      "endMs": 3640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " назву?",
+      "startMs": 3640.0,
+      "endMs": 4600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Угорщина,",
+      "startMs": 4600.0,
+      "endMs": 5560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Фінляндія",
+      "startMs": 5560.0,
+      "endMs": 6180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " чи",
+      "startMs": 6180.0,
+      "endMs": 6600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Польща?",
+      "startMs": 6600.0,
+      "endMs": 7800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Це",
+      "startMs": 7800.0,
+      "endMs": 8020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Угорщина.",
+      "startMs": 8020.0,
+      "endMs": 9340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Так",
+      "startMs": 9340.0,
+      "endMs": 9460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " країна",
+      "startMs": 9460.0,
+      "endMs": 9980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " називається",
+      "startMs": 9980.0,
+      "endMs": 10620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " угорською",
+      "startMs": 10620.0,
+      "endMs": 11240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " мовою.",
+      "startMs": 11240.0,
+      "endMs": 12480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Місцева",
+      "startMs": 12480.0,
+      "endMs": 13100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " назва",
+      "startMs": 13100.0,
+      "endMs": 13400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " країни",
+      "startMs": 13400.0,
+      "endMs": 13860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " може",
+      "startMs": 13860.0,
+      "endMs": 14520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " зовсім",
+      "startMs": 14520.0,
+      "endMs": 14960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 14960.0,
+      "endMs": 15100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " нагадувати",
+      "startMs": 15100.0,
+      "endMs": 15560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " звичну",
+      "startMs": 15560.0,
+      "endMs": 16059.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " для",
+      "startMs": 16059.999999999998,
+      "endMs": 16219.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " нас.",
+      "startMs": 16219.999999999998,
+      "endMs": 17260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Її",
+      "startMs": 17260.0,
+      "endMs": 17560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столиця",
+      "startMs": 17560.0,
+      "endMs": 18540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Будапешт.",
+      "startMs": 18540.0,
+      "endMs": 19580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Пасткою",
+      "startMs": 19580.0,
+      "endMs": 20260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " було",
+      "startMs": 20260.0,
+      "endMs": 20460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " незнайоме",
+      "startMs": 20460.0,
+      "endMs": 21200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " слово,",
+      "startMs": 21200.0,
+      "endMs": 21960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " а",
+      "startMs": 21960.0,
+      "endMs": 22060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 22060.0,
+      "endMs": 22160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " незнайома",
+      "startMs": 22160.0,
+      "endMs": 22740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " країна.",
+      "startMs": 22740.0,
+      "endMs": 23680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Упізнав",
+      "startMs": 23680.0,
+      "endMs": 24280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " назву?",
+      "startMs": 24280.0,
+      "endMs": 25300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Напиши,",
+      "startMs": 25300.0,
+      "endMs": 26040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " як",
+      "startMs": 26040.0,
+      "endMs": 26320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " називають",
+      "startMs": 26320.0,
+      "endMs": 26840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " твою",
+      "startMs": 26840.0,
+      "endMs": 27180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " країну",
+      "startMs": 27180.0,
+      "endMs": 27620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вдома.",
+      "startMs": 27620.0,
+      "endMs": 28229.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 28.25,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

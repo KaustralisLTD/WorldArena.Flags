@@ -1,0 +1,631 @@
+{
+  "id": "CedarNextHansRU",
+  "source_text": "Канада граничит с Данией?! Между ними океан. Где же может проходить сухопутная граница этих стран? На арктическом острове Ханс, который также называют Тартупалук. Соглашение две тысячи двадцать второго года разделило остров между Канадой и Королевством Дания, через Гренландию. Маленький остров меняет привычный ответ. Ты бы назвал Данию? Поделись этой находкой.",
+  "transcript": "Канада граничит зданий между ними океан. Где же может проходить сухопутная граница этих стран? На арктическом острове Ханс, который также называют Тартуполук. Соглашение 2022 года разделило остров между Канадой и Королевством Дания через Гренландию. Маленький остров меняет привычный ответ. Ты бы назвал Данию, поделись этой находкой.",
+  "word_similarity": 0.851,
+  "recognized_words": [
+    {
+      "text": "Канада",
+      "start": 0.0,
+      "end": 0.5,
+      "probability": 0.8602301875750223
+    },
+    {
+      "text": "граничит",
+      "start": 0.5,
+      "end": 1.32,
+      "probability": 0.6958893338839213
+    },
+    {
+      "text": "зданий",
+      "start": 1.32,
+      "end": 1.8,
+      "probability": 0.858330637216568
+    },
+    {
+      "text": "между",
+      "start": 1.8,
+      "end": 2.62,
+      "probability": 0.869009256362915
+    },
+    {
+      "text": "ними",
+      "start": 2.62,
+      "end": 2.9,
+      "probability": 0.9516646862030029
+    },
+    {
+      "text": "океан.",
+      "start": 2.9,
+      "end": 3.56,
+      "probability": 0.9356667995452881
+    },
+    {
+      "text": "Где",
+      "start": 4.02,
+      "end": 4.28,
+      "probability": 0.9641168117523193
+    },
+    {
+      "text": "же",
+      "start": 4.28,
+      "end": 4.44,
+      "probability": 0.9956686496734619
+    },
+    {
+      "text": "может",
+      "start": 4.44,
+      "end": 4.62,
+      "probability": 0.9850704669952393
+    },
+    {
+      "text": "проходить",
+      "start": 4.62,
+      "end": 5.2,
+      "probability": 0.9897518157958984
+    },
+    {
+      "text": "сухопутная",
+      "start": 5.2,
+      "end": 5.84,
+      "probability": 0.9835515975952148
+    },
+    {
+      "text": "граница",
+      "start": 5.84,
+      "end": 6.3,
+      "probability": 0.9858313600222269
+    },
+    {
+      "text": "этих",
+      "start": 6.3,
+      "end": 6.56,
+      "probability": 0.9982439279556274
+    },
+    {
+      "text": "стран?",
+      "start": 6.56,
+      "end": 6.9,
+      "probability": 0.9973914623260498
+    },
+    {
+      "text": "На",
+      "start": 7.6,
+      "end": 7.78,
+      "probability": 0.9486892223358154
+    },
+    {
+      "text": "арктическом",
+      "start": 7.78,
+      "end": 8.44,
+      "probability": 0.8944930911064148
+    },
+    {
+      "text": "острове",
+      "start": 8.44,
+      "end": 8.92,
+      "probability": 0.9971986413002014
+    },
+    {
+      "text": "Ханс,",
+      "start": 8.92,
+      "end": 9.22,
+      "probability": 0.8427276015281677
+    },
+    {
+      "text": "который",
+      "start": 9.72,
+      "end": 9.92,
+      "probability": 0.898983359336853
+    },
+    {
+      "text": "также",
+      "start": 9.92,
+      "end": 10.28,
+      "probability": 0.9122653007507324
+    },
+    {
+      "text": "называют",
+      "start": 10.28,
+      "end": 10.88,
+      "probability": 0.9867280423641205
+    },
+    {
+      "text": "Тартуполук.",
+      "start": 10.88,
+      "end": 11.82,
+      "probability": 0.7284712016582489
+    },
+    {
+      "text": "Соглашение",
+      "start": 12.46,
+      "end": 13.16,
+      "probability": 0.9842086434364319
+    },
+    {
+      "text": "2022",
+      "start": 13.16,
+      "end": 14.04,
+      "probability": 0.9457122087478638
+    },
+    {
+      "text": "года",
+      "start": 14.04,
+      "end": 14.96,
+      "probability": 0.971019446849823
+    },
+    {
+      "text": "разделило",
+      "start": 14.96,
+      "end": 15.86,
+      "probability": 0.8989961743354797
+    },
+    {
+      "text": "остров",
+      "start": 15.86,
+      "end": 16.32,
+      "probability": 0.9906115233898163
+    },
+    {
+      "text": "между",
+      "start": 16.32,
+      "end": 16.5,
+      "probability": 0.9977916479110718
+    },
+    {
+      "text": "Канадой",
+      "start": 16.5,
+      "end": 17.16,
+      "probability": 0.9859696626663208
+    },
+    {
+      "text": "и",
+      "start": 17.16,
+      "end": 17.5,
+      "probability": 0.9982849955558777
+    },
+    {
+      "text": "Королевством",
+      "start": 17.5,
+      "end": 18.02,
+      "probability": 0.9230560958385468
+    },
+    {
+      "text": "Дания",
+      "start": 18.02,
+      "end": 18.48,
+      "probability": 0.7144260853528976
+    },
+    {
+      "text": "через",
+      "start": 18.48,
+      "end": 19.06,
+      "probability": 0.9102082848548889
+    },
+    {
+      "text": "Гренландию.",
+      "start": 19.06,
+      "end": 19.78,
+      "probability": 0.9170332312583923
+    },
+    {
+      "text": "Маленький",
+      "start": 20.38,
+      "end": 20.92,
+      "probability": 0.9936513602733612
+    },
+    {
+      "text": "остров",
+      "start": 20.92,
+      "end": 21.54,
+      "probability": 0.99789959192276
+    },
+    {
+      "text": "меняет",
+      "start": 21.54,
+      "end": 22.26,
+      "probability": 0.9926981329917908
+    },
+    {
+      "text": "привычный",
+      "start": 22.26,
+      "end": 22.82,
+      "probability": 0.9985166986783346
+    },
+    {
+      "text": "ответ.",
+      "start": 22.82,
+      "end": 23.2,
+      "probability": 0.9993849992752075
+    },
+    {
+      "text": "Ты",
+      "start": 23.78,
+      "end": 23.92,
+      "probability": 0.887438178062439
+    },
+    {
+      "text": "бы",
+      "start": 23.92,
+      "end": 24.02,
+      "probability": 0.9845588803291321
+    },
+    {
+      "text": "назвал",
+      "start": 24.02,
+      "end": 24.4,
+      "probability": 0.9986205995082855
+    },
+    {
+      "text": "Данию,",
+      "start": 24.4,
+      "end": 24.72,
+      "probability": 0.9594536423683167
+    },
+    {
+      "text": "поделись",
+      "start": 25.24,
+      "end": 25.76,
+      "probability": 0.9926743706067404
+    },
+    {
+      "text": "этой",
+      "start": 25.76,
+      "end": 26.06,
+      "probability": 0.9867373108863831
+    },
+    {
+      "text": "находкой.",
+      "start": 26.06,
+      "end": 26.6,
+      "probability": 0.9820957183837891
+    }
+  ],
+  "captions": [
+    {
+      "text": "Канада",
+      "startMs": 0.0,
+      "endMs": 500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " граничит",
+      "startMs": 500.0,
+      "endMs": 1320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " с",
+      "startMs": 1320.0,
+      "endMs": 1560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Данией?!",
+      "startMs": 1560.0,
+      "endMs": 1800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Между",
+      "startMs": 1800.0,
+      "endMs": 2620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ними",
+      "startMs": 2620.0,
+      "endMs": 2900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " океан.",
+      "startMs": 2900.0,
+      "endMs": 4019.9999999999995,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Где",
+      "startMs": 4019.9999999999995,
+      "endMs": 4280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " же",
+      "startMs": 4280.0,
+      "endMs": 4440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " может",
+      "startMs": 4440.0,
+      "endMs": 4620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " проходить",
+      "startMs": 4620.0,
+      "endMs": 5200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сухопутная",
+      "startMs": 5200.0,
+      "endMs": 5840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " граница",
+      "startMs": 5840.0,
+      "endMs": 6300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " этих",
+      "startMs": 6300.0,
+      "endMs": 6560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " стран?",
+      "startMs": 6560.0,
+      "endMs": 7600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " На",
+      "startMs": 7600.0,
+      "endMs": 7780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " арктическом",
+      "startMs": 7780.0,
+      "endMs": 8440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " острове",
+      "startMs": 8440.0,
+      "endMs": 8920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ханс,",
+      "startMs": 8920.0,
+      "endMs": 9720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " который",
+      "startMs": 9720.0,
+      "endMs": 9920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " также",
+      "startMs": 9920.0,
+      "endMs": 10280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " называют",
+      "startMs": 10280.0,
+      "endMs": 10880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Тартупалук.",
+      "startMs": 10880.0,
+      "endMs": 12460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Соглашение",
+      "startMs": 12460.0,
+      "endMs": 13160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " две",
+      "startMs": 13160.0,
+      "endMs": 13379.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " тысячи",
+      "startMs": 13379.999999999998,
+      "endMs": 13600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " двадцать",
+      "startMs": 13600.0,
+      "endMs": 13820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " второго",
+      "startMs": 13820.0,
+      "endMs": 14040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " года",
+      "startMs": 14040.0,
+      "endMs": 14960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " разделило",
+      "startMs": 14960.0,
+      "endMs": 15860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " остров",
+      "startMs": 15860.0,
+      "endMs": 16320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " между",
+      "startMs": 16320.0,
+      "endMs": 16500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Канадой",
+      "startMs": 16500.0,
+      "endMs": 17160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 17160.0,
+      "endMs": 17500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Королевством",
+      "startMs": 17500.0,
+      "endMs": 18020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Дания,",
+      "startMs": 18020.0,
+      "endMs": 18480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " через",
+      "startMs": 18480.0,
+      "endMs": 19060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Гренландию.",
+      "startMs": 19060.0,
+      "endMs": 20380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Маленький",
+      "startMs": 20380.0,
+      "endMs": 20920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " остров",
+      "startMs": 20920.0,
+      "endMs": 21540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " меняет",
+      "startMs": 21540.0,
+      "endMs": 22260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " привычный",
+      "startMs": 22260.0,
+      "endMs": 22820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ответ.",
+      "startMs": 22820.0,
+      "endMs": 23780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Ты",
+      "startMs": 23780.0,
+      "endMs": 23920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " бы",
+      "startMs": 23920.0,
+      "endMs": 24020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " назвал",
+      "startMs": 24020.0,
+      "endMs": 24400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Данию?",
+      "startMs": 24400.0,
+      "endMs": 25240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Поделись",
+      "startMs": 25240.0,
+      "endMs": 25760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " этой",
+      "startMs": 25760.0,
+      "endMs": 27050.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 27.05,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

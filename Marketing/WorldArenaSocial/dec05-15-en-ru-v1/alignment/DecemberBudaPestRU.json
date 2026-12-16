@@ -1,0 +1,628 @@
+{
+  "id": "DecemberBudaPestRU",
+  "source_text": "У этой столицы две стороны. Буда или Пешт: какая часть Будапешта находится западнее Дуная? Выбери до появления подписей. На западе — Буда. Пешт расположен на восточном берегу. Запомнить расположение помогает река: она разделяет две основные части столицы. Теперь подпишешь оба берега?",
+  "transcript": "У этой столицы две стороны Будда или Пешт. Какая часть Будапешта находится с западной Дуная? Выбери до появления подписей. На Западе Будда. Пешт расположен на Восточном берегу. Будой. Запомнить расположение помогает река. Она разделяет две основные части столицы. Теперь подпишешь оба берега.",
+  "word_similarity": 0.913,
+  "recognized_words": [
+    {
+      "text": "У",
+      "start": 0.0,
+      "end": 0.16,
+      "probability": 0.45971056818962097
+    },
+    {
+      "text": "этой",
+      "start": 0.16,
+      "end": 0.42,
+      "probability": 0.9938732385635376
+    },
+    {
+      "text": "столицы",
+      "start": 0.42,
+      "end": 1.06,
+      "probability": 0.9719531734784445
+    },
+    {
+      "text": "две",
+      "start": 1.06,
+      "end": 1.62,
+      "probability": 0.8946712017059326
+    },
+    {
+      "text": "стороны",
+      "start": 1.62,
+      "end": 2.12,
+      "probability": 0.9791618585586548
+    },
+    {
+      "text": "Будда",
+      "start": 2.92,
+      "end": 3.5,
+      "probability": 0.7223796546459198
+    },
+    {
+      "text": "или",
+      "start": 3.5,
+      "end": 3.82,
+      "probability": 0.9781050086021423
+    },
+    {
+      "text": "Пешт.",
+      "start": 3.82,
+      "end": 4.3,
+      "probability": 0.9176332354545593
+    },
+    {
+      "text": "Какая",
+      "start": 4.72,
+      "end": 5.18,
+      "probability": 0.9895519018173218
+    },
+    {
+      "text": "часть",
+      "start": 5.18,
+      "end": 5.52,
+      "probability": 0.996673583984375
+    },
+    {
+      "text": "Будапешта",
+      "start": 5.52,
+      "end": 6.24,
+      "probability": 0.950838640332222
+    },
+    {
+      "text": "находится",
+      "start": 6.24,
+      "end": 6.88,
+      "probability": 0.9945658445358276
+    },
+    {
+      "text": "с",
+      "start": 6.88,
+      "end": 7.26,
+      "probability": 0.6972947716712952
+    },
+    {
+      "text": "западной",
+      "start": 7.26,
+      "end": 7.68,
+      "probability": 0.7841917077700297
+    },
+    {
+      "text": "Дуная?",
+      "start": 7.68,
+      "end": 8.28,
+      "probability": 0.7150408551096916
+    },
+    {
+      "text": "Выбери",
+      "start": 8.86,
+      "end": 9.38,
+      "probability": 0.9662559628486633
+    },
+    {
+      "text": "до",
+      "start": 9.38,
+      "end": 9.98,
+      "probability": 0.962204098701477
+    },
+    {
+      "text": "появления",
+      "start": 9.98,
+      "end": 10.6,
+      "probability": 0.9930041134357452
+    },
+    {
+      "text": "подписей.",
+      "start": 10.6,
+      "end": 11.3,
+      "probability": 0.8020138839880625
+    },
+    {
+      "text": "На",
+      "start": 11.86,
+      "end": 11.96,
+      "probability": 0.9680346846580505
+    },
+    {
+      "text": "Западе",
+      "start": 11.96,
+      "end": 12.58,
+      "probability": 0.8579915165901184
+    },
+    {
+      "text": "Будда.",
+      "start": 12.8,
+      "end": 13.28,
+      "probability": 0.9873513877391815
+    },
+    {
+      "text": "Пешт",
+      "start": 13.9,
+      "end": 14.3,
+      "probability": 0.992689291636149
+    },
+    {
+      "text": "расположен",
+      "start": 14.3,
+      "end": 15.02,
+      "probability": 0.990190585454305
+    },
+    {
+      "text": "на",
+      "start": 15.02,
+      "end": 15.16,
+      "probability": 0.995540201663971
+    },
+    {
+      "text": "Восточном",
+      "start": 15.16,
+      "end": 15.8,
+      "probability": 0.9307029843330383
+    },
+    {
+      "text": "берегу.",
+      "start": 15.8,
+      "end": 16.22,
+      "probability": 0.995309074719747
+    },
+    {
+      "text": "Будой.",
+      "start": 16.919999999999998,
+      "end": 17.199999999999996,
+      "probability": 0.6715783476829529
+    },
+    {
+      "text": "Запомнить",
+      "start": 17.879999999999995,
+      "end": 18.459999999999994,
+      "probability": 0.9884679516156515
+    },
+    {
+      "text": "расположение",
+      "start": 18.459999999999994,
+      "end": 19.239999999999995,
+      "probability": 0.9849536418914795
+    },
+    {
+      "text": "помогает",
+      "start": 19.239999999999995,
+      "end": 20.079999999999995,
+      "probability": 0.995093047618866
+    },
+    {
+      "text": "река.",
+      "start": 20.079999999999995,
+      "end": 20.479999999999993,
+      "probability": 0.9906639456748962
+    },
+    {
+      "text": "Она",
+      "start": 20.479999999999993,
+      "end": 21.159999999999997,
+      "probability": 0.4056702256202698
+    },
+    {
+      "text": "разделяет",
+      "start": 21.159999999999997,
+      "end": 22.119999999999994,
+      "probability": 0.9929978847503662
+    },
+    {
+      "text": "две",
+      "start": 22.119999999999994,
+      "end": 22.459999999999994,
+      "probability": 0.9678266048431396
+    },
+    {
+      "text": "основные",
+      "start": 22.459999999999994,
+      "end": 23.159999999999997,
+      "probability": 0.9976789057254791
+    },
+    {
+      "text": "части",
+      "start": 23.159999999999997,
+      "end": 23.439999999999994,
+      "probability": 0.9988310933113098
+    },
+    {
+      "text": "столицы.",
+      "start": 23.439999999999994,
+      "end": 24.119999999999994,
+      "probability": 0.9973044991493225
+    },
+    {
+      "text": "Теперь",
+      "start": 24.559999999999995,
+      "end": 25.119999999999994,
+      "probability": 0.9931538105010986
+    },
+    {
+      "text": "подпишешь",
+      "start": 25.119999999999994,
+      "end": 26.099999999999994,
+      "probability": 0.9623932242393494
+    },
+    {
+      "text": "оба",
+      "start": 26.099999999999994,
+      "end": 26.499999999999996,
+      "probability": 0.995517760515213
+    },
+    {
+      "text": "берега.",
+      "start": 26.499999999999996,
+      "end": 26.919999999999998,
+      "probability": 0.9924386541048685
+    }
+  ],
+  "captions": [
+    {
+      "text": "У",
+      "startMs": 0.0,
+      "endMs": 160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " этой",
+      "startMs": 160.0,
+      "endMs": 420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столицы",
+      "startMs": 420.0,
+      "endMs": 1060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " две",
+      "startMs": 1060.0,
+      "endMs": 1620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " стороны.",
+      "startMs": 1620.0,
+      "endMs": 2920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Буда",
+      "startMs": 2920.0,
+      "endMs": 3500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " или",
+      "startMs": 3500.0,
+      "endMs": 3820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Пешт:",
+      "startMs": 3820.0,
+      "endMs": 4720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " какая",
+      "startMs": 4720.0,
+      "endMs": 5180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " часть",
+      "startMs": 5180.0,
+      "endMs": 5520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Будапешта",
+      "startMs": 5520.0,
+      "endMs": 6240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " находится",
+      "startMs": 6240.0,
+      "endMs": 6880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " западнее",
+      "startMs": 6880.0,
+      "endMs": 7680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Дуная?",
+      "startMs": 7680.0,
+      "endMs": 8860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Выбери",
+      "startMs": 8860.0,
+      "endMs": 9380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " до",
+      "startMs": 9380.0,
+      "endMs": 9980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " появления",
+      "startMs": 9980.0,
+      "endMs": 10600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " подписей.",
+      "startMs": 10600.0,
+      "endMs": 11860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " На",
+      "startMs": 11860.0,
+      "endMs": 11960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " западе",
+      "startMs": 11960.0,
+      "endMs": 12800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Буда.",
+      "startMs": 12800.0,
+      "endMs": 13900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Пешт",
+      "startMs": 13900.0,
+      "endMs": 14300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " расположен",
+      "startMs": 14300.0,
+      "endMs": 15020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 15020.0,
+      "endMs": 15160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " восточном",
+      "startMs": 15160.0,
+      "endMs": 15800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " берегу.",
+      "startMs": 15800.0,
+      "endMs": 17020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Названия",
+      "startMs": 17020.0,
+      "endMs": 17580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " сохранились",
+      "startMs": 17580.0,
+      "endMs": 18300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 18300.0,
+      "endMs": 18420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " слове",
+      "startMs": 18420.0,
+      "endMs": 18780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " «Будапешт»",
+      "startMs": 18780.0,
+      "endMs": 19800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " после",
+      "startMs": 19800.0,
+      "endMs": 20240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " объединения",
+      "startMs": 20240.0,
+      "endMs": 20940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " городов",
+      "startMs": 20940.0,
+      "endMs": 21700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вместе",
+      "startMs": 21700.0,
+      "endMs": 22060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " с",
+      "startMs": 22060.0,
+      "endMs": 22420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Обудой.",
+      "startMs": 22420.0,
+      "endMs": 23480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Запомнить",
+      "startMs": 23480.0,
+      "endMs": 24060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " расположение",
+      "startMs": 24060.0,
+      "endMs": 24840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " помогает",
+      "startMs": 24840.0,
+      "endMs": 25680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " река:",
+      "startMs": 25680.0,
+      "endMs": 26080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " она",
+      "startMs": 26080.0,
+      "endMs": 26760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " разделяет",
+      "startMs": 26760.0,
+      "endMs": 27720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " две",
+      "startMs": 27720.0,
+      "endMs": 28060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " основные",
+      "startMs": 28060.0,
+      "endMs": 28760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " части",
+      "startMs": 28760.0,
+      "endMs": 29040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столицы.",
+      "startMs": 29040.0,
+      "endMs": 30160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Теперь",
+      "startMs": 30160.0,
+      "endMs": 30720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " подпишешь",
+      "startMs": 30720.0,
+      "endMs": 31700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " оба",
+      "startMs": 31700.0,
+      "endMs": 32100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " берега?",
+      "startMs": 32100.0,
+      "endMs": 32670.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 27.15,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening.",
+  "edit": {
+    "removed_sentence": "Названия сохранились в слове «Будапешт» после объединения городов вместе с Обудой.",
+    "cut_start": 16.919999999999998,
+    "cut_end": 22.520000000000003,
+    "match": 0.9523809523809523,
+    "tempo": 1
+  }
+}

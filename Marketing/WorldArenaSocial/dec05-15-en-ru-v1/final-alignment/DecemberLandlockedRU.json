@@ -1,0 +1,558 @@
+{
+  "id": "DecemberLandlockedRU",
+  "source_text": "Берег может обмануть. Казахстан выходит к Каспийскому морю. Почему его считают крупнейшей страной без выхода к океану? Каспий — замкнутый водоём. Название «море» здесь не означает прямой выход в океан. На карте видны замкнутые берега. Огромная вода рядом и океанское побережье — разные вещи.",
+  "transcript": "Берег может обмануть. Казахстан выходит к Каспийскому морю. Почему его считают крупнейшей страной без выхода к океану? Каспий замкнутый водоём. Название море здесь не означает прямой выход в океан. На карте видны замкнутые берега. Огромная вода рядом и океанское побережье разные вещи.",
+  "word_similarity": 1.0,
+  "recognized_words": [
+    {
+      "text": "Берег",
+      "start": 0.0,
+      "end": 0.58,
+      "probability": 0.6462496121724447
+    },
+    {
+      "text": "может",
+      "start": 0.58,
+      "end": 0.92,
+      "probability": 0.9925944209098816
+    },
+    {
+      "text": "обмануть.",
+      "start": 0.92,
+      "end": 1.56,
+      "probability": 0.9967861175537109
+    },
+    {
+      "text": "Казахстан",
+      "start": 2.02,
+      "end": 2.74,
+      "probability": 0.991613256931305
+    },
+    {
+      "text": "выходит",
+      "start": 2.74,
+      "end": 3.14,
+      "probability": 0.9925983846187592
+    },
+    {
+      "text": "к",
+      "start": 3.14,
+      "end": 3.38,
+      "probability": 0.9517449736595154
+    },
+    {
+      "text": "Каспийскому",
+      "start": 3.38,
+      "end": 3.96,
+      "probability": 0.9473611613114675
+    },
+    {
+      "text": "морю.",
+      "start": 3.96,
+      "end": 4.28,
+      "probability": 0.9976504147052765
+    },
+    {
+      "text": "Почему",
+      "start": 4.8,
+      "end": 5.08,
+      "probability": 0.9947367310523987
+    },
+    {
+      "text": "его",
+      "start": 5.08,
+      "end": 5.36,
+      "probability": 0.9777109026908875
+    },
+    {
+      "text": "считают",
+      "start": 5.36,
+      "end": 5.8,
+      "probability": 0.996437132358551
+    },
+    {
+      "text": "крупнейшей",
+      "start": 5.8,
+      "end": 6.4,
+      "probability": 0.9848274985949198
+    },
+    {
+      "text": "страной",
+      "start": 6.4,
+      "end": 6.86,
+      "probability": 0.9943923056125641
+    },
+    {
+      "text": "без",
+      "start": 6.86,
+      "end": 7.28,
+      "probability": 0.9638849496841431
+    },
+    {
+      "text": "выхода",
+      "start": 7.28,
+      "end": 7.7,
+      "probability": 0.9928798377513885
+    },
+    {
+      "text": "к",
+      "start": 7.7,
+      "end": 7.78,
+      "probability": 0.9678454399108887
+    },
+    {
+      "text": "океану?",
+      "start": 7.78,
+      "end": 8.24,
+      "probability": 0.986658126115799
+    },
+    {
+      "text": "Каспий",
+      "start": 8.66,
+      "end": 9.28,
+      "probability": 0.9827607721090317
+    },
+    {
+      "text": "замкнутый",
+      "start": 9.54,
+      "end": 10.14,
+      "probability": 0.9898345321416855
+    },
+    {
+      "text": "водоём.",
+      "start": 10.14,
+      "end": 10.58,
+      "probability": 0.8522873918215433
+    },
+    {
+      "text": "Название",
+      "start": 11.16,
+      "end": 11.62,
+      "probability": 0.9776401072740555
+    },
+    {
+      "text": "море",
+      "start": 11.62,
+      "end": 12.18,
+      "probability": 0.7478281855583191
+    },
+    {
+      "text": "здесь",
+      "start": 12.18,
+      "end": 12.58,
+      "probability": 0.9908621311187744
+    },
+    {
+      "text": "не",
+      "start": 12.58,
+      "end": 12.82,
+      "probability": 0.9987959861755371
+    },
+    {
+      "text": "означает",
+      "start": 12.82,
+      "end": 13.36,
+      "probability": 0.9982715547084808
+    },
+    {
+      "text": "прямой",
+      "start": 13.36,
+      "end": 13.76,
+      "probability": 0.9900630414485931
+    },
+    {
+      "text": "выход",
+      "start": 13.76,
+      "end": 14.04,
+      "probability": 0.9860747456550598
+    },
+    {
+      "text": "в",
+      "start": 14.04,
+      "end": 14.2,
+      "probability": 0.9917599558830261
+    },
+    {
+      "text": "океан.",
+      "start": 14.2,
+      "end": 14.54,
+      "probability": 0.9915879368782043
+    },
+    {
+      "text": "На",
+      "start": 15.08,
+      "end": 15.26,
+      "probability": 0.9948641657829285
+    },
+    {
+      "text": "карте",
+      "start": 15.26,
+      "end": 15.64,
+      "probability": 0.9851604998111725
+    },
+    {
+      "text": "видны",
+      "start": 15.64,
+      "end": 15.92,
+      "probability": 0.9828021228313446
+    },
+    {
+      "text": "замкнутые",
+      "start": 15.92,
+      "end": 16.54,
+      "probability": 0.9945010989904404
+    },
+    {
+      "text": "берега.",
+      "start": 16.54,
+      "end": 17.0,
+      "probability": 0.9963480035463969
+    },
+    {
+      "text": "Огромная",
+      "start": 17.46,
+      "end": 17.98,
+      "probability": 0.9104243069887161
+    },
+    {
+      "text": "вода",
+      "start": 17.98,
+      "end": 18.3,
+      "probability": 0.9929747581481934
+    },
+    {
+      "text": "рядом",
+      "start": 18.3,
+      "end": 18.58,
+      "probability": 0.9896433353424072
+    },
+    {
+      "text": "и",
+      "start": 18.58,
+      "end": 19.0,
+      "probability": 0.864665687084198
+    },
+    {
+      "text": "океанское",
+      "start": 19.0,
+      "end": 19.54,
+      "probability": 0.8877168744802475
+    },
+    {
+      "text": "побережье",
+      "start": 19.54,
+      "end": 20.16,
+      "probability": 0.9948534667491913
+    },
+    {
+      "text": "разные",
+      "start": 20.16,
+      "end": 20.72,
+      "probability": 0.4832766652107239
+    },
+    {
+      "text": "вещи.",
+      "start": 20.72,
+      "end": 21.22,
+      "probability": 0.9958756566047668
+    }
+  ],
+  "captions": [
+    {
+      "text": "Берег",
+      "startMs": 0.0,
+      "endMs": 580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " может",
+      "startMs": 580.0,
+      "endMs": 920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " обмануть.",
+      "startMs": 920.0,
+      "endMs": 2020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Казахстан",
+      "startMs": 2020.0,
+      "endMs": 2740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " выходит",
+      "startMs": 2740.0,
+      "endMs": 3140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " к",
+      "startMs": 3140.0,
+      "endMs": 3380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Каспийскому",
+      "startMs": 3380.0,
+      "endMs": 3960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " морю.",
+      "startMs": 3960.0,
+      "endMs": 4800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Почему",
+      "startMs": 4800.0,
+      "endMs": 5080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " его",
+      "startMs": 5080.0,
+      "endMs": 5360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " считают",
+      "startMs": 5360.0,
+      "endMs": 5800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " крупнейшей",
+      "startMs": 5800.0,
+      "endMs": 6400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " страной",
+      "startMs": 6400.0,
+      "endMs": 6860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " без",
+      "startMs": 6860.0,
+      "endMs": 7280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " выхода",
+      "startMs": 7280.0,
+      "endMs": 7700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " к",
+      "startMs": 7700.0,
+      "endMs": 7780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " океану?",
+      "startMs": 7780.0,
+      "endMs": 8660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Каспий",
+      "startMs": 8660.0,
+      "endMs": 9540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " замкнутый",
+      "startMs": 9540.0,
+      "endMs": 10140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " водоём.",
+      "startMs": 10140.0,
+      "endMs": 11160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Название",
+      "startMs": 11160.0,
+      "endMs": 11620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " «море»",
+      "startMs": 11620.0,
+      "endMs": 12180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " здесь",
+      "startMs": 12180.0,
+      "endMs": 12580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 12580.0,
+      "endMs": 12820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " означает",
+      "startMs": 12820.0,
+      "endMs": 13360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " прямой",
+      "startMs": 13360.0,
+      "endMs": 13760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " выход",
+      "startMs": 13760.0,
+      "endMs": 14040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 14040.0,
+      "endMs": 14200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " океан.",
+      "startMs": 14200.0,
+      "endMs": 15080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " На",
+      "startMs": 15080.0,
+      "endMs": 15260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " карте",
+      "startMs": 15260.0,
+      "endMs": 15640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " видны",
+      "startMs": 15640.0,
+      "endMs": 15920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " замкнутые",
+      "startMs": 15920.0,
+      "endMs": 16540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " берега.",
+      "startMs": 16540.0,
+      "endMs": 17460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Огромная",
+      "startMs": 17460.0,
+      "endMs": 17980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вода",
+      "startMs": 17980.0,
+      "endMs": 18300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " рядом",
+      "startMs": 18300.0,
+      "endMs": 18580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " и",
+      "startMs": 18580.0,
+      "endMs": 19000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " океанское",
+      "startMs": 19000.0,
+      "endMs": 19540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " побережье",
+      "startMs": 19540.0,
+      "endMs": 20160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " разные",
+      "startMs": 20160.0,
+      "endMs": 20720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " вещи.",
+      "startMs": 20720.0,
+      "endMs": 21800.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 21.8,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

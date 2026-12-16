@@ -1,0 +1,724 @@
+{
+  "id": "DecemberFourBandsEN",
+  "source_text": "One stripe is missing. Mauritius has four horizontal colours. Red, blue, blank, green. What fills the gap? Yellow. The complete order runs red, blue, yellow, green from top to bottom. Each band has equal height. Remember the order, not just the set of colours: swapping two bands produces a different design. Cover it and try the order again.",
+  "transcript": "one stripe is missing. Mauritius has four horizontal colors, red, blue, blank, green. What fills the gap? Yellow. The complete order runs red, blue, yellow, green from top to bottom. Each band has equal height. Remember the order not just the set of colors, swapping two bands produces a different design.",
+  "word_similarity": 0.899,
+  "recognized_words": [
+    {
+      "text": "one",
+      "start": 0.0,
+      "end": 0.36,
+      "probability": 0.299163281917572
+    },
+    {
+      "text": "stripe",
+      "start": 0.36,
+      "end": 0.76,
+      "probability": 0.9747602343559265
+    },
+    {
+      "text": "is",
+      "start": 0.76,
+      "end": 1.1,
+      "probability": 0.9972894191741943
+    },
+    {
+      "text": "missing.",
+      "start": 1.1,
+      "end": 1.44,
+      "probability": 0.999082088470459
+    },
+    {
+      "text": "Mauritius",
+      "start": 2.08,
+      "end": 2.6,
+      "probability": 0.9098652203877767
+    },
+    {
+      "text": "has",
+      "start": 2.6,
+      "end": 2.8,
+      "probability": 0.9959049820899963
+    },
+    {
+      "text": "four",
+      "start": 2.8,
+      "end": 3.18,
+      "probability": 0.8037661910057068
+    },
+    {
+      "text": "horizontal",
+      "start": 3.18,
+      "end": 3.68,
+      "probability": 0.9958475232124329
+    },
+    {
+      "text": "colors,",
+      "start": 3.68,
+      "end": 4.14,
+      "probability": 0.9736505746841431
+    },
+    {
+      "text": "red,",
+      "start": 4.72,
+      "end": 5.04,
+      "probability": 0.9311994910240173
+    },
+    {
+      "text": "blue,",
+      "start": 5.16,
+      "end": 5.38,
+      "probability": 0.9975727200508118
+    },
+    {
+      "text": "blank,",
+      "start": 5.58,
+      "end": 5.82,
+      "probability": 0.962019145488739
+    },
+    {
+      "text": "green.",
+      "start": 6.1,
+      "end": 6.32,
+      "probability": 0.9933153986930847
+    },
+    {
+      "text": "What",
+      "start": 7.02,
+      "end": 7.16,
+      "probability": 0.9671639800071716
+    },
+    {
+      "text": "fills",
+      "start": 7.16,
+      "end": 7.36,
+      "probability": 0.9971501231193542
+    },
+    {
+      "text": "the",
+      "start": 7.36,
+      "end": 7.52,
+      "probability": 0.9988722205162048
+    },
+    {
+      "text": "gap?",
+      "start": 7.52,
+      "end": 7.7,
+      "probability": 0.9916806817054749
+    },
+    {
+      "text": "Yellow.",
+      "start": 8.18,
+      "end": 8.46,
+      "probability": 0.9607953429222107
+    },
+    {
+      "text": "The",
+      "start": 9.08,
+      "end": 9.22,
+      "probability": 0.9922492504119873
+    },
+    {
+      "text": "complete",
+      "start": 9.22,
+      "end": 9.52,
+      "probability": 0.974794328212738
+    },
+    {
+      "text": "order",
+      "start": 9.52,
+      "end": 9.84,
+      "probability": 0.9939899444580078
+    },
+    {
+      "text": "runs",
+      "start": 9.84,
+      "end": 10.16,
+      "probability": 0.9972002506256104
+    },
+    {
+      "text": "red,",
+      "start": 10.16,
+      "end": 10.5,
+      "probability": 0.8944193720817566
+    },
+    {
+      "text": "blue,",
+      "start": 10.62,
+      "end": 10.8,
+      "probability": 0.9979389309883118
+    },
+    {
+      "text": "yellow,",
+      "start": 10.96,
+      "end": 11.2,
+      "probability": 0.9932001233100891
+    },
+    {
+      "text": "green",
+      "start": 11.28,
+      "end": 11.54,
+      "probability": 0.9958916902542114
+    },
+    {
+      "text": "from",
+      "start": 11.54,
+      "end": 11.82,
+      "probability": 0.8793638348579407
+    },
+    {
+      "text": "top",
+      "start": 11.82,
+      "end": 12.04,
+      "probability": 0.9961063265800476
+    },
+    {
+      "text": "to",
+      "start": 12.04,
+      "end": 12.18,
+      "probability": 0.9986205101013184
+    },
+    {
+      "text": "bottom.",
+      "start": 12.18,
+      "end": 12.44,
+      "probability": 0.9993593096733093
+    },
+    {
+      "text": "Each",
+      "start": 13.02,
+      "end": 13.26,
+      "probability": 0.9947593808174133
+    },
+    {
+      "text": "band",
+      "start": 13.26,
+      "end": 13.5,
+      "probability": 0.9731894731521606
+    },
+    {
+      "text": "has",
+      "start": 13.5,
+      "end": 13.74,
+      "probability": 0.9984691739082336
+    },
+    {
+      "text": "equal",
+      "start": 13.74,
+      "end": 14.04,
+      "probability": 0.9977341890335083
+    },
+    {
+      "text": "height.",
+      "start": 14.04,
+      "end": 14.3,
+      "probability": 0.9951298236846924
+    },
+    {
+      "text": "Remember",
+      "start": 14.84,
+      "end": 15.02,
+      "probability": 0.9960657954216003
+    },
+    {
+      "text": "the",
+      "start": 15.02,
+      "end": 15.24,
+      "probability": 0.9825562238693237
+    },
+    {
+      "text": "order",
+      "start": 15.24,
+      "end": 15.46,
+      "probability": 0.9983199238777161
+    },
+    {
+      "text": "not",
+      "start": 15.46,
+      "end": 15.7,
+      "probability": 0.4070489704608917
+    },
+    {
+      "text": "just",
+      "start": 15.7,
+      "end": 15.88,
+      "probability": 0.9978500604629517
+    },
+    {
+      "text": "the",
+      "start": 15.88,
+      "end": 16.04,
+      "probability": 0.7069292664527893
+    },
+    {
+      "text": "set",
+      "start": 16.04,
+      "end": 16.18,
+      "probability": 0.997344434261322
+    },
+    {
+      "text": "of",
+      "start": 16.18,
+      "end": 16.26,
+      "probability": 0.999127209186554
+    },
+    {
+      "text": "colors,",
+      "start": 16.26,
+      "end": 16.54,
+      "probability": 0.9960078001022339
+    },
+    {
+      "text": "swapping",
+      "start": 17.0,
+      "end": 17.42,
+      "probability": 0.9849436283111572
+    },
+    {
+      "text": "two",
+      "start": 17.42,
+      "end": 17.62,
+      "probability": 0.9703538417816162
+    },
+    {
+      "text": "bands",
+      "start": 17.62,
+      "end": 17.9,
+      "probability": 0.9984571933746338
+    },
+    {
+      "text": "produces",
+      "start": 17.9,
+      "end": 18.28,
+      "probability": 0.9975261092185974
+    },
+    {
+      "text": "a",
+      "start": 18.28,
+      "end": 18.5,
+      "probability": 0.9988641738891602
+    },
+    {
+      "text": "different",
+      "start": 18.5,
+      "end": 18.74,
+      "probability": 0.9987598657608032
+    },
+    {
+      "text": "design.",
+      "start": 18.74,
+      "end": 19.06,
+      "probability": 0.9985283613204956
+    }
+  ],
+  "captions": [
+    {
+      "text": "One",
+      "startMs": 0.0,
+      "endMs": 360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " stripe",
+      "startMs": 360.0,
+      "endMs": 760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 760.0,
+      "endMs": 1100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " missing.",
+      "startMs": 1100.0,
+      "endMs": 2080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Mauritius",
+      "startMs": 2080.0,
+      "endMs": 2600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " has",
+      "startMs": 2600.0,
+      "endMs": 2800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " four",
+      "startMs": 2800.0,
+      "endMs": 3180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " horizontal",
+      "startMs": 3180.0,
+      "endMs": 3680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " colours.",
+      "startMs": 3680.0,
+      "endMs": 4720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Red,",
+      "startMs": 4720.0,
+      "endMs": 5160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " blue,",
+      "startMs": 5160.0,
+      "endMs": 5580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " blank,",
+      "startMs": 5580.0,
+      "endMs": 6100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " green.",
+      "startMs": 6100.0,
+      "endMs": 7020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " What",
+      "startMs": 7020.0,
+      "endMs": 7160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " fills",
+      "startMs": 7160.0,
+      "endMs": 7360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 7360.0,
+      "endMs": 7520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " gap?",
+      "startMs": 7520.0,
+      "endMs": 8180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Yellow.",
+      "startMs": 8180.0,
+      "endMs": 9080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 9080.0,
+      "endMs": 9220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " complete",
+      "startMs": 9220.0,
+      "endMs": 9520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " order",
+      "startMs": 9520.0,
+      "endMs": 9840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " runs",
+      "startMs": 9840.0,
+      "endMs": 10160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " red,",
+      "startMs": 10160.0,
+      "endMs": 10620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " blue,",
+      "startMs": 10620.0,
+      "endMs": 10960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " yellow,",
+      "startMs": 10960.0,
+      "endMs": 11280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " green",
+      "startMs": 11280.0,
+      "endMs": 11540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " from",
+      "startMs": 11540.0,
+      "endMs": 11820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " top",
+      "startMs": 11820.0,
+      "endMs": 12040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 12040.0,
+      "endMs": 12180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " bottom.",
+      "startMs": 12180.0,
+      "endMs": 13020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Each",
+      "startMs": 13020.0,
+      "endMs": 13260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " band",
+      "startMs": 13260.0,
+      "endMs": 13500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " has",
+      "startMs": 13500.0,
+      "endMs": 13740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " equal",
+      "startMs": 13740.0,
+      "endMs": 14040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " height.",
+      "startMs": 14040.0,
+      "endMs": 14840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Remember",
+      "startMs": 14840.0,
+      "endMs": 15020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 15020.0,
+      "endMs": 15240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " order,",
+      "startMs": 15240.0,
+      "endMs": 15460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " not",
+      "startMs": 15460.0,
+      "endMs": 15700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " just",
+      "startMs": 15700.0,
+      "endMs": 15880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 15880.0,
+      "endMs": 16040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " set",
+      "startMs": 16040.0,
+      "endMs": 16180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 16180.0,
+      "endMs": 16260.000000000002,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " colours:",
+      "startMs": 16260.000000000002,
+      "endMs": 17000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " swapping",
+      "startMs": 17000.0,
+      "endMs": 17420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " two",
+      "startMs": 17420.0,
+      "endMs": 17620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " bands",
+      "startMs": 17620.0,
+      "endMs": 17900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " produces",
+      "startMs": 17900.0,
+      "endMs": 18280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 18280.0,
+      "endMs": 18500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " different",
+      "startMs": 18500.0,
+      "endMs": 18740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " design.",
+      "startMs": 18740.0,
+      "endMs": 18847.5,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Cover",
+      "startMs": 18847.5,
+      "endMs": 18955.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 18955.0,
+      "endMs": 19062.5,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 19062.5,
+      "endMs": 19170.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " try",
+      "startMs": 19170.0,
+      "endMs": 19277.5,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 19277.5,
+      "endMs": 19385.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " order",
+      "startMs": 19385.0,
+      "endMs": 19492.5,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " again.",
+      "startMs": 19492.5,
+      "endMs": 19209.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 19.6,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

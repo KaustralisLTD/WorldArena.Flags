@@ -1,0 +1,788 @@
+{
+  "id": "DecemberSwissSquareEN",
+  "source_text": "Do not stretch this flag. The Swiss national flag looks cropped beside the others. Is a piece missing? No. It is square. Its height and width are equal. A rectangular version exists for maritime use, so context matters. For the standard national flag, the square is intentional. Stretching it to match every other flag changes the proportions. Had you noticed the shape?",
+  "transcript": "Do not stretch this flag. The Swiss national flag looks cropped beside the others. Is a piece missing? No, it is square. It's height and width are equal. A rectangular version exists for maritime use, so context matters. For the standard national flag, the square is intentional. Stretching it to match every other flag changes the proportions.",
+  "word_similarity": 0.958,
+  "recognized_words": [
+    {
+      "text": "Do",
+      "start": 0.0,
+      "end": 0.16,
+      "probability": 0.6382870674133301
+    },
+    {
+      "text": "not",
+      "start": 0.16,
+      "end": 0.5,
+      "probability": 0.8637076616287231
+    },
+    {
+      "text": "stretch",
+      "start": 0.5,
+      "end": 0.94,
+      "probability": 0.9955173134803772
+    },
+    {
+      "text": "this",
+      "start": 0.94,
+      "end": 1.2,
+      "probability": 0.9945132732391357
+    },
+    {
+      "text": "flag.",
+      "start": 1.2,
+      "end": 1.5,
+      "probability": 0.9956623911857605
+    },
+    {
+      "text": "The",
+      "start": 2.12,
+      "end": 2.2,
+      "probability": 0.9738937020301819
+    },
+    {
+      "text": "Swiss",
+      "start": 2.2,
+      "end": 2.46,
+      "probability": 0.9682019352912903
+    },
+    {
+      "text": "national",
+      "start": 2.46,
+      "end": 2.74,
+      "probability": 0.8902577757835388
+    },
+    {
+      "text": "flag",
+      "start": 2.74,
+      "end": 3.14,
+      "probability": 0.9996610879898071
+    },
+    {
+      "text": "looks",
+      "start": 3.14,
+      "end": 3.34,
+      "probability": 0.9971543550491333
+    },
+    {
+      "text": "cropped",
+      "start": 3.34,
+      "end": 3.86,
+      "probability": 0.967659056186676
+    },
+    {
+      "text": "beside",
+      "start": 3.86,
+      "end": 4.1,
+      "probability": 0.9749401211738586
+    },
+    {
+      "text": "the",
+      "start": 4.1,
+      "end": 4.32,
+      "probability": 0.9903705716133118
+    },
+    {
+      "text": "others.",
+      "start": 4.32,
+      "end": 4.56,
+      "probability": 0.9893914461135864
+    },
+    {
+      "text": "Is",
+      "start": 5.08,
+      "end": 5.22,
+      "probability": 0.9846967458724976
+    },
+    {
+      "text": "a",
+      "start": 5.22,
+      "end": 5.32,
+      "probability": 0.8402847647666931
+    },
+    {
+      "text": "piece",
+      "start": 5.32,
+      "end": 5.44,
+      "probability": 0.9304699301719666
+    },
+    {
+      "text": "missing?",
+      "start": 5.44,
+      "end": 5.68,
+      "probability": 0.9994052648544312
+    },
+    {
+      "text": "No,",
+      "start": 6.54,
+      "end": 6.78,
+      "probability": 0.9762667417526245
+    },
+    {
+      "text": "it",
+      "start": 7.28,
+      "end": 7.36,
+      "probability": 0.9930176734924316
+    },
+    {
+      "text": "is",
+      "start": 7.36,
+      "end": 7.5,
+      "probability": 0.9826430082321167
+    },
+    {
+      "text": "square.",
+      "start": 7.5,
+      "end": 7.78,
+      "probability": 0.9856312274932861
+    },
+    {
+      "text": "It's",
+      "start": 8.44,
+      "end": 8.62,
+      "probability": 0.9128206968307495
+    },
+    {
+      "text": "height",
+      "start": 8.62,
+      "end": 8.78,
+      "probability": 0.9168112277984619
+    },
+    {
+      "text": "and",
+      "start": 8.78,
+      "end": 8.9,
+      "probability": 0.9757959842681885
+    },
+    {
+      "text": "width",
+      "start": 8.9,
+      "end": 9.08,
+      "probability": 0.9985055923461914
+    },
+    {
+      "text": "are",
+      "start": 9.08,
+      "end": 9.26,
+      "probability": 0.9951168298721313
+    },
+    {
+      "text": "equal.",
+      "start": 9.26,
+      "end": 9.52,
+      "probability": 0.998418927192688
+    },
+    {
+      "text": "A",
+      "start": 10.26,
+      "end": 10.34,
+      "probability": 0.9946820139884949
+    },
+    {
+      "text": "rectangular",
+      "start": 10.34,
+      "end": 10.68,
+      "probability": 0.9988014698028564
+    },
+    {
+      "text": "version",
+      "start": 10.68,
+      "end": 11.16,
+      "probability": 0.9987744688987732
+    },
+    {
+      "text": "exists",
+      "start": 11.16,
+      "end": 11.4,
+      "probability": 0.987311840057373
+    },
+    {
+      "text": "for",
+      "start": 11.4,
+      "end": 11.66,
+      "probability": 0.9961429238319397
+    },
+    {
+      "text": "maritime",
+      "start": 11.66,
+      "end": 11.96,
+      "probability": 0.9836190342903137
+    },
+    {
+      "text": "use,",
+      "start": 11.96,
+      "end": 12.32,
+      "probability": 0.9982376098632812
+    },
+    {
+      "text": "so",
+      "start": 12.7,
+      "end": 12.88,
+      "probability": 0.9964536428451538
+    },
+    {
+      "text": "context",
+      "start": 12.88,
+      "end": 13.34,
+      "probability": 0.9963149428367615
+    },
+    {
+      "text": "matters.",
+      "start": 13.34,
+      "end": 13.74,
+      "probability": 0.9990622401237488
+    },
+    {
+      "text": "For",
+      "start": 14.48,
+      "end": 14.6,
+      "probability": 0.9974007606506348
+    },
+    {
+      "text": "the",
+      "start": 14.6,
+      "end": 14.7,
+      "probability": 0.9968074560165405
+    },
+    {
+      "text": "standard",
+      "start": 14.7,
+      "end": 15.04,
+      "probability": 0.9734510183334351
+    },
+    {
+      "text": "national",
+      "start": 15.04,
+      "end": 15.34,
+      "probability": 0.9941456317901611
+    },
+    {
+      "text": "flag,",
+      "start": 15.34,
+      "end": 15.74,
+      "probability": 0.9997435212135315
+    },
+    {
+      "text": "the",
+      "start": 16.32,
+      "end": 16.46,
+      "probability": 0.9927095174789429
+    },
+    {
+      "text": "square",
+      "start": 16.46,
+      "end": 16.78,
+      "probability": 0.9964982271194458
+    },
+    {
+      "text": "is",
+      "start": 16.78,
+      "end": 17.04,
+      "probability": 0.9991323351860046
+    },
+    {
+      "text": "intentional.",
+      "start": 17.04,
+      "end": 17.52,
+      "probability": 0.9986752867698669
+    },
+    {
+      "text": "Stretching",
+      "start": 18.34,
+      "end": 18.82,
+      "probability": 0.9960716366767883
+    },
+    {
+      "text": "it",
+      "start": 18.82,
+      "end": 18.92,
+      "probability": 0.9966289401054382
+    },
+    {
+      "text": "to",
+      "start": 18.92,
+      "end": 19.02,
+      "probability": 0.9984159469604492
+    },
+    {
+      "text": "match",
+      "start": 19.02,
+      "end": 19.22,
+      "probability": 0.9983282685279846
+    },
+    {
+      "text": "every",
+      "start": 19.22,
+      "end": 19.5,
+      "probability": 0.9969371557235718
+    },
+    {
+      "text": "other",
+      "start": 19.5,
+      "end": 19.68,
+      "probability": 0.9987126588821411
+    },
+    {
+      "text": "flag",
+      "start": 19.68,
+      "end": 20.02,
+      "probability": 0.9989482760429382
+    },
+    {
+      "text": "changes",
+      "start": 20.02,
+      "end": 20.46,
+      "probability": 0.9751097559928894
+    },
+    {
+      "text": "the",
+      "start": 20.46,
+      "end": 20.66,
+      "probability": 0.9966502785682678
+    },
+    {
+      "text": "proportions.",
+      "start": 20.66,
+      "end": 21.02,
+      "probability": 0.9971086382865906
+    }
+  ],
+  "captions": [
+    {
+      "text": "Do",
+      "startMs": 0.0,
+      "endMs": 160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " not",
+      "startMs": 160.0,
+      "endMs": 500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " stretch",
+      "startMs": 500.0,
+      "endMs": 940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " this",
+      "startMs": 940.0,
+      "endMs": 1200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " flag.",
+      "startMs": 1200.0,
+      "endMs": 2120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 2120.0,
+      "endMs": 2200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Swiss",
+      "startMs": 2200.0,
+      "endMs": 2460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " national",
+      "startMs": 2460.0,
+      "endMs": 2740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " flag",
+      "startMs": 2740.0,
+      "endMs": 3140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " looks",
+      "startMs": 3140.0,
+      "endMs": 3340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cropped",
+      "startMs": 3340.0,
+      "endMs": 3860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " beside",
+      "startMs": 3860.0,
+      "endMs": 4100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 4100.0,
+      "endMs": 4320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " others.",
+      "startMs": 4320.0,
+      "endMs": 5080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Is",
+      "startMs": 5080.0,
+      "endMs": 5220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 5220.0,
+      "endMs": 5320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " piece",
+      "startMs": 5320.0,
+      "endMs": 5440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " missing?",
+      "startMs": 5440.0,
+      "endMs": 6540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " No.",
+      "startMs": 6540.0,
+      "endMs": 7280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " It",
+      "startMs": 7280.0,
+      "endMs": 7360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 7360.0,
+      "endMs": 7500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " square.",
+      "startMs": 7500.0,
+      "endMs": 8440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Its",
+      "startMs": 8440.0,
+      "endMs": 8620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " height",
+      "startMs": 8620.0,
+      "endMs": 8780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 8780.0,
+      "endMs": 8900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " width",
+      "startMs": 8900.0,
+      "endMs": 9080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " are",
+      "startMs": 9080.0,
+      "endMs": 9260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " equal.",
+      "startMs": 9260.0,
+      "endMs": 10260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " A",
+      "startMs": 10260.0,
+      "endMs": 10340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " rectangular",
+      "startMs": 10340.0,
+      "endMs": 10680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " version",
+      "startMs": 10680.0,
+      "endMs": 11160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " exists",
+      "startMs": 11160.0,
+      "endMs": 11400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " for",
+      "startMs": 11400.0,
+      "endMs": 11660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " maritime",
+      "startMs": 11660.0,
+      "endMs": 11960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " use,",
+      "startMs": 11960.0,
+      "endMs": 12700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " so",
+      "startMs": 12700.0,
+      "endMs": 12880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " context",
+      "startMs": 12880.0,
+      "endMs": 13340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " matters.",
+      "startMs": 13340.0,
+      "endMs": 14480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " For",
+      "startMs": 14480.0,
+      "endMs": 14600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 14600.0,
+      "endMs": 14700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " standard",
+      "startMs": 14700.0,
+      "endMs": 15040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " national",
+      "startMs": 15040.0,
+      "endMs": 15340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " flag,",
+      "startMs": 15340.0,
+      "endMs": 16320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 16320.0,
+      "endMs": 16460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " square",
+      "startMs": 16460.0,
+      "endMs": 16780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 16780.0,
+      "endMs": 17040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " intentional.",
+      "startMs": 17040.0,
+      "endMs": 18340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Stretching",
+      "startMs": 18340.0,
+      "endMs": 18820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 18820.0,
+      "endMs": 18920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 18920.0,
+      "endMs": 19020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " match",
+      "startMs": 19020.0,
+      "endMs": 19220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " every",
+      "startMs": 19220.0,
+      "endMs": 19500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " other",
+      "startMs": 19500.0,
+      "endMs": 19680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " flag",
+      "startMs": 19680.0,
+      "endMs": 20020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " changes",
+      "startMs": 20020.0,
+      "endMs": 20460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 20460.0,
+      "endMs": 20660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " proportions.",
+      "startMs": 20660.0,
+      "endMs": 20850.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Had",
+      "startMs": 20850.0,
+      "endMs": 21040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 21040.0,
+      "endMs": 21230.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " noticed",
+      "startMs": 21230.0,
+      "endMs": 21420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 21420.0,
+      "endMs": 21610.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " shape?",
+      "startMs": 21610.0,
+      "endMs": 21169.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 21.8,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

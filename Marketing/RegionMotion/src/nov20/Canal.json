@@ -1,0 +1,56 @@
+{
+  "en": {
+    "pick": "CHOOSE ONE",
+    "answer": "THE ANSWER",
+    "cta": "Play more — links on the channel",
+    "pair": {
+      "title": "Two oceans.\nOne shortcut.",
+      "hint": "Which canal links Atlantic and Pacific?",
+      "choices": [
+        "Suez",
+        "Corinth",
+        "Panama"
+      ],
+      "correct": 2,
+      "answer": "C · PANAMA",
+      "explain": "The Panama Canal crosses an isthmus.\nIt links the Atlantic and Pacific.",
+      "label": "ATLANTIC ↔ PACIFIC"
+    }
+  },
+  "ru": {
+    "pick": "ВЫБЕРИ ОТВЕТ",
+    "answer": "ПРАВИЛЬНЫЙ ОТВЕТ",
+    "cta": "Играть дальше — ссылки на канале",
+    "pair": {
+      "title": "Два океана.\nОдин короткий путь.",
+      "hint": "Какой канал соединяет их?",
+      "choices": [
+        "Суэцкий",
+        "Коринфский",
+        "Панамский"
+      ],
+      "correct": 2,
+      "answer": "В · ПАНАМСКИЙ",
+      "explain": "Панамский канал пересекает перешеек.\nСвязывает Атлантику и Тихий океан.",
+      "label": "АТЛАНТИКА ↔ ТИХИЙ"
+    }
+  },
+  "uk": {
+    "pick": "ОБЕРИ ВІДПОВІДЬ",
+    "answer": "ПРАВИЛЬНА ВІДПОВІДЬ",
+    "cta": "Грати далі — посилання на каналі",
+    "pair": {
+      "title": "Два океани.\nОдин короткий шлях.",
+      "hint": "Який канал сполучає їх?",
+      "choices": [
+        "Суецький",
+        "Коринфський",
+        "Панамський"
+      ],
+      "correct": 2,
+      "answer": "В · ПАНАМСЬКИЙ",
+      "explain": "Панамський канал перетинає перешийок.\nСполучає Атлантику й Тихий океан.",
+      "label": "АТЛАНТИКА ↔ ТИХИЙ"
+    }
+  }
+}

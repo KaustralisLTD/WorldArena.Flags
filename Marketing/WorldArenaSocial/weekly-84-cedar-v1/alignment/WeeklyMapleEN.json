@@ -1,0 +1,915 @@
+{
+  "id": "WeeklyMapleEN",
+  "source_text": "Count the leaf tips. Canada’s flag has an eleven-point maple leaf. Does each point represent a province? No. The eleven points do not count provinces. The maple leaf itself is the national emblem; the shape is a stylised design. It is tempting to invent a meaning for every number on a flag, but a convincing story is not always the real explanation. Which flag detail should we decode next?",
+  "transcript": "count the leaf tips. Canada's flag has an 11 -point maple leaf. Does each point represent a province? No. The 11 points do not count provinces. The maple leaf itself is the national emblem. The shape is a stylized design. It is tempting to invent a meaning for every number on a flag. But a convincing story is not always the real explanation. Which flag detail should we decode next.",
+  "word_similarity": 0.95,
+  "recognized_words": [
+    {
+      "text": "count",
+      "start": 0.0,
+      "end": 0.22,
+      "probability": 0.20766372978687286
+    },
+    {
+      "text": "the",
+      "start": 0.22,
+      "end": 0.42,
+      "probability": 0.9653730392456055
+    },
+    {
+      "text": "leaf",
+      "start": 0.42,
+      "end": 0.6,
+      "probability": 0.9562059044837952
+    },
+    {
+      "text": "tips.",
+      "start": 0.6,
+      "end": 0.94,
+      "probability": 0.9869944453239441
+    },
+    {
+      "text": "Canada's",
+      "start": 1.66,
+      "end": 2.14,
+      "probability": 0.9798047244548798
+    },
+    {
+      "text": "flag",
+      "start": 2.14,
+      "end": 2.4,
+      "probability": 0.9764499068260193
+    },
+    {
+      "text": "has",
+      "start": 2.4,
+      "end": 2.74,
+      "probability": 0.9944673776626587
+    },
+    {
+      "text": "an",
+      "start": 2.74,
+      "end": 2.84,
+      "probability": 0.9919548630714417
+    },
+    {
+      "text": "11",
+      "start": 2.84,
+      "end": 3.12,
+      "probability": 0.8400843739509583
+    },
+    {
+      "text": "-point",
+      "start": 3.12,
+      "end": 3.48,
+      "probability": 0.8078786432743073
+    },
+    {
+      "text": "maple",
+      "start": 3.48,
+      "end": 3.74,
+      "probability": 0.735686719417572
+    },
+    {
+      "text": "leaf.",
+      "start": 3.74,
+      "end": 4.1,
+      "probability": 0.9964381456375122
+    },
+    {
+      "text": "Does",
+      "start": 4.78,
+      "end": 4.96,
+      "probability": 0.9642266631126404
+    },
+    {
+      "text": "each",
+      "start": 4.96,
+      "end": 5.16,
+      "probability": 0.9986360669136047
+    },
+    {
+      "text": "point",
+      "start": 5.16,
+      "end": 5.42,
+      "probability": 0.9941319823265076
+    },
+    {
+      "text": "represent",
+      "start": 5.42,
+      "end": 5.8,
+      "probability": 0.9980091452598572
+    },
+    {
+      "text": "a",
+      "start": 5.8,
+      "end": 5.92,
+      "probability": 0.999159574508667
+    },
+    {
+      "text": "province?",
+      "start": 5.92,
+      "end": 6.22,
+      "probability": 0.991538941860199
+    },
+    {
+      "text": "No.",
+      "start": 6.94,
+      "end": 7.16,
+      "probability": 0.9408359527587891
+    },
+    {
+      "text": "The",
+      "start": 7.82,
+      "end": 8.02,
+      "probability": 0.9898980855941772
+    },
+    {
+      "text": "11",
+      "start": 8.02,
+      "end": 8.26,
+      "probability": 0.8260340690612793
+    },
+    {
+      "text": "points",
+      "start": 8.26,
+      "end": 8.62,
+      "probability": 0.9795019030570984
+    },
+    {
+      "text": "do",
+      "start": 8.62,
+      "end": 8.82,
+      "probability": 0.9886910915374756
+    },
+    {
+      "text": "not",
+      "start": 8.82,
+      "end": 9.02,
+      "probability": 0.9643694162368774
+    },
+    {
+      "text": "count",
+      "start": 9.02,
+      "end": 9.3,
+      "probability": 0.9985287189483643
+    },
+    {
+      "text": "provinces.",
+      "start": 9.3,
+      "end": 9.72,
+      "probability": 0.9963082075119019
+    },
+    {
+      "text": "The",
+      "start": 10.56,
+      "end": 10.7,
+      "probability": 0.993640124797821
+    },
+    {
+      "text": "maple",
+      "start": 10.7,
+      "end": 10.9,
+      "probability": 0.9532846808433533
+    },
+    {
+      "text": "leaf",
+      "start": 10.9,
+      "end": 11.14,
+      "probability": 0.9991922974586487
+    },
+    {
+      "text": "itself",
+      "start": 11.14,
+      "end": 11.48,
+      "probability": 0.9976136684417725
+    },
+    {
+      "text": "is",
+      "start": 11.48,
+      "end": 11.7,
+      "probability": 0.9977290034294128
+    },
+    {
+      "text": "the",
+      "start": 11.7,
+      "end": 11.82,
+      "probability": 0.9934629201889038
+    },
+    {
+      "text": "national",
+      "start": 11.82,
+      "end": 12.16,
+      "probability": 0.9555456042289734
+    },
+    {
+      "text": "emblem.",
+      "start": 12.16,
+      "end": 12.5,
+      "probability": 0.999691367149353
+    },
+    {
+      "text": "The",
+      "start": 13.14,
+      "end": 13.26,
+      "probability": 0.9924341440200806
+    },
+    {
+      "text": "shape",
+      "start": 13.26,
+      "end": 13.5,
+      "probability": 0.9992846846580505
+    },
+    {
+      "text": "is",
+      "start": 13.5,
+      "end": 13.68,
+      "probability": 0.9963067770004272
+    },
+    {
+      "text": "a",
+      "start": 13.68,
+      "end": 13.78,
+      "probability": 0.9917030930519104
+    },
+    {
+      "text": "stylized",
+      "start": 13.78,
+      "end": 14.34,
+      "probability": 0.9789548814296722
+    },
+    {
+      "text": "design.",
+      "start": 14.34,
+      "end": 14.7,
+      "probability": 0.9993966817855835
+    },
+    {
+      "text": "It",
+      "start": 15.42,
+      "end": 15.52,
+      "probability": 0.9928320646286011
+    },
+    {
+      "text": "is",
+      "start": 15.52,
+      "end": 15.64,
+      "probability": 0.9977505803108215
+    },
+    {
+      "text": "tempting",
+      "start": 15.64,
+      "end": 15.94,
+      "probability": 0.9946809411048889
+    },
+    {
+      "text": "to",
+      "start": 15.94,
+      "end": 16.18,
+      "probability": 0.999591052532196
+    },
+    {
+      "text": "invent",
+      "start": 16.18,
+      "end": 16.4,
+      "probability": 0.9996992349624634
+    },
+    {
+      "text": "a",
+      "start": 16.4,
+      "end": 16.54,
+      "probability": 0.9995385408401489
+    },
+    {
+      "text": "meaning",
+      "start": 16.54,
+      "end": 16.78,
+      "probability": 0.998976469039917
+    },
+    {
+      "text": "for",
+      "start": 16.78,
+      "end": 17.0,
+      "probability": 0.999000608921051
+    },
+    {
+      "text": "every",
+      "start": 17.0,
+      "end": 17.26,
+      "probability": 0.999061644077301
+    },
+    {
+      "text": "number",
+      "start": 17.26,
+      "end": 17.5,
+      "probability": 0.9961773157119751
+    },
+    {
+      "text": "on",
+      "start": 17.5,
+      "end": 17.68,
+      "probability": 0.9989946484565735
+    },
+    {
+      "text": "a",
+      "start": 17.68,
+      "end": 17.76,
+      "probability": 0.9974620342254639
+    },
+    {
+      "text": "flag.",
+      "start": 17.76,
+      "end": 18.04,
+      "probability": 0.9980180263519287
+    },
+    {
+      "text": "But",
+      "start": 18.64,
+      "end": 18.88,
+      "probability": 0.9939604997634888
+    },
+    {
+      "text": "a",
+      "start": 18.88,
+      "end": 18.98,
+      "probability": 0.9975536465644836
+    },
+    {
+      "text": "convincing",
+      "start": 18.98,
+      "end": 19.26,
+      "probability": 0.998696506023407
+    },
+    {
+      "text": "story",
+      "start": 19.26,
+      "end": 19.72,
+      "probability": 0.9977105855941772
+    },
+    {
+      "text": "is",
+      "start": 19.72,
+      "end": 19.94,
+      "probability": 0.999313473701477
+    },
+    {
+      "text": "not",
+      "start": 19.94,
+      "end": 20.1,
+      "probability": 0.9992634654045105
+    },
+    {
+      "text": "always",
+      "start": 20.1,
+      "end": 20.38,
+      "probability": 0.9989138841629028
+    },
+    {
+      "text": "the",
+      "start": 20.38,
+      "end": 20.52,
+      "probability": 0.9990370273590088
+    },
+    {
+      "text": "real",
+      "start": 20.52,
+      "end": 20.7,
+      "probability": 0.9972434043884277
+    },
+    {
+      "text": "explanation.",
+      "start": 20.7,
+      "end": 21.12,
+      "probability": 0.9984745383262634
+    },
+    {
+      "text": "Which",
+      "start": 21.94,
+      "end": 22.16,
+      "probability": 0.9917268753051758
+    },
+    {
+      "text": "flag",
+      "start": 22.16,
+      "end": 22.4,
+      "probability": 0.3911304175853729
+    },
+    {
+      "text": "detail",
+      "start": 22.4,
+      "end": 22.78,
+      "probability": 0.7810217142105103
+    },
+    {
+      "text": "should",
+      "start": 22.78,
+      "end": 22.98,
+      "probability": 0.9959198236465454
+    },
+    {
+      "text": "we",
+      "start": 22.98,
+      "end": 23.12,
+      "probability": 0.561101496219635
+    },
+    {
+      "text": "decode",
+      "start": 23.12,
+      "end": 23.52,
+      "probability": 0.9879088997840881
+    },
+    {
+      "text": "next.",
+      "start": 23.52,
+      "end": 23.74,
+      "probability": 0.995618462562561
+    }
+  ],
+  "captions": [
+    {
+      "text": "Count",
+      "startMs": 0.0,
+      "endMs": 220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 220.0,
+      "endMs": 420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " leaf",
+      "startMs": 420.0,
+      "endMs": 600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tips.",
+      "startMs": 600.0,
+      "endMs": 1660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Canada’s",
+      "startMs": 1660.0,
+      "endMs": 2140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " flag",
+      "startMs": 2140.0,
+      "endMs": 2400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " has",
+      "startMs": 2400.0,
+      "endMs": 2740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " an",
+      "startMs": 2740.0,
+      "endMs": 2840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " eleven-point",
+      "startMs": 2840.0,
+      "endMs": 3480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " maple",
+      "startMs": 3480.0,
+      "endMs": 3740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " leaf.",
+      "startMs": 3740.0,
+      "endMs": 4780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Does",
+      "startMs": 4780.0,
+      "endMs": 4960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " each",
+      "startMs": 4960.0,
+      "endMs": 5160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " point",
+      "startMs": 5160.0,
+      "endMs": 5420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " represent",
+      "startMs": 5420.0,
+      "endMs": 5800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 5800.0,
+      "endMs": 5920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " province?",
+      "startMs": 5920.0,
+      "endMs": 6940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " No.",
+      "startMs": 6940.0,
+      "endMs": 7820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 7820.0,
+      "endMs": 8020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " eleven",
+      "startMs": 8020.0,
+      "endMs": 8260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " points",
+      "startMs": 8260.0,
+      "endMs": 8620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " do",
+      "startMs": 8620.0,
+      "endMs": 8820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " not",
+      "startMs": 8820.0,
+      "endMs": 9020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " count",
+      "startMs": 9020.0,
+      "endMs": 9300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " provinces.",
+      "startMs": 9300.0,
+      "endMs": 10560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 10560.0,
+      "endMs": 10700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " maple",
+      "startMs": 10700.0,
+      "endMs": 10900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " leaf",
+      "startMs": 10900.0,
+      "endMs": 11140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " itself",
+      "startMs": 11140.0,
+      "endMs": 11480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 11480.0,
+      "endMs": 11700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 11700.0,
+      "endMs": 11820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " national",
+      "startMs": 11820.0,
+      "endMs": 12160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " emblem;",
+      "startMs": 12160.0,
+      "endMs": 13140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 13140.0,
+      "endMs": 13260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " shape",
+      "startMs": 13260.0,
+      "endMs": 13500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 13500.0,
+      "endMs": 13680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 13680.0,
+      "endMs": 13780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " stylised",
+      "startMs": 13780.0,
+      "endMs": 14340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " design.",
+      "startMs": 14340.0,
+      "endMs": 15420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " It",
+      "startMs": 15420.0,
+      "endMs": 15520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 15520.0,
+      "endMs": 15640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tempting",
+      "startMs": 15640.0,
+      "endMs": 15940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 15940.0,
+      "endMs": 16180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " invent",
+      "startMs": 16180.0,
+      "endMs": 16400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 16400.0,
+      "endMs": 16540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " meaning",
+      "startMs": 16540.0,
+      "endMs": 16780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " for",
+      "startMs": 16780.0,
+      "endMs": 17000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " every",
+      "startMs": 17000.0,
+      "endMs": 17260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " number",
+      "startMs": 17260.0,
+      "endMs": 17500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 17500.0,
+      "endMs": 17680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 17680.0,
+      "endMs": 17760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " flag,",
+      "startMs": 17760.0,
+      "endMs": 18640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " but",
+      "startMs": 18640.0,
+      "endMs": 18880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 18880.0,
+      "endMs": 18980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " convincing",
+      "startMs": 18980.0,
+      "endMs": 19260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " story",
+      "startMs": 19260.0,
+      "endMs": 19720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 19720.0,
+      "endMs": 19940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " not",
+      "startMs": 19940.0,
+      "endMs": 20100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " always",
+      "startMs": 20100.0,
+      "endMs": 20380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 20380.0,
+      "endMs": 20520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " real",
+      "startMs": 20520.0,
+      "endMs": 20700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " explanation.",
+      "startMs": 20700.0,
+      "endMs": 21940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Which",
+      "startMs": 21940.0,
+      "endMs": 22160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " flag",
+      "startMs": 22160.0,
+      "endMs": 22400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " detail",
+      "startMs": 22400.0,
+      "endMs": 22780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " should",
+      "startMs": 22780.0,
+      "endMs": 22980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " we",
+      "startMs": 22980.0,
+      "endMs": 23120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " decode",
+      "startMs": 23120.0,
+      "endMs": 23520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " next?",
+      "startMs": 23520.0,
+      "endMs": 23889.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 24.05,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

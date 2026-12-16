@@ -1,0 +1,831 @@
+{
+  "id": "DecemberAstanaEN",
+  "source_text": "Your old answer may be outdated. Kazakhstan’s capital: Astana or Nur-Sultan? Both names refer to the same city. Today, it is Astana. The city was renamed Nur-Sultan in twenty nineteen, then Astana was restored in twenty twenty-two. The capital did not move between those two names. A renamed city is different from a newly chosen capital. Which name does your old atlas show?",
+  "transcript": "Your old answer may be outdated. Kazakhstan's capital, Astana or Nur -Sultan. Both names refer to the same city. Today it is Astana. The city was renamed Nur -Sultan in 2019. Then Astana was restored in 2022. The capital did not move between those two names. A renamed city is different from a newly chosen capital. Which name does your old atlas show?",
+  "word_similarity": 0.905,
+  "recognized_words": [
+    {
+      "text": "Your",
+      "start": 0.0,
+      "end": 0.2,
+      "probability": 0.645285427570343
+    },
+    {
+      "text": "old",
+      "start": 0.2,
+      "end": 0.54,
+      "probability": 0.9157150387763977
+    },
+    {
+      "text": "answer",
+      "start": 0.54,
+      "end": 0.98,
+      "probability": 0.9977918863296509
+    },
+    {
+      "text": "may",
+      "start": 0.98,
+      "end": 1.26,
+      "probability": 0.9909183979034424
+    },
+    {
+      "text": "be",
+      "start": 1.26,
+      "end": 1.46,
+      "probability": 0.9993984699249268
+    },
+    {
+      "text": "outdated.",
+      "start": 1.46,
+      "end": 1.92,
+      "probability": 0.9921596646308899
+    },
+    {
+      "text": "Kazakhstan's",
+      "start": 2.7000000000000055,
+      "end": 3.3,
+      "probability": 0.9793353974819183
+    },
+    {
+      "text": "capital,",
+      "start": 3.3,
+      "end": 3.56,
+      "probability": 0.9556159377098083
+    },
+    {
+      "text": "Astana",
+      "start": 4.14,
+      "end": 4.56,
+      "probability": 0.9570339322090149
+    },
+    {
+      "text": "or",
+      "start": 4.56,
+      "end": 4.92,
+      "probability": 0.7739639282226562
+    },
+    {
+      "text": "Nur",
+      "start": 4.92,
+      "end": 5.12,
+      "probability": 0.9494057893753052
+    },
+    {
+      "text": "-Sultan.",
+      "start": 5.12,
+      "end": 5.38,
+      "probability": 0.8178609410921732
+    },
+    {
+      "text": "Both",
+      "start": 6.0,
+      "end": 6.4,
+      "probability": 0.9951580166816711
+    },
+    {
+      "text": "names",
+      "start": 6.4,
+      "end": 6.7,
+      "probability": 0.9963235855102539
+    },
+    {
+      "text": "refer",
+      "start": 6.7,
+      "end": 7.02,
+      "probability": 0.9824677109718323
+    },
+    {
+      "text": "to",
+      "start": 7.02,
+      "end": 7.22,
+      "probability": 0.9996500015258789
+    },
+    {
+      "text": "the",
+      "start": 7.22,
+      "end": 7.3,
+      "probability": 0.9989190101623535
+    },
+    {
+      "text": "same",
+      "start": 7.3,
+      "end": 7.52,
+      "probability": 0.9993895292282104
+    },
+    {
+      "text": "city.",
+      "start": 7.52,
+      "end": 7.78,
+      "probability": 0.9979711174964905
+    },
+    {
+      "text": "Today",
+      "start": 8.38,
+      "end": 8.6,
+      "probability": 0.9939419627189636
+    },
+    {
+      "text": "it",
+      "start": 8.6,
+      "end": 9.02,
+      "probability": 0.4176211655139923
+    },
+    {
+      "text": "is",
+      "start": 9.02,
+      "end": 9.14,
+      "probability": 0.9968854784965515
+    },
+    {
+      "text": "Astana.",
+      "start": 9.14,
+      "end": 9.54,
+      "probability": 0.9956206381320953
+    },
+    {
+      "text": "The",
+      "start": 10.36,
+      "end": 10.48,
+      "probability": 0.9946857690811157
+    },
+    {
+      "text": "city",
+      "start": 10.48,
+      "end": 10.68,
+      "probability": 0.9967768788337708
+    },
+    {
+      "text": "was",
+      "start": 10.68,
+      "end": 10.86,
+      "probability": 0.9992210865020752
+    },
+    {
+      "text": "renamed",
+      "start": 10.86,
+      "end": 11.28,
+      "probability": 0.9988566637039185
+    },
+    {
+      "text": "Nur",
+      "start": 11.28,
+      "end": 11.64,
+      "probability": 0.9803729057312012
+    },
+    {
+      "text": "-Sultan",
+      "start": 11.64,
+      "end": 11.96,
+      "probability": 0.9613080223401388
+    },
+    {
+      "text": "in",
+      "start": 11.96,
+      "end": 12.3,
+      "probability": 0.9968438148498535
+    },
+    {
+      "text": "2019.",
+      "start": 12.3,
+      "end": 12.84,
+      "probability": 0.9982665181159973
+    },
+    {
+      "text": "Then",
+      "start": 13.66,
+      "end": 13.82,
+      "probability": 0.9759334921836853
+    },
+    {
+      "text": "Astana",
+      "start": 13.82,
+      "end": 14.34,
+      "probability": 0.9868411719799042
+    },
+    {
+      "text": "was",
+      "start": 14.34,
+      "end": 14.54,
+      "probability": 0.9987273812294006
+    },
+    {
+      "text": "restored",
+      "start": 14.54,
+      "end": 14.96,
+      "probability": 0.9982969164848328
+    },
+    {
+      "text": "in",
+      "start": 14.96,
+      "end": 15.44,
+      "probability": 0.9906884431838989
+    },
+    {
+      "text": "2022.",
+      "start": 15.44,
+      "end": 15.9,
+      "probability": 0.9914982914924622
+    },
+    {
+      "text": "The",
+      "start": 16.92,
+      "end": 17.06,
+      "probability": 0.9973447918891907
+    },
+    {
+      "text": "capital",
+      "start": 17.06,
+      "end": 17.36,
+      "probability": 0.9919163584709167
+    },
+    {
+      "text": "did",
+      "start": 17.36,
+      "end": 17.6,
+      "probability": 0.9967795014381409
+    },
+    {
+      "text": "not",
+      "start": 17.6,
+      "end": 17.78,
+      "probability": 0.9990198612213135
+    },
+    {
+      "text": "move",
+      "start": 17.78,
+      "end": 18.12,
+      "probability": 0.9986396431922913
+    },
+    {
+      "text": "between",
+      "start": 18.12,
+      "end": 18.4,
+      "probability": 0.9985421895980835
+    },
+    {
+      "text": "those",
+      "start": 18.4,
+      "end": 18.64,
+      "probability": 0.99442058801651
+    },
+    {
+      "text": "two",
+      "start": 18.64,
+      "end": 18.84,
+      "probability": 0.9897346496582031
+    },
+    {
+      "text": "names.",
+      "start": 18.84,
+      "end": 19.1,
+      "probability": 0.9969081282615662
+    },
+    {
+      "text": "A",
+      "start": 19.82,
+      "end": 19.96,
+      "probability": 0.9932705760002136
+    },
+    {
+      "text": "renamed",
+      "start": 19.96,
+      "end": 20.26,
+      "probability": 0.9853834509849548
+    },
+    {
+      "text": "city",
+      "start": 20.26,
+      "end": 20.62,
+      "probability": 0.9971029162406921
+    },
+    {
+      "text": "is",
+      "start": 20.62,
+      "end": 21.16,
+      "probability": 0.9850299954414368
+    },
+    {
+      "text": "different",
+      "start": 21.16,
+      "end": 21.48,
+      "probability": 0.9993982315063477
+    },
+    {
+      "text": "from",
+      "start": 21.48,
+      "end": 21.66,
+      "probability": 0.998906135559082
+    },
+    {
+      "text": "a",
+      "start": 21.66,
+      "end": 21.76,
+      "probability": 0.9906426072120667
+    },
+    {
+      "text": "newly",
+      "start": 21.76,
+      "end": 21.92,
+      "probability": 0.9993718266487122
+    },
+    {
+      "text": "chosen",
+      "start": 21.92,
+      "end": 22.22,
+      "probability": 0.8766769766807556
+    },
+    {
+      "text": "capital.",
+      "start": 22.22,
+      "end": 22.62,
+      "probability": 0.99685138463974
+    },
+    {
+      "text": "Which",
+      "start": 23.46,
+      "end": 23.64,
+      "probability": 0.9916834831237793
+    },
+    {
+      "text": "name",
+      "start": 23.64,
+      "end": 23.92,
+      "probability": 0.9975308775901794
+    },
+    {
+      "text": "does",
+      "start": 23.92,
+      "end": 24.14,
+      "probability": 0.9912665486335754
+    },
+    {
+      "text": "your",
+      "start": 24.14,
+      "end": 24.36,
+      "probability": 0.9711947441101074
+    },
+    {
+      "text": "old",
+      "start": 24.36,
+      "end": 24.62,
+      "probability": 0.8644379377365112
+    },
+    {
+      "text": "atlas",
+      "start": 24.62,
+      "end": 24.88,
+      "probability": 0.8265552818775177
+    },
+    {
+      "text": "show?",
+      "start": 24.88,
+      "end": 25.14,
+      "probability": 0.9985352754592896
+    }
+  ],
+  "captions": [
+    {
+      "text": "Your",
+      "startMs": 0.0,
+      "endMs": 200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " old",
+      "startMs": 200.0,
+      "endMs": 540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " answer",
+      "startMs": 540.0,
+      "endMs": 980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " may",
+      "startMs": 980.0,
+      "endMs": 1260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " be",
+      "startMs": 1260.0,
+      "endMs": 1460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " outdated.",
+      "startMs": 1460.0,
+      "endMs": 2700.0000000000055,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Kazakhstan’s",
+      "startMs": 2700.0000000000055,
+      "endMs": 3300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital:",
+      "startMs": 3300.0,
+      "endMs": 4140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Astana",
+      "startMs": 4140.0,
+      "endMs": 4560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " or",
+      "startMs": 4560.0,
+      "endMs": 4920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Nur-Sultan?",
+      "startMs": 4920.0,
+      "endMs": 6000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Both",
+      "startMs": 6000.0,
+      "endMs": 6400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " names",
+      "startMs": 6400.0,
+      "endMs": 6700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " refer",
+      "startMs": 6700.0,
+      "endMs": 7020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 7020.0,
+      "endMs": 7220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 7220.0,
+      "endMs": 7300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " same",
+      "startMs": 7300.0,
+      "endMs": 7520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " city.",
+      "startMs": 7520.0,
+      "endMs": 8380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Today,",
+      "startMs": 8380.0,
+      "endMs": 8600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 8600.0,
+      "endMs": 9020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 9020.0,
+      "endMs": 9140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Astana.",
+      "startMs": 9140.0,
+      "endMs": 10360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 10360.0,
+      "endMs": 10480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " city",
+      "startMs": 10480.0,
+      "endMs": 10680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " was",
+      "startMs": 10680.0,
+      "endMs": 10860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " renamed",
+      "startMs": 10860.0,
+      "endMs": 11280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Nur-Sultan",
+      "startMs": 11280.0,
+      "endMs": 11960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 11960.0,
+      "endMs": 12300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " twenty",
+      "startMs": 12300.0,
+      "endMs": 12570.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " nineteen,",
+      "startMs": 12570.0,
+      "endMs": 13660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " then",
+      "startMs": 13660.0,
+      "endMs": 13820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Astana",
+      "startMs": 13820.0,
+      "endMs": 14340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " was",
+      "startMs": 14340.0,
+      "endMs": 14540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " restored",
+      "startMs": 14540.0,
+      "endMs": 14960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 14960.0,
+      "endMs": 15440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " twenty",
+      "startMs": 15440.0,
+      "endMs": 15670.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " twenty-two.",
+      "startMs": 15670.0,
+      "endMs": 16920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 16920.0,
+      "endMs": 17060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital",
+      "startMs": 17060.0,
+      "endMs": 17360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " did",
+      "startMs": 17360.0,
+      "endMs": 17600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " not",
+      "startMs": 17600.0,
+      "endMs": 17780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " move",
+      "startMs": 17780.0,
+      "endMs": 18120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " between",
+      "startMs": 18120.0,
+      "endMs": 18400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " those",
+      "startMs": 18400.0,
+      "endMs": 18640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " two",
+      "startMs": 18640.0,
+      "endMs": 18840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " names.",
+      "startMs": 18840.0,
+      "endMs": 19820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " A",
+      "startMs": 19820.0,
+      "endMs": 19960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " renamed",
+      "startMs": 19960.0,
+      "endMs": 20260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " city",
+      "startMs": 20260.0,
+      "endMs": 20620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 20620.0,
+      "endMs": 21160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " different",
+      "startMs": 21160.0,
+      "endMs": 21480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " from",
+      "startMs": 21480.0,
+      "endMs": 21660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 21660.0,
+      "endMs": 21760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " newly",
+      "startMs": 21760.0,
+      "endMs": 21920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " chosen",
+      "startMs": 21920.0,
+      "endMs": 22220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital.",
+      "startMs": 22220.0,
+      "endMs": 23460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Which",
+      "startMs": 23460.0,
+      "endMs": 23640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " name",
+      "startMs": 23640.0,
+      "endMs": 23920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " does",
+      "startMs": 23920.0,
+      "endMs": 24140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " your",
+      "startMs": 24140.0,
+      "endMs": 24360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " old",
+      "startMs": 24360.0,
+      "endMs": 24620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " atlas",
+      "startMs": 24620.0,
+      "endMs": 24880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " show?",
+      "startMs": 24880.0,
+      "endMs": 25290.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 25.35,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

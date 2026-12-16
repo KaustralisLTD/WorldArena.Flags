@@ -1,0 +1,56 @@
+{
+  "en": {
+    "pick": "CHOOSE ONE",
+    "answer": "THE ANSWER",
+    "cta": "Play more — links on the channel",
+    "pair": {
+      "title": "Tasmania.\nWhose island?",
+      "hint": "Which country does it belong to?",
+      "choices": [
+        "New Zealand",
+        "Australia",
+        "Indonesia"
+      ],
+      "correct": 1,
+      "answer": "B · AUSTRALIA",
+      "explain": "Tasmania is an Australian state.\nIts capital is Hobart.",
+      "label": "TASMANIA"
+    }
+  },
+  "ru": {
+    "pick": "ВЫБЕРИ ОТВЕТ",
+    "answer": "ПРАВИЛЬНЫЙ ОТВЕТ",
+    "cta": "Играть дальше — ссылки на канале",
+    "pair": {
+      "title": "Тасмания.\nЧей остров?",
+      "hint": "К какой стране он относится?",
+      "choices": [
+        "Новая Зеландия",
+        "Австралия",
+        "Индонезия"
+      ],
+      "correct": 1,
+      "answer": "Б · АВСТРАЛИЯ",
+      "explain": "Тасмания — штат Австралии.\nЕго столица — Хобарт.",
+      "label": "ТАСМАНИЯ"
+    }
+  },
+  "uk": {
+    "pick": "ОБЕРИ ВІДПОВІДЬ",
+    "answer": "ПРАВИЛЬНА ВІДПОВІДЬ",
+    "cta": "Грати далі — посилання на каналі",
+    "pair": {
+      "title": "Тасманія.\nЧий острів?",
+      "hint": "До якої країни він належить?",
+      "choices": [
+        "Нова Зеландія",
+        "Австралія",
+        "Індонезія"
+      ],
+      "correct": 1,
+      "answer": "Б · АВСТРАЛІЯ",
+      "explain": "Тасманія — штат Австралії.\nЙого столиця — Гобарт.",
+      "label": "ТАСМАНІЯ"
+    }
+  }
+}

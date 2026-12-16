@@ -1,0 +1,553 @@
+{
+  "id": "WeeklyStarsRU",
+  "source_text": "Звёзды здесь не случайны. Двадцать семь звёзд на флаге Бразилии. Это города или штаты? Двадцать шесть штатов плюс Федеральный округ. Каждая звезда обозначает отдельную территориальную единицу. Поэтому ответ «двадцать семь штатов» неверный. Звёздное небо одновременно рассказывает об устройстве страны. Угадал бы дополнительную звезду?",
+  "transcript": "Звезды здесь не случайны. 27 звезд на флаге Бразилии. Это города или штаты. 26 штатов плюс Федеральный округ. Каждая звезда обозначает отдельную территориальную единицу. Поэтому ответ 27 штатов неверный. Звездное небо одновременно рассказывает об устройстве страны. Угадал бы дополнительную звезду.",
+  "word_similarity": 0.892,
+  "recognized_words": [
+    {
+      "text": "Звезды",
+      "start": 0.0,
+      "end": 0.82,
+      "probability": 0.9175478368997574
+    },
+    {
+      "text": "здесь",
+      "start": 0.82,
+      "end": 1.4,
+      "probability": 0.9550321698188782
+    },
+    {
+      "text": "не",
+      "start": 1.4,
+      "end": 1.84,
+      "probability": 0.9873833060264587
+    },
+    {
+      "text": "случайны.",
+      "start": 1.84,
+      "end": 2.48,
+      "probability": 0.9066835343837738
+    },
+    {
+      "text": "27",
+      "start": 3.12,
+      "end": 3.74,
+      "probability": 0.7334151268005371
+    },
+    {
+      "text": "звезд",
+      "start": 3.74,
+      "end": 4.48,
+      "probability": 0.9418142139911652
+    },
+    {
+      "text": "на",
+      "start": 4.48,
+      "end": 4.84,
+      "probability": 0.9927653670310974
+    },
+    {
+      "text": "флаге",
+      "start": 4.84,
+      "end": 5.22,
+      "probability": 0.9903050859769186
+    },
+    {
+      "text": "Бразилии.",
+      "start": 5.22,
+      "end": 5.96,
+      "probability": 0.9766966253519058
+    },
+    {
+      "text": "Это",
+      "start": 6.54,
+      "end": 6.9,
+      "probability": 0.728746235370636
+    },
+    {
+      "text": "города",
+      "start": 6.9,
+      "end": 7.22,
+      "probability": 0.968248724937439
+    },
+    {
+      "text": "или",
+      "start": 7.22,
+      "end": 8.0,
+      "probability": 0.9730489253997803
+    },
+    {
+      "text": "штаты.",
+      "start": 8.0,
+      "end": 8.44,
+      "probability": 0.8566091060638428
+    },
+    {
+      "text": "26",
+      "start": 9.32,
+      "end": 9.98,
+      "probability": 0.9812497496604919
+    },
+    {
+      "text": "штатов",
+      "start": 9.98,
+      "end": 10.62,
+      "probability": 0.9887225925922394
+    },
+    {
+      "text": "плюс",
+      "start": 10.62,
+      "end": 11.22,
+      "probability": 0.6239895820617676
+    },
+    {
+      "text": "Федеральный",
+      "start": 11.22,
+      "end": 11.86,
+      "probability": 0.892554447054863
+    },
+    {
+      "text": "округ.",
+      "start": 11.86,
+      "end": 12.22,
+      "probability": 0.8599215447902679
+    },
+    {
+      "text": "Каждая",
+      "start": 13.04,
+      "end": 13.64,
+      "probability": 0.9704924076795578
+    },
+    {
+      "text": "звезда",
+      "start": 13.64,
+      "end": 14.08,
+      "probability": 0.9964916308720907
+    },
+    {
+      "text": "обозначает",
+      "start": 14.08,
+      "end": 15.1,
+      "probability": 0.9949253648519516
+    },
+    {
+      "text": "отдельную",
+      "start": 15.1,
+      "end": 15.76,
+      "probability": 0.8807830810546875
+    },
+    {
+      "text": "территориальную",
+      "start": 15.76,
+      "end": 16.42,
+      "probability": 0.9758999049663544
+    },
+    {
+      "text": "единицу.",
+      "start": 16.42,
+      "end": 17.0,
+      "probability": 0.9923291603724161
+    },
+    {
+      "text": "Поэтому",
+      "start": 17.78,
+      "end": 18.26,
+      "probability": 0.9848263263702393
+    },
+    {
+      "text": "ответ",
+      "start": 18.26,
+      "end": 18.62,
+      "probability": 0.9956129789352417
+    },
+    {
+      "text": "27",
+      "start": 18.62,
+      "end": 19.5,
+      "probability": 0.9149264097213745
+    },
+    {
+      "text": "штатов",
+      "start": 19.5,
+      "end": 20.14,
+      "probability": 0.9899746477603912
+    },
+    {
+      "text": "неверный.",
+      "start": 20.42,
+      "end": 21.04,
+      "probability": 0.9448902209599813
+    },
+    {
+      "text": "Звездное",
+      "start": 21.72,
+      "end": 22.3,
+      "probability": 0.9628582298755646
+    },
+    {
+      "text": "небо",
+      "start": 22.3,
+      "end": 22.82,
+      "probability": 0.9853518307209015
+    },
+    {
+      "text": "одновременно",
+      "start": 22.82,
+      "end": 23.68,
+      "probability": 0.9978081732988358
+    },
+    {
+      "text": "рассказывает",
+      "start": 23.68,
+      "end": 24.4,
+      "probability": 0.9979347884654999
+    },
+    {
+      "text": "об",
+      "start": 24.4,
+      "end": 24.8,
+      "probability": 0.9962711334228516
+    },
+    {
+      "text": "устройстве",
+      "start": 24.8,
+      "end": 25.38,
+      "probability": 0.9646563231945038
+    },
+    {
+      "text": "страны.",
+      "start": 25.38,
+      "end": 25.94,
+      "probability": 0.9961856007575989
+    },
+    {
+      "text": "Угадал",
+      "start": 26.66,
+      "end": 27.22,
+      "probability": 0.9900794178247452
+    },
+    {
+      "text": "бы",
+      "start": 27.22,
+      "end": 27.42,
+      "probability": 0.9987832903862
+    },
+    {
+      "text": "дополнительную",
+      "start": 27.42,
+      "end": 28.46,
+      "probability": 0.9952934583028158
+    },
+    {
+      "text": "звезду.",
+      "start": 28.46,
+      "end": 28.9,
+      "probability": 0.9942314426104227
+    }
+  ],
+  "captions": [
+    {
+      "text": "Звёзды",
+      "startMs": 0.0,
+      "endMs": 820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " здесь",
+      "startMs": 820.0,
+      "endMs": 1400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " не",
+      "startMs": 1400.0,
+      "endMs": 1840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " случайны.",
+      "startMs": 1840.0,
+      "endMs": 3120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Двадцать",
+      "startMs": 3120.0,
+      "endMs": 3430.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " семь",
+      "startMs": 3430.0,
+      "endMs": 3740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " звёзд",
+      "startMs": 3740.0,
+      "endMs": 4480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 4480.0,
+      "endMs": 4840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " флаге",
+      "startMs": 4840.0,
+      "endMs": 5220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Бразилии.",
+      "startMs": 5220.0,
+      "endMs": 6540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Это",
+      "startMs": 6540.0,
+      "endMs": 6900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " города",
+      "startMs": 6900.0,
+      "endMs": 7220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " или",
+      "startMs": 7220.0,
+      "endMs": 8000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " штаты?",
+      "startMs": 8000.0,
+      "endMs": 9320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Двадцать",
+      "startMs": 9320.0,
+      "endMs": 9650.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " шесть",
+      "startMs": 9650.0,
+      "endMs": 9980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " штатов",
+      "startMs": 9980.0,
+      "endMs": 10620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " плюс",
+      "startMs": 10620.0,
+      "endMs": 11220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Федеральный",
+      "startMs": 11220.0,
+      "endMs": 11860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " округ.",
+      "startMs": 11860.0,
+      "endMs": 13040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Каждая",
+      "startMs": 13040.0,
+      "endMs": 13640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " звезда",
+      "startMs": 13640.0,
+      "endMs": 14080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " обозначает",
+      "startMs": 14080.0,
+      "endMs": 15100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " отдельную",
+      "startMs": 15100.0,
+      "endMs": 15760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " территориальную",
+      "startMs": 15760.0,
+      "endMs": 16420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " единицу.",
+      "startMs": 16420.0,
+      "endMs": 17780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Поэтому",
+      "startMs": 17780.0,
+      "endMs": 18260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ответ",
+      "startMs": 18260.0,
+      "endMs": 18620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " «двадцать",
+      "startMs": 18620.0,
+      "endMs": 19060.000000000004,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " семь",
+      "startMs": 19060.000000000004,
+      "endMs": 19500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " штатов»",
+      "startMs": 19500.0,
+      "endMs": 20420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " неверный.",
+      "startMs": 20420.0,
+      "endMs": 21720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Звёздное",
+      "startMs": 21720.0,
+      "endMs": 22300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " небо",
+      "startMs": 22300.0,
+      "endMs": 22820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " одновременно",
+      "startMs": 22820.0,
+      "endMs": 23680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " рассказывает",
+      "startMs": 23680.0,
+      "endMs": 24400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " об",
+      "startMs": 24400.0,
+      "endMs": 24800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " устройстве",
+      "startMs": 24800.0,
+      "endMs": 25380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " страны.",
+      "startMs": 25380.0,
+      "endMs": 26660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Угадал",
+      "startMs": 26660.0,
+      "endMs": 27220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " бы",
+      "startMs": 27220.0,
+      "endMs": 27420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " дополнительную",
+      "startMs": 27420.0,
+      "endMs": 28460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " звезду?",
+      "startMs": 28460.0,
+      "endMs": 29100.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 29.1,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

@@ -1,0 +1,866 @@
+{
+  "id": "DecemberSinaiEN",
+  "source_text": "Egypt is not only African. One part sits on another continent. Can you point to it before the map changes? The Sinai Peninsula is in Asia. Most of Egypt lies in Africa, while Sinai is on the Asian side of the Suez divide. The country crosses the conventional continental boundary. A country and a continent do not have to fit inside each other. Which side did you choose?",
+  "transcript": "Egypt is not only African. One part sits on another continent. Can you point to it before the map changes? The Sinai Peninsula is in Asia. Most of Egypt lies in Africa, while Sinai is on the Asian side of the Suez divide. The country crosses the conventional continental boundary. A country and a continent do not have to fit inside each other.",
+  "word_similarity": 0.962,
+  "recognized_words": [
+    {
+      "text": "Egypt",
+      "start": 0.0,
+      "end": 0.3,
+      "probability": 0.98189777135849
+    },
+    {
+      "text": "is",
+      "start": 0.3,
+      "end": 0.6,
+      "probability": 0.9933314919471741
+    },
+    {
+      "text": "not",
+      "start": 0.6,
+      "end": 0.8,
+      "probability": 0.9978561997413635
+    },
+    {
+      "text": "only",
+      "start": 0.8,
+      "end": 1.02,
+      "probability": 0.9982761144638062
+    },
+    {
+      "text": "African.",
+      "start": 1.02,
+      "end": 1.38,
+      "probability": 0.9780198335647583
+    },
+    {
+      "text": "One",
+      "start": 1.94,
+      "end": 2.08,
+      "probability": 0.9846647381782532
+    },
+    {
+      "text": "part",
+      "start": 2.08,
+      "end": 2.32,
+      "probability": 0.9933717250823975
+    },
+    {
+      "text": "sits",
+      "start": 2.32,
+      "end": 2.6,
+      "probability": 0.9930903315544128
+    },
+    {
+      "text": "on",
+      "start": 2.6,
+      "end": 2.8,
+      "probability": 0.9983345866203308
+    },
+    {
+      "text": "another",
+      "start": 2.8,
+      "end": 3.02,
+      "probability": 0.9986912608146667
+    },
+    {
+      "text": "continent.",
+      "start": 3.02,
+      "end": 3.36,
+      "probability": 0.9910250902175903
+    },
+    {
+      "text": "Can",
+      "start": 4.04,
+      "end": 4.2,
+      "probability": 0.9905480742454529
+    },
+    {
+      "text": "you",
+      "start": 4.2,
+      "end": 4.32,
+      "probability": 0.9992984533309937
+    },
+    {
+      "text": "point",
+      "start": 4.32,
+      "end": 4.56,
+      "probability": 0.9989839196205139
+    },
+    {
+      "text": "to",
+      "start": 4.56,
+      "end": 4.74,
+      "probability": 0.9972676038742065
+    },
+    {
+      "text": "it",
+      "start": 4.74,
+      "end": 4.84,
+      "probability": 0.9983067512512207
+    },
+    {
+      "text": "before",
+      "start": 4.84,
+      "end": 5.06,
+      "probability": 0.995555579662323
+    },
+    {
+      "text": "the",
+      "start": 5.06,
+      "end": 5.24,
+      "probability": 0.9980140924453735
+    },
+    {
+      "text": "map",
+      "start": 5.24,
+      "end": 5.44,
+      "probability": 0.9977396726608276
+    },
+    {
+      "text": "changes?",
+      "start": 5.44,
+      "end": 5.68,
+      "probability": 0.9993640780448914
+    },
+    {
+      "text": "The",
+      "start": 6.44,
+      "end": 6.6,
+      "probability": 0.9927387833595276
+    },
+    {
+      "text": "Sinai",
+      "start": 6.6,
+      "end": 6.96,
+      "probability": 0.9792159497737885
+    },
+    {
+      "text": "Peninsula",
+      "start": 6.96,
+      "end": 7.3,
+      "probability": 0.7408092021942139
+    },
+    {
+      "text": "is",
+      "start": 7.3,
+      "end": 7.68,
+      "probability": 0.9971576929092407
+    },
+    {
+      "text": "in",
+      "start": 7.68,
+      "end": 7.8,
+      "probability": 0.9796596169471741
+    },
+    {
+      "text": "Asia.",
+      "start": 7.8,
+      "end": 8.04,
+      "probability": 0.9988892674446106
+    },
+    {
+      "text": "Most",
+      "start": 8.76,
+      "end": 8.94,
+      "probability": 0.9898425936698914
+    },
+    {
+      "text": "of",
+      "start": 8.94,
+      "end": 9.08,
+      "probability": 0.9985466599464417
+    },
+    {
+      "text": "Egypt",
+      "start": 9.08,
+      "end": 9.3,
+      "probability": 0.997266411781311
+    },
+    {
+      "text": "lies",
+      "start": 9.3,
+      "end": 9.6,
+      "probability": 0.9822208285331726
+    },
+    {
+      "text": "in",
+      "start": 9.6,
+      "end": 9.78,
+      "probability": 0.9993813037872314
+    },
+    {
+      "text": "Africa,",
+      "start": 9.78,
+      "end": 10.08,
+      "probability": 0.9991872906684875
+    },
+    {
+      "text": "while",
+      "start": 10.56,
+      "end": 10.68,
+      "probability": 0.9950986504554749
+    },
+    {
+      "text": "Sinai",
+      "start": 10.68,
+      "end": 11.18,
+      "probability": 0.9987711608409882
+    },
+    {
+      "text": "is",
+      "start": 11.18,
+      "end": 11.32,
+      "probability": 0.9981085062026978
+    },
+    {
+      "text": "on",
+      "start": 11.32,
+      "end": 11.44,
+      "probability": 0.9974990487098694
+    },
+    {
+      "text": "the",
+      "start": 11.44,
+      "end": 11.54,
+      "probability": 0.9984285235404968
+    },
+    {
+      "text": "Asian",
+      "start": 11.54,
+      "end": 11.78,
+      "probability": 0.9711812138557434
+    },
+    {
+      "text": "side",
+      "start": 11.78,
+      "end": 12.12,
+      "probability": 0.9988686442375183
+    },
+    {
+      "text": "of",
+      "start": 12.12,
+      "end": 12.24,
+      "probability": 0.998908281326294
+    },
+    {
+      "text": "the",
+      "start": 12.24,
+      "end": 12.32,
+      "probability": 0.9904817938804626
+    },
+    {
+      "text": "Suez",
+      "start": 12.32,
+      "end": 12.66,
+      "probability": 0.9956831932067871
+    },
+    {
+      "text": "divide.",
+      "start": 12.66,
+      "end": 12.92,
+      "probability": 0.6072179675102234
+    },
+    {
+      "text": "The",
+      "start": 13.82,
+      "end": 13.9,
+      "probability": 0.9945967197418213
+    },
+    {
+      "text": "country",
+      "start": 13.9,
+      "end": 14.18,
+      "probability": 0.9940353631973267
+    },
+    {
+      "text": "crosses",
+      "start": 14.18,
+      "end": 14.58,
+      "probability": 0.999286949634552
+    },
+    {
+      "text": "the",
+      "start": 14.58,
+      "end": 14.8,
+      "probability": 0.9977278113365173
+    },
+    {
+      "text": "conventional",
+      "start": 14.8,
+      "end": 15.24,
+      "probability": 0.9889717698097229
+    },
+    {
+      "text": "continental",
+      "start": 15.24,
+      "end": 15.74,
+      "probability": 0.965846061706543
+    },
+    {
+      "text": "boundary.",
+      "start": 15.74,
+      "end": 16.18,
+      "probability": 0.99779212474823
+    },
+    {
+      "text": "A",
+      "start": 16.64,
+      "end": 17.04,
+      "probability": 0.6197742819786072
+    },
+    {
+      "text": "country",
+      "start": 17.04,
+      "end": 17.4,
+      "probability": 0.993304431438446
+    },
+    {
+      "text": "and",
+      "start": 17.4,
+      "end": 17.6,
+      "probability": 0.9874284863471985
+    },
+    {
+      "text": "a",
+      "start": 17.6,
+      "end": 17.72,
+      "probability": 0.9729918241500854
+    },
+    {
+      "text": "continent",
+      "start": 17.72,
+      "end": 18.02,
+      "probability": 0.997678816318512
+    },
+    {
+      "text": "do",
+      "start": 18.02,
+      "end": 18.3,
+      "probability": 0.9616735577583313
+    },
+    {
+      "text": "not",
+      "start": 18.3,
+      "end": 18.48,
+      "probability": 0.9872751235961914
+    },
+    {
+      "text": "have",
+      "start": 18.48,
+      "end": 18.66,
+      "probability": 0.9967924952507019
+    },
+    {
+      "text": "to",
+      "start": 18.66,
+      "end": 18.78,
+      "probability": 0.9982261061668396
+    },
+    {
+      "text": "fit",
+      "start": 18.78,
+      "end": 18.96,
+      "probability": 0.9976928234100342
+    },
+    {
+      "text": "inside",
+      "start": 18.96,
+      "end": 19.16,
+      "probability": 0.9850869178771973
+    },
+    {
+      "text": "each",
+      "start": 19.16,
+      "end": 19.42,
+      "probability": 0.9939370155334473
+    },
+    {
+      "text": "other.",
+      "start": 19.42,
+      "end": 19.62,
+      "probability": 0.9900990128517151
+    }
+  ],
+  "captions": [
+    {
+      "text": "Egypt",
+      "startMs": 0.0,
+      "endMs": 300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 300.0,
+      "endMs": 600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " not",
+      "startMs": 600.0,
+      "endMs": 800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " only",
+      "startMs": 800.0,
+      "endMs": 1020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " African.",
+      "startMs": 1020.0,
+      "endMs": 1940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " One",
+      "startMs": 1940.0,
+      "endMs": 2080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " part",
+      "startMs": 2080.0,
+      "endMs": 2320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sits",
+      "startMs": 2320.0,
+      "endMs": 2600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 2600.0,
+      "endMs": 2800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " another",
+      "startMs": 2800.0,
+      "endMs": 3020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " continent.",
+      "startMs": 3020.0,
+      "endMs": 4040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Can",
+      "startMs": 4040.0,
+      "endMs": 4200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 4200.0,
+      "endMs": 4320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " point",
+      "startMs": 4320.0,
+      "endMs": 4560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 4560.0,
+      "endMs": 4740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 4740.0,
+      "endMs": 4840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " before",
+      "startMs": 4840.0,
+      "endMs": 5060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 5060.0,
+      "endMs": 5240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " map",
+      "startMs": 5240.0,
+      "endMs": 5440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " changes?",
+      "startMs": 5440.0,
+      "endMs": 6440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 6440.0,
+      "endMs": 6600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Sinai",
+      "startMs": 6600.0,
+      "endMs": 6960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Peninsula",
+      "startMs": 6960.0,
+      "endMs": 7300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 7300.0,
+      "endMs": 7680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 7680.0,
+      "endMs": 7800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Asia.",
+      "startMs": 7800.0,
+      "endMs": 8760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Most",
+      "startMs": 8760.0,
+      "endMs": 8940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 8940.0,
+      "endMs": 9080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Egypt",
+      "startMs": 9080.0,
+      "endMs": 9300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " lies",
+      "startMs": 9300.0,
+      "endMs": 9600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 9600.0,
+      "endMs": 9780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Africa,",
+      "startMs": 9780.0,
+      "endMs": 10560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " while",
+      "startMs": 10560.0,
+      "endMs": 10680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Sinai",
+      "startMs": 10680.0,
+      "endMs": 11180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 11180.0,
+      "endMs": 11320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 11320.0,
+      "endMs": 11440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 11440.0,
+      "endMs": 11540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Asian",
+      "startMs": 11540.0,
+      "endMs": 11780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " side",
+      "startMs": 11780.0,
+      "endMs": 12120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 12120.0,
+      "endMs": 12240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 12240.0,
+      "endMs": 12320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Suez",
+      "startMs": 12320.0,
+      "endMs": 12660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " divide.",
+      "startMs": 12660.0,
+      "endMs": 13820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 13820.0,
+      "endMs": 13900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " country",
+      "startMs": 13900.0,
+      "endMs": 14180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " crosses",
+      "startMs": 14180.0,
+      "endMs": 14580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 14580.0,
+      "endMs": 14800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " conventional",
+      "startMs": 14800.0,
+      "endMs": 15240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " continental",
+      "startMs": 15240.0,
+      "endMs": 15740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " boundary.",
+      "startMs": 15740.0,
+      "endMs": 16640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " A",
+      "startMs": 16640.0,
+      "endMs": 17040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " country",
+      "startMs": 17040.0,
+      "endMs": 17400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 17400.0,
+      "endMs": 17600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 17600.0,
+      "endMs": 17720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " continent",
+      "startMs": 17720.0,
+      "endMs": 18020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " do",
+      "startMs": 18020.0,
+      "endMs": 18300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " not",
+      "startMs": 18300.0,
+      "endMs": 18480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " have",
+      "startMs": 18480.0,
+      "endMs": 18660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 18660.0,
+      "endMs": 18780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " fit",
+      "startMs": 18780.0,
+      "endMs": 18960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " inside",
+      "startMs": 18960.0,
+      "endMs": 19160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " each",
+      "startMs": 19160.0,
+      "endMs": 19420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " other.",
+      "startMs": 19420.0,
+      "endMs": 19491.666666666668,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Which",
+      "startMs": 19491.666666666668,
+      "endMs": 19563.333333333336,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " side",
+      "startMs": 19563.333333333336,
+      "endMs": 19635.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " did",
+      "startMs": 19635.0,
+      "endMs": 19706.666666666668,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 19706.666666666668,
+      "endMs": 19778.333333333336,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " choose?",
+      "startMs": 19778.333333333336,
+      "endMs": 19770.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 19.85,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

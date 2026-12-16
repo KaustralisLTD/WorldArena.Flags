@@ -1,0 +1,812 @@
+{
+  "id": "WeeklyHemispheresES",
+  "source_text": "En los cuatro a la vez. ¿Puede un país estar en los hemisferios norte, sur, este y oeste? Sí. Mira Kiribati, repartido por el Pacífico. Sus islas cruzan el ecuador y el meridiano ciento ochenta. Son dos líneas distintas que dividen la Tierra. Al extenderse a ambos lados de las dos, el país ocupa cuatro hemisferios. Guárdalo para tu próxima discusión geográfica.",
+  "transcript": "En los cuatro a la vez, ¿puede un país estar en los hemisferios norte, sur, este y oeste? Sí. Mira Kiribati, repartido por el Pacífico. Sus islas cruzan el Ecuador y el meridiano 180. Son dos líneas distintas que dividen la Tierra. Al extenderse a ambos lados de las dos, el país ocupa cuatro hemisferios. Guárdalo para tu próxima discusión geográfica.",
+  "word_similarity": 0.976,
+  "recognized_words": [
+    {
+      "text": "En",
+      "start": 0.0,
+      "end": 0.24,
+      "probability": 0.7622876167297363
+    },
+    {
+      "text": "los",
+      "start": 0.24,
+      "end": 0.44,
+      "probability": 0.9849338531494141
+    },
+    {
+      "text": "cuatro",
+      "start": 0.44,
+      "end": 0.96,
+      "probability": 0.7911566495895386
+    },
+    {
+      "text": "a",
+      "start": 0.96,
+      "end": 1.28,
+      "probability": 0.7726596593856812
+    },
+    {
+      "text": "la",
+      "start": 1.28,
+      "end": 1.38,
+      "probability": 0.9949333071708679
+    },
+    {
+      "text": "vez,",
+      "start": 1.38,
+      "end": 1.66,
+      "probability": 0.994164764881134
+    },
+    {
+      "text": "¿puede",
+      "start": 2.14,
+      "end": 2.44,
+      "probability": 0.9077332814534506
+    },
+    {
+      "text": "un",
+      "start": 2.44,
+      "end": 2.58,
+      "probability": 0.9986069798469543
+    },
+    {
+      "text": "país",
+      "start": 2.58,
+      "end": 2.8,
+      "probability": 0.9967693090438843
+    },
+    {
+      "text": "estar",
+      "start": 2.8,
+      "end": 3.12,
+      "probability": 0.9892945289611816
+    },
+    {
+      "text": "en",
+      "start": 3.12,
+      "end": 3.28,
+      "probability": 0.9954743981361389
+    },
+    {
+      "text": "los",
+      "start": 3.28,
+      "end": 3.38,
+      "probability": 0.9883254766464233
+    },
+    {
+      "text": "hemisferios",
+      "start": 3.38,
+      "end": 3.96,
+      "probability": 0.9902645647525787
+    },
+    {
+      "text": "norte,",
+      "start": 3.96,
+      "end": 4.34,
+      "probability": 0.4830647110939026
+    },
+    {
+      "text": "sur,",
+      "start": 4.8,
+      "end": 5.06,
+      "probability": 0.9774646162986755
+    },
+    {
+      "text": "este",
+      "start": 5.46,
+      "end": 5.7,
+      "probability": 0.8398273587226868
+    },
+    {
+      "text": "y",
+      "start": 5.7,
+      "end": 6.04,
+      "probability": 0.8737905621528625
+    },
+    {
+      "text": "oeste?",
+      "start": 6.04,
+      "end": 6.38,
+      "probability": 0.9901489615440369
+    },
+    {
+      "text": "Sí.",
+      "start": 6.82,
+      "end": 7.06,
+      "probability": 0.7479389905929565
+    },
+    {
+      "text": "Mira",
+      "start": 7.68,
+      "end": 8.04,
+      "probability": 0.8173046112060547
+    },
+    {
+      "text": "Kiribati,",
+      "start": 8.04,
+      "end": 8.66,
+      "probability": 0.9508575201034546
+    },
+    {
+      "text": "repartido",
+      "start": 9.0,
+      "end": 9.64,
+      "probability": 0.9936338464419047
+    },
+    {
+      "text": "por",
+      "start": 9.64,
+      "end": 9.86,
+      "probability": 0.997917115688324
+    },
+    {
+      "text": "el",
+      "start": 9.86,
+      "end": 9.98,
+      "probability": 0.9930447936058044
+    },
+    {
+      "text": "Pacífico.",
+      "start": 9.98,
+      "end": 10.6,
+      "probability": 0.9662771821022034
+    },
+    {
+      "text": "Sus",
+      "start": 11.16,
+      "end": 11.3,
+      "probability": 0.9896558523178101
+    },
+    {
+      "text": "islas",
+      "start": 11.3,
+      "end": 11.7,
+      "probability": 0.980770081281662
+    },
+    {
+      "text": "cruzan",
+      "start": 11.7,
+      "end": 12.18,
+      "probability": 0.7746196389198303
+    },
+    {
+      "text": "el",
+      "start": 12.18,
+      "end": 12.32,
+      "probability": 0.9883098602294922
+    },
+    {
+      "text": "Ecuador",
+      "start": 12.32,
+      "end": 12.6,
+      "probability": 0.8182573318481445
+    },
+    {
+      "text": "y",
+      "start": 12.6,
+      "end": 13.22,
+      "probability": 0.9223384261131287
+    },
+    {
+      "text": "el",
+      "start": 13.22,
+      "end": 13.36,
+      "probability": 0.9916627407073975
+    },
+    {
+      "text": "meridiano",
+      "start": 13.36,
+      "end": 13.86,
+      "probability": 0.8191582163174947
+    },
+    {
+      "text": "180.",
+      "start": 13.86,
+      "end": 14.28,
+      "probability": 0.8581758737564087
+    },
+    {
+      "text": "Son",
+      "start": 15.22,
+      "end": 15.5,
+      "probability": 0.9917991161346436
+    },
+    {
+      "text": "dos",
+      "start": 15.5,
+      "end": 15.74,
+      "probability": 0.9952238202095032
+    },
+    {
+      "text": "líneas",
+      "start": 15.74,
+      "end": 16.16,
+      "probability": 0.998505155245463
+    },
+    {
+      "text": "distintas",
+      "start": 16.16,
+      "end": 16.76,
+      "probability": 0.9993612468242645
+    },
+    {
+      "text": "que",
+      "start": 16.76,
+      "end": 16.92,
+      "probability": 0.9950345754623413
+    },
+    {
+      "text": "dividen",
+      "start": 16.92,
+      "end": 17.32,
+      "probability": 0.9837329983711243
+    },
+    {
+      "text": "la",
+      "start": 17.32,
+      "end": 17.46,
+      "probability": 0.9975876808166504
+    },
+    {
+      "text": "Tierra.",
+      "start": 17.46,
+      "end": 17.76,
+      "probability": 0.8313718140125275
+    },
+    {
+      "text": "Al",
+      "start": 18.42,
+      "end": 18.6,
+      "probability": 0.9972443580627441
+    },
+    {
+      "text": "extenderse",
+      "start": 18.6,
+      "end": 19.28,
+      "probability": 0.9916910529136658
+    },
+    {
+      "text": "a",
+      "start": 19.28,
+      "end": 19.4,
+      "probability": 0.9928574562072754
+    },
+    {
+      "text": "ambos",
+      "start": 19.4,
+      "end": 19.64,
+      "probability": 0.9995788931846619
+    },
+    {
+      "text": "lados",
+      "start": 19.64,
+      "end": 19.92,
+      "probability": 0.9981020092964172
+    },
+    {
+      "text": "de",
+      "start": 19.92,
+      "end": 20.12,
+      "probability": 0.9951416254043579
+    },
+    {
+      "text": "las",
+      "start": 20.12,
+      "end": 20.24,
+      "probability": 0.9838320016860962
+    },
+    {
+      "text": "dos,",
+      "start": 20.24,
+      "end": 20.44,
+      "probability": 0.9948603510856628
+    },
+    {
+      "text": "el",
+      "start": 21.02,
+      "end": 21.1,
+      "probability": 0.9929889440536499
+    },
+    {
+      "text": "país",
+      "start": 21.1,
+      "end": 21.34,
+      "probability": 0.9952724575996399
+    },
+    {
+      "text": "ocupa",
+      "start": 21.34,
+      "end": 21.82,
+      "probability": 0.9947735667228699
+    },
+    {
+      "text": "cuatro",
+      "start": 21.82,
+      "end": 22.14,
+      "probability": 0.9753285646438599
+    },
+    {
+      "text": "hemisferios.",
+      "start": 22.14,
+      "end": 22.82,
+      "probability": 0.9972553104162216
+    },
+    {
+      "text": "Guárdalo",
+      "start": 23.4,
+      "end": 23.88,
+      "probability": 0.9190699905157089
+    },
+    {
+      "text": "para",
+      "start": 23.88,
+      "end": 24.12,
+      "probability": 0.9963091015815735
+    },
+    {
+      "text": "tu",
+      "start": 24.12,
+      "end": 24.3,
+      "probability": 0.9924782514572144
+    },
+    {
+      "text": "próxima",
+      "start": 24.3,
+      "end": 24.64,
+      "probability": 0.9974969029426575
+    },
+    {
+      "text": "discusión",
+      "start": 24.64,
+      "end": 25.28,
+      "probability": 0.9694565534591675
+    },
+    {
+      "text": "geográfica.",
+      "start": 25.28,
+      "end": 25.9,
+      "probability": 0.9885041862726212
+    }
+  ],
+  "captions": [
+    {
+      "text": "En",
+      "startMs": 0.0,
+      "endMs": 240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " los",
+      "startMs": 240.0,
+      "endMs": 440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cuatro",
+      "startMs": 440.0,
+      "endMs": 960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 960.0,
+      "endMs": 1280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 1280.0,
+      "endMs": 1380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " vez.",
+      "startMs": 1380.0,
+      "endMs": 2140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Puede",
+      "startMs": 2140.0,
+      "endMs": 2440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " un",
+      "startMs": 2440.0,
+      "endMs": 2580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " país",
+      "startMs": 2580.0,
+      "endMs": 2800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " estar",
+      "startMs": 2800.0,
+      "endMs": 3120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 3120.0,
+      "endMs": 3280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " los",
+      "startMs": 3280.0,
+      "endMs": 3380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " hemisferios",
+      "startMs": 3380.0,
+      "endMs": 3960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " norte,",
+      "startMs": 3960.0,
+      "endMs": 4800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sur,",
+      "startMs": 4800.0,
+      "endMs": 5460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " este",
+      "startMs": 5460.0,
+      "endMs": 5700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 5700.0,
+      "endMs": 6040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " oeste?",
+      "startMs": 6040.0,
+      "endMs": 6820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Sí.",
+      "startMs": 6820.0,
+      "endMs": 7680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Mira",
+      "startMs": 7680.0,
+      "endMs": 8039.999999999999,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Kiribati,",
+      "startMs": 8039.999999999999,
+      "endMs": 9000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " repartido",
+      "startMs": 9000.0,
+      "endMs": 9640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " por",
+      "startMs": 9640.0,
+      "endMs": 9860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 9860.0,
+      "endMs": 9980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Pacífico.",
+      "startMs": 9980.0,
+      "endMs": 11160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Sus",
+      "startMs": 11160.0,
+      "endMs": 11300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " islas",
+      "startMs": 11300.0,
+      "endMs": 11700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cruzan",
+      "startMs": 11700.0,
+      "endMs": 12180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 12180.0,
+      "endMs": 12320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ecuador",
+      "startMs": 12320.0,
+      "endMs": 12600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 12600.0,
+      "endMs": 13220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 13220.0,
+      "endMs": 13360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " meridiano",
+      "startMs": 13360.0,
+      "endMs": 13860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ciento",
+      "startMs": 13860.0,
+      "endMs": 14070.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ochenta.",
+      "startMs": 14070.0,
+      "endMs": 15220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Son",
+      "startMs": 15220.0,
+      "endMs": 15500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " dos",
+      "startMs": 15500.0,
+      "endMs": 15740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " líneas",
+      "startMs": 15740.0,
+      "endMs": 16160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " distintas",
+      "startMs": 16160.0,
+      "endMs": 16760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " que",
+      "startMs": 16760.0,
+      "endMs": 16920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " dividen",
+      "startMs": 16920.0,
+      "endMs": 17320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 17320.0,
+      "endMs": 17460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Tierra.",
+      "startMs": 17460.0,
+      "endMs": 18420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Al",
+      "startMs": 18420.0,
+      "endMs": 18600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " extenderse",
+      "startMs": 18600.0,
+      "endMs": 19280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 19280.0,
+      "endMs": 19400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ambos",
+      "startMs": 19400.0,
+      "endMs": 19640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " lados",
+      "startMs": 19640.0,
+      "endMs": 19920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 19920.0,
+      "endMs": 20120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " las",
+      "startMs": 20120.0,
+      "endMs": 20240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " dos,",
+      "startMs": 20240.0,
+      "endMs": 21020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 21020.0,
+      "endMs": 21100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " país",
+      "startMs": 21100.0,
+      "endMs": 21340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ocupa",
+      "startMs": 21340.0,
+      "endMs": 21820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " cuatro",
+      "startMs": 21820.0,
+      "endMs": 22140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " hemisferios.",
+      "startMs": 22140.0,
+      "endMs": 23400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Guárdalo",
+      "startMs": 23400.0,
+      "endMs": 23880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " para",
+      "startMs": 23880.0,
+      "endMs": 24120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tu",
+      "startMs": 24120.0,
+      "endMs": 24300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " próxima",
+      "startMs": 24300.0,
+      "endMs": 24640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " discusión",
+      "startMs": 24640.0,
+      "endMs": 25280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " geográfica.",
+      "startMs": 25280.0,
+      "endMs": 26049.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 26.4,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

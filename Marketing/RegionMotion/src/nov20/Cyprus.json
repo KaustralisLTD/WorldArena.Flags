@@ -1,0 +1,56 @@
+{
+  "en": {
+    "pick": "CHOOSE ONE",
+    "answer": "THE ANSWER",
+    "cta": "Play more — links on the channel",
+    "pair": {
+      "title": "An island\non its own flag.",
+      "hint": "Which flag shows the island's map?",
+      "choices": [
+        "Malta",
+        "Iceland",
+        "Cyprus"
+      ],
+      "correct": 2,
+      "answer": "C · CYPRUS",
+      "explain": "Cyprus shows a copper-coloured map.\nTwo olive branches sit beneath it.",
+      "label": "ISLAND FLAG"
+    }
+  },
+  "ru": {
+    "pick": "ВЫБЕРИ ОТВЕТ",
+    "answer": "ПРАВИЛЬНЫЙ ОТВЕТ",
+    "cta": "Играть дальше — ссылки на канале",
+    "pair": {
+      "title": "Остров\nна своём флаге.",
+      "hint": "На каком флаге изображён его остров?",
+      "choices": [
+        "Мальта",
+        "Исландия",
+        "Кипр"
+      ],
+      "correct": 2,
+      "answer": "В · КИПР",
+      "explain": "Карта Кипра на флаге медного цвета.\nПод ней — две оливковые ветви.",
+      "label": "ФЛАГ ОСТРОВА"
+    }
+  },
+  "uk": {
+    "pick": "ОБЕРИ ВІДПОВІДЬ",
+    "answer": "ПРАВИЛЬНА ВІДПОВІДЬ",
+    "cta": "Грати далі — посилання на каналі",
+    "pair": {
+      "title": "Острів\nна своєму прапорі.",
+      "hint": "На якому прапорі зображений його острів?",
+      "choices": [
+        "Мальта",
+        "Ісландія",
+        "Кіпр"
+      ],
+      "correct": 2,
+      "answer": "В · КІПР",
+      "explain": "Карта Кіпру на прапорі мідного кольору.\nПід нею — дві оливкові гілки.",
+      "label": "ПРАПОР ОСТРОВА"
+    }
+  }
+}

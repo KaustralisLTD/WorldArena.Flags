@@ -1,0 +1,652 @@
+{
+  "id": "DecemberSeoulRU",
+  "source_text": "Сеул или Пхеньян? Назови столицу Южной Кореи. Один из этих городов находится совсем в другой стране. Правильный ответ — Сеул. Пхеньян — столица Северной Кореи. На карте он расположен севернее Сеула. Оба города стоят на одном полуострове, но относятся к двум разным государствам. Сможешь расставить их на карте?",
+  "transcript": "Сиул? Или пхиньян? Назови столицу Южной Кореи. Один из этих городов находится совсем в другой стране. Правильный ответ сиул. Пхиньян столица Северной Кореи. На карте он расположен Севернее Сиула. Оба города стоят на одном полуостроле, но относятся к двум разным государствам. Сможешь расставить их на карте? Субтитры субтитров А .Синецкая Корректор А .Егорова",
+  "word_similarity": 0.808,
+  "recognized_words": [
+    {
+      "text": "Сиул?",
+      "start": 0.0,
+      "end": 0.48,
+      "probability": 0.6409715910752615
+    },
+    {
+      "text": "Или",
+      "start": 0.78,
+      "end": 1.04,
+      "probability": 0.9448244571685791
+    },
+    {
+      "text": "пхиньян?",
+      "start": 1.04,
+      "end": 1.68,
+      "probability": 0.6961802244186401
+    },
+    {
+      "text": "Назови",
+      "start": 2.22,
+      "end": 2.68,
+      "probability": 0.9739429652690887
+    },
+    {
+      "text": "столицу",
+      "start": 2.68,
+      "end": 3.18,
+      "probability": 0.9918513894081116
+    },
+    {
+      "text": "Южной",
+      "start": 3.18,
+      "end": 3.6,
+      "probability": 0.9494192401568095
+    },
+    {
+      "text": "Кореи.",
+      "start": 3.6,
+      "end": 4.06,
+      "probability": 0.9890834291776022
+    },
+    {
+      "text": "Один",
+      "start": 4.56,
+      "end": 4.94,
+      "probability": 0.9976601302623749
+    },
+    {
+      "text": "из",
+      "start": 4.94,
+      "end": 5.1,
+      "probability": 0.9995611310005188
+    },
+    {
+      "text": "этих",
+      "start": 5.1,
+      "end": 5.28,
+      "probability": 0.9981254935264587
+    },
+    {
+      "text": "городов",
+      "start": 5.28,
+      "end": 5.86,
+      "probability": 0.9991382360458374
+    },
+    {
+      "text": "находится",
+      "start": 5.86,
+      "end": 6.46,
+      "probability": 0.9740540385246277
+    },
+    {
+      "text": "совсем",
+      "start": 6.46,
+      "end": 7.0,
+      "probability": 0.9797642230987549
+    },
+    {
+      "text": "в",
+      "start": 7.0,
+      "end": 7.18,
+      "probability": 0.9945434331893921
+    },
+    {
+      "text": "другой",
+      "start": 7.18,
+      "end": 7.38,
+      "probability": 0.9977904558181763
+    },
+    {
+      "text": "стране.",
+      "start": 7.38,
+      "end": 7.94,
+      "probability": 0.9933992028236389
+    },
+    {
+      "text": "Правильный",
+      "start": 8.4,
+      "end": 8.9,
+      "probability": 0.9875874718030294
+    },
+    {
+      "text": "ответ",
+      "start": 8.9,
+      "end": 9.16,
+      "probability": 0.9991255402565002
+    },
+    {
+      "text": "сиул.",
+      "start": 9.7,
+      "end": 10.16,
+      "probability": 0.8230790396531423
+    },
+    {
+      "text": "Пхиньян",
+      "start": 10.58,
+      "end": 11.18,
+      "probability": 0.9919282793998718
+    },
+    {
+      "text": "столица",
+      "start": 11.5,
+      "end": 11.88,
+      "probability": 0.9751457969347636
+    },
+    {
+      "text": "Северной",
+      "start": 11.88,
+      "end": 12.36,
+      "probability": 0.954894483089447
+    },
+    {
+      "text": "Кореи.",
+      "start": 12.36,
+      "end": 12.74,
+      "probability": 0.9950169920921326
+    },
+    {
+      "text": "На",
+      "start": 13.14,
+      "end": 13.22,
+      "probability": 0.9911733269691467
+    },
+    {
+      "text": "карте",
+      "start": 13.22,
+      "end": 13.56,
+      "probability": 0.9851013123989105
+    },
+    {
+      "text": "он",
+      "start": 13.56,
+      "end": 13.7,
+      "probability": 0.9898899793624878
+    },
+    {
+      "text": "расположен",
+      "start": 13.7,
+      "end": 14.32,
+      "probability": 0.9980439146359762
+    },
+    {
+      "text": "Севернее",
+      "start": 14.32,
+      "end": 15.04,
+      "probability": 0.6912062242627144
+    },
+    {
+      "text": "Сиула.",
+      "start": 15.04,
+      "end": 15.54,
+      "probability": 0.882589116692543
+    },
+    {
+      "text": "Оба",
+      "start": 16.04,
+      "end": 16.36,
+      "probability": 0.9613315165042877
+    },
+    {
+      "text": "города",
+      "start": 16.36,
+      "end": 16.7,
+      "probability": 0.9993984699249268
+    },
+    {
+      "text": "стоят",
+      "start": 16.7,
+      "end": 17.36,
+      "probability": 0.9964004456996918
+    },
+    {
+      "text": "на",
+      "start": 17.36,
+      "end": 17.56,
+      "probability": 0.9987097978591919
+    },
+    {
+      "text": "одном",
+      "start": 17.56,
+      "end": 17.82,
+      "probability": 0.9693052768707275
+    },
+    {
+      "text": "полуостроле,",
+      "start": 17.82,
+      "end": 18.64,
+      "probability": 0.8643615146478018
+    },
+    {
+      "text": "но",
+      "start": 18.92,
+      "end": 19.06,
+      "probability": 0.998543381690979
+    },
+    {
+      "text": "относятся",
+      "start": 19.06,
+      "end": 19.72,
+      "probability": 0.9726202090581259
+    },
+    {
+      "text": "к",
+      "start": 19.72,
+      "end": 19.98,
+      "probability": 0.8945355415344238
+    },
+    {
+      "text": "двум",
+      "start": 19.98,
+      "end": 20.3,
+      "probability": 0.9938851594924927
+    },
+    {
+      "text": "разным",
+      "start": 20.3,
+      "end": 20.74,
+      "probability": 0.9745014607906342
+    },
+    {
+      "text": "государствам.",
+      "start": 20.74,
+      "end": 21.4,
+      "probability": 0.9867453177769979
+    },
+    {
+      "text": "Сможешь",
+      "start": 21.9,
+      "end": 22.46,
+      "probability": 0.9820276498794556
+    },
+    {
+      "text": "расставить",
+      "start": 22.46,
+      "end": 22.98,
+      "probability": 0.9852300484975179
+    },
+    {
+      "text": "их",
+      "start": 22.98,
+      "end": 23.08,
+      "probability": 0.9971199035644531
+    },
+    {
+      "text": "на",
+      "start": 23.08,
+      "end": 23.22,
+      "probability": 0.9991551637649536
+    },
+    {
+      "text": "карте?",
+      "start": 23.22,
+      "end": 23.58,
+      "probability": 0.9971877634525299
+    },
+    {
+      "text": "Субтитры",
+      "start": 23.58,
+      "end": 23.58,
+      "probability": 0.6202865764498711
+    },
+    {
+      "text": "субтитров",
+      "start": 23.58,
+      "end": 23.58,
+      "probability": 0.7073076002299785
+    },
+    {
+      "text": "А",
+      "start": 23.58,
+      "end": 23.58,
+      "probability": 0.1021599993109703
+    },
+    {
+      "text": ".Синецкая",
+      "start": 23.58,
+      "end": 23.66,
+      "probability": 0.6200616896152497
+    },
+    {
+      "text": "Корректор",
+      "start": 23.66,
+      "end": 23.76,
+      "probability": 0.7791649699211121
+    },
+    {
+      "text": "А",
+      "start": 23.76,
+      "end": 23.88,
+      "probability": 0.5802856683731079
+    },
+    {
+      "text": ".Егорова",
+      "start": 23.88,
+      "end": 23.88,
+      "probability": 0.925872540473938
+    }
+  ],
+  "captions": [
+    {
+      "text": "Сеул",
+      "startMs": 0.0,
+      "endMs": 780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " или",
+      "startMs": 780.0,
+      "endMs": 1040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Пхеньян?",
+      "startMs": 1040.0,
+      "endMs": 2220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Назови",
+      "startMs": 2220.0,
+      "endMs": 2680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столицу",
+      "startMs": 2680.0,
+      "endMs": 3180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Южной",
+      "startMs": 3180.0,
+      "endMs": 3600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Кореи.",
+      "startMs": 3600.0,
+      "endMs": 4560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Один",
+      "startMs": 4560.0,
+      "endMs": 4940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " из",
+      "startMs": 4940.0,
+      "endMs": 5100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " этих",
+      "startMs": 5100.0,
+      "endMs": 5280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " городов",
+      "startMs": 5280.0,
+      "endMs": 5860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " находится",
+      "startMs": 5860.0,
+      "endMs": 6460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " совсем",
+      "startMs": 6460.0,
+      "endMs": 7000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " в",
+      "startMs": 7000.0,
+      "endMs": 7180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " другой",
+      "startMs": 7180.0,
+      "endMs": 7380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " стране.",
+      "startMs": 7380.0,
+      "endMs": 8400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Правильный",
+      "startMs": 8400.0,
+      "endMs": 8900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ответ",
+      "startMs": 8900.0,
+      "endMs": 9700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Сеул.",
+      "startMs": 9700.0,
+      "endMs": 10440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Пхеньян",
+      "startMs": 10440.0,
+      "endMs": 11500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " столица",
+      "startMs": 11500.0,
+      "endMs": 11880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Северной",
+      "startMs": 11880.0,
+      "endMs": 12360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Кореи.",
+      "startMs": 12360.0,
+      "endMs": 13140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " На",
+      "startMs": 13140.0,
+      "endMs": 13220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " карте",
+      "startMs": 13220.0,
+      "endMs": 13560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " он",
+      "startMs": 13560.0,
+      "endMs": 13700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " расположен",
+      "startMs": 13700.0,
+      "endMs": 14320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " севернее",
+      "startMs": 14320.0,
+      "endMs": 15040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Сеула.",
+      "startMs": 15040.0,
+      "endMs": 16040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Оба",
+      "startMs": 16040.0,
+      "endMs": 16360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " города",
+      "startMs": 16360.0,
+      "endMs": 16700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " стоят",
+      "startMs": 16700.0,
+      "endMs": 17360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 17360.0,
+      "endMs": 17560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " одном",
+      "startMs": 17560.0,
+      "endMs": 17820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " полуострове,",
+      "startMs": 17820.0,
+      "endMs": 18920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " но",
+      "startMs": 18920.0,
+      "endMs": 19060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " относятся",
+      "startMs": 19060.0,
+      "endMs": 19720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " к",
+      "startMs": 19720.0,
+      "endMs": 19980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " двум",
+      "startMs": 19980.0,
+      "endMs": 20300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " разным",
+      "startMs": 20300.0,
+      "endMs": 20740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " государствам.",
+      "startMs": 20740.0,
+      "endMs": 21900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Сможешь",
+      "startMs": 21900.0,
+      "endMs": 22460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " расставить",
+      "startMs": 22460.0,
+      "endMs": 22980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " их",
+      "startMs": 22980.0,
+      "endMs": 23080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " на",
+      "startMs": 23080.0,
+      "endMs": 23220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " карте?",
+      "startMs": 23220.0,
+      "endMs": 23900.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 23.9,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

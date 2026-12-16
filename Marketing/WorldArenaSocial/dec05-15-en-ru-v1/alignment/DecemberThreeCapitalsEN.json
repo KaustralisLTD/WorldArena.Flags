@@ -1,0 +1,768 @@
+{
+  "id": "DecemberThreeCapitalsEN",
+  "source_text": "One capital is not enough. How many capitals does South Africa list: one, two or three? Johannesburg is the distraction. Three. Pretoria is administrative, Cape Town legislative, and Bloemfontein judicial. Different roles explain why a simple one-city answer is incomplete. Johannesburg is the largest city, but that does not make it the capital. Which of the three did you know?",
+  "transcript": "One capital is not enough. How many capitals does South Africa list? One, two, or three? Johannesburg is the distraction. Three, Pretoria is administrative, Cape Town legislative, and Bloom -Fontaine judicial. Different roles explain why a simple one city answer is incomplete. Johannesburg is the largest city, but that does not make it the capital. little.",
+  "word_similarity": 0.879,
+  "recognized_words": [
+    {
+      "text": "One",
+      "start": 0.0,
+      "end": 0.26,
+      "probability": 0.6795342564582825
+    },
+    {
+      "text": "capital",
+      "start": 0.26,
+      "end": 0.76,
+      "probability": 0.4214789569377899
+    },
+    {
+      "text": "is",
+      "start": 0.76,
+      "end": 1.1,
+      "probability": 0.995482325553894
+    },
+    {
+      "text": "not",
+      "start": 1.1,
+      "end": 1.38,
+      "probability": 0.9878135919570923
+    },
+    {
+      "text": "enough.",
+      "start": 1.38,
+      "end": 1.66,
+      "probability": 0.9988929629325867
+    },
+    {
+      "text": "How",
+      "start": 2.48,
+      "end": 2.58,
+      "probability": 0.9459300637245178
+    },
+    {
+      "text": "many",
+      "start": 2.58,
+      "end": 2.76,
+      "probability": 0.9973015785217285
+    },
+    {
+      "text": "capitals",
+      "start": 2.76,
+      "end": 3.24,
+      "probability": 0.9657391905784607
+    },
+    {
+      "text": "does",
+      "start": 3.24,
+      "end": 3.44,
+      "probability": 0.7815073728561401
+    },
+    {
+      "text": "South",
+      "start": 3.44,
+      "end": 3.72,
+      "probability": 0.9624850749969482
+    },
+    {
+      "text": "Africa",
+      "start": 3.72,
+      "end": 3.92,
+      "probability": 0.994570791721344
+    },
+    {
+      "text": "list?",
+      "start": 3.92,
+      "end": 4.34,
+      "probability": 0.980667233467102
+    },
+    {
+      "text": "One,",
+      "start": 4.86,
+      "end": 5.02,
+      "probability": 0.7871136665344238
+    },
+    {
+      "text": "two,",
+      "start": 5.38,
+      "end": 5.6,
+      "probability": 0.9784446358680725
+    },
+    {
+      "text": "or",
+      "start": 5.86,
+      "end": 5.96,
+      "probability": 0.9935908317565918
+    },
+    {
+      "text": "three?",
+      "start": 5.96,
+      "end": 6.22,
+      "probability": 0.9966790676116943
+    },
+    {
+      "text": "Johannesburg",
+      "start": 7.16,
+      "end": 7.7,
+      "probability": 0.9840417504310608
+    },
+    {
+      "text": "is",
+      "start": 7.7,
+      "end": 7.96,
+      "probability": 0.9974256157875061
+    },
+    {
+      "text": "the",
+      "start": 7.96,
+      "end": 8.08,
+      "probability": 0.9961696267127991
+    },
+    {
+      "text": "distraction.",
+      "start": 8.08,
+      "end": 8.46,
+      "probability": 0.9859665036201477
+    },
+    {
+      "text": "Three,",
+      "start": 9.06,
+      "end": 9.34,
+      "probability": 0.979401707649231
+    },
+    {
+      "text": "Pretoria",
+      "start": 10.04,
+      "end": 10.42,
+      "probability": 0.9832267761230469
+    },
+    {
+      "text": "is",
+      "start": 10.42,
+      "end": 10.66,
+      "probability": 0.9949546456336975
+    },
+    {
+      "text": "administrative,",
+      "start": 10.66,
+      "end": 11.18,
+      "probability": 0.9766049981117249
+    },
+    {
+      "text": "Cape",
+      "start": 11.76,
+      "end": 11.86,
+      "probability": 0.8959553837776184
+    },
+    {
+      "text": "Town",
+      "start": 11.86,
+      "end": 12.12,
+      "probability": 0.9892354607582092
+    },
+    {
+      "text": "legislative,",
+      "start": 12.12,
+      "end": 12.58,
+      "probability": 0.9159972071647644
+    },
+    {
+      "text": "and",
+      "start": 13.2,
+      "end": 13.28,
+      "probability": 0.9973616003990173
+    },
+    {
+      "text": "Bloom",
+      "start": 13.28,
+      "end": 13.46,
+      "probability": 0.6922013759613037
+    },
+    {
+      "text": "-Fontaine",
+      "start": 13.46,
+      "end": 13.9,
+      "probability": 0.7347836121916771
+    },
+    {
+      "text": "judicial.",
+      "start": 13.9,
+      "end": 14.12,
+      "probability": 0.967366099357605
+    },
+    {
+      "text": "Different",
+      "start": 14.98,
+      "end": 15.26,
+      "probability": 0.9965224266052246
+    },
+    {
+      "text": "roles",
+      "start": 15.26,
+      "end": 15.58,
+      "probability": 0.7363267540931702
+    },
+    {
+      "text": "explain",
+      "start": 15.58,
+      "end": 16.0,
+      "probability": 0.9893993139266968
+    },
+    {
+      "text": "why",
+      "start": 16.0,
+      "end": 16.24,
+      "probability": 0.9990153312683105
+    },
+    {
+      "text": "a",
+      "start": 16.24,
+      "end": 16.42,
+      "probability": 0.9979641437530518
+    },
+    {
+      "text": "simple",
+      "start": 16.42,
+      "end": 16.66,
+      "probability": 0.9917780160903931
+    },
+    {
+      "text": "one",
+      "start": 16.66,
+      "end": 16.9,
+      "probability": 0.8830843567848206
+    },
+    {
+      "text": "city",
+      "start": 16.9,
+      "end": 17.14,
+      "probability": 0.5164828896522522
+    },
+    {
+      "text": "answer",
+      "start": 17.14,
+      "end": 17.52,
+      "probability": 0.9973559379577637
+    },
+    {
+      "text": "is",
+      "start": 17.52,
+      "end": 17.72,
+      "probability": 0.9990931749343872
+    },
+    {
+      "text": "incomplete.",
+      "start": 17.72,
+      "end": 18.04,
+      "probability": 0.9977224469184875
+    },
+    {
+      "text": "Johannesburg",
+      "start": 19.240000000000002,
+      "end": 19.78,
+      "probability": 0.9977735877037048
+    },
+    {
+      "text": "is",
+      "start": 19.78,
+      "end": 19.9,
+      "probability": 0.9986876845359802
+    },
+    {
+      "text": "the",
+      "start": 19.9,
+      "end": 20.0,
+      "probability": 0.9917088150978088
+    },
+    {
+      "text": "largest",
+      "start": 20.0,
+      "end": 20.22,
+      "probability": 0.9965026378631592
+    },
+    {
+      "text": "city,",
+      "start": 20.22,
+      "end": 20.52,
+      "probability": 0.997870683670044
+    },
+    {
+      "text": "but",
+      "start": 20.98,
+      "end": 21.18,
+      "probability": 0.9981343150138855
+    },
+    {
+      "text": "that",
+      "start": 21.18,
+      "end": 21.36,
+      "probability": 0.9903625845909119
+    },
+    {
+      "text": "does",
+      "start": 21.36,
+      "end": 21.52,
+      "probability": 0.9900598526000977
+    },
+    {
+      "text": "not",
+      "start": 21.52,
+      "end": 21.74,
+      "probability": 0.9981642365455627
+    },
+    {
+      "text": "make",
+      "start": 21.74,
+      "end": 22.0,
+      "probability": 0.998627781867981
+    },
+    {
+      "text": "it",
+      "start": 22.0,
+      "end": 22.06,
+      "probability": 0.990136981010437
+    },
+    {
+      "text": "the",
+      "start": 22.06,
+      "end": 22.16,
+      "probability": 0.9978340268135071
+    },
+    {
+      "text": "capital.",
+      "start": 22.16,
+      "end": 22.44,
+      "probability": 0.9583950042724609
+    },
+    {
+      "text": "little.",
+      "start": 22.44,
+      "end": 22.58,
+      "probability": 0.07337350398302078
+    }
+  ],
+  "captions": [
+    {
+      "text": "One",
+      "startMs": 0.0,
+      "endMs": 260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital",
+      "startMs": 260.0,
+      "endMs": 760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 760.0,
+      "endMs": 1100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " not",
+      "startMs": 1100.0,
+      "endMs": 1380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " enough.",
+      "startMs": 1380.0,
+      "endMs": 2480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " How",
+      "startMs": 2480.0,
+      "endMs": 2580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " many",
+      "startMs": 2580.0,
+      "endMs": 2760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capitals",
+      "startMs": 2760.0,
+      "endMs": 3240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " does",
+      "startMs": 3240.0,
+      "endMs": 3440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " South",
+      "startMs": 3440.0,
+      "endMs": 3720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Africa",
+      "startMs": 3720.0,
+      "endMs": 3920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " list:",
+      "startMs": 3920.0,
+      "endMs": 4860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " one,",
+      "startMs": 4860.0,
+      "endMs": 5380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " two",
+      "startMs": 5380.0,
+      "endMs": 5860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " or",
+      "startMs": 5860.0,
+      "endMs": 5960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " three?",
+      "startMs": 5960.0,
+      "endMs": 7160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Johannesburg",
+      "startMs": 7160.0,
+      "endMs": 7700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 7700.0,
+      "endMs": 7960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 7960.0,
+      "endMs": 8080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " distraction.",
+      "startMs": 8080.0,
+      "endMs": 9060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Three.",
+      "startMs": 9060.0,
+      "endMs": 10040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Pretoria",
+      "startMs": 10040.0,
+      "endMs": 10420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 10420.0,
+      "endMs": 10660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " administrative,",
+      "startMs": 10660.0,
+      "endMs": 11760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Cape",
+      "startMs": 11760.0,
+      "endMs": 11860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Town",
+      "startMs": 11860.0,
+      "endMs": 12120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " legislative,",
+      "startMs": 12120.0,
+      "endMs": 13200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 13200.0,
+      "endMs": 13280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Bloemfontein",
+      "startMs": 13280.0,
+      "endMs": 13900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " judicial.",
+      "startMs": 13900.0,
+      "endMs": 14980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Different",
+      "startMs": 14980.0,
+      "endMs": 15260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " roles",
+      "startMs": 15260.0,
+      "endMs": 15580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " explain",
+      "startMs": 15580.0,
+      "endMs": 16000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " why",
+      "startMs": 16000.0,
+      "endMs": 16239.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 16239.999999999998,
+      "endMs": 16420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " simple",
+      "startMs": 16420.0,
+      "endMs": 16660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " one-city",
+      "startMs": 16660.0,
+      "endMs": 17140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " answer",
+      "startMs": 17140.0,
+      "endMs": 17520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 17520.0,
+      "endMs": 17720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " incomplete.",
+      "startMs": 17720.0,
+      "endMs": 19240.000000000004,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Johannesburg",
+      "startMs": 19240.000000000004,
+      "endMs": 19780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 19780.0,
+      "endMs": 19900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 19900.0,
+      "endMs": 20000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " largest",
+      "startMs": 20000.0,
+      "endMs": 20220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " city,",
+      "startMs": 20220.0,
+      "endMs": 20980.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " but",
+      "startMs": 20980.0,
+      "endMs": 21180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " that",
+      "startMs": 21180.0,
+      "endMs": 21360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " does",
+      "startMs": 21360.0,
+      "endMs": 21520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " not",
+      "startMs": 21520.0,
+      "endMs": 21740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " make",
+      "startMs": 21740.0,
+      "endMs": 22000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 22000.0,
+      "endMs": 22060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 22060.0,
+      "endMs": 22160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " capital.",
+      "startMs": 22160.0,
+      "endMs": 22440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Which",
+      "startMs": 22440.0,
+      "endMs": 22460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 22460.0,
+      "endMs": 22480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 22480.0,
+      "endMs": 22500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " three",
+      "startMs": 22500.0,
+      "endMs": 22520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " did",
+      "startMs": 22520.0,
+      "endMs": 22540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 22540.0,
+      "endMs": 22560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " know?",
+      "startMs": 22560.0,
+      "endMs": 22729.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 22.8,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

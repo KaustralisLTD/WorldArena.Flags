@@ -1,0 +1,772 @@
+{
+  "id": "WeeklyRaysES",
+  "source_text": "Sigue los rayos de color. Cinco franjas salen de una esquina. ¿Es un logotipo de festival o una bandera nacional real? Es una bandera: Seychelles. Azul, amarillo, rojo, blanco y verde se abren desde la esquina inferior junto al asta. La disposición permite reconocerla antes de recordar el país. Fíjate en la dirección, no solo en los colores.",
+  "transcript": "Sigue los rayos de color. Cinco franzas salen de una esquina. Es un logotipo de festival o una bandera nacional real. Es una bandera seis shells. Azul, amarillo, rojo, blanco y verde se abren desde la esquina inferior junto a lasta. La disposición permite reconocerla antes de recordar el país. Fíjate en la dirección, no solo en los colores.",
+  "word_similarity": 0.923,
+  "recognized_words": [
+    {
+      "text": "Sigue",
+      "start": 0.0,
+      "end": 0.4,
+      "probability": 0.9275655448436737
+    },
+    {
+      "text": "los",
+      "start": 0.4,
+      "end": 0.84,
+      "probability": 0.8438912630081177
+    },
+    {
+      "text": "rayos",
+      "start": 0.84,
+      "end": 1.28,
+      "probability": 0.695034846663475
+    },
+    {
+      "text": "de",
+      "start": 1.28,
+      "end": 1.4,
+      "probability": 0.9951297044754028
+    },
+    {
+      "text": "color.",
+      "start": 1.4,
+      "end": 1.66,
+      "probability": 0.9951706528663635
+    },
+    {
+      "text": "Cinco",
+      "start": 2.38,
+      "end": 2.9,
+      "probability": 0.8328742384910583
+    },
+    {
+      "text": "franzas",
+      "start": 2.9,
+      "end": 3.46,
+      "probability": 0.7109776238600413
+    },
+    {
+      "text": "salen",
+      "start": 3.46,
+      "end": 4.0,
+      "probability": 0.9906663298606873
+    },
+    {
+      "text": "de",
+      "start": 4.0,
+      "end": 4.1,
+      "probability": 0.9991450309753418
+    },
+    {
+      "text": "una",
+      "start": 4.1,
+      "end": 4.28,
+      "probability": 0.9992015957832336
+    },
+    {
+      "text": "esquina.",
+      "start": 4.28,
+      "end": 4.7,
+      "probability": 0.9943824410438538
+    },
+    {
+      "text": "Es",
+      "start": 5.42,
+      "end": 5.7,
+      "probability": 0.8396384119987488
+    },
+    {
+      "text": "un",
+      "start": 5.7,
+      "end": 5.82,
+      "probability": 0.9984123706817627
+    },
+    {
+      "text": "logotipo",
+      "start": 5.82,
+      "end": 6.34,
+      "probability": 0.9959272891283035
+    },
+    {
+      "text": "de",
+      "start": 6.34,
+      "end": 6.42,
+      "probability": 0.9975351095199585
+    },
+    {
+      "text": "festival",
+      "start": 6.42,
+      "end": 6.82,
+      "probability": 0.9153240323066711
+    },
+    {
+      "text": "o",
+      "start": 6.82,
+      "end": 7.44,
+      "probability": 0.57749342918396
+    },
+    {
+      "text": "una",
+      "start": 7.44,
+      "end": 7.64,
+      "probability": 0.9917094111442566
+    },
+    {
+      "text": "bandera",
+      "start": 7.64,
+      "end": 8.04,
+      "probability": 0.9959778189659119
+    },
+    {
+      "text": "nacional",
+      "start": 8.04,
+      "end": 8.38,
+      "probability": 0.9904633164405823
+    },
+    {
+      "text": "real.",
+      "start": 8.38,
+      "end": 8.74,
+      "probability": 0.9695755839347839
+    },
+    {
+      "text": "Es",
+      "start": 9.7,
+      "end": 10.0,
+      "probability": 0.9911903142929077
+    },
+    {
+      "text": "una",
+      "start": 10.0,
+      "end": 10.16,
+      "probability": 0.9972745776176453
+    },
+    {
+      "text": "bandera",
+      "start": 10.16,
+      "end": 10.62,
+      "probability": 0.998676210641861
+    },
+    {
+      "text": "seis",
+      "start": 10.62,
+      "end": 11.04,
+      "probability": 0.05875027924776077
+    },
+    {
+      "text": "shells.",
+      "start": 11.04,
+      "end": 11.4,
+      "probability": 0.4240443706512451
+    },
+    {
+      "text": "Azul,",
+      "start": 12.18,
+      "end": 12.7,
+      "probability": 0.9850064814090729
+    },
+    {
+      "text": "amarillo,",
+      "start": 13.16,
+      "end": 13.6,
+      "probability": 0.9841991066932678
+    },
+    {
+      "text": "rojo,",
+      "start": 13.96,
+      "end": 14.46,
+      "probability": 0.9985905289649963
+    },
+    {
+      "text": "blanco",
+      "start": 14.76,
+      "end": 15.14,
+      "probability": 0.9966131150722504
+    },
+    {
+      "text": "y",
+      "start": 15.14,
+      "end": 15.3,
+      "probability": 0.9932934045791626
+    },
+    {
+      "text": "verde",
+      "start": 15.3,
+      "end": 15.6,
+      "probability": 0.9995691180229187
+    },
+    {
+      "text": "se",
+      "start": 15.6,
+      "end": 16.1,
+      "probability": 0.8295251727104187
+    },
+    {
+      "text": "abren",
+      "start": 16.1,
+      "end": 16.38,
+      "probability": 0.9890777170658112
+    },
+    {
+      "text": "desde",
+      "start": 16.38,
+      "end": 16.58,
+      "probability": 0.9913927316665649
+    },
+    {
+      "text": "la",
+      "start": 16.58,
+      "end": 16.8,
+      "probability": 0.9991470575332642
+    },
+    {
+      "text": "esquina",
+      "start": 16.8,
+      "end": 17.16,
+      "probability": 0.988069087266922
+    },
+    {
+      "text": "inferior",
+      "start": 17.16,
+      "end": 17.6,
+      "probability": 0.9929581880569458
+    },
+    {
+      "text": "junto",
+      "start": 17.6,
+      "end": 18.1,
+      "probability": 0.8293153643608093
+    },
+    {
+      "text": "a",
+      "start": 18.1,
+      "end": 18.34,
+      "probability": 0.11422096192836761
+    },
+    {
+      "text": "lasta.",
+      "start": 18.34,
+      "end": 18.68,
+      "probability": 0.662255123257637
+    },
+    {
+      "text": "La",
+      "start": 19.46,
+      "end": 19.72,
+      "probability": 0.9916799664497375
+    },
+    {
+      "text": "disposición",
+      "start": 19.72,
+      "end": 20.34,
+      "probability": 0.9967264533042908
+    },
+    {
+      "text": "permite",
+      "start": 20.34,
+      "end": 20.72,
+      "probability": 0.9961203336715698
+    },
+    {
+      "text": "reconocerla",
+      "start": 20.72,
+      "end": 21.5,
+      "probability": 0.9895085096359253
+    },
+    {
+      "text": "antes",
+      "start": 21.5,
+      "end": 21.9,
+      "probability": 0.9975958466529846
+    },
+    {
+      "text": "de",
+      "start": 21.9,
+      "end": 22.1,
+      "probability": 0.9986737966537476
+    },
+    {
+      "text": "recordar",
+      "start": 22.1,
+      "end": 22.56,
+      "probability": 0.9977554082870483
+    },
+    {
+      "text": "el",
+      "start": 22.56,
+      "end": 22.66,
+      "probability": 0.997977077960968
+    },
+    {
+      "text": "país.",
+      "start": 22.66,
+      "end": 22.9,
+      "probability": 0.9919032454490662
+    },
+    {
+      "text": "Fíjate",
+      "start": 23.88,
+      "end": 24.4,
+      "probability": 0.9860338121652603
+    },
+    {
+      "text": "en",
+      "start": 24.4,
+      "end": 24.52,
+      "probability": 0.9971544742584229
+    },
+    {
+      "text": "la",
+      "start": 24.52,
+      "end": 24.6,
+      "probability": 0.9989802241325378
+    },
+    {
+      "text": "dirección,",
+      "start": 24.6,
+      "end": 25.06,
+      "probability": 0.9968589544296265
+    },
+    {
+      "text": "no",
+      "start": 25.58,
+      "end": 25.72,
+      "probability": 0.9973315000534058
+    },
+    {
+      "text": "solo",
+      "start": 25.72,
+      "end": 25.96,
+      "probability": 0.613651692867279
+    },
+    {
+      "text": "en",
+      "start": 25.96,
+      "end": 26.1,
+      "probability": 0.9923553466796875
+    },
+    {
+      "text": "los",
+      "start": 26.1,
+      "end": 26.2,
+      "probability": 0.9969528913497925
+    },
+    {
+      "text": "colores.",
+      "start": 26.2,
+      "end": 26.58,
+      "probability": 0.9971062541007996
+    }
+  ],
+  "captions": [
+    {
+      "text": "Sigue",
+      "startMs": 0.0,
+      "endMs": 400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " los",
+      "startMs": 400.0,
+      "endMs": 840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " rayos",
+      "startMs": 840.0,
+      "endMs": 1280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 1280.0,
+      "endMs": 1400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " color.",
+      "startMs": 1400.0,
+      "endMs": 2380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Cinco",
+      "startMs": 2380.0,
+      "endMs": 2900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " franjas",
+      "startMs": 2900.0,
+      "endMs": 3460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " salen",
+      "startMs": 3460.0,
+      "endMs": 4000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 4000.0,
+      "endMs": 4100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " una",
+      "startMs": 4100.0,
+      "endMs": 4280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " esquina.",
+      "startMs": 4280.0,
+      "endMs": 5420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " ¿Es",
+      "startMs": 5420.0,
+      "endMs": 5700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " un",
+      "startMs": 5700.0,
+      "endMs": 5820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " logotipo",
+      "startMs": 5820.0,
+      "endMs": 6340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 6340.0,
+      "endMs": 6420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " festival",
+      "startMs": 6420.0,
+      "endMs": 6820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " o",
+      "startMs": 6820.0,
+      "endMs": 7440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " una",
+      "startMs": 7440.0,
+      "endMs": 7640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " bandera",
+      "startMs": 7640.0,
+      "endMs": 8039.999999999999,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " nacional",
+      "startMs": 8039.999999999999,
+      "endMs": 8380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " real?",
+      "startMs": 8380.0,
+      "endMs": 9700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Es",
+      "startMs": 9700.0,
+      "endMs": 10000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " una",
+      "startMs": 10000.0,
+      "endMs": 10160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " bandera:",
+      "startMs": 10160.0,
+      "endMs": 10620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Seychelles.",
+      "startMs": 10620.0,
+      "endMs": 12180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Azul,",
+      "startMs": 12180.0,
+      "endMs": 13160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " amarillo,",
+      "startMs": 13160.0,
+      "endMs": 13960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " rojo,",
+      "startMs": 13960.0,
+      "endMs": 14760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " blanco",
+      "startMs": 14760.0,
+      "endMs": 15140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " y",
+      "startMs": 15140.0,
+      "endMs": 15300.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " verde",
+      "startMs": 15300.0,
+      "endMs": 15600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " se",
+      "startMs": 15600.0,
+      "endMs": 16100.000000000002,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " abren",
+      "startMs": 16100.000000000002,
+      "endMs": 16379.999999999998,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " desde",
+      "startMs": 16379.999999999998,
+      "endMs": 16580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 16580.0,
+      "endMs": 16800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " esquina",
+      "startMs": 16800.0,
+      "endMs": 17160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " inferior",
+      "startMs": 17160.0,
+      "endMs": 17600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " junto",
+      "startMs": 17600.0,
+      "endMs": 18100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " al",
+      "startMs": 18100.0,
+      "endMs": 18390.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " asta.",
+      "startMs": 18390.0,
+      "endMs": 19460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " La",
+      "startMs": 19460.0,
+      "endMs": 19720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " disposición",
+      "startMs": 19720.0,
+      "endMs": 20340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " permite",
+      "startMs": 20340.0,
+      "endMs": 20720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " reconocerla",
+      "startMs": 20720.0,
+      "endMs": 21500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " antes",
+      "startMs": 21500.0,
+      "endMs": 21900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " de",
+      "startMs": 21900.0,
+      "endMs": 22100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " recordar",
+      "startMs": 22100.0,
+      "endMs": 22560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " el",
+      "startMs": 22560.0,
+      "endMs": 22660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " país.",
+      "startMs": 22660.0,
+      "endMs": 23880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Fíjate",
+      "startMs": 23880.0,
+      "endMs": 24400.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 24400.0,
+      "endMs": 24520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " la",
+      "startMs": 24520.0,
+      "endMs": 24600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " dirección,",
+      "startMs": 24600.0,
+      "endMs": 25580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " no",
+      "startMs": 25580.0,
+      "endMs": 25720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " solo",
+      "startMs": 25720.0,
+      "endMs": 25960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " en",
+      "startMs": 25960.0,
+      "endMs": 26100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " los",
+      "startMs": 26100.0,
+      "endMs": 26200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " colores.",
+      "startMs": 26200.0,
+      "endMs": 26850.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 26.85,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

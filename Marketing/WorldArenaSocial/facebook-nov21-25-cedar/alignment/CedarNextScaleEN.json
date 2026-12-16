@@ -1,0 +1,844 @@
+{
+  "id": "CedarNextScaleEN",
+  "source_text": "The map tricks your eyes. Africa and Greenland can look almost equal on a Mercator map. Are they? No. Africa is about fourteen times larger. That projection stretches areas near the poles. Greenland looks huge because it sits far north. Compare areas, not just shapes on a flat map. Did your first guess change? Send this to your map expert and try another quiz.",
+  "transcript": "The map tricks your eyes. Africa and Greenland can look almost equal on a Mercator map. Are they? No. Africa is about 14 times larger. That projection stretches areas near the poles. Greenland looks huge because it sits far north. Compare areas, not just shapes on a flat map. Did your first guess change? send this to your map expert and try another quiz.",
+  "word_similarity": 0.984,
+  "recognized_words": [
+    {
+      "text": "The",
+      "start": 0.0,
+      "end": 0.14,
+      "probability": 0.8251279592514038
+    },
+    {
+      "text": "map",
+      "start": 0.14,
+      "end": 0.44,
+      "probability": 0.9886245727539062
+    },
+    {
+      "text": "tricks",
+      "start": 0.44,
+      "end": 0.74,
+      "probability": 0.9296711683273315
+    },
+    {
+      "text": "your",
+      "start": 0.74,
+      "end": 1.0,
+      "probability": 0.9951413869857788
+    },
+    {
+      "text": "eyes.",
+      "start": 1.0,
+      "end": 1.3,
+      "probability": 0.9967689514160156
+    },
+    {
+      "text": "Africa",
+      "start": 1.78,
+      "end": 2.2,
+      "probability": 0.98155277967453
+    },
+    {
+      "text": "and",
+      "start": 2.2,
+      "end": 2.42,
+      "probability": 0.964255690574646
+    },
+    {
+      "text": "Greenland",
+      "start": 2.42,
+      "end": 2.76,
+      "probability": 0.9944091141223907
+    },
+    {
+      "text": "can",
+      "start": 2.76,
+      "end": 2.94,
+      "probability": 0.9898396730422974
+    },
+    {
+      "text": "look",
+      "start": 2.94,
+      "end": 3.08,
+      "probability": 0.9902870655059814
+    },
+    {
+      "text": "almost",
+      "start": 3.08,
+      "end": 3.34,
+      "probability": 0.9973061084747314
+    },
+    {
+      "text": "equal",
+      "start": 3.34,
+      "end": 3.66,
+      "probability": 0.9886214137077332
+    },
+    {
+      "text": "on",
+      "start": 3.66,
+      "end": 3.88,
+      "probability": 0.9969592094421387
+    },
+    {
+      "text": "a",
+      "start": 3.88,
+      "end": 3.96,
+      "probability": 0.9951076507568359
+    },
+    {
+      "text": "Mercator",
+      "start": 3.96,
+      "end": 4.28,
+      "probability": 0.8667913973331451
+    },
+    {
+      "text": "map.",
+      "start": 4.28,
+      "end": 4.56,
+      "probability": 0.951167106628418
+    },
+    {
+      "text": "Are",
+      "start": 5.02,
+      "end": 5.18,
+      "probability": 0.9809703230857849
+    },
+    {
+      "text": "they?",
+      "start": 5.18,
+      "end": 5.34,
+      "probability": 0.9967002272605896
+    },
+    {
+      "text": "No.",
+      "start": 5.82,
+      "end": 6.06,
+      "probability": 0.9580059051513672
+    },
+    {
+      "text": "Africa",
+      "start": 6.48,
+      "end": 6.84,
+      "probability": 0.9958254098892212
+    },
+    {
+      "text": "is",
+      "start": 6.84,
+      "end": 7.08,
+      "probability": 0.9983918070793152
+    },
+    {
+      "text": "about",
+      "start": 7.08,
+      "end": 7.26,
+      "probability": 0.9969409108161926
+    },
+    {
+      "text": "14",
+      "start": 7.26,
+      "end": 7.72,
+      "probability": 0.9098334312438965
+    },
+    {
+      "text": "times",
+      "start": 7.72,
+      "end": 8.0,
+      "probability": 0.9498158097267151
+    },
+    {
+      "text": "larger.",
+      "start": 8.0,
+      "end": 8.36,
+      "probability": 0.9975245594978333
+    },
+    {
+      "text": "That",
+      "start": 8.78,
+      "end": 8.9,
+      "probability": 0.9932646751403809
+    },
+    {
+      "text": "projection",
+      "start": 8.9,
+      "end": 9.22,
+      "probability": 0.9815733432769775
+    },
+    {
+      "text": "stretches",
+      "start": 9.22,
+      "end": 9.6,
+      "probability": 0.9963209629058838
+    },
+    {
+      "text": "areas",
+      "start": 9.6,
+      "end": 10.04,
+      "probability": 0.9889733195304871
+    },
+    {
+      "text": "near",
+      "start": 10.04,
+      "end": 10.24,
+      "probability": 0.9981202483177185
+    },
+    {
+      "text": "the",
+      "start": 10.24,
+      "end": 10.36,
+      "probability": 0.998444139957428
+    },
+    {
+      "text": "poles.",
+      "start": 10.36,
+      "end": 10.62,
+      "probability": 0.977189838886261
+    },
+    {
+      "text": "Greenland",
+      "start": 11.28,
+      "end": 11.68,
+      "probability": 0.9981850385665894
+    },
+    {
+      "text": "looks",
+      "start": 11.68,
+      "end": 11.88,
+      "probability": 0.9954687356948853
+    },
+    {
+      "text": "huge",
+      "start": 11.88,
+      "end": 12.2,
+      "probability": 0.9974684715270996
+    },
+    {
+      "text": "because",
+      "start": 12.2,
+      "end": 12.48,
+      "probability": 0.9891153573989868
+    },
+    {
+      "text": "it",
+      "start": 12.48,
+      "end": 12.64,
+      "probability": 0.9968738555908203
+    },
+    {
+      "text": "sits",
+      "start": 12.64,
+      "end": 12.78,
+      "probability": 0.9815077185630798
+    },
+    {
+      "text": "far",
+      "start": 12.78,
+      "end": 13.06,
+      "probability": 0.9964355230331421
+    },
+    {
+      "text": "north.",
+      "start": 13.06,
+      "end": 13.28,
+      "probability": 0.7542354464530945
+    },
+    {
+      "text": "Compare",
+      "start": 13.86,
+      "end": 14.24,
+      "probability": 0.9908576607704163
+    },
+    {
+      "text": "areas,",
+      "start": 14.24,
+      "end": 14.72,
+      "probability": 0.990882396697998
+    },
+    {
+      "text": "not",
+      "start": 15.06,
+      "end": 15.26,
+      "probability": 0.9986938834190369
+    },
+    {
+      "text": "just",
+      "start": 15.26,
+      "end": 15.44,
+      "probability": 0.9968164563179016
+    },
+    {
+      "text": "shapes",
+      "start": 15.44,
+      "end": 15.68,
+      "probability": 0.9962880611419678
+    },
+    {
+      "text": "on",
+      "start": 15.68,
+      "end": 15.88,
+      "probability": 0.8923996686935425
+    },
+    {
+      "text": "a",
+      "start": 15.88,
+      "end": 15.96,
+      "probability": 0.996771514415741
+    },
+    {
+      "text": "flat",
+      "start": 15.96,
+      "end": 16.14,
+      "probability": 0.9822421073913574
+    },
+    {
+      "text": "map.",
+      "start": 16.14,
+      "end": 16.42,
+      "probability": 0.998833954334259
+    },
+    {
+      "text": "Did",
+      "start": 16.96,
+      "end": 17.2,
+      "probability": 0.9971218705177307
+    },
+    {
+      "text": "your",
+      "start": 17.2,
+      "end": 17.32,
+      "probability": 0.9920082092285156
+    },
+    {
+      "text": "first",
+      "start": 17.32,
+      "end": 17.54,
+      "probability": 0.9946050047874451
+    },
+    {
+      "text": "guess",
+      "start": 17.54,
+      "end": 17.76,
+      "probability": 0.8105006814002991
+    },
+    {
+      "text": "change?",
+      "start": 17.76,
+      "end": 18.12,
+      "probability": 0.9965924620628357
+    },
+    {
+      "text": "send",
+      "start": 18.12,
+      "end": 18.94,
+      "probability": 0.4253164529800415
+    },
+    {
+      "text": "this",
+      "start": 18.94,
+      "end": 19.14,
+      "probability": 0.9952482581138611
+    },
+    {
+      "text": "to",
+      "start": 19.14,
+      "end": 19.28,
+      "probability": 0.9908943176269531
+    },
+    {
+      "text": "your",
+      "start": 19.28,
+      "end": 19.34,
+      "probability": 0.9970558881759644
+    },
+    {
+      "text": "map",
+      "start": 19.34,
+      "end": 19.52,
+      "probability": 0.6525255441665649
+    },
+    {
+      "text": "expert",
+      "start": 19.52,
+      "end": 19.84,
+      "probability": 0.9823768138885498
+    },
+    {
+      "text": "and",
+      "start": 19.84,
+      "end": 20.1,
+      "probability": 0.9131224155426025
+    },
+    {
+      "text": "try",
+      "start": 20.1,
+      "end": 20.28,
+      "probability": 0.9990513920783997
+    },
+    {
+      "text": "another",
+      "start": 20.28,
+      "end": 20.5,
+      "probability": 0.9972260594367981
+    },
+    {
+      "text": "quiz.",
+      "start": 20.5,
+      "end": 20.74,
+      "probability": 0.9989535808563232
+    }
+  ],
+  "captions": [
+    {
+      "text": "The",
+      "startMs": 0.0,
+      "endMs": 140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " map",
+      "startMs": 140.0,
+      "endMs": 440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " tricks",
+      "startMs": 440.0,
+      "endMs": 740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " your",
+      "startMs": 740.0,
+      "endMs": 1000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " eyes.",
+      "startMs": 1000.0,
+      "endMs": 1780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Africa",
+      "startMs": 1780.0,
+      "endMs": 2200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 2200.0,
+      "endMs": 2420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Greenland",
+      "startMs": 2420.0,
+      "endMs": 2760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " can",
+      "startMs": 2760.0,
+      "endMs": 2940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " look",
+      "startMs": 2940.0,
+      "endMs": 3080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " almost",
+      "startMs": 3080.0,
+      "endMs": 3340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " equal",
+      "startMs": 3340.0,
+      "endMs": 3660.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 3660.0,
+      "endMs": 3880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 3880.0,
+      "endMs": 3960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Mercator",
+      "startMs": 3960.0,
+      "endMs": 4280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " map.",
+      "startMs": 4280.0,
+      "endMs": 5020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Are",
+      "startMs": 5020.0,
+      "endMs": 5180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " they?",
+      "startMs": 5180.0,
+      "endMs": 5820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " No.",
+      "startMs": 5820.0,
+      "endMs": 6480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Africa",
+      "startMs": 6480.0,
+      "endMs": 6840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 6840.0,
+      "endMs": 7080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " about",
+      "startMs": 7080.0,
+      "endMs": 7260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " fourteen",
+      "startMs": 7260.0,
+      "endMs": 7720.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " times",
+      "startMs": 7720.0,
+      "endMs": 8000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " larger.",
+      "startMs": 8000.0,
+      "endMs": 8780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " That",
+      "startMs": 8780.0,
+      "endMs": 8900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " projection",
+      "startMs": 8900.0,
+      "endMs": 9220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " stretches",
+      "startMs": 9220.0,
+      "endMs": 9600.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " areas",
+      "startMs": 9600.0,
+      "endMs": 10040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " near",
+      "startMs": 10040.0,
+      "endMs": 10240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 10240.0,
+      "endMs": 10360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " poles.",
+      "startMs": 10360.0,
+      "endMs": 11280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Greenland",
+      "startMs": 11280.0,
+      "endMs": 11680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " looks",
+      "startMs": 11680.0,
+      "endMs": 11880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " huge",
+      "startMs": 11880.0,
+      "endMs": 12200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " because",
+      "startMs": 12200.0,
+      "endMs": 12480.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 12480.0,
+      "endMs": 12640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sits",
+      "startMs": 12640.0,
+      "endMs": 12780.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " far",
+      "startMs": 12780.0,
+      "endMs": 13060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " north.",
+      "startMs": 13060.0,
+      "endMs": 13860.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Compare",
+      "startMs": 13860.0,
+      "endMs": 14240.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " areas,",
+      "startMs": 14240.0,
+      "endMs": 15060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " not",
+      "startMs": 15060.0,
+      "endMs": 15260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " just",
+      "startMs": 15260.0,
+      "endMs": 15440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " shapes",
+      "startMs": 15440.0,
+      "endMs": 15680.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 15680.0,
+      "endMs": 15880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 15880.0,
+      "endMs": 15960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " flat",
+      "startMs": 15960.0,
+      "endMs": 16140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " map.",
+      "startMs": 16140.0,
+      "endMs": 16960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Did",
+      "startMs": 16960.0,
+      "endMs": 17200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " your",
+      "startMs": 17200.0,
+      "endMs": 17320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " first",
+      "startMs": 17320.0,
+      "endMs": 17540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " guess",
+      "startMs": 17540.0,
+      "endMs": 17760.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " change?",
+      "startMs": 17760.0,
+      "endMs": 18120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Send",
+      "startMs": 18120.0,
+      "endMs": 18940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " this",
+      "startMs": 18940.0,
+      "endMs": 19140.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 19140.0,
+      "endMs": 19280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " your",
+      "startMs": 19280.0,
+      "endMs": 19340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " map",
+      "startMs": 19340.0,
+      "endMs": 19520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " expert",
+      "startMs": 19520.0,
+      "endMs": 19840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 19840.0,
+      "endMs": 20100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " try",
+      "startMs": 20100.0,
+      "endMs": 20280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " another",
+      "startMs": 20280.0,
+      "endMs": 20500.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " quiz.",
+      "startMs": 20500.0,
+      "endMs": 20889.999999999996,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 21.15,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}

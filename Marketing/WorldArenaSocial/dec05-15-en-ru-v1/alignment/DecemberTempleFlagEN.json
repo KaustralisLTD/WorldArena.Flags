@@ -1,0 +1,870 @@
+{
+  "id": "DecemberTempleFlagEN",
+  "source_text": "This is a real building. The white shape on Cambodia’s flag is not a crown. Can you name what it represents? Angkor Wat. The temple’s towers sit in the centre of the red band, between two blue bands. A landmark can work like a country’s visual signature. Here architecture gives the answer before you need to memorise the colours. Which landmark would you recognise this small?",
+  "transcript": "This is a real building. The white shape on Cambodia's flag is not a crown. Can you name what it represents? Angkor Wat. The temple's towers sit in the center of the red band, between two blue bands. A landmark can work like a country's visual signature. Here architecture gives the answer before you need to memorize the colors. Which landmark would you recognize this small?",
+  "word_similarity": 0.939,
+  "recognized_words": [
+    {
+      "text": "This",
+      "start": 0.0,
+      "end": 0.22,
+      "probability": 0.9339817762374878
+    },
+    {
+      "text": "is",
+      "start": 0.22,
+      "end": 0.44,
+      "probability": 0.995537519454956
+    },
+    {
+      "text": "a",
+      "start": 0.44,
+      "end": 0.56,
+      "probability": 0.9914140701293945
+    },
+    {
+      "text": "real",
+      "start": 0.56,
+      "end": 0.82,
+      "probability": 0.9030508995056152
+    },
+    {
+      "text": "building.",
+      "start": 0.82,
+      "end": 1.22,
+      "probability": 0.9944966435432434
+    },
+    {
+      "text": "The",
+      "start": 1.88,
+      "end": 2.08,
+      "probability": 0.9867124557495117
+    },
+    {
+      "text": "white",
+      "start": 2.08,
+      "end": 2.28,
+      "probability": 0.9899256229400635
+    },
+    {
+      "text": "shape",
+      "start": 2.28,
+      "end": 2.58,
+      "probability": 0.9983892440795898
+    },
+    {
+      "text": "on",
+      "start": 2.58,
+      "end": 2.74,
+      "probability": 0.9962016940116882
+    },
+    {
+      "text": "Cambodia's",
+      "start": 2.74,
+      "end": 3.34,
+      "probability": 0.9812849760055542
+    },
+    {
+      "text": "flag",
+      "start": 3.34,
+      "end": 3.58,
+      "probability": 0.9967576861381531
+    },
+    {
+      "text": "is",
+      "start": 3.58,
+      "end": 3.8,
+      "probability": 0.9975630044937134
+    },
+    {
+      "text": "not",
+      "start": 3.8,
+      "end": 3.96,
+      "probability": 0.997757613658905
+    },
+    {
+      "text": "a",
+      "start": 3.96,
+      "end": 4.06,
+      "probability": 0.9981991648674011
+    },
+    {
+      "text": "crown.",
+      "start": 4.06,
+      "end": 4.32,
+      "probability": 0.9836034774780273
+    },
+    {
+      "text": "Can",
+      "start": 4.8,
+      "end": 4.94,
+      "probability": 0.9882156848907471
+    },
+    {
+      "text": "you",
+      "start": 4.94,
+      "end": 5.06,
+      "probability": 0.9987871050834656
+    },
+    {
+      "text": "name",
+      "start": 5.06,
+      "end": 5.28,
+      "probability": 0.9989514350891113
+    },
+    {
+      "text": "what",
+      "start": 5.28,
+      "end": 5.46,
+      "probability": 0.9962041974067688
+    },
+    {
+      "text": "it",
+      "start": 5.46,
+      "end": 5.54,
+      "probability": 0.9962453246116638
+    },
+    {
+      "text": "represents?",
+      "start": 5.54,
+      "end": 5.88,
+      "probability": 0.9976262450218201
+    },
+    {
+      "text": "Angkor",
+      "start": 6.58,
+      "end": 6.94,
+      "probability": 0.9772764444351196
+    },
+    {
+      "text": "Wat.",
+      "start": 6.94,
+      "end": 7.2,
+      "probability": 0.9620144367218018
+    },
+    {
+      "text": "The",
+      "start": 7.88,
+      "end": 8.0,
+      "probability": 0.9935498833656311
+    },
+    {
+      "text": "temple's",
+      "start": 8.0,
+      "end": 8.36,
+      "probability": 0.7984439730644226
+    },
+    {
+      "text": "towers",
+      "start": 8.36,
+      "end": 8.62,
+      "probability": 0.9593355059623718
+    },
+    {
+      "text": "sit",
+      "start": 8.62,
+      "end": 8.9,
+      "probability": 0.995783805847168
+    },
+    {
+      "text": "in",
+      "start": 8.9,
+      "end": 9.04,
+      "probability": 0.9983788728713989
+    },
+    {
+      "text": "the",
+      "start": 9.04,
+      "end": 9.12,
+      "probability": 0.9990289211273193
+    },
+    {
+      "text": "center",
+      "start": 9.12,
+      "end": 9.36,
+      "probability": 0.946782112121582
+    },
+    {
+      "text": "of",
+      "start": 9.36,
+      "end": 9.54,
+      "probability": 0.9990430474281311
+    },
+    {
+      "text": "the",
+      "start": 9.54,
+      "end": 9.64,
+      "probability": 0.9974735379219055
+    },
+    {
+      "text": "red",
+      "start": 9.64,
+      "end": 9.82,
+      "probability": 0.9374905228614807
+    },
+    {
+      "text": "band,",
+      "start": 9.82,
+      "end": 10.14,
+      "probability": 0.9926272034645081
+    },
+    {
+      "text": "between",
+      "start": 10.38,
+      "end": 10.64,
+      "probability": 0.9980648159980774
+    },
+    {
+      "text": "two",
+      "start": 10.64,
+      "end": 10.92,
+      "probability": 0.9859923720359802
+    },
+    {
+      "text": "blue",
+      "start": 10.92,
+      "end": 11.1,
+      "probability": 0.9925544857978821
+    },
+    {
+      "text": "bands.",
+      "start": 11.1,
+      "end": 11.4,
+      "probability": 0.9816551208496094
+    },
+    {
+      "text": "A",
+      "start": 12.16,
+      "end": 12.26,
+      "probability": 0.9901953339576721
+    },
+    {
+      "text": "landmark",
+      "start": 12.26,
+      "end": 12.52,
+      "probability": 0.9992086291313171
+    },
+    {
+      "text": "can",
+      "start": 12.52,
+      "end": 12.82,
+      "probability": 0.9982450008392334
+    },
+    {
+      "text": "work",
+      "start": 12.82,
+      "end": 13.0,
+      "probability": 0.9986886382102966
+    },
+    {
+      "text": "like",
+      "start": 13.0,
+      "end": 13.2,
+      "probability": 0.9981358051300049
+    },
+    {
+      "text": "a",
+      "start": 13.2,
+      "end": 13.32,
+      "probability": 0.9993076324462891
+    },
+    {
+      "text": "country's",
+      "start": 13.32,
+      "end": 13.74,
+      "probability": 0.9975025653839111
+    },
+    {
+      "text": "visual",
+      "start": 13.74,
+      "end": 14.02,
+      "probability": 0.9984727501869202
+    },
+    {
+      "text": "signature.",
+      "start": 14.02,
+      "end": 14.46,
+      "probability": 0.9993801116943359
+    },
+    {
+      "text": "Here",
+      "start": 15.16,
+      "end": 15.34,
+      "probability": 0.9873133301734924
+    },
+    {
+      "text": "architecture",
+      "start": 15.34,
+      "end": 15.74,
+      "probability": 0.8382963538169861
+    },
+    {
+      "text": "gives",
+      "start": 15.74,
+      "end": 16.16,
+      "probability": 0.9957277774810791
+    },
+    {
+      "text": "the",
+      "start": 16.16,
+      "end": 16.34,
+      "probability": 0.9974127411842346
+    },
+    {
+      "text": "answer",
+      "start": 16.34,
+      "end": 16.62,
+      "probability": 0.9994255304336548
+    },
+    {
+      "text": "before",
+      "start": 16.62,
+      "end": 16.88,
+      "probability": 0.9915071725845337
+    },
+    {
+      "text": "you",
+      "start": 16.88,
+      "end": 17.08,
+      "probability": 0.9993465542793274
+    },
+    {
+      "text": "need",
+      "start": 17.08,
+      "end": 17.2,
+      "probability": 0.9993159770965576
+    },
+    {
+      "text": "to",
+      "start": 17.2,
+      "end": 17.32,
+      "probability": 0.9994408488273621
+    },
+    {
+      "text": "memorize",
+      "start": 17.32,
+      "end": 17.62,
+      "probability": 0.9877308011054993
+    },
+    {
+      "text": "the",
+      "start": 17.62,
+      "end": 17.9,
+      "probability": 0.9994605183601379
+    },
+    {
+      "text": "colors.",
+      "start": 17.9,
+      "end": 18.14,
+      "probability": 0.9855998754501343
+    },
+    {
+      "text": "Which",
+      "start": 18.88,
+      "end": 19.08,
+      "probability": 0.989274799823761
+    },
+    {
+      "text": "landmark",
+      "start": 19.08,
+      "end": 19.42,
+      "probability": 0.9981472492218018
+    },
+    {
+      "text": "would",
+      "start": 19.42,
+      "end": 19.7,
+      "probability": 0.9942703247070312
+    },
+    {
+      "text": "you",
+      "start": 19.7,
+      "end": 19.84,
+      "probability": 0.9987247586250305
+    },
+    {
+      "text": "recognize",
+      "start": 19.84,
+      "end": 20.18,
+      "probability": 0.9955644607543945
+    },
+    {
+      "text": "this",
+      "start": 20.18,
+      "end": 20.52,
+      "probability": 0.9959524869918823
+    },
+    {
+      "text": "small?",
+      "start": 20.52,
+      "end": 20.82,
+      "probability": 0.9956794381141663
+    }
+  ],
+  "captions": [
+    {
+      "text": "This",
+      "startMs": 0.0,
+      "endMs": 220.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 220.0,
+      "endMs": 440.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 440.0,
+      "endMs": 560.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " real",
+      "startMs": 560.0,
+      "endMs": 820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " building.",
+      "startMs": 820.0,
+      "endMs": 1880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 1880.0,
+      "endMs": 2080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " white",
+      "startMs": 2080.0,
+      "endMs": 2280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " shape",
+      "startMs": 2280.0,
+      "endMs": 2580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 2580.0,
+      "endMs": 2740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Cambodia’s",
+      "startMs": 2740.0,
+      "endMs": 3340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " flag",
+      "startMs": 3340.0,
+      "endMs": 3580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 3580.0,
+      "endMs": 3800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " not",
+      "startMs": 3800.0,
+      "endMs": 3960.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 3960.0,
+      "endMs": 4059.9999999999995,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " crown.",
+      "startMs": 4059.9999999999995,
+      "endMs": 4800.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Can",
+      "startMs": 4800.0,
+      "endMs": 4940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 4940.0,
+      "endMs": 5060.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " name",
+      "startMs": 5060.0,
+      "endMs": 5280.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " what",
+      "startMs": 5280.0,
+      "endMs": 5460.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 5460.0,
+      "endMs": 5540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " represents?",
+      "startMs": 5540.0,
+      "endMs": 6580.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Angkor",
+      "startMs": 6580.0,
+      "endMs": 6940.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Wat.",
+      "startMs": 6940.0,
+      "endMs": 7880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 7880.0,
+      "endMs": 8000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " temple’s",
+      "startMs": 8000.0,
+      "endMs": 8360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " towers",
+      "startMs": 8360.0,
+      "endMs": 8620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " sit",
+      "startMs": 8620.0,
+      "endMs": 8900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 8900.0,
+      "endMs": 9040.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 9040.0,
+      "endMs": 9120.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " centre",
+      "startMs": 9120.0,
+      "endMs": 9360.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 9360.0,
+      "endMs": 9540.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 9540.0,
+      "endMs": 9640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " red",
+      "startMs": 9640.0,
+      "endMs": 9820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " band,",
+      "startMs": 9820.0,
+      "endMs": 10380.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " between",
+      "startMs": 10380.0,
+      "endMs": 10640.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " two",
+      "startMs": 10640.0,
+      "endMs": 10920.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " blue",
+      "startMs": 10920.0,
+      "endMs": 11100.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " bands.",
+      "startMs": 11100.0,
+      "endMs": 12160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " A",
+      "startMs": 12160.0,
+      "endMs": 12260.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " landmark",
+      "startMs": 12260.0,
+      "endMs": 12520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " can",
+      "startMs": 12520.0,
+      "endMs": 12820.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " work",
+      "startMs": 12820.0,
+      "endMs": 13000.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " like",
+      "startMs": 13000.0,
+      "endMs": 13200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 13200.0,
+      "endMs": 13320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " country’s",
+      "startMs": 13320.0,
+      "endMs": 13740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " visual",
+      "startMs": 13740.0,
+      "endMs": 14020.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " signature.",
+      "startMs": 14020.0,
+      "endMs": 15160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Here",
+      "startMs": 15160.0,
+      "endMs": 15340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " architecture",
+      "startMs": 15340.0,
+      "endMs": 15740.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " gives",
+      "startMs": 15740.0,
+      "endMs": 16160.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 16160.0,
+      "endMs": 16340.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " answer",
+      "startMs": 16340.0,
+      "endMs": 16620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " before",
+      "startMs": 16620.0,
+      "endMs": 16880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 16880.0,
+      "endMs": 17080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " need",
+      "startMs": 17080.0,
+      "endMs": 17200.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 17200.0,
+      "endMs": 17320.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " memorise",
+      "startMs": 17320.0,
+      "endMs": 17620.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 17620.0,
+      "endMs": 17900.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " colours.",
+      "startMs": 17900.0,
+      "endMs": 18880.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " Which",
+      "startMs": 18880.0,
+      "endMs": 19080.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " landmark",
+      "startMs": 19080.0,
+      "endMs": 19420.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " would",
+      "startMs": 19420.0,
+      "endMs": 19700.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 19700.0,
+      "endMs": 19840.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " recognise",
+      "startMs": 19840.0,
+      "endMs": 20180.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " this",
+      "startMs": 20180.0,
+      "endMs": 20520.0,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": " small?",
+      "startMs": 20520.0,
+      "endMs": 20970.0,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  "seconds": 21.15,
+  "method": "Independent local faster-whisper small, then source-script alignment; no claim of human listening."
+}
