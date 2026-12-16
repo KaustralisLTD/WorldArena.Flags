@@ -147,6 +147,10 @@ class GameState: ObservableObject {
     @Published var isGameOver = false
     @Published private(set) var elapsedTime: TimeInterval = 0
     @Published private(set) var timeProgress: Double = 0
+    // Classic games started on Home render directly above the tab layout.
+    // Other entry points (including duels and deep links) retain modal navigation.
+    private(set) var presentsGameOverHome = false
+    private var gameScreenActive = false
     @Published var isNavigatingToGame = false {
         didSet {
             if isNavigatingToGame {
@@ -1996,7 +2000,7 @@ class GameState: ObservableObject {
         
         startQuestionTimerIfNeeded()
         
-        print("=== Question Timer Started ===\n")
+
     }
 
     private func startQuestionTimerIfNeeded() {
@@ -2766,7 +2770,7 @@ class GameState: ObservableObject {
         }
     }
     
-    func startNewGameWithCurrentRegions() async {
+    func startNewGameWithCurrentRegions(fromHome: Bool = false) async {
         // Всегда должен быть выбран хотя бы один регион: при пустом выборе — «Все регионы»
         if selectedRegions.isEmpty {
             selectedRegions = [.all]
@@ -2791,6 +2795,7 @@ class GameState: ObservableObject {
             print("\n⚠️ Game is already in progress")
             // Игра уже запущена, но пользователь может быть на главной (например после рекламы).
             // В этом случае просто возвращаем его на экран игры.
+            if fromHome && selectedPlayMode == .classic { presentsGameOverHome = true }
             isNavigatingToGame = true
             return
         }
@@ -2998,33 +3003,23 @@ class GameState: ObservableObject {
                 }
             }
 
-            // Сессия активна: таймер + экран игры. Важно: после resetGameState флаг был false.
+            // Preparing a question is not evidence that the player has seen it.
             isGameInProgress = true
-            
-            // Запускаем таймер
-            startTimer()
-            
-            // Небольшая задержка для показа завершения загрузки
-            try? await Task.sleep(nanoseconds: 500_000_000) // 0.5 секунды
-            
-            // Устанавливаем флаг навигации
-            await MainActor.run {
-                isNavigatingToGame = true
-                switch self.selectedPlayMode {
-                case .survival:
-                    GameAnalyticsService.logEvent("survival_session_start", parameters: [
-                        "difficulty": self.selectedDifficulty.rawValue
-                    ])
-                case .timeChallenge:
-                    GameAnalyticsService.logEvent("tc_session_start", parameters: [
-                        "difficulty": self.selectedDifficulty.rawValue,
-                        "duration_sec": Int(self.selectedDifficulty.timeChallengeDuration)
-                    ])
-                default:
-                    break
-                }
+            presentsGameOverHome = fromHome && selectedPlayMode == .classic
+            isNavigatingToGame = true
+            switch self.selectedPlayMode {
+            case .survival:
+                GameAnalyticsService.logEvent("survival_session_start", parameters: [
+                    "difficulty": self.selectedDifficulty.rawValue
+                ])
+            case .timeChallenge:
+                GameAnalyticsService.logEvent("tc_session_start", parameters: [
+                    "difficulty": self.selectedDifficulty.rawValue,
+                    "duration_sec": Int(self.selectedDifficulty.timeChallengeDuration)
+                ])
+            default:
+                break
             }
-            
         } catch {
             print("Error starting new game: \(error)")
             self.error = error
@@ -3476,7 +3471,17 @@ class GameState: ObservableObject {
         isGameOver = false
         elapsedTime = 0
         timeProgress = 0
+        savedElapsedTimeWhenPaused = nil
+        questionTimerBoundToQuestionIndex = nil
+        timeoutScheduledForQuestionIndex = nil
+        isCardInteractionEnabled = true
+        requestOutOfLivesAlert = false
+        preloadTask?.cancel()
+        preloadTask = nil
+        isPreloadingFlags = false
         if !preserveNavigation {
+            gameScreenActive = false
+            presentsGameOverHome = false
             isNavigatingToGame = false
         }
         usedCountriesInGame.removeAll()
@@ -3848,7 +3853,29 @@ class GameState: ObservableObject {
     }
     
     // Изменим метод startTimer
+    /// Only a visible quiz in an active scene may count time. Preserve the
+    /// remaining question budget across interruptions and never restart an answer.
+    func setGameScreenActive(_ active: Bool) {
+        guard active != gameScreenActive else { return }
+        gameScreenActive = active
+        guard isGameInProgress else { return }
+        if !active {
+            pauseTimer()
+            questionTimer?.invalidate()
+            questionTimer = nil
+            isQuestionTimerActive = false
+            questionStartTime = nil
+            return
+        }
+        guard isNavigatingToGame, !isGameOver, !isPausedForOutOfLives, !isStudyingMap else { return }
+        if startTime == nil { startTimer() } else { resumeTimer() }
+        if questionTimerBoundToQuestionIndex == currentQuestion {
+            runQuestionTimer()
+        }
+    }
+
     func startTimer() {
+        guard gameScreenActive else { return }
         print("\n=== Starting Timer ===")
         if selectedPlayMode == .timeChallenge {
             timeChallengeRemainingTime = selectedDifficulty.timeChallengeDuration
@@ -3873,7 +3900,7 @@ class GameState: ObservableObject {
 
     /// Возобновить таймер после паузы: восстанавливаем время из сохранённого и продолжаем отсчёт.
     func resumeTimer() {
-        guard !isStudyingMap else { return }
+        guard gameScreenActive, !isStudyingMap else { return }
         if !isGameInProgress {
             guard savedElapsedTimeWhenPaused != nil else { return }
             isGameInProgress = true
@@ -3896,6 +3923,7 @@ class GameState: ObservableObject {
         timer = Timer.scheduledTimer(withTimeInterval: 0.1, repeats: true) { [weak self] _ in
             MainActor.assumeIsolated {
                 guard let self = self,
+                      self.gameScreenActive, self.isNavigatingToGame,
                       let startTime = self.startTime else { return }
                 self.elapsedTime = Date().timeIntervalSince(startTime)
                 self.timeProgress = min(self.elapsedTime / sessionDuration, 1.0)
@@ -3929,14 +3957,24 @@ class GameState: ObservableObject {
         print("\n=== Starting Question Timer ===")
         print("Time limit: \(timeLimit) seconds, question index: \(currentQuestion)")
 
-        questionStartTime = Date()
         questionTimeLeft = timeLimit
         questionTimeProgress = 0
+        questionStartTime = nil
+        isQuestionTimerActive = false
+        runQuestionTimer()
+    }
+
+    private func runQuestionTimer() {
+        guard gameScreenActive, isNavigatingToGame, !isStudyingMap, !isPausedForOutOfLives,
+              questionTimer == nil, questionTimerBoundToQuestionIndex == currentQuestion else { return }
+        let timeLimit = selectedDifficulty.timeLimit
+        questionStartTime = Date().addingTimeInterval(-max(0, timeLimit - questionTimeLeft))
         isQuestionTimerActive = true
 
         questionTimer = Timer.scheduledTimer(withTimeInterval: 0.1, repeats: true) { [weak self] _ in
             MainActor.assumeIsolated {
                 guard let self = self,
+                      self.gameScreenActive, self.isNavigatingToGame, self.isGameInProgress,
                       self.questionTimerBoundToQuestionIndex == self.currentQuestion,
                       let startTime = self.questionStartTime else { return }
                 let elapsed = Date().timeIntervalSince(startTime)
@@ -3976,7 +4014,7 @@ class GameState: ObservableObject {
 
     private func handleQuestionTimeout() {
         if selectedPlayMode == .timeChallenge { return }
-        guard isQuestionTimerActive else { return }
+        guard gameScreenActive, isNavigatingToGame, isGameInProgress, isQuestionTimerActive else { return }
         guard questionTimerBoundToQuestionIndex == currentQuestion else {
             print("⏰ Timeout ignored — already moved to next question")
             return
@@ -4107,6 +4145,7 @@ class GameState: ObservableObject {
         // Останавливаем любую предзагрузку
         preloadTask?.cancel()
         preloadTask = nil
+        isPreloadingFlags = false
         // Сессия игры больше не активна
         isGameInProgress = false
     }

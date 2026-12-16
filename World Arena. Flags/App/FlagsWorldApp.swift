@@ -127,6 +127,8 @@ struct FlagsWorldApp: App {
                 .accessibilityElement(children: .contain)
                 .accessibilityIdentifier("news.settingsScreenshot")
                 .environment(\.layoutDirection, LocalizationManager.shared.currentBundleLanguageCode == "ar" ? .rightToLeft : .leftToRight)
+        } else if CommandLine.arguments.contains("RussiaCardQA") {
+            CountryFactMap(coordinates: [60, 100], countryCode: "RUS").padding(24)
         } else if CommandLine.arguments.contains("CountryAtlasQA") {
             CountryFactMap(coordinates: [49, 32], countryCode: "UKR", countryName: LocalizationManager.shared.localizedCountryDisplayName(iso2Code: "UA", englishFallback: "Ukraine"))
                 .padding(24)
@@ -142,6 +144,10 @@ struct FlagsWorldApp: App {
                     p.playedDates = Set(playedRange.map { formatter.string(from: cal.date(byAdding: .day, value: $0, to: today)!) })
                     p.playedDates.insert(formatter.string(from: today))
                     p.frozenDates = []; p.streakFreezes = 3; p.streak = 1
+                    if CommandLine.arguments.contains("FreezePurchaseQA") {
+                        p.streakFreezes = 2
+                        p.fBucks = 30
+                    }
                     p.lastGameDate = today; p.freezeCheckedThrough = cal.date(byAdding: .day, value: -1, to: today)
                     p.streakRecoveryLostChain = 40; p.pendingFreezeGiftID = nil
                 }
@@ -369,6 +375,7 @@ struct FlagsWorldApp: App {
                 NotificationService.shared.refreshBadge()
                 Task { @MainActor in
                     UserProfile.shared.reconcileStreakFreezes()
+                    ProgressHistorySync.resume()
                     await StreakFreezeGifts.shared.sync(profile: UserProfile.shared)
                     await ProgressMailSync.sync()
                     await gameState.syncPremiumStatus()

@@ -3,6 +3,40 @@ import MapKit
 @testable import World_Arena__Flags
 
 final class CountryBoundaryTests: XCTestCase {
+    func testRussiaCardCacheRestoresOfflineAndSeparatesAppearanceAndSize() async throws {
+        let directory = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
+        try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
+        defer { try? FileManager.default.removeItem(at: directory) }
+        let center = CLLocationCoordinate2D(latitude: 60, longitude: 100)
+        let key = CardMapCache.Key(code: "RUS", center: center, width: 340, dark: true)
+        let cache = CardMapCache(directory: directory)
+        let first = await cache.preview(for: key)
+        XCTAssertNotNil(first.rect)
+        XCTAssertEqual(first.image?.size, key.size)
+        let warm = await cache.preview(for: key)
+        XCTAssertTrue(first === warm)
+        let file = directory.appendingPathComponent(key.identifier + ".plist")
+        let bytes = try Data(contentsOf: file)
+        // A sentinel viewport proves the disk record was actually read rather
+        // than regenerated with the same pixels. File dates can be cached.
+        var record = try XCTUnwrap(PropertyListSerialization.propertyList(from: bytes, format: nil) as? [String: Any])
+        record["x"] = 1234567.0
+        try PropertyListSerialization.data(fromPropertyList: record, format: .binary, options: 0).write(to: file)
+        let cold = await CardMapCache(directory: directory).preview(for: key)
+        XCTAssertEqual(cold.image?.size, key.size)
+        XCTAssertEqual(cold.rect?.minX, 1234567)
+        let light = await cache.preview(for: .init(code: "RUS", center: center, width: 340, dark: false))
+        XCTAssertFalse(first === light)
+        let wide = await cache.preview(for: .init(code: "RUS", center: center, width: 600, dark: true))
+        XCTAssertEqual(wide.image?.size.width, 600)
+        try Data("invalid".utf8).write(to: file)
+        let rebuilt = await CardMapCache(directory: directory).preview(for: key)
+        XCTAssertNotNil(rebuilt.image)
+        XCTAssertEqual(rebuilt.rect?.minX, first.rect?.minX)
+        let recovered = try Data(contentsOf: file)
+        let parsed = try XCTUnwrap(PropertyListSerialization.propertyList(from: recovered, format: nil) as? [String: Any])
+        XCTAssertEqual(parsed["png"] as? Data, record["png"] as? Data)
+    }
     func testAustraliaViewportIncludesMainlandAndTasmania() throws {
         let rect = try XCTUnwrap(CountryFactBoundaries.focusRect(polygons: CountryFactBoundaries.polygons(for: "AUS"), near: .init(latitude: -25, longitude: 133)))
         for point in [CLLocationCoordinate2D(latitude: -25, longitude: 133), .init(latitude: -42, longitude: 147)] {

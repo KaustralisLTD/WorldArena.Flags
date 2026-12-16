@@ -1,5 +1,6 @@
 import SwiftUI
 import MapKit
+import ImageIO
 
 struct FBucksFirstRewardCard: View {
     @AppStorage("education.fbucks.pending") private var pending = false
@@ -66,6 +67,7 @@ struct CountryFactMap: View {
     var onAtlasPresentationChanged: (Bool) -> Void = { _ in }
     @Environment(\.colorScheme) private var colorScheme
     @State private var showAtlas = false
+    @State private var detailed = false
     @State private var snapshot: UIImage?
     @State private var snapshotter: MKMapSnapshotter?
     @State private var requestID = UUID()
@@ -94,7 +96,7 @@ struct CountryFactMap: View {
                         }
                     }
                     .task(id: "\(countryCode):\(coordinate.latitude):\(coordinate.longitude):\(geometry.size.width):\(colorScheme)") {
-                        loadSnapshot(coordinate: coordinate, size: geometry.size)
+                        await loadSnapshot(coordinate: coordinate, size: geometry.size)
                     }
                 }
                 .frame(height: 130)
@@ -115,7 +117,7 @@ struct CountryFactMap: View {
                 .sheet(isPresented: $showAtlas, onDismiss: { onAtlasPresentationChanged(false) }) {
                     CountryAtlasView(coordinate: coordinate, countryCode: countryCode, countryName: countryName)
                 }
-                if CountryFactBoundaries.hasDetailedBoundary(for: countryCode) {
+                if detailed {
                     Link("© OpenStreetMap", destination: URL(string: "https://www.openstreetmap.org/copyright")!)
                         .font(.system(size: 9))
                         .foregroundStyle(.secondary)
@@ -136,39 +138,130 @@ struct CountryFactMap: View {
     }
 
     @MainActor
-    private func loadSnapshot(coordinate: CLLocationCoordinate2D, size: CGSize) {
+    private func loadSnapshot(coordinate: CLLocationCoordinate2D, size: CGSize) async {
         let id = UUID()
         requestID = id
         snapshotter?.cancel()
         snapshotter = nil
-        snapshot = nil
         guard size.width.isFinite, size.width > 0 else { return }
+        let dark = colorScheme == .dark
+        let key = CardMapCache.Key(code: countryCode.uppercased(), center: coordinate,
+                                   width: min(size.width, 720), dark: dark)
+        let cacheKey = "\(key.identifier):\(Locale.preferredLanguages.joined(separator: ","))" as NSString
+        // A warm flip must not touch the geometry, map renderer or disk.
+        if let cached = Self.images.object(forKey: cacheKey) {
+            detailed = CountryFactBoundaries.hasDetailedBoundary(for: countryCode)
+            snapshot = cached
+            return
+        }
+        snapshot = nil
+        detailed = false
+        let preview = await CardMapCache.shared.preview(for: key)
+        guard !Task.isCancelled, requestID == id else { return }
+        detailed = preview.detailed
+        snapshot = preview.image
         let options = MKMapSnapshotter.Options()
-        let polygons = CountryFactBoundaries.polygons(for: countryCode)
-        let imageSize = CGSize(width: min(size.width, 720), height: 130)
-        if let rect = CountryFactBoundaries.viewport(polygons: polygons, near: coordinate, size: imageSize) {
+        if let rect = preview.rect {
             options.mapRect = rect
-            snapshot = CountryFactBoundaries.offlineImage(polygons: polygons, rect: rect, size: imageSize, dark: colorScheme == .dark)
         } else {
             options.region = MKCoordinateRegion(center: coordinate,
                 span: MKCoordinateSpan(latitudeDelta: 3, longitudeDelta: 3))
         }
-        options.size = imageSize
+        options.size = key.size
         options.scale = 2
-        options.traitCollection = UITraitCollection(userInterfaceStyle: colorScheme == .dark ? .dark : .light)
-        let cacheKey = "\(countryCode):\(imageSize.width):\(colorScheme):\(Locale.preferredLanguages.joined(separator: ","))" as NSString
-        if let cached = Self.images.object(forKey: cacheKey) { snapshot = cached; return }
+        options.traitCollection = UITraitCollection(userInterfaceStyle: dark ? .dark : .light)
         let renderer = MKMapSnapshotter(options: options)
         snapshotter = renderer
-        renderer.start { result, _ in
-            guard requestID == id else { return }
-            if let result {
-                let image = CountryFactBoundaries.draw(polygons: polygons, on: result)
-                snapshot = image
-                Self.images.setObject(image, forKey: cacheKey, cost: Int(image.size.width * image.size.height * image.scale * image.scale * 4))
-            }
-            snapshotter = nil
+        defer { if requestID == id { snapshotter = nil } }
+        guard let result = try? await renderer.start(), !Task.isCancelled, requestID == id else { return }
+        let image = await CardMapCache.shared.draw(result, for: key)
+        guard !Task.isCancelled, requestID == id else { return }
+        snapshot = image
+        Self.images.setObject(image, forKey: cacheKey, cost: image.cgImage.map { $0.bytesPerRow * $0.height } ?? 0)
+    }
+}
+
+/// Only our bundled contours go to disk. MapKit snapshots stay in the in-memory cache.
+actor CardMapCache {
+    static let shared = CardMapCache(directory: FileManager.default.urls(for: .cachesDirectory, in: .userDomainMask).first)
+    struct Key {
+        let code: String
+        let center: CLLocationCoordinate2D
+        let width: CGFloat
+        let dark: Bool
+        var size: CGSize { CGSize(width: (width * 2).rounded(.up) / 2, height: 130) }
+        var identifier: String { "card-v1-\(code)-\(center.latitude)-\(center.longitude)-\(size.width)-\(dark)" }
+    }
+    final class Preview: Sendable {
+        let rect: MKMapRect?
+        let image: UIImage?
+        let detailed: Bool
+        init(rect: MKMapRect?, image: UIImage?, detailed: Bool) {
+            self.rect = rect
+            self.image = image
+            self.detailed = detailed
         }
+    }
+    private let directory: URL?
+    private let memory = NSCache<NSString, Preview>()
+
+    init(directory: URL?) {
+        self.directory = directory
+        memory.totalCostLimit = 12 * 1024 * 1024
+        memory.countLimit = 24
+    }
+
+    func draw(_ map: MKMapSnapshotter.Snapshot, for key: Key) -> UIImage {
+        let style = UITraitCollection(userInterfaceStyle: key.dark ? .dark : .light)
+        var output = map.image
+        style.performAsCurrent {
+            output = CountryFactBoundaries.draw(polygons: CountryFactBoundaries.polygons(for: key.code), on: map)
+        }
+        return output
+    }
+
+    // Persist the viewport alongside the outline so the first flip after a
+    // relaunch needs neither JSON decoding nor a walk of the 36k Russian vertices.
+    private struct DiskEntry: Codable {
+        let x, y, width, height: Double
+        let png: Data
+        let detailed: Bool
+
+        func preview(size: CGSize) -> Preview? {
+            guard x.isFinite, y.isFinite, width.isFinite, height.isFinite, width > 0, height > 0,
+                  let source = CGImageSourceCreateWithData(png as CFData, nil),
+                  let bitmap = CGImageSourceCreateImageAtIndex(source, 0, [kCGImageSourceShouldCacheImmediately: true] as CFDictionary),
+                  bitmap.width == Int(size.width * 2), bitmap.height == Int(size.height * 2) else { return nil }
+            return Preview(rect: MKMapRect(x: x, y: y, width: width, height: height),
+                           image: UIImage(cgImage: bitmap, scale: 2, orientation: .up), detailed: detailed)
+        }
+    }
+
+    func preview(for key: Key) -> Preview {
+        let name = key.identifier as NSString
+        if let cached = memory.object(forKey: name) { return cached }
+        let url = key.code == "RUS" ? directory?.appendingPathComponent(key.identifier + ".plist") : nil
+        let preview: Preview
+        if let url, let data = try? Data(contentsOf: url),
+           let entry = try? PropertyListDecoder().decode(DiskEntry.self, from: data),
+           let saved = entry.preview(size: key.size) {
+            preview = saved
+        } else {
+            let polygons = CountryFactBoundaries.polygons(for: key.code)
+            let detailed = CountryFactBoundaries.hasDetailedBoundary(for: key.code)
+            guard let rect = CountryFactBoundaries.viewport(polygons: polygons, near: key.center, size: key.size) else {
+                return Preview(rect: nil, image: nil, detailed: detailed)
+            }
+            let image = CountryFactBoundaries.offlineImage(polygons: polygons, rect: rect, size: key.size, dark: key.dark)
+            preview = Preview(rect: rect, image: image, detailed: detailed)
+            if let url, let png = image.pngData() {
+                let entry = DiskEntry(x: rect.minX, y: rect.minY, width: rect.width, height: rect.height,
+                                      png: png, detailed: detailed)
+                try? PropertyListEncoder().encode(entry).write(to: url, options: .atomic)
+            }
+        }
+        memory.setObject(preview, forKey: name, cost: preview.image?.cgImage.map { $0.bytesPerRow * $0.height } ?? 0)
+        return preview
     }
 }
 
@@ -237,9 +330,38 @@ enum CountryFactBoundaries {
         return MKMapRect(x: rect.midX - width / 2, y: rect.midY - height / 2, width: width, height: height)
     }
 
+    // A card is only 130 points tall. Skip intermediate vertices closer than
+    // half a physical pixel on dense rings, keeping all islands and holes.
+    private static func drawContours(_ polygons: [Polygon], in cg: CGContext,
+                                     project: (CLLocationCoordinate2D) -> CGPoint) {
+        for polygon in polygons {
+            let path = CGMutablePath()
+            for ring in polygon {
+                var last: CGPoint?
+                for (i, pair) in ring.enumerated() where pair.count >= 2 {
+                    let point = project(CLLocationCoordinate2D(latitude: pair[1], longitude: pair[0]))
+                    if let last {
+                        if ring.count > 32, i > 2, i < ring.count - 1,
+                           abs(point.x - last.x) < 0.25, abs(point.y - last.y) < 0.25 { continue }
+                        path.addLine(to: point)
+                    } else {
+                        path.move(to: point)
+                    }
+                    last = point
+                }
+                path.closeSubpath()
+            }
+            cg.addPath(path)
+            cg.drawPath(using: .eoFillStroke)
+        }
+    }
+
     /// Offline preview uses the same bundled geometry and viewport as the Apple map overlay.
     static func offlineImage(polygons: [Polygon], rect: MKMapRect, size: CGSize, dark: Bool) -> UIImage {
-        UIGraphicsImageRenderer(size: size).image { context in
+        let format = UIGraphicsImageRendererFormat()
+        format.scale = 2
+        format.opaque = true
+        return UIGraphicsImageRenderer(size: size, format: format).image { context in
             (dark ? UIColor(red: 0.07, green: 0.14, blue: 0.21, alpha: 1) : UIColor(red: 0.88, green: 0.95, blue: 0.99, alpha: 1)).setFill()
             context.fill(CGRect(origin: .zero, size: size))
             let cg = context.cgContext
@@ -247,18 +369,11 @@ enum CountryFactBoundaries {
             cg.setStrokeColor(UIColor.systemBlue.cgColor)
             cg.setLineWidth(1.6)
             cg.setLineJoin(.round)
-            for polygon in polygons {
-                let path = CGMutablePath()
-                for ring in polygon {
-                    for (index, pair) in ring.enumerated() where pair.count >= 2 {
-                        var p = MKMapPoint(CLLocationCoordinate2D(latitude: pair[1], longitude: pair[0]))
-                        p.x += ((rect.midX - p.x) / MKMapRect.world.width).rounded() * MKMapRect.world.width
-                        let point = CGPoint(x: (p.x - rect.minX) / rect.width * size.width, y: (p.y - rect.minY) / rect.height * size.height)
-                        if index == 0 { path.move(to: point) } else { path.addLine(to: point) }
-                    }
-                    path.closeSubpath()
-                }
-                cg.addPath(path); cg.drawPath(using: .eoFillStroke)
+            drawContours(polygons, in: cg) { coordinate in
+                var p = MKMapPoint(coordinate)
+                p.x += ((rect.midX - p.x) / MKMapRect.world.width).rounded() * MKMapRect.world.width
+                return CGPoint(x: (p.x - rect.minX) / rect.width * size.width,
+                               y: (p.y - rect.minY) / rect.height * size.height)
             }
         }
     }
@@ -267,32 +382,22 @@ enum CountryFactBoundaries {
         let format = UIGraphicsImageRendererFormat()
         format.scale = snapshot.image.scale
         return UIGraphicsImageRenderer(size: snapshot.image.size, format: format).image { context in
+            let origin = snapshot.point(for: CLLocationCoordinate2D(latitude: 0, longitude: 0))
+            let east = snapshot.point(for: CLLocationCoordinate2D(latitude: 0, longitude: 1))
+            let worldPixels = abs(east.x - origin.x) * 360
             snapshot.image.draw(at: .zero)
             let cg = context.cgContext
             cg.setFillColor(UIColor.systemBlue.withAlphaComponent(0.22).cgColor)
             cg.setStrokeColor(UIColor.systemBlue.cgColor)
             cg.setLineWidth(2)
             cg.setLineJoin(.round)
-            for polygon in polygons {
-                let path = CGMutablePath()
-                for ring in polygon {
-                    var previous: CGPoint?
-                    for pair in ring where pair.count >= 2 {
-                        var point = snapshot.point(for: CLLocationCoordinate2D(latitude: pair[1], longitude: pair[0]))
-                        let origin = snapshot.point(for: CLLocationCoordinate2D(latitude: 0, longitude: 0))
-                        let east = snapshot.point(for: CLLocationCoordinate2D(latitude: 0, longitude: 1))
-                        let worldPixels = abs(east.x - origin.x) * 360
-                        if worldPixels.isFinite && worldPixels > 0 {
-                            point.x += ((snapshot.image.size.width / 2 - point.x) / worldPixels).rounded() * worldPixels
-                        }
-                        if previous == nil { path.move(to: point) }
-                        else { path.addLine(to: point) }
-                        previous = point
-                    }
-                    path.closeSubpath()
+            let middle = snapshot.image.size.width / 2
+            drawContours(polygons, in: cg) { coordinate in
+                var point = snapshot.point(for: coordinate)
+                if worldPixels.isFinite && worldPixels > 0 {
+                    point.x += ((middle - point.x) / worldPixels).rounded() * worldPixels
                 }
-                cg.addPath(path)
-                cg.drawPath(using: .eoFillStroke)
+                return point
             }
         }
     }

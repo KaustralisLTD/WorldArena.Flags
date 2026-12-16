@@ -185,6 +185,7 @@ function authFromRequest(req) {
 }
 
 require('./streak-freezes').installStreakFreezes(app, db, authFromRequest);
+require('./progress-history').installProgressHistory(app, db, authFromRequest);
 require('./social-identity').install(app, db, authFromRequest, sessionMetaFromRequest, {
  apple: ['World-Arena.-Flags'],
  google: ['102161276081-22rs203f55pda09h8cbvicuf6hkpc0pk.apps.googleusercontent.com']

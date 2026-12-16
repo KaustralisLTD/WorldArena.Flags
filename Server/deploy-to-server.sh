@@ -12,7 +12,7 @@ echo "=== 1. Создание каталога на сервере (если н�
 ssh "$SERVER" "mkdir -p $REMOTE_DIR"
 
 echo "=== 2. Копирование файлов на сервер ==="
-scp -o StrictHostKeyChecking=accept-new "$SCRIPT_DIR/package.json" "$SCRIPT_DIR/server.js" "$SERVER:$REMOTE_DIR/"
+scp -o StrictHostKeyChecking=accept-new "$SCRIPT_DIR/package.json" "$SCRIPT_DIR/server.js" "$SCRIPT_DIR/progress-history.js" "$SERVER:$REMOTE_DIR/"
 
 echo ""
 echo "=== 3. Установка зависимостей и перезапуск на сервере ==="

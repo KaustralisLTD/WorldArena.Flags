@@ -129,7 +129,7 @@ struct ContentView: View {
     private var mainContent: some View {
         ZStack {
             // На iPad контент на всю ширину экрана (без ограничения как на телефоне)
-            // Игра открывается через fullScreenCover в MainTabView (isNavigatingToGame)
+            // MainTabView owns game presentation.
             // Статичный фон без анимации (убрана анимация градиента из угла)
             Color(UIColor.systemGroupedBackground)
                 .ignoresSafeArea()
@@ -455,7 +455,7 @@ struct ContentView: View {
                                             if gameState.selectedPlayMode == .duel {
                                                 showDuelOpponentPicker = true
                                             } else {
-                                                Task { await gameState.startNewGameWithCurrentRegions() }
+                                                Task { await gameState.startNewGameWithCurrentRegions(fromHome: true) }
                                             }
                                         }
                                     }, onUnavailable: {
@@ -472,7 +472,7 @@ struct ContentView: View {
                                             if gameState.selectedPlayMode == .duel {
                                                 showDuelOpponentPicker = true
                                             } else {
-                                                Task { await gameState.startNewGameWithCurrentRegions() }
+                                                Task { await gameState.startNewGameWithCurrentRegions(fromHome: true) }
                                             }
                                         }
                                     }, onUnavailable: {
@@ -743,7 +743,7 @@ struct ContentView: View {
         let impactFeedback = UIImpactFeedbackGenerator(style: .heavy)
         impactFeedback.impactOccurred()
         Task {
-            await gameState.startNewGameWithCurrentRegions()
+            await gameState.startNewGameWithCurrentRegions(fromHome: true)
         }
     }
 

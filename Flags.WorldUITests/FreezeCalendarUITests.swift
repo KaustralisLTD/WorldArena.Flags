@@ -1,6 +1,25 @@
 import XCTest
 
 final class FreezeCalendarUITests: XCTestCase {
+    func testBuyFreezeConfirmsOnceAndLocksAtCapacity() {
+        let app = XCUIApplication()
+        app.launchArguments = ["UITesting", "FreezeCalendarQA", "FreezePurchaseQA", "-selectedLanguage", "uk"]
+        app.launch()
+        let buy = app.buttons["streak.freeze.buy"]
+        XCTAssertTrue(buy.waitForExistence(timeout: 20))
+        for _ in 0..<4 where !buy.isHittable { app.scrollViews.firstMatch.swipeUp() }
+        XCTAssertTrue(buy.isEnabled)
+        buy.tap()
+        XCTAssertTrue(app.buttons["Заморозку придбано"].waitForExistence(timeout: 1))
+        let shot = XCTAttachment(screenshot: app.screenshot())
+        shot.name = "freeze-purchased"
+        shot.lifetime = .keepAlways
+        add(shot)
+        XCTAssertEqual(app.staticTexts["streak.freeze.inventory"].label, "3 / 3")
+        XCTAssertTrue(app.staticTexts["F-Bucks: 20"].exists)
+        XCTAssertTrue(app.buttons["Заморозку придбано"].waitForNonExistence(timeout: 4))
+        XCTAssertFalse(buy.isEnabled)
+    }
     func testRepairTwoMissedDaysFromCalendar() {
         let app = XCUIApplication()
         app.launchArguments = ["UITesting", "FreezeCalendarQA", "-selectedLanguage", "uk"]

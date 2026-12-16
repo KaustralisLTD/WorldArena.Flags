@@ -186,6 +186,8 @@ REDIS_URL=redis://localhost:6379
 
 ### Mobile Configuration
 
+Для локальной сборки после клонирования положите рабочий файл Firebase в `World Arena. Flags/GoogleService-Info.plist`. Он исключён из Git. В Xcode Cloud сохраните содержимое этого файла в Base64 как секрет `GOOGLE_SERVICE_INFO_PLIST_BASE64`. Скрипт `ci_scripts/ci_post_clone.sh` восстановит файл перед сборкой. Файл с суффиксом `.example.plist` служит только образцом.
+
 API endpoint автоматически определяется:
 - Development: `http://localhost:3000`
 - Production: `https://api.flagsworld.com`

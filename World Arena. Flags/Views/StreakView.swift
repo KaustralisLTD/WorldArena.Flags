@@ -372,6 +372,42 @@ struct StreakCalendarLink: ViewModifier {
     }
 }
 
+// The disabled success state is a receipt, so keep its contrast at full strength.
+private struct FreezePurchaseStyle: ButtonStyle {
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .scaleEffect(configuration.isPressed && !reduceMotion ? 0.97 : 1)
+            .animation(.easeOut(duration: 0.12), value: configuration.isPressed)
+    }
+}
+
+private struct FreezeBurst: View {
+    @State private var expanded = false
+
+    var body: some View {
+        GeometryReader { bounds in
+            ZStack {
+                ForEach(0..<10, id: \.self) { i in
+                    let side: CGFloat = i.isMultiple(of: 2) ? -1 : 1
+                    let step = CGFloat(i / 2)
+                    Image(systemName: i % 3 == 0 ? "snowflake" : "sparkle")
+                        .font(.system(size: i % 3 == 0 ? 16 : 10, weight: .bold))
+                        .foregroundStyle(i.isMultiple(of: 3) ? Color.teal : Color.cyan)
+                        .rotationEffect(.degrees(expanded ? Double(side) * 55 : 0))
+                        .offset(x: side * bounds.size.width * (expanded ? 0.13 + step * 0.08 : 0.12),
+                                y: expanded ? -60 + step * 7 : 0)
+                        .opacity(expanded ? 0 : 1)
+                        .animation(.easeOut(duration: 0.64).delay(Double(i % 3) * 0.045), value: expanded)
+                }
+            }
+            .position(x: bounds.size.width / 2, y: bounds.size.height / 2)
+        }
+        .onAppear { expanded = true }
+    }
+}
+
 struct StreakCalendarView: View {
     @EnvironmentObject private var profile: UserProfile
     @Environment(\.dismiss) private var dismiss
@@ -379,6 +415,11 @@ struct StreakCalendarView: View {
     @ObservedObject private var gifts = StreakFreezeGifts.shared
     @State private var month = Date()
     @State private var selectedDay: Date?
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @State private var purchased = false
+    private var canBuy: Bool {
+        profile.pendingFreezeGiftID == nil && profile.streakFreezes < UserProfile.freezeCapacity && profile.fBucks >= UserProfile.freezePrice
+    }
     private var calendar: Calendar {
         var value = Calendar.current
         value.locale = loc.currentLocale
@@ -472,16 +513,67 @@ struct StreakCalendarView: View {
                         HStack {
                             Label(tr("streak.freeze.title"), systemImage: "snowflake").font(.headline)
                             Spacer()
-                            Text("\(profile.streakFreezes) / \(UserProfile.freezeCapacity)").bold().monospacedDigit().accessibilityIdentifier("streak.freeze.inventory")
+                            Text("\(profile.streakFreezes) / \(UserProfile.freezeCapacity)").bold().monospacedDigit()
+                                .foregroundStyle(purchased ? Color.cyan : Color.primary)
+                                .scaleEffect(purchased && !reduceMotion ? 1.12 : 1)
+                                .animation(reduceMotion ? nil : .spring(response: 0.34, dampingFraction: 0.52), value: purchased)
+                                .accessibilityIdentifier("streak.freeze.inventory")
                         }
                         Text(tr("streak.freeze.select_day")).font(.subheadline).foregroundColor(.secondary)
                         Text("F-Bucks: \(profile.fBucks)").font(.subheadline.bold())
-                        Button { _ = profile.buyStreakFreeze(); Task { await gifts.sync(profile: profile) } } label: {
-                            Text(tr("Купить") + " · \(UserProfile.freezePrice) F-Bucks")
-                                .frame(maxWidth: .infinity, minHeight: 44)
-                        }.buttonStyle(.borderedProminent)
-                            .disabled(profile.pendingFreezeGiftID != nil || profile.streakFreezes >= UserProfile.freezeCapacity || profile.fBucks < UserProfile.freezePrice)
-                            .accessibilityIdentifier("streak.freeze.buy")
+                        Button {
+                            guard !purchased, profile.buyStreakFreeze() else { return }
+                            purchased = true
+                            UINotificationFeedbackGenerator().notificationOccurred(.success)
+                            UIAccessibility.post(notification: .announcement, argument:
+                                "\(tr("streak.freeze.purchased")). \(tr("streak.freeze.title")) \(profile.streakFreezes) / \(UserProfile.freezeCapacity)")
+                            Task { await gifts.sync(profile: profile) }
+                        } label: {
+                            ZStack {
+                                if purchased {
+                                    HStack(spacing: 7) {
+                                        Image(systemName: "checkmark.circle.fill")
+                                        Text(tr("streak.freeze.purchased"))
+                                        Text("+1").monospacedDigit()
+                                        Image(systemName: "snowflake")
+                                    }
+                                    .font(.subheadline.bold())
+                                    .transition(reduceMotion ? .opacity : .scale(scale: 0.84).combined(with: .opacity))
+                                } else {
+                                    Text(tr("Купить") + " · \(UserProfile.freezePrice) F-Bucks")
+                                        .transition(.opacity)
+                                }
+                            }
+                            .frame(maxWidth: .infinity, minHeight: 54)
+                            .padding(.horizontal, 12)
+                            .foregroundStyle(.white)
+                            .background {
+                                Capsule().fill(Color.accentColor)
+                                if purchased {
+                                    Capsule().fill(LinearGradient(colors: [
+                                        Color(red: 0.02, green: 0.46, blue: 0.56),
+                                        Color(red: 0.12, green: 0.32, blue: 0.77)
+                                    ], startPoint: .leading, endPoint: .trailing))
+                                    .transition(.opacity)
+                                }
+                            }
+                            .contentShape(Capsule())
+                        }
+                        .buttonStyle(FreezePurchaseStyle())
+                        .overlay {
+                            if purchased && !reduceMotion { FreezeBurst().allowsHitTesting(false).accessibilityHidden(true) }
+                        }
+                        .opacity(!purchased && !canBuy ? 0.42 : 1)
+                        .disabled(purchased || !canBuy)
+                        .accessibilityIdentifier("streak.freeze.buy")
+                        .accessibilityLabel(purchased ? tr("streak.freeze.purchased") : tr("Купить") + " · \(UserProfile.freezePrice) F-Bucks")
+                        .animation(reduceMotion ? .easeOut(duration: 0.12) : .spring(response: 0.33, dampingFraction: 0.76), value: purchased)
+                        .task(id: purchased) {
+                            guard purchased else { return }
+                            try? await Task.sleep(nanoseconds: 1_600_000_000)
+                            guard !Task.isCancelled else { return }
+                            purchased = false
+                        }
                         if !profile.missedStreakDays().isEmpty {
                             Text(tr("streak.freeze.restore_all_help"))
                                 .font(.subheadline).foregroundColor(.secondary)

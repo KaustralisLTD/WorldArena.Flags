@@ -17,6 +17,21 @@ final class DiscoveryUITests: XCTestCase {
         let shot = XCTAttachment(screenshot: app.screenshot()); shot.name = "first-launch"; shot.lifetime = .keepAlways; add(shot)
         app.terminate()
     }
+    @MainActor func testRussiaCardPreview() {
+        let app = XCUIApplication()
+        app.launchArguments = ["UITesting", "RussiaCardQA", "-selectedTheme", "dark"]
+        app.launch()
+        let map = app.descendants(matching: .any)["quiz.countryMap"].firstMatch
+        XCTAssertTrue(map.waitForExistence(timeout: 20))
+        let ready = XCTNSPredicateExpectation(predicate: NSPredicate(format: "value == 'ready'"), object: map)
+        wait(for: [ready], timeout: 5)
+        let shot = XCTAttachment(screenshot: app.screenshot())
+        shot.name = "russia-card"
+        shot.lifetime = .keepAlways
+        add(shot)
+        XCTAssertTrue(app.buttons["quiz.expandMap"].isHittable)
+    }
+
     @MainActor func testMapExpansionAndScopes() {
         for theme in ["light", "dark"] {
             let app = XCUIApplication()

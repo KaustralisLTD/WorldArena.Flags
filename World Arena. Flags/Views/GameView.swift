@@ -1272,6 +1272,8 @@ struct GameScoreView: View {
 }
 
 struct GameView: View {
+    @Environment(\.scenePhase) private var scenePhase
+    @State private var onScreen = false
     @EnvironmentObject var gameState: GameState
     @Environment(\.horizontalSizeClass) private var horizontalSizeClass
     @Environment(\.verticalSizeClass) private var verticalSizeClass
@@ -1297,16 +1299,15 @@ struct GameView: View {
         }
         .onAppear {
             setTabBarHidden(true)
-            // Не возобновлять таймер, пока показан попап «жизни закончились» — пауза до возврата юзера в игру.
-            if !gameState.isPausedForOutOfLives {
-                gameState.resumeTimer()
-            }
+            onScreen = true
+            gameState.setGameScreenActive(scenePhase == .active)
+        }
+        .onChange(of: scenePhase) { phase in
+            gameState.setGameScreenActive(onScreen && phase == .active)
         }
         .onDisappear {
-            // Всегда только пауза при уходе с экрана (реклама, модалки). Остановка игры — только явно (Exit, Game Over).
-            if gameState.isGameInProgress {
-                gameState.pauseTimer()
-            }
+            onScreen = false
+            gameState.setGameScreenActive(false)
             setTabBarHidden(false)
         }
         .alert(LocalizationManager.shared.localizedString("duel.error.alert.title"), isPresented: Binding(

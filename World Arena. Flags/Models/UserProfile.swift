@@ -448,7 +448,17 @@ class UserProfile: ObservableObject {
     var pendingFreezeGiftID: String?
     var pendingFreezeGiftRecipient: String?
 
+    /// Repair a stale counter from recorded activity without charging freezes or inventing days.
+    /// Keep a larger legacy series: older profiles may have only partial daily history.
+    private func reconcileRecordedStreak(now: Date = Date()) {
+        let recorded = StreakFreezePlan.continuousPlayedDays(through: now,
+            calendar: Calendar.current, isPlayed: hasPlayedOnDate, isFrozen: isFrozen)
+        if recorded > streak { streak = recorded }
+    }
+
     func reconcileStreakFreezes(now: Date = Date()) {
+        reconcileRecordedStreak(now: now)
+        defer { reconcileRecordedStreak(now: now) }
         let calendar = Calendar.current
         let today = calendar.startOfDay(for: now)
         guard let last = lastGameDate else { freezeCheckedThrough = today; return }
@@ -559,6 +569,7 @@ class UserProfile: ObservableObject {
     func recordCompletedGameDay(on date: Date, now: Date = Date()) -> Bool {
         guard date <= now else { return false }
         let key = dateStringFromDate(date)
+        reconcileRecordedStreak(now: now)
         guard !playedDates.contains(key) else { return false }
         if Calendar.current.isDate(date, inSameDayAs: now) {
             updateStreak(now: now)
@@ -575,9 +586,18 @@ class UserProfile: ObservableObject {
 
     // MARK: - Streak Management
     func updateStreak(now: Date = Date()) {
+        defer { reconcileRecordedStreak(now: now) }
         reconcileStreakFreezes(now: now)
         let today = Calendar.current.startOfDay(for: now)
         
+        // The daily ledger may be newer than the cached last-game timestamp.
+        // Replaying on a recorded day must never add another day to the series.
+        if hasPlayedOnDate(today) {
+            lastGameDate = today
+            addPlayedDate(today)
+            return
+        }
+
         // Если это первая игра
         if lastGameDate == nil {
             streak = 1
@@ -587,12 +607,6 @@ class UserProfile: ObservableObject {
         }
         
         let lastGameDay = Calendar.current.startOfDay(for: lastGameDate!)
-        
-        // Если играем в тот же день - не увеличиваем streak, но отмечаем день как сыгранный
-        if Calendar.current.isDate(today, inSameDayAs: lastGameDay) {
-            addPlayedDate(today)
-            return
-        }
         
         // Проверяем, играли ли вчера
         let yesterday = Calendar.current.date(byAdding: .day, value: -1, to: today)!
@@ -636,7 +650,7 @@ class UserProfile: ObservableObject {
         guard let lost = streakRecoveryLostChain, lost >= 2, let cost = streakRecoveryFBucksCost() else { return false }
         guard fBucks >= cost else { return false }
         addFBucks(-cost, reason: .streakRestore)
-        streak = lost
+        streak = max(streak, lost)
         streakRecoveryLostChain = nil
         streakRecoveryAwaitingPlay = false
         ensureMonthlyQuestsForCurrentMonth()
@@ -651,7 +665,7 @@ class UserProfile: ObservableObject {
         guard streakRecoveryAwaitingPlay, let lost = streakRecoveryLostChain, lost >= 2 else { return }
         streakRecoveryAwaitingPlay = false
         streakRecoveryLostChain = nil
-        streak = lost
+        streak = max(streak, lost)
         ensureMonthlyQuestsForCurrentMonth()
         syncStreakMonthlyQuestWithProfile()
         saveMonthlyQuestProgressSnapshot()
@@ -883,6 +897,7 @@ class UserProfile: ObservableObject {
             }
             UserDefaults.standard.synchronize()
             LocalProgressICloudMirror.pushData(data, forKey: LocalProgressICloudMirror.keyUserProfile)
+            ProgressHistorySync.capture(self)
         } catch {
             print("❌ Failed to save user profile:", error)
         }
@@ -897,7 +912,10 @@ class UserProfile: ObservableObject {
     }
 
     private func loadFromStorage() {
-        defer { isLoadedFromStorage = true }
+        defer {
+            isLoadedFromStorage = true
+            reconcileRecordedStreak()
+        }
         levelJourney = nil
         var data = KeychainStorage.load(forKey: storageKey)
         if data == nil {
@@ -1771,7 +1789,7 @@ struct StreakFreezePlan {
 
     static func evaluate(from firstDay: Date, until today: Date, stock: Int, active: Bool,
                          calendar: Calendar, isPlayed: (Date) -> Bool, isFrozen: (Date) -> Bool) -> Self {
-        var result = Self(remaining: stock, broken: !active)
+        var result = Self(remaining: stock, broken: false)
         var missing: [Date] = []
         var day = firstDay
         while day < today {

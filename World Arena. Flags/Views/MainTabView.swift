@@ -67,10 +67,14 @@ struct MainTabView: View {
         #endif
     }
     
+    private var showingHomeGame: Bool {
+        gameState.isNavigatingToGame && gameState.presentsGameOverHome
+    }
+
     private var isNavigatingToGameBinding: Binding<Bool> {
         Binding(
-            get: { gameState.isNavigatingToGame },
-            set: { gameState.isNavigatingToGame = $0 }
+            get: { gameState.isNavigatingToGame && !gameState.presentsGameOverHome },
+            set: { if !gameState.presentsGameOverHome { gameState.isNavigatingToGame = $0 } }
         )
     }
     
@@ -239,6 +243,18 @@ struct MainTabView: View {
         }
         .environmentObject(gameState)
         .environmentObject(userProfile)
+        // The Home button must not compete for a modal presenter with a
+        // dismissing settings sheet, a previous result or a system prompt.
+        .allowsHitTesting(!showingHomeGame)
+        .accessibilityHidden(showingHomeGame)
+        .overlay {
+            if showingHomeGame {
+                GameView()
+                    .environmentObject(gameState)
+                    .environmentObject(userProfile)
+                    .background(Color(uiColor: .systemBackground).ignoresSafeArea())
+            }
+        }
         .fullScreenCover(isPresented: isNavigatingToGameBinding) {
             GameView()
                 .environmentObject(gameState)

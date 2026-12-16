@@ -41,6 +41,7 @@ class FriendsService: ObservableObject {
     func syncServerFriendCode(for userProfile: UserProfile, maxAttempts: Int = 4) async {
         guard AuthService.shared.isAuthenticated,
               let owner = AuthService.shared.authUsername, !owner.isEmpty else { return }
+        ProgressHistorySync.capture(userProfile)
         let name = owner
         let delaysNs: [UInt64] = [0, 300_000_000, 800_000_000, 1_600_000_000]
         let n = min(max(1, maxAttempts), delaysNs.count)
