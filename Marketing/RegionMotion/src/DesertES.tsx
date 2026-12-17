@@ -1,11 +1,11 @@
 import React from 'react';
-import {AbsoluteFill,Composition,Folder,interpolate,staticFile,useCurrentFrame,useVideoConfig} from 'remotion';
+import {AbsoluteFill,Composition,interpolate,staticFile,useCurrentFrame,useVideoConfig} from 'remotion';
 import {Audio} from '@remotion/media';
 import words from './desert-es-copy.json';
-type Props={lang:'en'|'ru'|'uk'|'es';kind:'pair'|'error'|'form'|'code'};
+import {quizCopy, type QuizProps} from './quizCopy';
 const clamp={extrapolateLeft:'clamp',extrapolateRight:'clamp'} as const;
-export const DesertES:React.FC<Props>=({lang,kind})=>{
- const f=useCurrentFrame(),{fps}=useVideoConfig(),t=f/fps,w=(words as any)[lang],c=w[kind],reveal=t>=7,correct=c.correct;
+export const DesertES:React.FC<QuizProps>=({lang,kind})=>{
+ const f=useCurrentFrame(),{fps}=useVideoConfig(),t=f/fps,{w,c}=quizCopy(words,lang,kind),reveal=t>=7,correct=c.correct;
  const accent=kind==='pair'?'#cceaff':kind==='error'?'#ffbcac':kind==='form'?'#e2f39d':'#e2c0ff';
  const letters=lang==='ru'||lang==='uk'?['А','Б','В']:['A','B','C'];
  const pathProgress=interpolate(t,[.4,2.8],[0,1],clamp);

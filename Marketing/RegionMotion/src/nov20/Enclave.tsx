@@ -1,14 +1,13 @@
 import React from 'react';
-import {AbsoluteFill,Composition,Folder,interpolate,staticFile,useCurrentFrame,useVideoConfig} from 'remotion';
+import {AbsoluteFill,interpolate,staticFile,useCurrentFrame,useVideoConfig} from 'remotion';
 import {Audio} from '@remotion/media';
 import words from './Enclave.json';
-type Props={lang:'en'|'ru'|'uk'|'es';kind:'pair'|'error'|'form'|'code'};
+import {quizCopy, type QuizProps} from '../quizCopy';
 const clamp={extrapolateLeft:'clamp',extrapolateRight:'clamp'} as const;
-export const NovEnclave:React.FC<Props>=({lang,kind})=>{
- const f=useCurrentFrame(),{fps}=useVideoConfig(),t=f/fps,w=(words as any)[lang],c=w[kind],reveal=t>=7,correct=c.correct;
+export const NovEnclave:React.FC<QuizProps>=({lang,kind})=>{
+ const f=useCurrentFrame(),{fps}=useVideoConfig(),t=f/fps,{w,c}=quizCopy(words,lang,kind),reveal=t>=7,correct=c.correct;
  const accent=kind==='pair'?'#acdcff':kind==='error'?'#ffbcac':kind==='form'?'#e2f39d':'#e2c0ff';
  const letters=lang==='ru'||lang==='uk'?['А','Б','В']:['A','B','C'];
- const pathProgress=interpolate(t,[.4,2.8],[0,1],clamp);
  return <AbsoluteFill style={{background:'#191b2c',color:'#fff8ee',fontFamily:'Arial,sans-serif',overflow:'hidden'}}>
  <Audio src={staticFile('viral-six/original-discovery-beat.wav')} premountFor={fps} volume={n=>interpolate(n,[0,.2*fps,13.8*fps,15*fps],[0,.85,.85,0],clamp)}/>
  <div style={{position:'absolute',left:80,top:110,fontSize:30,fontWeight:800,letterSpacing:4,color:accent}}>WORLD ARENA / {lang==='uk'?'UA':lang.toUpperCase()}</div>

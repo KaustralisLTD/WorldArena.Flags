@@ -1,4 +1,3 @@
-import React from 'react';
 import {Composition} from 'remotion';
 import {NextVideo} from './Video';
 import data from './data.json';

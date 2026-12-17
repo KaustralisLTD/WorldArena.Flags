@@ -1,13 +1,16 @@
+import {beatAt, captionAt, language} from '../campaign';
+import type data from './data.json';
 import React from 'react';
 import {AbsoluteFill,staticFile,useCurrentFrame,useVideoConfig,interpolate,spring} from 'remotion';
 import {Audio} from '@remotion/media';
 const lime='#d4f46b',cream='#f4f1e8',ink='#142b32',blue='#2a61de';
-const label:any={en:{look:'LOOK AGAIN',answer:'THE REVEAL',end:'YOUR TURN',schematic:'DIAGRAM · NOT TO SCALE',next:'Play · link in the description',sea:'SEA LEVEL',centre:'EARTH’S CENTRE'},ru:{look:'ПРИСМОТРИСЬ',answer:'РАЗГАДКА',end:'ТВОЯ ОЧЕРЕДЬ',schematic:'СХЕМА · НЕ В МАСШТАБЕ',next:'Играть · ссылка в описании',sea:'УРОВЕНЬ МОРЯ',centre:'ЦЕНТР ЗЕМЛИ'},uk:{look:'ПРИДИВИСЬ',answer:'РОЗГАДКА',end:'ТВОЯ ЧЕРГА',schematic:'СХЕМА · НЕ В МАСШТАБІ',next:'Грати · посилання в описі',sea:'РІВЕНЬ МОРЯ',centre:'ЦЕНТР ЗЕМЛІ'},es:{look:'MIRA BIEN',answer:'LA RESPUESTA',end:'TE TOCA',schematic:'ESQUEMA · NO A ESCALA',next:'Juega · enlace en la descripción',sea:'NIVEL DEL MAR',centre:'CENTRO DE LA TIERRA'}};
+type Metadata = (typeof data)[number];
+const label={en:{look:'LOOK AGAIN',answer:'THE REVEAL',end:'YOUR TURN',schematic:'DIAGRAM · NOT TO SCALE',next:'Play · link in the description',sea:'SEA LEVEL',centre:'EARTH’S CENTRE'},ru:{look:'ПРИСМОТРИСЬ',answer:'РАЗГАДКА',end:'ТВОЯ ОЧЕРЕДЬ',schematic:'СХЕМА · НЕ В МАСШТАБЕ',next:'Играть · ссылка в описании',sea:'УРОВЕНЬ МОРЯ',centre:'ЦЕНТР ЗЕМЛИ'},uk:{look:'ПРИДИВИСЬ',answer:'РОЗГАДКА',end:'ТВОЯ ЧЕРГА',schematic:'СХЕМА · НЕ В МАСШТАБІ',next:'Грати · посилання в описі',sea:'РІВЕНЬ МОРЯ',centre:'ЦЕНТР ЗЕМЛІ'},es:{look:'MIRA BIEN',answer:'LA RESPUESTA',end:'TE TOCA',schematic:'ESQUEMA · NO A ESCALA',next:'Juega · enlace en la descripción',sea:'NIVEL DEL MAR',centre:'CENTRO DE LA TIERRA'}};
 const Flag=({war=false}:{war?:boolean})=><svg viewBox="0 0 600 300" width="100%"><rect width="600" height="150" fill={war?'#ce1126':'#0038a8'}/><rect y="150" width="600" height="150" fill={war?'#0038a8':'#ce1126'}/><path d="M0 0L260 150L0 300Z" fill="white"/><g fill="#fcd116" transform="translate(88 150)"><circle r="26"/>{Array.from({length:8},(_,i)=><path key={i} d="M-4 -25L-6 -47L0 -54L6 -47L4 -25Z" transform={`rotate(${i*45})`}/>)}</g>{[[22,30],[22,270],[215,150]].map(([x,y],i)=><text key={i} x={x} y={y+10} fontSize="32" textAnchor="middle" fill="#fcd116">★</text>)}</svg>;
-export const NextVideo:React.FC<{metadata:any}>=({metadata:m})=>{
- const f=useCurrentFrame(),{fps,durationInFrames}=useVideoConfig(),l=label[m.lang];
- const b=m.beats.find((x:any)=>f>=x.from_frame&&f<x.from_frame+x.duration_frames)||m.beats.at(-1);const revealAt=m.beats[2].from_frame;const reveal=f>=revealAt;const end=b.index===4;
- const pop=spring({frame:Math.max(0,f-revealAt),fps,config:{damping:20}});const c=b.captions?.find((x:any)=>f>=x.from_frame&&f<x.to_frame)||b.captions?.at(-1);
+export const NextVideo:React.FC<{metadata:Metadata}>=({metadata:m})=>{
+ const f=useCurrentFrame(),{fps,durationInFrames}=useVideoConfig(),l=label[language(m.lang)];
+ const b=beatAt(m.beats,f);const revealAt=m.beats[2].from_frame;const reveal=f>=revealAt;const end=b.index===4;
+ const pop=spring({frame:Math.max(0,f-revealAt),fps,config:{damping:20}});const c=captionAt(b.captions,f);
  const headline=reveal?m.answer:m.segments[0];
  return <AbsoluteFill style={{background:cream,color:ink,fontFamily:'Arial, sans-serif',overflow:'hidden'}}>
   <div style={{position:'absolute',inset:0,opacity:.055,backgroundImage:'linear-gradient(#345 1px,transparent 1px),linear-gradient(90deg,#345 1px,transparent 1px)',backgroundSize:'90px 90px',transform:`translateY(${f*.08}px)`}}/>

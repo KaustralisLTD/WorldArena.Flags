@@ -1,3 +1,5 @@
+import {beatAt, captionAt, language} from '../campaign';
+import type batch from './cedar-batch.json';
 import React from 'react';
 import {AbsoluteFill, CanvasImage, Sequence, staticFile, useCurrentFrame, useVideoConfig, interpolate, spring} from 'remotion';
 import {Audio} from '@remotion/media';
@@ -6,7 +8,10 @@ import data from './data.json';
 
 const ink='#17252b',lime='#d4f46b',blue='#275cdb',cream='#f4f1e8';
 const clamp={extrapolateLeft:'clamp',extrapolateRight:'clamp'} as const;
-const labels:any={
+type Voice = (typeof data)[number];
+type Cedar = (typeof batch)[number];
+type Beat = Voice['beats'][number] | Cedar['beats'][number];
+const labels={
  en:{answer:'THE REVEAL',think:'LOOK CLOSER',end:'YOUR TURN',slovenia:'SLOVENIA',hungary:'HUNGARY',jamaica:'JAMAICA',rome:'ROME',ny:'NEW YORK',france:'FRANCE',brazil:'BRAZIL',guiana:'FRENCH GUIANA',next:'Play more · links on the channel',options:['HUNGARY','FINLAND','POLAND'],bled:['SWITZERLAND','SLOVENIA','AUSTRIA']},
  ru:{answer:'РАЗГАДКА',think:'ПРИСМОТРИСЬ',end:'ТВОЯ ОЧЕРЕДЬ',slovenia:'СЛОВЕНИЯ',hungary:'ВЕНГРИЯ',jamaica:'ЯМАЙКА',rome:'РИМ',ny:'НЬЮ-ЙОРК',france:'ФРАНЦИЯ',brazil:'БРАЗИЛИЯ',guiana:'ФРАНЦУЗСКАЯ ГВИАНА',next:'Играть дальше · ссылки на канале',options:['ВЕНГРИЯ','ФИНЛЯНДИЯ','ПОЛЬША'],bled:['ШВЕЙЦАРИЯ','СЛОВЕНИЯ','АВСТРИЯ']},
  uk:{answer:'РОЗГАДКА',think:'ПРИДИВИСЬ',end:'ТВОЯ ЧЕРГА',slovenia:'СЛОВЕНІЯ',hungary:'УГОРЩИНА',jamaica:'ЯМАЙКА',rome:'РИМ',ny:'НЬЮ-ЙОРК',france:'ФРАНЦІЯ',brazil:'БРАЗИЛІЯ',guiana:'ФРАНЦУЗЬКА ГВІАНА',next:'Грати далі · посилання на каналі',options:['УГОРЩИНА','ФІНЛЯНДІЯ','ПОЛЬЩА'],bled:['ШВЕЙЦАРІЯ','СЛОВЕНІЯ','АВСТРІЯ']},
@@ -14,17 +19,20 @@ const labels:any={
 };
 const Flag=({country}:{country:string})=> country==='Jamaica'?<svg viewBox="0 0 600 300" width="100%"><rect width="600" height="300" fill="#009b3a"/><path d="M0 0L300 150L0 300Z M600 0L300 150L600 300Z" fill="#111"/><path d="M0 0L600 300M0 300L600 0" stroke="#fed100" strokeWidth="40"/></svg>:country==='France'?<svg viewBox="0 0 300 200" width="100%"><path fill="#002395" d="M0 0H100V200H0Z"/><path fill="white" d="M100 0H200V200H100Z"/><path fill="#ed2939" d="M200 0H300V200H200Z"/></svg>:<svg viewBox="0 0 300 200" width="100%"><path fill="#ce2939" d="M0 0H300V67H0Z"/><path fill="white" d="M0 67H300V133H0Z"/><path fill="#477050" d="M0 133H300V200H0Z"/></svg>;
 
-const Caption=({beat,frame}:{beat:any;frame:number})=>{
- if(beat.captions){const page=beat.captions.find((p:any)=>frame>=p.from_frame&&frame<p.to_frame)||beat.captions[beat.captions.length-1];return <div style={{fontSize:58,lineHeight:1.17,fontWeight:750,maxWidth:865,letterSpacing:-1.5}}>{page.text}</div>;}
+const Caption=({beat,frame}:{beat:Beat;frame:number})=>{
+ const page='captions' in beat ? captionAt(beat.captions,frame) : undefined;
+ if(page){return <div style={{fontSize:58,lineHeight:1.17,fontWeight:750,maxWidth:865,letterSpacing:-1.5}}>{page.text}</div>;}
  const words=beat.text.split(/\s+/);const chunks:string[]=[];
  for(let i=0;i<words.length;i+=7)chunks.push(words.slice(i,i+7).join(' '));
  const elapsed=frame-beat.from_frame;const ix=Math.min(chunks.length-1,Math.floor(elapsed/beat.duration_frames*chunks.length));
  return <div style={{fontSize:58,lineHeight:1.17,fontWeight:750,maxWidth:865,letterSpacing:-1.5}}>{chunks[ix]}</div>;
 };
 
-export const DiscoveryVideo:React.FC<{id:string;metadata?:any}>=({id,metadata})=>{
- const m:any=metadata??data.find(x=>x.id===id)!;const f=useCurrentFrame();const {fps,durationInFrames}=useVideoConfig();const l=labels[m.lang];
- const beat=m.beats.find((b:any)=>f>=b.from_frame&&f<b.from_frame+b.duration_frames)||m.beats[m.beats.length-1];
+export const DiscoveryVideo:React.FC<{id:string;metadata?:Cedar}>=({id,metadata})=>{
+ const m=metadata??data.find(x=>x.id===id);
+ if(!m) throw new Error(`Unknown discovery video: ${id}`);
+ const f=useCurrentFrame();const {fps,durationInFrames}=useVideoConfig();const l=labels[language(m.lang)];
+ const beat=beatAt<Beat>(m.beats,f);
  const reveal=f>=m.beats[2].from_frame;const end=beat.index===4;const revealAt=m.beats[2].from_frame;
  const pop=spring({frame:Math.max(0,f-revealAt),fps,config:{damping:17}});
  const title=reveal?(m.topic==='Border'?l.france+' × '+l.brazil:m.topic==='Bled'?l.slovenia:m.topic==='Name'?l.hungary:m.topic==='Jamaica'?l.jamaica:l.rome+' ↑'):m.segments[0];
@@ -53,7 +61,7 @@ export const DiscoveryVideo:React.FC<{id:string;metadata?:any}>=({id,metadata})=
   {m.topic==='Latitude'&&<div style={{height:'100%',background:ink,color:'white',borderRadius:34,padding:40,position:'relative',overflow:'hidden'}}>
    <div style={{position:'absolute',right:-120,top:40,width:500,height:500,border:'2px solid #507080',borderRadius:'50%',opacity:.45}}/>
    {reveal&&[42,41,40].map((n,i)=><div key={n} style={{position:'absolute',left:35,right:35,top:110+i*200,borderTop:'2px dashed #567078',fontSize:24,color:'#9ab9c7',paddingTop:8}}>{n}° N</div>)}
-   <div style={{position:'absolute',left:60,top:reveal?130:260,transition:'none',color:lime,fontWeight:900,fontSize:62}}>{l.rome}<div style={{fontSize:90}}>{reveal?'41.9° N':'?'}</div></div>
+   <div style={{position:'absolute',left:60,top:reveal?130:260,color:lime,fontWeight:900,fontSize:62}}>{l.rome}<div style={{fontSize:90}}>{reveal?'41.9° N':'?'}</div></div>
    <div style={{position:'absolute',right:50,top:reveal?370:260,fontWeight:900,fontSize:48}}>{l.ny}<div style={{fontSize:80}}>{reveal?'40.7° N':'?'}</div></div>
    <div style={{position:'absolute',bottom:28,left:40,fontSize:23,color:'#9ab9c7'}}>↑ N · {m.lang==='ru'?'СЕВЕР':m.lang==='uk'?'ПІВНІЧ':m.lang==='es'?'NORTE':'NORTH'}</div>
   </div>}
@@ -61,8 +69,8 @@ export const DiscoveryVideo:React.FC<{id:string;metadata?:any}>=({id,metadata})=
   <div style={{position:'absolute',left:82,right:110,top:1240,minHeight:210}}><Caption beat={beat} frame={f}/></div>
   <div style={{position:'absolute',left:82,right:110,top:1535,borderTop:`2px solid ${fg}30`,paddingTop:25}}><div style={{fontSize:30,fontWeight:700,marginBottom:17}}>{l.next}</div><div style={{fontSize:30,color:m.topic==='Jamaica'?lime:blue}}>{m.game_url.replace('https://','')} ↗</div></div>
   <div style={{position:'absolute',left:82,right:110,bottom:160,height:5,background:fg+'22'}}><div style={{height:5,background:m.topic==='Jamaica'?lime:blue,width:`${f/durationInFrames*100}%`}}/></div>
-  {m.mixed_audio?<Audio src={staticFile(m.mixed_audio)} premountFor={fps}/>:<>
-   {m.beats.map((b:any)=><Sequence key={b.index} from={b.from_frame} durationInFrames={b.duration_frames} premountFor={fps} name={`Voice ${b.index+1}`}><Audio src={staticFile('discovery-voice/'+b.audio)}/></Sequence>)}
+  {'mixed_audio' in m?<Audio src={staticFile(m.mixed_audio)} premountFor={fps}/>:<>
+   {m.beats.map((b)=><Sequence key={b.index} from={b.from_frame} durationInFrames={b.duration_frames} premountFor={fps} name={`Voice ${b.index+1}`}><Audio src={staticFile('discovery-voice/'+b.audio)}/></Sequence>)}
    <Audio src={staticFile('viral-six/original-discovery-beat.wav')} loop volume={interpolate(f,[0,12,durationInFrames-25,durationInFrames],[.04,.075,.075,0],clamp)}/>
   </>}
  </AbsoluteFill>;
