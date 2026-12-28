@@ -1801,9 +1801,10 @@ struct DuelAnnouncementView: View {
     private var isUserChallenger: Bool { gameState.duelRoleIsChallenger }
     private var duelHistoryForMatchup: [DuelHistoryEntry] {
         let opponentKey = isUserChallenger ? opponentName : challengerName
-        return gameState.duelHistory
-            .filter { $0.opponentName == opponentKey }
-            .sorted { $0.playedAt > $1.playedAt }
+        if gameState.duelIsVirtual {
+            return gameState.duelHistory.filter { $0.duelChallengeId == nil && $0.opponentName == opponentKey }
+        }
+        return gameState.completedDuels(opponentId: gameState.duelOpponentId, opponentName: opponentKey)
     }
     
     private var myWins: Int { duelHistoryForMatchup.filter(\.iWon).count }
@@ -1909,6 +1910,10 @@ struct DuelAnnouncementView: View {
             .safeAreaInset(edge: .bottom, spacing: 0) {
                 duelIntroBottomBar
             }
+        }
+        .task(id: gameState.duelOpponentId) {
+            guard !gameState.duelIsVirtual, gameState.duelOpponentId != nil else { return }
+            await gameState.syncCompletedDuelHistory()
         }
         .task(id: regionKey) {
             guard canEditSetup else { return }

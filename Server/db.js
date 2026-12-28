@@ -709,9 +709,24 @@ function getIncomingChallengesForSync(opponentId) {
   `).all(oid);
 }
 
+// Inbox expiry applies to invitations only. History is scoped to the signed-in player.
+function getCompletedDuels(username) {
+  return db.prepare(`
+    SELECT id, challenger_id, opponent_id, challenger_score, opponent_score, status,
+           challenger_time_ms, opponent_time_ms, CAST(strftime('%s', created_at) AS INTEGER) AS playedAt,
+           unicode_lower(challenger_id) = unicode_lower(@player) AS sent
+    FROM duel_challenges
+    WHERE status = 'completed' AND challenger_score IS NOT NULL AND opponent_score IS NOT NULL
+      AND (unicode_lower(challenger_id) = unicode_lower(@player)
+        OR unicode_lower(opponent_id) = unicode_lower(@player))
+      AND unicode_lower(challenger_id) <> unicode_lower(opponent_id)
+    ORDER BY created_at DESC, id
+  `).all({ player: username });
+}
+
 function getOutgoingChallenges(challengerId) {
   return db.prepare(`
-    SELECT id, challenger_name AS challengerName, opponent_name AS opponentName, seed,
+    SELECT id, challenger_name AS challengerName, opponent_id AS opponentId, opponent_name AS opponentName, seed,
            created_at AS createdAt, challenger_score AS challengerScore, opponent_score AS opponentScore,
            status, challenger_time_ms AS challengerTimeMs, opponent_time_ms AS opponentTimeMs,
            duel_regions AS duelRegions, duel_difficulty AS duelDifficulty, duel_game_mode AS duelGameMode,
@@ -1031,6 +1046,7 @@ module.exports = {
   setChallengeStatus,
   getIncomingChallenges,
   getIncomingChallengesForSync,
+  getCompletedDuels,
   getOutgoingChallenges,
   removeFriendship,
   updateChallengeScore,

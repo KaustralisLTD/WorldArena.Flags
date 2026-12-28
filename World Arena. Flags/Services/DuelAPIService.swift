@@ -40,6 +40,30 @@ final class DuelAPIService {
         return try await session.data(for: authenticated)
     }
 
+    struct CompletedHistory: Decodable, Sendable {
+        let username: String
+        let results: [Match]
+
+        struct Match: Decodable, Sendable {
+            let id: String
+            let opponentId: String
+            let myScore: Int
+            let opponentScore: Int
+            let myTimeMs: Int?
+            let rivalTimeMs: Int?
+            let iWon: Bool
+            let playedAt: TimeInterval
+        }
+    }
+
+    func fetchCompletedHistory() async throws -> CompletedHistory {
+        let url = URL(string: "\(baseURL)/duel/history")!
+        let request = URLRequest(url: url, cachePolicy: .reloadIgnoringLocalCacheData)
+        let (data, response) = try await authorizedData(for: request)
+        guard (response as? HTTPURLResponse)?.statusCode == 200 else { throw URLError(.badServerResponse) }
+        return try JSONDecoder().decode(CompletedHistory.self, from: data)
+    }
+
     struct DuelSetup: Sendable {
         let regions: [String]
         let difficulty: String
@@ -1060,6 +1084,7 @@ struct TimeChallengeSubmitResult: Sendable {
 struct DuelOutgoingChallengeFromAPI: Sendable {
     let id: String
     let challengerName: String
+    let opponentId: String?
     let opponentName: String
     let seed: Int
     let createdAt: String
@@ -1074,6 +1099,7 @@ struct DuelOutgoingChallengeFromAPI: Sendable {
         guard let id = json["id"] as? String, let seed = json["seed"] as? Int else { return nil }
         self.id = id
         self.challengerName = (json["challengerName"] as? String) ?? ""
+        self.opponentId = json["opponentId"] as? String
         self.opponentName = (json["opponentName"] as? String) ?? ""
         self.seed = seed
         self.createdAt = (json["createdAt"] as? String) ?? ""

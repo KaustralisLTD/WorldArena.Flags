@@ -1,3 +1,4 @@
+import Combine
 import Foundation
 enum WelcomeLivesPolicy {
     static func isActive(joinedAt: Date, now: Date) -> Bool {
@@ -70,6 +71,12 @@ struct DuelHistoryEntry: Identifiable, Codable {
     /// Моё время и соперника (мс), если известно — при равном счёте победитель по времени.
     var myTimeMs: Int? = nil
     var rivalTimeMs: Int? = nil
+    /// Server username, independent of display name and who sent the challenge.
+    var opponentId: String? = nil
+
+    static func identity(_ raw: String?) -> String {
+        (raw ?? "").trimmingCharacters(in: .whitespacesAndNewlines).precomposedStringWithCanonicalMapping.lowercased()
+    }
 
     var showsTieTimeBreakdown: Bool {
         myScore == opponentScore && myTimeMs != nil && rivalTimeMs != nil
@@ -470,7 +477,10 @@ class GameState: ObservableObject {
     
     // Добавим проверку, чтобы не загружать ошибки повторно
     private var mistakesLoaded = false
-    private let duelHistoryStorageKey = "duel.history.v1"
+    private var duelHistoryStorageKey = "duel.history.v2.local"
+    private var duelHistoryObserver: AnyCancellable?
+    private var historyRequest: UUID?
+    private var lastHistorySync: Date?
     private let countryLearningProgressStorageKey = "learning.countryProgress.v1"
     
     // Добавляем флаг для отслеживания загрузки статистики
@@ -1236,7 +1246,10 @@ class GameState: ObservableObject {
         // Статистика и ошибки: загружаем один раз при инициализации.
         statistics = StatisticsService.shared.loadStatistics()
         loadMistakes()
-        loadDuelHistory()
+        duelHistoryObserver = AuthService.shared.$authUsername
+            .map { DuelHistoryEntry.identity($0) }
+            .removeDuplicates()
+            .sink { [weak self] owner in self?.loadDuelHistory(owner: owner) }
         loadCountryLearningProgress()
         loadLearningPreferences()
         refreshSurvivalWeeklyChallengeState()
@@ -1311,13 +1324,56 @@ class GameState: ObservableObject {
         return totalBonus
     }
 
-    private func loadDuelHistory() {
+    private func loadDuelHistory(owner: String) {
+        historyRequest = nil
+        lastHistorySync = nil
+        duelHistoryStorageKey = owner.isEmpty ? "duel.history.v2.local" : "duel.history.v2.user." + owner
+        // Import the old shared cache only once, never on a later account switch.
+        let defaults = UserDefaults.standard
+        if !defaults.bool(forKey: "duel.history.v2.migrated") {
+            if let legacy = defaults.data(forKey: "duel.history.v1"), defaults.data(forKey: duelHistoryStorageKey) == nil {
+                defaults.set(legacy, forKey: duelHistoryStorageKey)
+            }
+            defaults.set(true, forKey: "duel.history.v2.migrated")
+        }
         guard let data = UserDefaults.standard.data(forKey: duelHistoryStorageKey),
               let decoded = try? JSONDecoder().decode([DuelHistoryEntry].self, from: data) else {
             duelHistory = []
             return
         }
         duelHistory = deduplicatedDuelHistory(decoded)
+        saveDuelHistory()
+    }
+
+    /// Restore completed matches without triggering rewards, alerts or the invitation expiry policy.
+    func syncCompletedDuelHistory() async {
+        let owner = DuelHistoryEntry.identity(AuthService.shared.authUsername)
+        guard !owner.isEmpty, historyRequest == nil,
+              lastHistorySync.map({ Date().timeIntervalSince($0) >= 60 }) ?? true else { return }
+        let request = UUID()
+        historyRequest = request
+        defer { if historyRequest == request { historyRequest = nil } }
+        let previousIDs = Set(duelHistory.compactMap(\.duelChallengeId))
+        guard let snapshot = try? await DuelAPIService.shared.fetchCompletedHistory(),
+              historyRequest == request, DuelHistoryEntry.identity(snapshot.username) == owner else { return }
+        applyCompletedHistory(snapshot.results, replacing: previousIDs)
+        lastHistorySync = Date()
+    }
+
+    func applyCompletedHistory(_ matches: [DuelAPIService.CompletedHistory.Match], replacing previousIDs: Set<String>) {
+        let restored = matches.map { match in
+            DuelHistoryEntry(id: match.id, opponentName: match.opponentId, myScore: match.myScore,
+                             opponentScore: match.opponentScore, iWon: match.iWon,
+                             playedAt: Date(timeIntervalSince1970: match.playedAt), duelChallengeId: match.id,
+                             myTimeMs: match.myTimeMs, rivalTimeMs: match.rivalTimeMs, opponentId: match.opponentId)
+        }
+        // Keep local virtual games and matches completed while the request was in flight.
+        let receivedIDs = Set(matches.map(\.id))
+        let local = duelHistory.filter { entry in
+            guard let id = entry.duelChallengeId else { return true }
+            return !previousIDs.contains(id) && !receivedIDs.contains(id)
+        }
+        duelHistory = deduplicatedDuelHistory(restored + local)
         saveDuelHistory()
     }
 
@@ -1524,6 +1580,7 @@ class GameState: ObservableObject {
 
     private func addDuelHistory(
         opponentName: String,
+        opponentId: String? = nil,
         myScore: Int,
         opponentScore: Int,
         iWon: Bool,
@@ -1533,7 +1590,9 @@ class GameState: ObservableObject {
         playedAt: Date = Date(),
         serverConfirmed: Bool = false
     ) {
-        if let cid = duelChallengeId, duelHistory.contains(where: { $0.duelChallengeId == cid }) {
+        var resolvedId = opponentId
+        if let cid = duelChallengeId, let existing = duelHistory.first(where: { $0.duelChallengeId == cid }) {
+            resolvedId = resolvedId ?? existing.opponentId
             guard serverConfirmed else { return }
             duelHistory.removeAll { $0.duelChallengeId == cid }
         }
@@ -1546,7 +1605,8 @@ class GameState: ObservableObject {
             playedAt: playedAt,
             duelChallengeId: duelChallengeId,
             myTimeMs: myTimeMs,
-            rivalTimeMs: rivalTimeMs
+            rivalTimeMs: rivalTimeMs,
+            opponentId: resolvedId
         )
         duelHistory.insert(item, at: 0)
         if serverConfirmed, let challengeID = duelChallengeId {
@@ -1560,9 +1620,6 @@ class GameState: ObservableObject {
                 details:.init(opponentName:opponentName,myScore:myScore,opponentScore:opponentScore,iWon:iWon,myTimeMs:myTimeMs,opponentTimeMs:rivalTimeMs),date:playedAt)
         }
         duelHistory = deduplicatedDuelHistory(duelHistory)
-        if duelHistory.count > 50 {
-            duelHistory.removeLast(duelHistory.count - 50)
-        }
         saveDuelHistory()
     }
 
@@ -1570,6 +1627,7 @@ class GameState: ObservableObject {
         var out: [DuelHistoryEntry] = []
         var byChallengeId = Set<String>()
         var byComposite = Set<String>()
+        let localGameLimit = 50
         let sorted = input.sorted { $0.playedAt > $1.playedAt }
 
         for item in sorted {
@@ -1579,6 +1637,7 @@ class GameState: ObservableObject {
                 out.append(item)
                 continue
             }
+            guard byComposite.count < localGameLimit else { continue }
             let normalizedOpponent = item.opponentName
                 .trimmingCharacters(in: .whitespacesAndNewlines)
                 .lowercased()
@@ -1594,6 +1653,7 @@ class GameState: ObservableObject {
     /// Синхронизация с сервером: завершённая исходящая дуэль (соперник уже отправил счёт).
     func recordDuelFromOutgoingSync(
         opponentName: String,
+        opponentId: String? = nil,
         myScore: Int,
         opponentScore: Int,
         iWon: Bool,
@@ -1604,6 +1664,7 @@ class GameState: ObservableObject {
     ) {
         addDuelHistory(
             opponentName: opponentName,
+            opponentId: opponentId,
             myScore: myScore,
             opponentScore: opponentScore,
             iWon: iWon,
@@ -1616,6 +1677,7 @@ class GameState: ObservableObject {
     /// Синхронизация с сервером: завершённая входящая дуэль (вы — opponent).
     func recordDuelFromIncomingSync(
         challengerName: String,
+        opponentId: String? = nil,
         myScore: Int,
         challengerScore: Int,
         iWon: Bool,
@@ -1626,6 +1688,7 @@ class GameState: ObservableObject {
     ) {
         addDuelHistory(
             opponentName: challengerName,
+            opponentId: opponentId,
             myScore: myScore,
             opponentScore: challengerScore,
             iWon: iWon,
@@ -1640,6 +1703,7 @@ class GameState: ObservableObject {
     func syncOutgoingDuelsWithServer(profile: UserProfile) async -> Bool {
         let uid = (AuthService.shared.authUsername ?? profile.username).trimmingCharacters(in: .whitespacesAndNewlines)
         guard !uid.isEmpty else { return false }
+        Task { await self.syncCompletedDuelHistory() }
         let rows: [DuelOutgoingChallengeFromAPI]
         do { rows = try await DuelAPIService.shared.fetchOutgoingChallenges(userId: uid) }
         catch {
@@ -1649,6 +1713,7 @@ class GameState: ObservableObject {
             return false
         }
         await MainActor.run {
+            guard uid == (AuthService.shared.authUsername ?? profile.username).trimmingCharacters(in: .whitespacesAndNewlines) else { return }
             for row in rows {
                 if UserDefaults.standard.data(forKey: duelHistoryStorageKey + ".serverRepairBackup.v1") == nil,
                    let backup = UserDefaults.standard.data(forKey: duelHistoryStorageKey) {
@@ -1683,6 +1748,7 @@ class GameState: ObservableObject {
                     let iWon = w == "challenger"
                     recordDuelFromOutgoingSync(
                         opponentName: opponentNameForSync,
+                        opponentId: row.opponentId,
                         myScore: cs,
                         opponentScore: os,
                         iWon: iWon,
@@ -1714,6 +1780,7 @@ class GameState: ObservableObject {
         }
         
         await MainActor.run {
+            guard uid == (AuthService.shared.authUsername ?? profile.username).trimmingCharacters(in: .whitespacesAndNewlines) else { return }
             for row in rows {
                 if UserDefaults.standard.data(forKey: duelHistoryStorageKey + ".serverRepairBackup.v1") == nil,
                    let backup = UserDefaults.standard.data(forKey: duelHistoryStorageKey) {
@@ -1747,6 +1814,7 @@ class GameState: ObservableObject {
                     let iWon = winner == "opponent"
                     recordDuelFromIncomingSync(
                         challengerName: row.challengerName,
+                        opponentId: row.challengerId,
                         myScore: os,
                         challengerScore: cs,
                         iWon: iWon,
@@ -2411,7 +2479,10 @@ class GameState: ObservableObject {
 
     private func handleDuelFinish(score: Int, challengeId: String, profile: UserProfile, durationMs: Int) {
         let elapsedMs = max(0, durationMs)
-        let rivalName = duelOpponentName ?? duelChallengerName ?? LocalizationManager.shared.localizedString("Opponent")
+        let owner = duelHistoryStorageKey
+        let outgoing = profile.outgoingDuelChallenges.first { $0.id == challengeId }
+        let rivalId = outgoing?.opponentId ?? duelOpponentId
+        let rivalName = outgoing?.opponentName ?? duelOpponentName ?? duelChallengerName ?? LocalizationManager.shared.localizedString("Opponent")
 
         if duelRoleIsChallenger {
             if let idx = profile.outgoingDuelChallenges.firstIndex(where: { $0.id == challengeId }) {
@@ -2428,11 +2499,13 @@ class GameState: ObservableObject {
                     elapsedMs: elapsedMs
                 ) else { return }
                 await MainActor.run {
+                    guard self.duelHistoryStorageKey == owner else { return }
                     self.finishDuelAfterSubmitChallenger(
                         result: result,
                         challengeId: challengeId,
                         profile: profile,
                         fallbackOpponentName: rivalName,
+                        rivalId: rivalId,
                         localChallengerScore: score
                     )
                 }
@@ -2450,9 +2523,11 @@ class GameState: ObservableObject {
                     elapsedMs: elapsedMs
                 ) else { return }
                 await MainActor.run {
+                    guard self.duelHistoryStorageKey == owner else { return }
                     let completed = self.finishDuelAfterSubmitOpponent(
                         result: result,
                         challengerName: challengerNameVal,
+                        rivalId: snap.challengerId,
                         myScore: score,
                         profile: profile,
                         challengeId: challengeId
@@ -2477,9 +2552,11 @@ class GameState: ObservableObject {
                     elapsedMs: elapsedMs
                 ) else { return }
                 await MainActor.run {
+                    guard self.duelHistoryStorageKey == owner else { return }
                     let completed = self.finishDuelAfterSubmitOpponent(
                         result: result,
                         challengerName: challengerNameVal,
+                        rivalId: rivalId,
                         myScore: score,
                         profile: profile,
                         challengeId: challengeId
@@ -2497,6 +2574,7 @@ class GameState: ObservableObject {
         challengeId: String,
         profile: UserProfile,
         fallbackOpponentName: String,
+        rivalId: String?,
         localChallengerScore: Int
     ) {
         if let idx = profile.outgoingDuelChallenges.firstIndex(where: { $0.id == challengeId }) {
@@ -2524,6 +2602,7 @@ class GameState: ObservableObject {
 
             addDuelHistory(
                 opponentName: fallbackOpponentName,
+                opponentId: rivalId,
                 myScore: cs,
                 opponentScore: os,
                 iWon: iWon,
@@ -2571,6 +2650,7 @@ class GameState: ObservableObject {
     private func finishDuelAfterSubmitOpponent(
         result: DuelSubmitResult,
         challengerName: String,
+        rivalId: String?,
         myScore: Int,
         profile: UserProfile,
         challengeId: String
@@ -2596,6 +2676,7 @@ class GameState: ObservableObject {
 
             addDuelHistory(
                 opponentName: challengerName,
+                opponentId: rivalId,
                 myScore: os,
                 opponentScore: cs,
                 iWon: iWon,
@@ -4271,13 +4352,21 @@ extension Notification.Name {
 
 
 extension GameState {
-    /// Shared by the friend list and friend profile so their totals agree.
     func completedDuels(with friend: Friend) -> [DuelHistoryEntry] {
-        let names = [friend.username, friend.displayNameOrUsername].map {
-            $0.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
-        }
-        return duelHistory.filter {
-            names.contains($0.opponentName.trimmingCharacters(in: .whitespacesAndNewlines).lowercased())
+        completedDuels(opponentId: friend.username, opponentName: friend.displayNameOrUsername)
+    }
+
+    func completedDuels(opponentId: String?, opponentName: String) -> [DuelHistoryEntry] {
+        let username = DuelHistoryEntry.identity(opponentId)
+        let friend = UserProfile.shared.friends.first { DuelHistoryEntry.identity($0.username) == username }
+        let aliases = Set([username, DuelHistoryEntry.identity(opponentName),
+                           DuelHistoryEntry.identity(friend?.displayNameOrUsername)]).subtracting([""])
+        return duelHistory.filter { entry in
+            guard entry.duelChallengeId != nil else { return false }
+            let id = DuelHistoryEntry.identity(entry.opponentId)
+            if !id.isEmpty { return id == username }
+            // Pre-upgrade entries may only have a display name until the first full sync.
+            return aliases.contains(DuelHistoryEntry.identity(entry.opponentName))
         }.sorted { $0.playedAt > $1.playedAt }
     }
 }

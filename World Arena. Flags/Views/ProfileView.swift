@@ -812,10 +812,7 @@ extension ProfileView {
     }
 
     private func canonicalFriendIdentity(_ raw: String) -> String {
-        var s = raw.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
-        s = s.replacingOccurrences(of: "[-_ ]?\\d+$", with: "", options: .regularExpression)
-        s = s.replacingOccurrences(of: "[^a-zа-яёіїєґ0-9]", with: "", options: .regularExpression)
-        return s
+        DuelHistoryEntry.identity(raw)
     }
 
     private func friendDataChanged(old: Friend, new: Friend) -> Bool {
@@ -1170,23 +1167,47 @@ struct DuelSummaryView: View {
         case .losses: base = dedupedCompletedHistory(gameState.duelHistory.filter { !$0.iWon })
         }
         guard let selected = selectedOpponent, !selected.isEmpty else { return base.filter { focusedChallengeID == nil || $0.duelChallengeId == focusedChallengeID } }
-        return base.filter { (focusedChallengeID == nil || $0.duelChallengeId == focusedChallengeID) && resolvedOpponentName(for: $0) == selected }
+        return base.filter { (focusedChallengeID == nil || $0.duelChallengeId == focusedChallengeID) && filterKey($0) == selected }
     }
 
-    private var opponentFilterOptions: [String] {
-        var names = Set(dedupedCompletedHistory(gameState.duelHistory).map { resolvedOpponentName(for: $0) })
-        for challenge in userProfile.outgoingDuelChallenges where challenge.status == .pending || challenge.status == .challengerCompleted {
-            names.insert(challenge.opponentName)
-        }
-        for challenge in userProfile.incomingDuelChallenges where challenge.status == .pending || challenge.status == .challengerCompleted {
-            if !DuelInviteSuppression.isDeclined(challenge.id) {
-                names.insert(challenge.challengerName)
-            }
-        }
-        return names.sorted()
+    private struct OpponentFilter: Identifiable {
+        let id: String
+        let label: String
     }
 
-    /// Для таба «Усі»: завершённые + исходящие, где ждём результат (соперник ещё не сыграл)
+    private func filterKey(_ entry: DuelHistoryEntry) -> String {
+        if entry.duelChallengeId == nil { return "virtual:" + canonicalFriendIdentity(entry.opponentName) }
+        let username = DuelHistoryEntry.identity(entry.opponentId)
+        if !username.isEmpty { return username }
+        let raw = canonicalFriendIdentity(entry.opponentName)
+        let friend = userProfile.friends.first { canonicalFriendIdentity($0.username) == raw }
+            ?? userProfile.friends.first { canonicalFriendIdentity($0.displayNameOrUsername) == raw }
+        return friend.map { canonicalFriendIdentity($0.username) } ?? raw
+    }
+
+    private func filterKey(_ challenge: DuelChallenge) -> String {
+        let incoming = userProfile.incomingDuelChallenges.contains { $0.id == challenge.id }
+        return canonicalFriendIdentity(incoming ? challenge.challengerId : challenge.opponentId)
+    }
+
+    private var opponentFilterOptionsOrdered: [OpponentFilter] {
+        var labels = [String: String]()
+        for entry in gameState.duelHistory {
+            let key = filterKey(entry)
+            if labels[key] == nil { labels[key] = resolvedOpponentName(for: entry) }
+        }
+        for challenge in userProfile.outgoingDuelChallenges + userProfile.incomingDuelChallenges
+        where [.pending, .challengerCompleted, .opponentCompleted].contains(challenge.status)
+            && !DuelInviteSuppression.isDeclined(challenge.id) {
+            labels[filterKey(challenge)] = pendingOpponentDisplayName(challenge)
+        }
+        return labels.map { OpponentFilter(id: $0.key, label: $0.value) }.sorted {
+            if $0.id == selectedOpponent { return true }
+            if $1.id == selectedOpponent { return false }
+            return ($0.label, $0.id) < ($1.label, $1.id)
+        }
+    }
+
     private var allRows: [DuelSummaryRow] {
         var rows: [DuelSummaryRow] = dedupedCompletedHistory(gameState.duelHistory).map { .completed($0) }
         let now = Date()
@@ -1207,7 +1228,7 @@ struct DuelSummaryView: View {
         rows.append(contentsOf: incomingWaiting.map { .pending($0) })
 
         // Один duel challenge = одна карточка (без дублей по id).
-        var seenPending = Set<String>()
+        var seenPending = Set(gameState.duelHistory.compactMap(\.duelChallengeId))
         let deduped = rows.filter { row in
             switch row {
             case .completed:
@@ -1230,17 +1251,16 @@ struct DuelSummaryView: View {
         guard let selected = selectedOpponent, !selected.isEmpty else { return sorted }
         return sorted.filter { row in
             switch row {
-            case .completed(let entry): return resolvedOpponentName(for: entry) == selected
-            case .pending(let challenge): return pendingOpponentDisplayName(challenge) == selected
+            case .completed(let entry): return filterKey(entry) == selected
+            case .pending(let challenge): return filterKey(challenge) == selected
             }
         }
     }
 
     private func pendingOpponentDisplayName(_ challenge: DuelChallenge) -> String {
-        if userProfile.incomingDuelChallenges.contains(where: { $0.id == challenge.id }) {
-            return challenge.challengerName
-        }
-        return challenge.opponentName
+        let incoming = userProfile.incomingDuelChallenges.contains { $0.id == challenge.id }
+        return opponentLabel(id: incoming ? challenge.challengerId : challenge.opponentId,
+                             name: incoming ? challenge.challengerName : challenge.opponentName)
     }
 
     private var dateFormatter: DateFormatter {
@@ -1349,28 +1369,19 @@ struct DuelSummaryView: View {
                 }
                 .buttonStyle(.plain)
 
-                ForEach(opponentFilterOptionsOrdered, id: \.self) { opponent in
-                    Button(action: { selectedOpponent = opponent }) {
-                        Text(opponent)
+                ForEach(opponentFilterOptionsOrdered) { opponent in
+                    Button(action: { selectedOpponent = opponent.id }) {
+                        Text(opponent.label)
                             .font(.system(size: 13, weight: .semibold))
-                            .foregroundColor(selectedOpponent == opponent ? .white : .blue)
+                            .foregroundColor(selectedOpponent == opponent.id ? .white : .blue)
                             .padding(.horizontal, 12)
                             .padding(.vertical, 7)
-                            .background(Capsule().fill(selectedOpponent == opponent ? Color.blue : Color.blue.opacity(0.14)))
+                            .background(Capsule().fill(selectedOpponent == opponent.id ? Color.blue : Color.blue.opacity(0.14)))
                     }
                     .buttonStyle(.plain)
                 }
             }
             .padding(.horizontal, 16)
-        }
-    }
-
-    private var opponentFilterOptionsOrdered: [String] {
-        guard let selected = selectedOpponent, !selected.isEmpty else { return opponentFilterOptions }
-        if opponentFilterOptions.contains(selected) {
-            return [selected] + opponentFilterOptions.filter { $0 != selected }
-        } else {
-            return [selected] + opponentFilterOptions
         }
     }
 
@@ -1520,20 +1531,20 @@ struct DuelSummaryView: View {
         )
         .contextMenu {
             Button {
-                selectedOpponent = resolvedOpponentName(for: entry)
+                selectedOpponent = filterKey(entry)
                 filter = .all
             } label: {
                 Label(localizationManager.localizedString("Filter by name"), systemImage: "line.3.horizontal.decrease.circle")
             }
             Button {
-                openUserProfileByUsername(resolvedOpponentName(for: entry))
+                openUserProfileByUsername(entry.opponentId ?? resolvedOpponentName(for: entry))
             } label: {
                 Label(localizationManager.localizedString("Профиль пользователя"), systemImage: "person.crop.circle")
             }
         }
         .onTapGesture {
             notificationInbox.markDuelRead(entry.duelChallengeId ?? "")
-            selectedOpponent = resolvedOpponentName(for: entry)
+            selectedOpponent = filterKey(entry)
             filter = .all
         }
     }
@@ -1579,7 +1590,7 @@ struct DuelSummaryView: View {
                             .fill(Color.blue.opacity(0.12))
                     )
                     .onTapGesture {
-                        selectedOpponent = displayOpponent
+                        selectedOpponent = filterKey(challenge)
                         filter = .all
                     }
 
@@ -1604,7 +1615,7 @@ struct DuelSummaryView: View {
                 }
                 .padding(.vertical, 4)
                 .onTapGesture {
-                    selectedOpponent = displayOpponent
+                    selectedOpponent = filterKey(challenge)
                     filter = .all
                 }
                 Spacer(minLength: 8)
@@ -1691,7 +1702,7 @@ struct DuelSummaryView: View {
             .simultaneousGesture(TapGesture().onEnded { notificationInbox.markDuelRead(challenge.id) })
             .contextMenu {
                 Button {
-                    selectedOpponent = displayOpponent
+                    selectedOpponent = filterKey(challenge)
                     filter = .all
                 } label: {
                     Label(localizationManager.localizedString("Filter by name"), systemImage: "line.3.horizontal.decrease.circle")
@@ -1771,7 +1782,8 @@ struct DuelSummaryView: View {
             candidates.append(friend.username)
             candidates.append(friend.displayNameOrUsername)
         }
-        candidates = Array(Set(candidates.map { $0.trimmingCharacters(in: .whitespacesAndNewlines) }.filter { !$0.isEmpty }))
+        var seen = Set<String>()
+        candidates = candidates.filter { !$0.isEmpty && seen.insert(canonicalFriendIdentity($0)).inserted }
         Task {
             for candidate in candidates {
                 do {
@@ -1836,23 +1848,29 @@ struct DuelSummaryView: View {
     }
 
     private func resolvedOpponentName(for entry: DuelHistoryEntry) -> String {
-        let raw = entry.opponentName.trimmingCharacters(in: .whitespacesAndNewlines)
-        let normalized = canonicalFriendIdentity(raw)
-        if let friend = userProfile.friends.first(where: {
-            canonicalFriendIdentity($0.username) == normalized
-            || canonicalFriendIdentity($0.displayNameOrUsername) == normalized
-            || $0.displayNameOrUsername.caseInsensitiveCompare(raw) == .orderedSame
+        guard entry.duelChallengeId != nil else { return entry.opponentName }
+        return opponentLabel(id: entry.opponentId, name: entry.opponentName)
+    }
+
+    private func opponentLabel(id: String?, name: String) -> String {
+        let handle = DuelHistoryEntry.identity(id)
+        let key = handle.isEmpty ? canonicalFriendIdentity(name) : handle
+        let friends = userProfile.friends
+        let exact = friends.first { canonicalFriendIdentity($0.username) == key }
+        let legacy = handle.isEmpty ? friends.first { canonicalFriendIdentity($0.displayNameOrUsername) == key } : nil
+        guard let friend = exact ?? legacy else { return handle.isEmpty ? name : handle }
+        let display = friend.displayNameOrUsername
+        if friends.contains(where: {
+            canonicalFriendIdentity($0.username) != canonicalFriendIdentity(friend.username)
+                && canonicalFriendIdentity($0.displayNameOrUsername) == canonicalFriendIdentity(display)
         }) {
-            return friend.displayNameOrUsername
+            return "\(display) (@\(friend.username))"
         }
-        return raw
+        return display
     }
 
     private func canonicalFriendIdentity(_ raw: String) -> String {
-        var s = raw.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
-        s = s.replacingOccurrences(of: "[-_ ]?\\d+$", with: "", options: .regularExpression)
-        s = s.replacingOccurrences(of: "[^a-zа-яёіїєґ0-9]", with: "", options: .regularExpression)
-        return s
+        DuelHistoryEntry.identity(raw)
     }
 
     private func remindOutgoingDuelFromSummary(_ challenge: DuelChallenge) async {
@@ -1879,7 +1897,7 @@ struct DuelSummaryView: View {
         var lines: [String] = [localizationManager.localizedString("Duel Summary Share Header")]
         for item in filteredHistory.prefix(10) {
             let status = item.iWon ? localizationManager.localizedString("Victory") : localizationManager.localizedString("Defeat")
-            lines.append("• \(status) — \(item.opponentName): \(item.myScore):\(item.opponentScore)")
+            lines.append("• \(status) — \(resolvedOpponentName(for: item)): \(item.myScore):\(item.opponentScore)")
         }
         if let url = ShareService.shared.appStoreURL {
             lines.append("")

@@ -5,6 +5,38 @@ import CoreImage
 
 @MainActor
 final class FlagsExperienceTests: XCTestCase {
+    func testDuelHistoryUnifiesDirectionsByHandleAndRetainsOlderMatches() {
+        let defaults = UserDefaults.standard
+        let original = defaults.dictionaryRepresentation().filter { $0.key.hasPrefix("duel.history.") }
+        defer {
+            for key in defaults.dictionaryRepresentation().keys where key.hasPrefix("duel.history.") { defaults.removeObject(forKey: key) }
+            for (key, value) in original { defaults.set(value, forKey: key) }
+        }
+        let state = GameState()
+        let friend = Friend(id: UUID(), username: "Player01", displayName: "Ірина", avatar: "", level: 1,
+                            xp: 0, streak: 0, isOnline: false, joinDate: Date())
+        state.duelHistory = [DuelHistoryEntry(id: "bot", opponentName: "Ірина", myScore: 4, opponentScore: 0, iWon: true, playedAt: Date())]
+        state.recordDuelFromOutgoingSync(opponentName: "Ірина", opponentId: "Player01", myScore: 3, opponentScore: 0, iWon: true, duelChallengeId: "sent", playedAt: Date())
+        state.recordDuelFromIncomingSync(challengerName: "Old name", opponentId: " PLAYER01 ", myScore: 1, challengerScore: 2, iWon: false, duelChallengeId: "received", playedAt: Date())
+        state.recordDuelFromIncomingSync(challengerName: "Ірина", opponentId: "Player02", myScore: 3, challengerScore: 2, iWon: true, duelChallengeId: "other", playedAt: Date())
+        let pair = state.completedDuels(with: friend)
+        XCTAssertEqual(pair.count, 2)
+        XCTAssertEqual(pair.filter(\.iWon).count, 1)
+        XCTAssertEqual(state.completedDuels(opponentId: "player01", opponentName: "Old name").count, 2)
+
+        let matches = (0..<56).map { i in
+            DuelAPIService.CompletedHistory.Match(id: "match-\(i)", opponentId: "player01", myScore: 1,
+                opponentScore: 0, myTimeMs: nil, rivalTimeMs: nil, iWon: true, playedAt: Double(1000 + i))
+        }
+        for _ in 0..<2 {
+            state.applyCompletedHistory(matches, replacing: Set(state.duelHistory.compactMap(\.duelChallengeId)))
+        }
+        state.recordDuelFromIncomingSync(challengerName: "Ірина", opponentId: "Player01", myScore: 1, challengerScore: 0, iWon: true, duelChallengeId: "match-1", playedAt: Date())
+        XCTAssertEqual(state.completedDuels(with: friend).count, 56)
+        XCTAssertEqual(state.duelHistory.count, 57)
+        XCTAssertEqual(GameState().completedDuels(with: friend).count, 56)
+    }
+
     func testExpiredCachedDuelsNeverFabricateScores() {
         let profile = UserProfile.shared
         let outgoing = profile.outgoingDuelChallenges

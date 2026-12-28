@@ -592,7 +592,7 @@ app.post('/api/v1/duel/challenge', (req, res) => {
     duelOptionsCount,
     duelQuestionsPayload
   } = req.body || {};
-  const challengerId = resolveUserId(req.headers['x-user-id'] || req.body.challengerId || 'local-user');
+  const challengerId = resolveUserId(authFromRequest(req)?.username || req.headers['x-user-id'] || req.body.challengerId || 'local-user');
   if (!opponentId || seed == null) return res.status(400).json({ error: 'opponentId and seed required' });
   const opponentKey = resolveUserId(opponentId);
   const opponent = db.getUserByUsername(opponentKey);
@@ -646,7 +646,7 @@ app.post('/api/v1/duel/challenge', (req, res) => {
 
 // GET /api/v1/duel/incoming
 app.get('/api/v1/duel/incoming', (req, res) => {
-  const userId = resolveUserId(req.headers['x-user-id'] || req.query.userId);
+  const userId = resolveUserId(authFromRequest(req)?.username || req.headers['x-user-id'] || req.query.userId);
   if (!userId) return res.status(400).json({ error: 'userId required' });
   const list = db.getIncomingChallenges(userId);
   res.json({
@@ -670,7 +670,7 @@ app.get('/api/v1/duel/incoming', (req, res) => {
 
 // GET /api/v1/duel/incoming-sync — для синхронизации (включает pending/opponent_completed/completed)
 app.get('/api/v1/duel/incoming-sync', (req, res) => {
-  const userId = resolveUserId(req.headers['x-user-id'] || req.query.userId);
+  const userId = resolveUserId(authFromRequest(req)?.username || req.headers['x-user-id'] || req.query.userId);
   if (!userId) return res.status(400).json({ error: 'userId required' });
   const list = db.getIncomingChallengesForSync(userId);
   res.json({
@@ -696,15 +696,33 @@ app.get('/api/v1/duel/incoming-sync', (req, res) => {
   });
 });
 
+app.get('/api/v1/duel/history', (req, res) => {
+  const session = authFromRequest(req);
+  if (!session?.username) return res.status(401).json({ error: 'Authentication required' });
+  const results = db.getCompletedDuels(session.username).filter(c => c.playedAt != null).map(c => ({
+    id: c.id,
+    opponentId: c.sent ? c.opponent_id : c.challenger_id,
+    myScore: c.sent ? c.challenger_score : c.opponent_score,
+    opponentScore: c.sent ? c.opponent_score : c.challenger_score,
+    myTimeMs: c.sent ? c.challenger_time_ms : c.opponent_time_ms,
+    rivalTimeMs: c.sent ? c.opponent_time_ms : c.challenger_time_ms,
+    iWon: duelWinnerFromRow(c) === (c.sent ? 'challenger' : 'opponent'),
+    playedAt: c.playedAt,
+  }));
+  res.set('Cache-Control', 'private, no-store');
+  res.json({ username: session.username, results });
+});
+
 // GET /api/v1/duel/outgoing — мои вызовы как challenger (актуальные счёт и статус)
 app.get('/api/v1/duel/outgoing', (req, res) => {
-  const userId = resolveUserId(req.headers['x-user-id'] || req.query.userId);
+  const userId = resolveUserId(authFromRequest(req)?.username || req.headers['x-user-id'] || req.query.userId);
   if (!userId) return res.status(400).json({ error: 'userId required' });
   const list = db.getOutgoingChallenges(userId);
   res.json({
     challenges: list.map((c) => ({
       id: c.id,
       challengerName: c.challengerName,
+      opponentId: c.opponentId,
       opponentName: c.opponentName,
       seed: c.seed,
       createdAt: c.createdAt,
@@ -727,7 +745,7 @@ app.get('/api/v1/duel/outgoing', (req, res) => {
 // POST /api/v1/duel/accept
 app.post('/api/v1/duel/accept', (req, res) => {
   const { challengeId } = req.body;
-  const userId = resolveUserId(req.headers['x-user-id'] || req.body?.userId || '');
+  const userId = resolveUserId(authFromRequest(req)?.username || req.headers['x-user-id'] || req.body?.userId || '');
   console.log('[duel/accept] request', { challengeId, userId: userId || '(empty)' });
   const c = db.getChallenge(challengeId);
   if (!c) return res.status(404).json({ error: 'Challenge not found' });
@@ -789,7 +807,7 @@ app.post('/api/v1/duel/accept', (req, res) => {
 
 // POST /api/v1/duel/decline
 app.post('/api/v1/duel/decline', (req, res) => {
-  const userId = resolveUserId(req.headers['x-user-id'] || '');
+  const userId = resolveUserId(authFromRequest(req)?.username || req.headers['x-user-id'] || '');
   const { challengeId } = req.body || {};
   if (!userId || !challengeId) return res.status(400).json({ error: 'userId and challengeId required' });
 
@@ -877,7 +895,7 @@ app.post('/api/v1/duel/submit', (req, res) => {
   const { challengeId, score, side, elapsedMs } = req.body;
   const before = db.getChallenge(challengeId);
   if (!before) return res.status(404).json({ error: 'Challenge not found' });
-  const submitter = resolveUserId(req.headers['x-user-id'] || req.body.userId);
+  const submitter = resolveUserId(authFromRequest(req)?.username || req.headers['x-user-id'] || req.body.userId);
   const expected = side === 'challenger' ? before.challenger_id : side === 'opponent' ? before.opponent_id : null;
   // Compatibility for released builds through 85, which omit identity on submit.
   // When supplied, identity must still match the submitted side.

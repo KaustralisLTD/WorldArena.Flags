@@ -682,6 +682,7 @@ struct FriendProfileView: View {
             }
         }
         .padding(.top, 24)
+        .task { await gameState.syncCompletedDuelHistory() }
         .task(id: friend.username) {
             if let fresh = try? await DuelAPIService.shared.fetchUserByUsername(friend.username) {
                 refreshedFriend = fresh.toFriend()
