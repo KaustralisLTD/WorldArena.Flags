@@ -5,7 +5,7 @@ source=pathlib.Path(sys.argv[1]);root=pathlib.Path('/var/www/flags-world/out').r
 config=subprocess.run(['nginx','-T'],capture_output=True,text=True,check=True).stdout
 assert root.is_relative_to(pathlib.Path('/var/www/flags-world')) and (root/'index.html').is_file()
 assert 'server_name flags.worldarena.games;' in config and '/var/www/flags-world/out;' in config
-social='<script src="/worldarena-social-links.v2.js?v=20261107" defer data-worldarena-social="2"></script>'
+social='<script src="/worldarena-social-links.v2.js?v=20261228" defer data-worldarena-social="2"></script>'
 nav='<script src="/worldarena-interior-navigation.v2.js?v=20261107-v2" defer></script>'
 changes={}
 for p in source.rglob('*'):

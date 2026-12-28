@@ -108,7 +108,6 @@ export interface GameState {
   resetGame: () => void;
   
   // Statistics actions
-  updateStatistics: (session: GameSession) => void;
   addMistake: (country: Country) => void;
   getMistakeCountries: () => Country[];
   
@@ -147,6 +146,64 @@ const defaultStatistics: UserStatistics = {
   difficultyStats: {},
   mistakeCountries: {},
 };
+
+function recordResult(stats: UserStatistics, session: GameSession) {
+  const total = session.answers.length;
+  const correct = session.answers.filter(answer => answer.isCorrect).length;
+  const score = Math.round(correct / total * 100);
+  stats.totalGames += 1;
+  stats.totalQuestions += total;
+  stats.correctAnswers += correct;
+  stats.totalTime += session.totalTime;
+  stats.averageScore = Math.round(stats.correctAnswers / stats.totalQuestions * 100);
+  // Session times are milliseconds, while the statistics page formats seconds.
+  stats.averageTime = Math.round(stats.totalTime / stats.totalQuestions / 1000);
+  stats.bestScore = Math.max(stats.bestScore, score);
+  stats.streakCurrent = score >= 80 ? stats.streakCurrent + 1 : 0;
+  stats.streakBest = Math.max(stats.streakBest, stats.streakCurrent);
+
+  for (const [group, key] of [
+    [stats.regionStats, session.settings.region],
+    [stats.difficultyStats, session.settings.difficulty],
+  ] as const) {
+    const row = group[key] ??= { games: 0, correct: 0, total: 0, accuracy: 0 };
+    row.games += 1;
+    row.correct += correct;
+    row.total += total;
+    row.accuracy = Math.round(row.correct / row.total * 100);
+  }
+}
+
+// Commit the result and counters in the same Immer update. The results modal opens later.
+function finishSession(state: GameState) {
+  const session = state.currentSession;
+  if (!session || session.isCompleted || !session.questions.length ||
+      session.answers.length !== session.questions.length ||
+      state.gameHistory.some(game => game.id === session.id)) return;
+
+  session.isCompleted = true;
+  session.endTime = Date.now();
+  session.totalTime = session.endTime - session.startTime;
+  recordResult(state.statistics, session);
+  state.gameHistory.unshift(session);
+  if (state.gameHistory.length > 50) state.gameHistory.length = 50;
+}
+
+// Earlier versions could persist the finished session while overwriting the counters.
+function restoreStatistics(state: GameState) {
+  if (state.statistics.totalGames !== 0 || !state.gameHistory.length) return;
+  const stats: UserStatistics = {
+    ...defaultStatistics, regionStats: {}, difficultyStats: {},
+    mistakeCountries: state.statistics.mistakeCountries,
+  };
+  const seen = new Set<string>();
+  for (const game of [...state.gameHistory].reverse()) {
+    if (!game.isCompleted || !game.answers?.length || !game.settings || seen.has(game.id)) continue;
+    seen.add(game.id);
+    recordResult(stats, game);
+  }
+  state.statistics = stats;
+}
 
 export const useGameStore = create<GameState>()(
   persist(
@@ -247,15 +304,17 @@ export const useGameStore = create<GameState>()(
       }),
 
       answerQuestion: (answer) => set((state) => {
-        if (!state.currentSession) return;
+        const session = state.currentSession;
+        if (!session || session.isCompleted || session.answers.length !== session.currentQuestionIndex ||
+            session.questions[session.currentQuestionIndex]?.id !== answer.questionId) return;
 
-        state.currentSession.answers.push(answer);
+        session.answers.push(answer);
         
         if (answer.isCorrect) {
-          state.currentSession.score += 1;
+          session.score += 1;
         } else {
           // Add to mistakes
-          const question = state.currentSession.questions.find(q => q.id === answer.questionId);
+          const question = session.questions.find(q => q.id === answer.questionId);
           if (question) {
             const country = question.country;
             if (!state.statistics.mistakeCountries[country.code]) {
@@ -269,47 +328,17 @@ export const useGameStore = create<GameState>()(
             state.statistics.mistakeCountries[country.code].lastMistake = Date.now();
           }
         }
+        if (session.answers.length === session.questions.length) finishSession(state);
       }),
 
       nextQuestion: () => set((state) => {
-        if (!state.currentSession) return;
-        
-        if (state.currentSession.currentQuestionIndex < state.currentSession.questions.length - 1) {
-          state.currentSession.currentQuestionIndex += 1;
-        } else {
-          // Game completed - only mark as completed, don't update statistics here
-          state.currentSession.isCompleted = true;
-          state.currentSession.endTime = Date.now();
-          state.currentSession.totalTime = state.currentSession.endTime - state.currentSession.startTime;
+        const session = state.currentSession;
+        if (session && !session.isCompleted && session.currentQuestionIndex + 1 < session.questions.length) {
+          session.currentQuestionIndex += 1;
         }
       }),
 
-      endGame: () => set((state) => {
-        if (!state.currentSession) return;
-        
-        // Mark as completed if not already
-        if (!state.currentSession.isCompleted) {
-          state.currentSession.isCompleted = true;
-          state.currentSession.endTime = Date.now();
-          state.currentSession.totalTime = state.currentSession.endTime - state.currentSession.startTime;
-        }
-        
-        // Check if this session is already in history to prevent duplicates
-        const sessionExists = state.gameHistory.some(game => game.id === state.currentSession?.id);
-        
-        if (!sessionExists) {
-          // Update statistics only if not already processed
-          get().updateStatistics(state.currentSession);
-          
-          // Add to history
-          state.gameHistory.unshift(state.currentSession);
-          
-          // Keep only last 50 games
-          if (state.gameHistory.length > 50) {
-            state.gameHistory = state.gameHistory.slice(0, 50);
-          }
-        }
-      }),
+      endGame: () => set(finishSession),
 
       resetGame: () => set((state) => {
         state.currentSession = null;
@@ -317,80 +346,6 @@ export const useGameStore = create<GameState>()(
       }),
 
       // Statistics actions
-      updateStatistics: (session) => set((state) => {
-        const stats = state.statistics;
-        const correctCount = session.answers.filter(a => a.isCorrect).length;
-        const totalCount = session.answers.length;
-        const score = Math.round((correctCount / totalCount) * 100);
-
-        stats.totalGames += 1;
-        stats.totalQuestions += totalCount;
-        stats.correctAnswers += correctCount;
-        stats.totalTime += session.totalTime;
-        
-        stats.averageScore = Math.round(stats.correctAnswers / stats.totalQuestions * 100);
-        stats.averageTime = Math.round(stats.totalTime / stats.totalQuestions);
-        stats.bestScore = Math.max(stats.bestScore, score);
-
-        // Update streak
-        if (score >= 80) {
-          stats.streakCurrent += 1;
-          stats.streakBest = Math.max(stats.streakBest, stats.streakCurrent);
-        } else {
-          stats.streakCurrent = 0;
-        }
-
-        // Update region stats
-        const region = session.settings.region;
-        if (!stats.regionStats[region]) {
-          stats.regionStats[region] = { games: 0, correct: 0, total: 0, accuracy: 0 };
-        }
-        stats.regionStats[region].games += 1;
-        stats.regionStats[region].correct += correctCount;
-        stats.regionStats[region].total += totalCount;
-        stats.regionStats[region].accuracy = Math.round(
-          stats.regionStats[region].correct / stats.regionStats[region].total * 100
-        );
-
-        // Update difficulty stats
-        const difficulty = session.settings.difficulty;
-        if (!stats.difficultyStats[difficulty]) {
-          stats.difficultyStats[difficulty] = { games: 0, correct: 0, total: 0, accuracy: 0 };
-        }
-        stats.difficultyStats[difficulty].games += 1;
-        stats.difficultyStats[difficulty].correct += correctCount;
-        stats.difficultyStats[difficulty].total += totalCount;
-        stats.difficultyStats[difficulty].accuracy = Math.round(
-          stats.difficultyStats[difficulty].correct / stats.difficultyStats[difficulty].total * 100
-        );
-        
-        console.log('Statistics updated:', {
-          totalGames: stats.totalGames,
-          totalQuestions: stats.totalQuestions,
-          correctAnswers: stats.correctAnswers,
-          averageScore: stats.averageScore,
-          bestScore: stats.bestScore
-        });
-
-        // Принудительно сохраняем в localStorage после обновления статистики
-        setTimeout(() => {
-          try {
-            const currentState = get();
-            const stateToSave = {
-              gameHistory: currentState.gameHistory,
-              statistics: currentState.statistics,
-              settings: currentState.settings,
-              language: currentState.language,
-              theme: currentState.theme,
-            };
-            localStorage.setItem('flags-world-game-store', JSON.stringify({ state: stateToSave, version: 0 }));
-            console.log('✅ Statistics forcefully saved to localStorage');
-          } catch (error) {
-            console.error('❌ Failed to save statistics:', error);
-          }
-        }, 100);
-      }),
-
       addMistake: (country) => set((state) => {
         if (!state.statistics.mistakeCountries[country.code]) {
           state.statistics.mistakeCountries[country.code] = {
@@ -451,9 +406,14 @@ export const useGameStore = create<GameState>()(
         settings: state.settings,
         language: state.language,
         theme: state.theme,
-        currentSession: state.currentSession,
+        currentSession: state.currentSession?.isCompleted ? null : state.currentSession,
       }),
       version: 0,
+      merge: (saved, current) => {
+        const state = { ...current, ...(saved as Partial<GameState>) };
+        restoreStatistics(state);
+        return state;
+      },
       onRehydrateStorage: () => (state) => {
         console.log('🔄 Rehydrating store from localStorage');
         if (state) {

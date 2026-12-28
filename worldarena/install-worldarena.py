@@ -10,13 +10,16 @@ if site.exists():
  if 'flags.worldarena.games' in content or 'capital.worldarena.games' in content or str(root) not in content:
   raise SystemExit('Unexpected portal configuration; no changes made.')
 backup=pathlib.Path('/var/backups')/('worldarena-hub-'+str(int(time.time())));backup.mkdir(parents=True)
-if root.exists():shutil.copytree(root,backup/'website')
+if root.exists():shutil.copytree(root,backup/'website',symlinks=True)
 if site.exists():shutil.copy2(site,backup/'nginx.conf')
 root.mkdir(parents=True,exist_ok=True)
 with tarfile.open(archive) as bundle:
  for member in bundle.getmembers():
   target=(root/member.name).resolve()
-  if not target.is_relative_to(root.resolve()) or member.issym() or member.islnk():raise SystemExit('Unsafe archive entry.')
+  # The App Store URL is the only permitted link in the portal archive.
+  privacy_alias=(member.name in ('privacy.html','./privacy.html') and member.issym()
+                 and member.linkname=='privacy-policy.html')
+  if not target.is_relative_to(root.resolve()) or (member.issym() and not privacy_alias) or member.islnk():raise SystemExit('Unsafe archive entry.')
  bundle.extractall(root,filter='data')
 # Public static files must be readable by nginx, regardless of Mac source modes.
 for entry in [root, *root.rglob('*')]:
@@ -39,7 +42,7 @@ if test.returncode:
  if created:
   enabled.unlink(missing_ok=True);site.unlink(missing_ok=True)
  else:shutil.copy2(backup/'nginx.conf',site)
- if (backup/'website').exists():shutil.rmtree(root);shutil.copytree(backup/'website',root)
+ if (backup/'website').exists():shutil.rmtree(root);shutil.copytree(backup/'website',root,symlinks=True)
  raise SystemExit('nginx check failed; portal configuration rolled back.')
 subprocess.run(['systemctl','reload','nginx'],check=True)
 print('World Arena portal installed separately. Backup:',backup)
