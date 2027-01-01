@@ -41,7 +41,9 @@ class CountryService {
             if let data = UserDefaults.standard.data(forKey: "mistakeCountries"),
                let mistakes = try? JSONDecoder().decode([Country].self, from: data) {
                 print("Loaded \(mistakes.count) mistakes from storage")
-                return mistakes
+                // Saved mistakes can predate a change to the country catalog.
+                let current = Dictionary(localCatalog.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
+                return mistakes.map { current[$0.id] ?? $0 }
             }
             print("No mistakes found in storage")
             return []

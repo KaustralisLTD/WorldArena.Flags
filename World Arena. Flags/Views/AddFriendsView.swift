@@ -62,7 +62,7 @@ struct AddFriendsView: View {
                                         friendAvatarView(friend, size: 52)
                                         VStack(alignment: .leading, spacing: 5) {
                                             Text(friend.displayNameOrUsername).font(.headline).foregroundStyle(.primary)
-                                            Text("@\(friend.username)").font(.caption).foregroundStyle(.secondary)
+                                            Text("@\(friend.displayNameOrUsername)").font(.caption).foregroundStyle(.secondary)
                                             Text("🔥 \(friend.streak) · \(friend.xp) XP · \(lm.localizedString("friends.duels.with_you")): \(duelCount(with: friend))")
                                                 .font(.subheadline).foregroundStyle(.secondary)
                                         }

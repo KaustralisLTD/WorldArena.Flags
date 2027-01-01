@@ -177,6 +177,7 @@ app.use('/api/v1', require('./session-boundary').sessionBoundary(authFromRequest
 require('./streak-freezes').installStreakFreezes(app, db, authFromRequest);
 
 // ——— Auth ———
+require('./guest-session').install(app, db, sessionMetaFromRequest);
 // POST /api/v1/auth/register
 app.post('/api/v1/auth/register', (req, res) => {
   try {
@@ -198,7 +199,8 @@ app.post('/api/v1/auth/register', (req, res) => {
       user: {
         username: result.username,
         email: result.email,
-        friendCode: result.friendCode
+        friendCode: result.friendCode,
+        displayName: db.getUserByUsername(result.username)?.display_name || result.username
       },
       awardedRegistrationBonus: result.rewardGranted === true
     });
@@ -223,7 +225,8 @@ app.post('/api/v1/auth/login', (req, res) => {
       user: {
         username: result.username,
         email: result.email,
-        friendCode: result.friendCode
+        friendCode: result.friendCode,
+        displayName: db.getUserByUsername(result.username)?.display_name || result.username
       }
     });
   } catch (e) {
@@ -241,22 +244,25 @@ app.post('/api/v1/auth/social-login', async (req, res) => {
     } catch {
       return res.status(401).json({error:'A valid Apple or Google identity token is required'});
     }
-    const result = db.socialLogin({
-      ...identity,
-      displayName: req.body?.displayName,
-      sessionMeta: sessionMetaFromRequest(req),
-    });
+    const current = authFromRequest(req);
+    const user = require('./social-profile').resolve(db.db, {
+      provider: identity.provider, subject: identity.providerUserId, name: identity.name,
+      email: identity.email?.trim().toLowerCase() || null
+    }, { intent: 'create', currentUsername: current?.is_registered ? null : current?.username, displayName: req.body?.displayName });
+    const result = { ...user, friendCode: user.friend_code, token: db.createSession(user.username, sessionMetaFromRequest(req)) };
     return res.json({
       ok: true,
       token: result.token,
       user: {
         username: result.username,
         email: result.email,
-        friendCode: result.friendCode
+        friendCode: result.friendCode,
+        displayName: db.getUserByUsername(result.username)?.display_name || result.username
       },
       awardedRegistrationBonus: result.rewardGranted === true
     });
   } catch (e) {
+    if (e.message === 'account_link_required') return res.status(409).json({error: e.message});
     console.error('auth/social-login', e);
     return res.status(500).json({ error: 'Social login failed' });
   }
@@ -370,18 +376,19 @@ app.post('/api/v1/auth/reset-password/confirm', (req, res) => {
 // POST /api/v1/users/register
 app.post('/api/v1/users/register', (req, res) => {
   const { userId, username, deviceToken } = req.body;
-  const id = (userId || username || '').trim();
+  const owner = authFromRequest(req)?.username;
+  const id = owner || (userId || username || '').trim();
   if (!id) return res.status(400).json({ error: 'userId or username required' });
   try {
     const result = db.registerUser({
       userId: id,
-      username: username || id,
+      username: owner || username || id,
       deviceToken: deviceToken || null,
       stats: req.body.stats || {},
     });
     db.setDuelNotificationPreferences(result.username, req.body.duelResultsNotifications, req.body.duelInvitesNotifications);
     const worldRank = db.getWorldRank(result.username);
-    res.json({ ok: true, username: result.username, friendCode: result.friendCode, worldRank });
+    res.json({ ok: true, username: result.username, friendCode: result.friendCode, displayName: db.getUserByUsername(result.username)?.display_name || result.username, worldRank });
   } catch (e) {
     console.error('register', e);
     res.status(500).json({ error: 'Registration failed' });
@@ -390,6 +397,7 @@ app.post('/api/v1/users/register', (req, res) => {
 
 // GET /api/v1/users/by-code/:code — по коду друга вернуть пользователя (для добавления в друзья)
 app.get('/api/v1/users/by-code/:code', (req, res) => {
+  res.set('Cache-Control', 'private, no-store');
   const user = db.getUserByFriendCode(req.params.code);
   if (!user) return res.status(404).json({ error: 'User not found' });
   const achievements = parseJSONSafe(user.achievements_json, []);
@@ -412,9 +420,10 @@ app.get('/api/v1/users/by-code/:code', (req, res) => {
 
 // GET /api/v1/users/by-username/:username — логин без учёта регистра (для добавления в друзья и профиля)
 app.get('/api/v1/users/by-username/:username', (req, res) => {
+  res.set('Cache-Control', 'private, no-store');
   const raw = (req.params.username || '').trim();
   if (!raw) return res.status(400).json({ error: 'username required' });
-  const canonical = db.getCanonicalUsername(raw);
+  const canonical = db.findProfile(raw);
   if (!canonical) return res.status(404).json({ error: 'User not found' });
   const row = db.getUserByUsername(canonical);
   if (!row) return res.status(404).json({ error: 'User not found' });
@@ -447,7 +456,7 @@ function isPlayedToday(updatedAt) {
 
 // GET /api/v1/users/me/friends — список друзей текущего пользователя (displayName, playedToday, birthday)
 app.get('/api/v1/users/me/friends', (req, res) => {
-  const userId = resolveUserId(req.headers['x-user-id'] || req.query.userId);
+  const userId = resolveUserId(authFromRequest(req)?.username || req.headers['x-user-id'] || req.query.userId);
   if (!userId) return res.status(400).json({ error: 'userId required' });
   const friends = db.getFriends(userId);
   res.json({
@@ -476,7 +485,7 @@ app.get('/api/v1/users/me/friends', (req, res) => {
 
 // PATCH /api/v1/users/me — обновить отображаемое имя (у друзей будет видно новое имя)
 app.patch('/api/v1/users/me', (req, res) => {
-  const userId = resolveUserId(req.headers['x-user-id'] || req.body.userId);
+  const userId = resolveUserId(authFromRequest(req)?.username || req.headers['x-user-id'] || req.body.userId);
   const { displayName, avatar, customAvatarBase64 } = req.body || {};
   if (!userId) return res.status(400).json({ error: 'userId required' });
   const hasDisplayName = typeof displayName === 'string' && displayName.trim().length > 0;
@@ -485,7 +494,9 @@ app.patch('/api/v1/users/me', (req, res) => {
     return res.status(400).json({ error: 'nothing to update' });
   }
   if (hasDisplayName) {
-    db.setDisplayName(userId, displayName.trim());
+    const session = authFromRequest(req);
+    if (!session) return res.status(401).json({error: 'authentication_required'});
+    if (!db.setDisplayName(session.username, displayName.trim())) return res.status(409).json({error: 'name_unavailable'});
   }
   if (hasAvatar) {
     const safeAvatar = typeof avatar === 'string' ? avatar : null;
@@ -497,7 +508,8 @@ app.patch('/api/v1/users/me', (req, res) => {
 
 // POST /api/v1/friends/add — добавить друга по коду
 app.post('/api/v1/friends/add', (req, res) => {
-  const myUsername = resolveUserId(req.headers['x-user-id'] || req.body.userId);
+  const myUsername = authFromRequest(req)?.username;
+  if (!myUsername) return res.status(401).json({error: 'authentication_required'});
   const { friendCode } = req.body;
   if (!myUsername || !friendCode) return res.status(400).json({ error: 'userId and friendCode required' });
   let friend;

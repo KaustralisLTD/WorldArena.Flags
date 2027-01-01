@@ -1789,7 +1789,7 @@
 "shop.equip" = "Equip";
 "shop.save_error" = "Saved on this device. Could not update your online avatar.";
 
-"home.lives.welcome" = "Welcome bonus: +3 hearts every 10 minutes during your first 7 days. Up to 5 hearts; no subscription needed.";
+"home.lives.welcome" = "Your first 7 days start with 9 hearts. Every hour, hearts refill up to 9.";
 
 // Explicit friend request consent
 "friends.requests.title" = "Friend requests";
@@ -2061,3 +2061,5 @@
 // Retrospective full streak repair
 "streak.freeze.restore_all" = "Restore the whole streak";
 "streak.freeze.restore_all_help" = "Cover all missed days from your first recorded game through yesterday for 3 freezes. Or select a missed day and use 1 freeze. Frozen days do not add games or XP.";
+"profile.nameTaken" = "This username is already in use. Choose another name.";
+"profile.nameInvalid" = "Enter a valid username of 1–25 characters.";

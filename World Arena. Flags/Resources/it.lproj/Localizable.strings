@@ -1760,7 +1760,7 @@
 "shop.equip" = "Indossa";
 "shop.save_error" = "Salvato sul dispositivo. Impossibile aggiornare l’avatar online.";
 
-"home.lives.welcome" = "Bonus di benvenuto: +3 vite ogni 10 minuti nei primi 7 giorni. Fino a 5 vite, senza abbonamento.";
+"home.lives.welcome" = "Inizi con 9 vite. Per i primi 7 giorni le vite si ricaricano fino a 9 ogni ora.";
 
 "Profile Share CTA" = "Scansiona il QR. Giochiamo!";
 
@@ -2000,3 +2000,5 @@
 // Retrospective full streak repair
 "streak.freeze.restore_all" = "Ripristina tutta la serie";
 "streak.freeze.restore_all_help" = "Copri tutti i giorni persi dalla prima partita registrata fino a ieri con 3 congelamenti. Oppure scegli un giorno perso e usa 1 congelamento. I giorni congelati non aggiungono partite né XP.";
+"profile.nameTaken" = "Questo nome utente è già in uso. Scegline un altro.";
+"profile.nameInvalid" = "Inserisci un nome utente valido di 1–25 caratteri.";

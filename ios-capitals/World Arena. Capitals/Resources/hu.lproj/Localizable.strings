@@ -1776,7 +1776,7 @@
 "shop.equip" = "Felvétel";
 "shop.save_error" = "Mentve az eszközön. Az online avatar frissítése sikertelen.";
 
-"home.lives.welcome" = "Üdvözlő bónusz: +3 élet 10 percenként az első 7 napban. Legfeljebb 5 élet, előfizetés nélkül.";
+"home.lives.welcome" = "9 élettel indulsz. Az első 7 napban óránként 9-re töltődnek vissza az életeid.";
 
 "20 Capitals" = "20 capitals";
 "50 Capitals" = "50 capitals";
@@ -1804,3 +1804,5 @@
 "appIcon.explanation" = "Válaszd ki a főképernyő ikonján látható nagy felirat nyelvét. Az alkalmazás nyelve és az App Store ikonja nem változik. Az iOS megerősítést kérhet.";
 "appIcon.selected" = "Kiválasztva";
 "appIcon.error" = "Nem sikerült módosítani az ikont. Próbáld újra.";
+"profile.nameTaken" = "Ez a felhasználónév már foglalt. Válassz másikat.";
+"profile.nameInvalid" = "Adj meg egy érvényes, 1–25 karakteres felhasználónevet.";

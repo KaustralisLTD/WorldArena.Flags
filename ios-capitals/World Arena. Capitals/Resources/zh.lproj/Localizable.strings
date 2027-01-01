@@ -1666,7 +1666,7 @@
 "shop.equip" = "装备";
 "shop.save_error" = "已保存在此设备上。无法更新在线头像。";
 
-"home.lives.welcome" = "欢迎奖励：前7天每10分钟恢复3颗爱心，最多5颗，无需订阅。";
+"home.lives.welcome" = "初始有9颗爱心。前7天每小时恢复至9颗。";
 
 "20 Capitals" = "20 capitals";
 "50 Capitals" = "50 capitals";
@@ -1694,3 +1694,5 @@
 "appIcon.explanation" = "选择主屏幕图标大字的语言。这不会更改应用语言或 App Store 图标。iOS 可能会显示确认提示。";
 "appIcon.selected" = "已选择";
 "appIcon.error" = "无法更改图标，请重试。";
+"profile.nameTaken" = "此用户名已被使用，请选择其他名称。";
+"profile.nameInvalid" = "请输入1至25个字符的有效用户名。";

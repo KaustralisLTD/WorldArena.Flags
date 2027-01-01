@@ -1122,7 +1122,7 @@ struct DuelNotificationResultView: View {
                         .padding(30).background(Color.indigo.opacity(0.09), in: Circle())
                     Text(lm.localizedString(entry.iWon ? "Victory" : "Defeat"))
                         .font(.largeTitle.bold())
-                    Text("@\(UserProfile.shared.username) vs @\(entry.opponentName)")
+                    Text("@\(UserProfile.shared.publicName) vs @\(entry.opponentName)")
                         .font(.headline).multilineTextAlignment(.center)
                     HStack {
                         score(lm.localizedString("You"), entry.myScore)

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>World Arena Flags · Support</title>
+  <link rel="icon" href="/assets/favicon.svg">
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; color: #f7fbff; background: radial-gradient(ellipse at 70% 0, #103f61, transparent 70%), #061a2b; font: 1.1rem/1.6 system-ui, sans-serif }
+    main { max-width: 39rem; min-height: 100svh; margin: auto; padding: 9vh 1.4rem; display: flex; flex-direction: column; justify-content: center; align-items: flex-start }
+    header { display: flex; align-items: center; gap: .75rem; font-weight: 750 }
+    h1 { font-size: clamp(2.1rem, 8vw, 3.8rem); line-height: 1.12; letter-spacing: -.025em; margin: 2rem 0 .4rem; overflow-wrap: anywhere }
+    p { color: #cddfea; margin: 1rem 0 2rem }
+    a { color: inherit; text-underline-offset: .25em }
+    .email { display: block; max-width: 100%; padding: .9rem 1rem; border-radius: 1rem; background: #65efce; color: #07213a; font-weight: 700; font-size: clamp(.92rem, 4vw, 1.15rem); overflow-wrap: anywhere; text-decoration: none }
+    a:focus-visible { outline: 3px solid #ffc03c; outline-offset: 5px }
+    footer { border-top: 1px solid #ffffff36; width: 100%; margin-top: 3rem; padding-top: 1rem; font-size: .95rem }
+  </style>
+</head>
+<body>
+  <main>
+    <header dir="ltr"><img src="/assets/favicon.svg" width="36" height="36" alt=""> World Arena Flags</header>
+    <h1>Player support</h1>
+    <p>Need help with your account, a purchase or a game? Email us with your app version and a description of the issue. Never send passwords or verification codes.</p>
+    <a class="email" dir="ltr" href="mailto:support@worldarena.games?subject=World%20Arena%20Flags">support@worldarena.games</a>
+    <footer><a href="/">World Arena</a> &nbsp; · &nbsp; <a href="/privacy-policy.html" id="privacy">Privacy policy</a></footer>
+  </main>
+  <script>
+    const translations = {
+      ru: ['Поддержка игроков','Нужна помощь с аккаунтом, покупкой или игрой? Напишите нам, укажите версию приложения и опишите проблему. Не отправляйте пароли и коды подтверждения.','Конфиденциальность'],
+      uk: ['Підтримка гравців','Потрібна допомога з обліковим записом, покупкою чи грою? Напишіть нам, вкажіть версію застосунку й опишіть проблему. Не надсилайте паролі та коди підтвердження.','Конфіденційність'],
+      es: ['Ayuda para jugadores','¿Necesitas ayuda con tu cuenta, una compra o el juego? Escríbenos con la versión de la app y una descripción del problema. No envíes contraseñas ni códigos de verificación.','Privacidad'],
+      ca: ['Ajuda per als jugadors','Necessites ajuda amb el compte, una compra o el joc? Escriu-nos amb la versió de l’app i una descripció del problema. No enviïs contrasenyes ni codis de verificació.','Privadesa'],
+      zh: ['玩家支持','账号、购买或游戏遇到问题？请发送邮件，注明应用版本并描述问题。请勿发送密码或验证码。','隐私政策'],
+      'zh-Hant': ['玩家支援','帳號、購買或遊戲遇到問題嗎？請來信註明應用程式版本並描述問題。請勿傳送密碼或驗證碼。','隱私權政策'],
+      fr: ['Assistance aux joueurs','Pour toute question sur votre compte, un achat ou le jeu, écrivez-nous en précisant la version de l’application et le problème rencontré. Ne communiquez jamais vos mots de passe ni vos codes de vérification.','Confidentialité'],
+      de: ['Spielersupport','Fragen zu deinem Konto, einem Kauf oder dem Spiel? Schreib uns, welche App-Version du verwendest und was passiert ist. Sende keine Passwörter oder Bestätigungscodes.','Datenschutz'],
+      it: ['Assistenza giocatori','Hai bisogno di aiuto per un acquisto, il tuo account o il gioco? Scrivici indicando la versione dell’app e il problema. Non inviare password o codici di verifica.','Privacy'],
+      pt: ['Suporte ao jogador','Precisa de ajuda com a conta, uma compra ou o jogo? Envie um e-mail com a versão do app e uma descrição do problema. Não envie senhas nem códigos de verificação.','Privacidade'],
+      nl: ['Hulp voor spelers','Hulp nodig met je account, een aankoop of het spel? Mail ons je appversie en beschrijf het probleem. Stuur geen wachtwoorden of verificatiecodes.','Privacy'],
+      pl: ['Pomoc dla graczy','Potrzebujesz pomocy z kontem, zakupem lub grą? Napisz do nas, podaj wersję aplikacji i opisz problem. Nie wysyłaj haseł ani kodów weryfikacyjnych.','Prywatność'],
+      cs: ['Podpora hráčů','Potřebujete pomoc s účtem, nákupem nebo hrou? Napište nám verzi aplikace a popište problém. Neposílejte hesla ani ověřovací kódy.','Soukromí'],
+      sv: ['Spelarsupport','Behöver du hjälp med ditt konto, ett köp eller spelet? Mejla oss appversionen och beskriv problemet. Skicka aldrig lösenord eller verifieringskoder.','Integritet'],
+      hu: ['Játékostámogatás','Segítségre van szükséged a fiókoddal, egy vásárlással vagy a játékkal kapcsolatban? Írd meg az alkalmazás verzióját és a probléma leírását. Ne küldj jelszót vagy ellenőrzőkódot.','Adatvédelem'],
+      ro: ['Asistență pentru jucători','Ai nevoie de ajutor cu contul, o achiziție sau jocul? Scrie-ne versiunea aplicației și descrie problema. Nu trimite parole sau coduri de verificare.','Confidențialitate'],
+      el: ['Υποστήριξη παικτών','Χρειάζεσαι βοήθεια με τον λογαριασμό, μια αγορά ή το παιχνίδι; Στείλε μας την έκδοση της εφαρμογής και περιέγραψε το πρόβλημα. Μη στέλνεις κωδικούς πρόσβασης ή επαλήθευσης.','Απόρρητο'],
+      tr: ['Oyuncu desteği','Hesabın, bir satın alma işlemi veya oyunla ilgili yardım mı gerekiyor? Uygulama sürümünü ve sorunu bize e-postayla bildir. Şifre veya doğrulama kodu gönderme.','Gizlilik'],
+      ar: ['دعم اللاعبين','هل تحتاج إلى مساعدة بشأن حسابك أو عملية شراء أو اللعبة؟ راسلنا مع ذكر إصدار التطبيق ووصف المشكلة. لا ترسل كلمات المرور أو رموز التحقق.','الخصوصية'],
+      hi: ['खिलाड़ी सहायता','खाते, खरीदारी या गेम में मदद चाहिए? ऐप का वर्शन और समस्या का विवरण हमें ईमेल करें। पासवर्ड या पुष्टि कोड न भेजें।','गोपनीयता'],
+      bn: ['খেলোয়াড়দের সহায়তা','অ্যাকাউন্ট, কেনাকাটা বা গেম নিয়ে সাহায্য দরকার? অ্যাপের সংস্করণ ও সমস্যার বিবরণ ইমেল করুন। পাসওয়ার্ড বা যাচাইকরণ কোড পাঠাবেন না।','গোপনীয়তা'],
+      ta: ['வீரர்களுக்கான உதவி','கணக்கு, கொள்முதல் அல்லது விளையாட்டு தொடர்பாக உதவி வேண்டுமா? செயலியின் பதிப்பையும் சிக்கலின் விவரத்தையும் மின்னஞ்சலில் அனுப்புங்கள். கடவுச்சொற்களையோ சரிபார்ப்புக் குறியீடுகளையோ அனுப்ப வேண்டாம்.','தனியுரிமை'],
+      te: ['ఆటగాళ్లకు సహాయం','ఖాతా, కొనుగోలు లేదా ఆట విషయంలో సహాయం కావాలా? యాప్ వెర్షన్, సమస్య వివరాలను మాకు ఇమెయిల్ చేయండి. పాస్‌వర్డ్‌లు లేదా ధృవీకరణ కోడ్‌లు పంపవద్దు.','గోప్యత'],
+      ja: ['プレイヤーサポート','アカウント、購入、ゲームについてお困りですか？アプリのバージョンと問題の詳細をメールでお知らせください。パスワードや認証コードは送らないでください。','プライバシー'],
+      ko: ['플레이어 지원','계정, 구매 또는 게임에 도움이 필요하신가요? 앱 버전과 문제에 대한 설명을 이메일로 보내 주세요. 비밀번호나 인증 코드는 보내지 마세요.','개인정보 처리방침'],
+      vi: ['Hỗ trợ người chơi','Bạn cần trợ giúp về tài khoản, giao dịch hoặc trò chơi? Hãy gửi email cho chúng tôi kèm phiên bản ứng dụng và mô tả sự cố. Đừng gửi mật khẩu hoặc mã xác minh.','Quyền riêng tư'],
+      id: ['Bantuan pemain','Perlu bantuan terkait akun, pembelian, atau permainan? Kirim email berisi versi aplikasi dan penjelasan masalah. Jangan kirim kata sandi atau kode verifikasi.','Privasi'],
+      th: ['ช่วยเหลือผู้เล่น','ต้องการความช่วยเหลือเกี่ยวกับบัญชี การซื้อ หรือเกมใช่ไหม โปรดส่งอีเมลแจ้งเวอร์ชันแอปและอธิบายปัญหา อย่าส่งรหัสผ่านหรือรหัสยืนยัน','ความเป็นส่วนตัว']
+    }
+    const requested = new URLSearchParams(location.search).get('lang') || navigator.language
+    const language = /^zh-(Hant|TW|HK|MO)/i.test(requested) ? 'zh-Hant' : requested.split('-')[0].toLowerCase()
+    if (Object.hasOwn(translations, language)) {
+      const [heading, text, privacy] = translations[language]
+      document.documentElement.lang = language
+      document.documentElement.dir = language === 'ar' ? 'rtl' : 'ltr'
+      document.title = 'World Arena Flags · ' + heading
+      document.querySelector('h1').textContent = heading
+      document.querySelector('p').textContent = text
+      document.querySelector('#privacy').textContent = privacy
+    }
+  </script>
+</body>
+</html>

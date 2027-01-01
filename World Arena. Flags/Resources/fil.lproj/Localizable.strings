@@ -1777,7 +1777,7 @@
 "shop.equip" = "Isuot";
 "shop.save_error" = "Na-save sa device. Hindi ma-update ang avatar online.";
 
-"home.lives.welcome" = "Welcome bonus: +3 buhay bawat 10 minuto sa unang 7 araw. Hanggang 5 buhay; hindi kailangan ng subscription.";
+"home.lives.welcome" = "Magsisimula ka sa 9 na buhay. Sa unang 7 araw, babalik sa 9 ang buhay mo bawat oras.";
 
 "Profile Share CTA" = "I-scan ang QR. Laro tayo!";
 
@@ -2005,3 +2005,5 @@
 // Retrospective full streak repair
 "streak.freeze.restore_all" = "Ibalik ang buong sunod-sunod na tala";
 "streak.freeze.restore_all_help" = "Punan ang lahat ng napalampas na araw mula sa unang naitalang laro hanggang kahapon gamit ang 3 freeze. O pumili ng isang napalampas na araw at gumamit ng 1 freeze. Hindi nagdadagdag ng laro o XP ang mga araw na naka-freeze.";
+"profile.nameTaken" = "Ginagamit na ang username na ito. Pumili ng iba.";
+"profile.nameInvalid" = "Maglagay ng wastong username na may 1–25 character.";

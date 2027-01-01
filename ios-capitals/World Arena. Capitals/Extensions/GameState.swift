@@ -4,9 +4,15 @@ enum WelcomeLivesPolicy {
         let age = now.timeIntervalSince(joinedAt)
         return age >= 0 && age < 7 * 24 * 60 * 60
     }
+    static let capacity = 9
+    static let interval: TimeInterval = 3600
+    static func restoredBalance(_ balance: Int, since last: TimeInterval, now: TimeInterval) -> Int {
+        elapsedRefills(since: last, now: now) == 1 ? max(balance, capacity) : balance
+    }
+
     static func elapsedRefills(since last: TimeInterval, now: TimeInterval) -> Int {
         guard last > 0, now >= last else { return 0 }
-        return Int(min(2, floor((now - last) / 600)))
+        return now - last >= interval ? 1 : 0
     }
 }
 
@@ -482,7 +488,7 @@ class GameState: ObservableObject {
     @Published var requestOutOfLivesAlert: Bool = false
     /// true, пока показан попап «жизни закончились» — чтобы onAppear не вызывал resumeTimer() и таймер не продолжал идти.
     @Published var isPausedForOutOfLives: Bool = false
-    let maxLives: Int = 5
+    var maxLives: Int { hasWelcomeLivesBonus ? WelcomeLivesPolicy.capacity : 5 }
     private let firstDailyRefillInterval: TimeInterval = 300   // 5 минут
     private let secondDailyRefillInterval: TimeInterval = 900  // 15 минут
     private let nextDailyRefillInterval: TimeInterval = 3600   // 60 минут
@@ -497,14 +503,24 @@ class GameState: ObservableObject {
         Calendar.current.startOfDay(for: date).timeIntervalSince1970
     }
 
+    // Keep the first installation date across reinstalls and profile switches.
+    private lazy var welcomeStart: Date = {
+        let key = "lives.firstJoin.v1"
+        let joined = UserProfile.shared.joinDate
+        if let data = KeychainStorage.load(forKey: key),
+           let saved = try? JSONDecoder().decode(Date.self, from: data), saved <= joined { return saved }
+        if let data = try? JSONEncoder().encode(joined) { _ = KeychainStorage.save(data: data, forKey: key) }
+        return joined
+    }()
+
     var hasWelcomeLivesBonus: Bool {
-        return !isPremium && WelcomeLivesPolicy.isActive(joinedAt: UserProfile.shared.joinDate, now: Date())
+        return !isPremium && WelcomeLivesPolicy.isActive(joinedAt: min(welcomeStart, UserProfile.shared.joinDate), now: Date())
     }
 
-    var nextLivesRefillAmount: Int { hasWelcomeLivesBonus ? 3 : maxLives }
+    var nextLivesRefillAmount: Int { max(0, maxLives - lives) }
 
     private func refillIntervalForCurrentDailyStep() -> TimeInterval {
-        if hasWelcomeLivesBonus { return 600 }
+        if hasWelcomeLivesBonus { return WelcomeLivesPolicy.interval }
         let count = UserDefaults.standard.integer(forKey: dailyRefillCountStorageKey)
         switch count {
         case 0: return firstDailyRefillInterval
@@ -527,7 +543,11 @@ class GameState: ObservableObject {
 
     private func loadLivesState() {
         let defaults = UserDefaults.standard
-        if defaults.object(forKey: livesStorageKey) == nil {
+        if hasWelcomeLivesBonus && !defaults.bool(forKey: "game.lives.welcome9") {
+            defaults.set(true, forKey: "game.lives.welcome9")
+            defaults.set(max(maxLives, defaults.integer(forKey: livesStorageKey)), forKey: livesStorageKey)
+            defaults.set(Date().timeIntervalSince1970, forKey: lastRefillStorageKey)
+        } else if defaults.object(forKey: livesStorageKey) == nil {
             defaults.set(maxLives, forKey: livesStorageKey)
         }
         lives = defaults.integer(forKey: livesStorageKey)
@@ -565,7 +585,7 @@ class GameState: ObservableObject {
 
     func refillLivesIfNeeded() {
         guard !isPremium else { return }
-        // Welcome refills use a fixed ten-minute clock, including while a game is paused.
+        // Welcome refills use a fixed hourly clock, including while a game is paused.
         // The regular refill policy remains inactive during a game.
         guard !isGameInProgress || hasWelcomeLivesBonus else { return }
         let defaults = UserDefaults.standard
@@ -573,14 +593,14 @@ class GameState: ObservableObject {
         if hasWelcomeLivesBonus {
             let last = defaults.double(forKey: lastRefillStorageKey)
             let now = nowDate.timeIntervalSince1970
-            if last == 0 || lives >= maxLives {
+            if last <= 0 || last > now || lives >= maxLives {
                 defaults.set(now, forKey: lastRefillStorageKey)
                 return
             }
-            let periods = WelcomeLivesPolicy.elapsedRefills(since: last, now: now)
-            if periods > 0 {
-                lives = min(maxLives, lives + min(periods, 2) * 3)
-                defaults.set(lives == maxLives ? now : last + Double(periods) * 600, forKey: lastRefillStorageKey)
+            let restored = WelcomeLivesPolicy.restoredBalance(lives, since: last, now: now)
+            if restored != lives {
+                lives = restored
+                defaults.set(now, forKey: lastRefillStorageKey)
                 saveLivesState()
             }
             return
@@ -861,7 +881,7 @@ class GameState: ObservableObject {
     // Бесплатное пополнение жизней (например, из алерта «Бесплатно +5 жизней»)
     func refillLivesFree() {
         guard !isPremium else { return }
-        lives = maxLives
+        lives = max(lives, maxLives)
         saveLivesState()
         let now = Date().timeIntervalSince1970
         UserDefaults.standard.set(now, forKey: lastRefillStorageKey)
@@ -871,7 +891,7 @@ class GameState: ObservableObject {
     /// Добавить жизни за просмотр награждаемой рекламы (видео).
     func addLivesFromRewardedAd(amount: Int) {
         guard !isPremium else { return }
-        lives = min(maxLives, lives + amount)
+        lives = max(lives, min(maxLives, lives + amount))
         saveLivesState()
         print("❤️ +\(amount) lives from rewarded ad. Lives: \(lives)")
     }
@@ -4157,7 +4177,7 @@ class GameState: ObservableObject {
         // Это стартовый "компенсационный" набор, а не автопополнение после каждой ошибки.
         let lostPremiumNow = oldPremium && !newPremium
         guard lostPremiumNow, lives < maxLives else { return }
-        lives = maxLives
+        lives = max(lives, maxLives)
         saveLivesState()
         print("❤️ Premium ended — restoring lives to \(maxLives)")
     }

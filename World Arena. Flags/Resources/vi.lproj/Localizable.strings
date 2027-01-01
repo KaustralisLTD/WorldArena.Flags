@@ -1777,7 +1777,7 @@
 "shop.equip" = "Trang bị";
 "shop.save_error" = "Đã lưu trên thiết bị. Không thể cập nhật ảnh đại diện trực tuyến.";
 
-"home.lives.welcome" = "Quà chào mừng: +3 mạng mỗi 10 phút trong 7 ngày đầu. Tối đa 5 mạng, không cần đăng ký trả phí.";
+"home.lives.welcome" = "Bạn bắt đầu với 9 mạng. Trong 7 ngày đầu, số mạng được hồi lên 9 mỗi giờ.";
 
 "Profile Share CTA" = "Quét mã QR. Cùng chơi nhé!";
 
@@ -2005,3 +2005,5 @@
 // Retrospective full streak repair
 "streak.freeze.restore_all" = "Khôi phục toàn bộ chuỗi";
 "streak.freeze.restore_all_help" = "Bù tất cả ngày bỏ lỡ từ lần chơi đầu tiên được ghi nhận đến hôm qua với 3 lượt đóng băng. Hoặc chọn một ngày bỏ lỡ và dùng 1 lượt đóng băng. Ngày đóng băng không tăng số lượt chơi hay XP.";
+"profile.nameTaken" = "Tên người dùng này đã được sử dụng. Hãy chọn tên khác.";
+"profile.nameInvalid" = "Nhập tên người dùng hợp lệ gồm 1–25 ký tự.";

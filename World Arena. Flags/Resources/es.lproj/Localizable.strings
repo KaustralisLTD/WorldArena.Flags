@@ -1747,7 +1747,7 @@
 "shop.equip" = "Equipar";
 "shop.save_error" = "Guardado en este dispositivo. No se pudo actualizar el avatar en línea.";
 
-"home.lives.welcome" = "Bono de bienvenida: +3 vidas cada 10 minutos durante tus primeros 7 días. Hasta 5 vidas, sin suscripción.";
+"home.lives.welcome" = "Empiezas con 9 vidas. Durante los primeros 7 días se recargan hasta 9 cada hora.";
 
 "Profile Share CTA" = "Escanea el QR. ¡Vamos a jugar!";
 
@@ -2043,3 +2043,5 @@
 // Retrospective full streak repair
 "streak.freeze.restore_all" = "Recuperar toda la racha";
 "streak.freeze.restore_all_help" = "Cubre todos los días perdidos desde tu primera partida registrada hasta ayer por 3 congelaciones. O selecciona un día perdido y usa 1 congelación. Los días congelados no añaden partidas ni XP.";
+"profile.nameTaken" = "Este nombre de usuario ya está en uso. Elige otro.";
+"profile.nameInvalid" = "Introduce un nombre de usuario válido de 1 a 25 caracteres.";

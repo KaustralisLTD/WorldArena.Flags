@@ -26,6 +26,6 @@ async function verifySocialIdentity(provider, token, options = {}) {
   const issuerOK = provider === 'apple' ? claims.iss === 'https://appleid.apple.com' : ['https://accounts.google.com','accounts.google.com'].includes(claims.iss);
   if (!audience || claims.aud !== audience || !issuerOK || !Number.isFinite(claims.exp) || claims.exp <= now || !Number.isFinite(claims.iat) || claims.iat > now + 60 || typeof claims.sub !== 'string' || !claims.sub) throw new Error('Invalid identity claims');
   const emailVerified = claims.email_verified === true || claims.email_verified === 'true';
-  return {provider, providerUserId:claims.sub, email:emailVerified ? claims.email : undefined};
+  return {provider, name:claims.name, providerUserId:claims.sub, email:emailVerified ? claims.email : undefined};
 }
 module.exports = {verifySocialIdentity};

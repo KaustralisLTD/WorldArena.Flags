@@ -44,9 +44,9 @@ final class AuthService: ObservableObject {
     @Published private(set) var rememberedUsername: String?
 
     private func rememberLogin(provider: String) {
-        guard let username = authUsername else { return }
-        rememberedProvider = provider; rememberedUsername = username
-        if let data = try? JSONEncoder().encode(RememberedLogin(provider: provider, username: username)) {
+        guard authUsername != nil else { return }
+        rememberedProvider = provider; rememberedUsername = UserProfile.shared.publicName
+        if let data = try? JSONEncoder().encode(RememberedLogin(provider: provider, username: UserProfile.shared.publicName)) {
             _ = KeychainStorage.save(data: data, forKey: Self.rememberedLoginKey)
         }
     }
@@ -91,6 +91,7 @@ final class AuthService: ObservableObject {
     /// A guest has a server session, but no Apple/Google/email account is required.
     func ensureGuestSession() async throws {
         if isAuthenticated && !isGuestMode { return }
+        if isAuthenticated, let lastLoginAt, (0..<(24 * 3600)).contains(Date().timeIntervalSince(lastLoginAt)) { return }
         if let task = guestSessionTask { return try await task.value }
         let task = Task { @MainActor in
             let key = "guest.network.credential.v1"
@@ -129,10 +130,10 @@ final class AuthService: ObservableObject {
         rememberLogin(provider: "email")
     }
 
-    func loginWithSocial(provider: String, identityToken: String, displayName: String?, intent: String = "login") async throws {
+    func loginWithSocial(provider: String, identityToken: String, displayName: String?, intent: String = "create") async throws {
         let result = try await DuelAPIService.shared.authSocialLogin(
             provider: provider, identityToken: identityToken, displayName: displayName,
-            intent: intent, token: intent == "link" ? authToken : nil,
+            intent: intent, token: (intent == "link" || isGuestMode) ? authToken : nil,
             localeCode: LocalizationManager.shared.apiLanguageCode)
         applyAuth(response: result)
         rememberLogin(provider: provider)
@@ -215,6 +216,12 @@ final class AuthService: ObservableObject {
         defaults.set(true, forKey: "auth.requiresReauthentication")
     }
 
+    func requireFriendAccount() async throws -> String {
+        if !isAuthenticated { try await ensureGuestSession() }
+        guard let owner = authUsername, isAuthenticated, !owner.isEmpty else { throw DuelAPIError.invalidResponse }
+        return owner
+    }
+
     private func applyAuth(response: AuthResponse, guest: Bool = false) {
         UserDefaults.standard.set(guest, forKey: "auth.networkGuest.v1")
         requiresReauthentication = false
@@ -232,6 +239,7 @@ final class AuthService: ObservableObject {
         defaults.set(response.user.username, forKey: Self.usernameKey)
         defaults.set(now, forKey: Self.lastLoginAtKey)
         if let friendCode = response.user.friendCode {
+            UserDefaults.standard.set(response.user.username, forKey: "user.serverFriendCode.owner")
             defaults.set(friendCode, forKey: "user.serverFriendCode")
         }
         if biometricEnabled && !guest {
@@ -239,6 +247,7 @@ final class AuthService: ObservableObject {
         }
 
         UserProfile.shared.username = response.user.username
+        UserProfile.shared.rememberPublicName(response.user.displayName, owner: response.user.username)
         UserProfile.shared.saveToStorage()
     }
 }

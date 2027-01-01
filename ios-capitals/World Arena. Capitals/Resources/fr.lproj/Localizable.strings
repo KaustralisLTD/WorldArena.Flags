@@ -1761,7 +1761,7 @@
 "shop.equip" = "Équiper";
 "shop.save_error" = "Enregistré sur cet appareil. Impossible de mettre à jour l’avatar en ligne.";
 
-"home.lives.welcome" = "Bonus de bienvenue : +3 vies toutes les 10 minutes pendant vos 7 premiers jours. Jusqu’à 5 vies, sans abonnement.";
+"home.lives.welcome" = "Tu commences avec 9 vies. Pendant les 7 premiers jours, tu récupères jusqu’à 9 vies chaque heure.";
 
 "20 Capitals" = "20 capitals";
 "50 Capitals" = "50 capitals";
@@ -1789,3 +1789,5 @@
 "appIcon.explanation" = "Choisissez la langue du grand texte sur l’icône d’accueil. La langue de l’app et l’icône de l’App Store restent identiques. iOS peut demander une confirmation.";
 "appIcon.selected" = "Sélectionné";
 "appIcon.error" = "Impossible de modifier l’icône. Réessayez.";
+"profile.nameTaken" = "Ce nom d’utilisateur est déjà utilisé. Choisis-en un autre.";
+"profile.nameInvalid" = "Saisis un nom d’utilisateur valide de 1 à 25 caractères.";

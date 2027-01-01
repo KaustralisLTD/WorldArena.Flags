@@ -1763,7 +1763,7 @@
 "shop.equip" = "Aantrekken";
 "shop.save_error" = "Op dit apparaat opgeslagen. Online avatar bijwerken mislukt.";
 
-"home.lives.welcome" = "Welkomstbonus: +3 levens elke 10 minuten tijdens je eerste 7 dagen. Maximaal 5 levens, zonder abonnement.";
+"home.lives.welcome" = "Je begint met 9 levens. De eerste 7 dagen worden ze elk uur aangevuld tot 9.";
 
 "Profile Share CTA" = "Scan de QR-code. Speel mee!";
 
@@ -2001,3 +2001,5 @@
 // Retrospective full streak repair
 "streak.freeze.restore_all" = "Hele reeks herstellen";
 "streak.freeze.restore_all_help" = "Dek alle gemiste dagen vanaf je eerste geregistreerde spel tot en met gisteren met 3 bevriezingen. Of kies een gemiste dag en gebruik 1 bevriezing. Bevroren dagen voegen geen spellen of XP toe.";
+"profile.nameTaken" = "Deze gebruikersnaam is al in gebruik. Kies een andere.";
+"profile.nameInvalid" = "Voer een geldige gebruikersnaam van 1–25 tekens in.";

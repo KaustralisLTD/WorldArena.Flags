@@ -1776,7 +1776,7 @@
 "shop.equip" = "Kullan";
 "shop.save_error" = "Bu cihaza kaydedildi. Çevrimiçi avatar güncellenemedi.";
 
-"home.lives.welcome" = "Hoş geldin bonusu: İlk 7 gün boyunca her 10 dakikada +3 can. En fazla 5 can; abonelik gerekmez.";
+"home.lives.welcome" = "9 canla başlarsın. İlk 7 gün boyunca canların her saat 9’a tamamlanır.";
 
 "Profile Share CTA" = "QR kodunu tarayın. Hadi oynayalım!";
 
@@ -2004,3 +2004,5 @@
 // Retrospective full streak repair
 "streak.freeze.restore_all" = "Tüm seriyi geri yükle";
 "streak.freeze.restore_all_help" = "İlk kayıtlı oyundan düne kadar kaçırılan tüm günleri 3 dondurmayla tamamlayın. Ya da kaçırılan bir günü seçip 1 dondurma kullanın. Dondurulan günler oyun veya XP eklemez.";
+"profile.nameTaken" = "Bu kullanıcı adı zaten kullanılıyor. Başka bir ad seç.";
+"profile.nameInvalid" = "1–25 karakter uzunluğunda geçerli bir kullanıcı adı gir.";

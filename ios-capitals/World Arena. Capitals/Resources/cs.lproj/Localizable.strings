@@ -1776,7 +1776,7 @@
 "shop.equip" = "Nasadit";
 "shop.save_error" = "Uloženo v zařízení. Online avatar se nepodařilo aktualizovat.";
 
-"home.lives.welcome" = "Uvítací bonus: +3 životy každých 10 minut během prvních 7 dní. Nejvýše 5 životů, bez předplatného.";
+"home.lives.welcome" = "Začínáš s 9 životy. Prvních 7 dní se každou hodinu doplní až na 9.";
 
 "20 Capitals" = "20 capitals";
 "50 Capitals" = "50 capitals";
@@ -1804,3 +1804,5 @@
 "appIcon.explanation" = "Vyberte jazyk velkého nápisu na ikoně plochy. Jazyk aplikace ani ikona App Storu se nezmění. iOS může zobrazit potvrzení.";
 "appIcon.selected" = "Vybráno";
 "appIcon.error" = "Ikonu se nepodařilo změnit. Zkuste to znovu.";
+"profile.nameTaken" = "Toto uživatelské jméno je již obsazeno. Vyber si jiné.";
+"profile.nameInvalid" = "Zadej platné uživatelské jméno o délce 1–25 znaků.";

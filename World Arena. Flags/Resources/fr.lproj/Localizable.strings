@@ -1762,7 +1762,7 @@
 "shop.equip" = "Équiper";
 "shop.save_error" = "Enregistré sur cet appareil. Impossible de mettre à jour l’avatar en ligne.";
 
-"home.lives.welcome" = "Bonus de bienvenue : +3 vies toutes les 10 minutes pendant vos 7 premiers jours. Jusqu’à 5 vies, sans abonnement.";
+"home.lives.welcome" = "Tu commences avec 9 vies. Pendant les 7 premiers jours, tu récupères jusqu’à 9 vies chaque heure.";
 
 "Profile Share CTA" = "Scanne le QR. À toi de jouer !";
 
@@ -2000,3 +2000,5 @@
 // Retrospective full streak repair
 "streak.freeze.restore_all" = "Restaurer toute la série";
 "streak.freeze.restore_all_help" = "Couvrez tous les jours manqués depuis votre première partie enregistrée jusqu’à hier pour 3 gels. Ou choisissez un jour manqué et utilisez 1 gel. Les jours gelés n’ajoutent ni parties ni XP.";
+"profile.nameTaken" = "Ce nom d’utilisateur est déjà utilisé. Choisis-en un autre.";
+"profile.nameInvalid" = "Saisis un nom d’utilisateur valide de 1 à 25 caractères.";

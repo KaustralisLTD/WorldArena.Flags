@@ -60,6 +60,7 @@ class FriendsService: ObservableObject {
             ]
             var code: String?
             do {
+                let labelBeforeSync = userProfile.publicName
                 let reg = try await DuelAPIService.shared.registerUser(
                     userId: name,
                     username: name,
@@ -67,6 +68,10 @@ class FriendsService: ObservableObject {
                     stats: stats,
                     countryCode: userProfile.selectedCountryCode
                 )
+                guard AuthService.shared.authUsername == owner else { return }
+                if userProfile.publicName == labelBeforeSync {
+                    userProfile.rememberPublicName(reg.displayName, owner: owner)
+                }
                 code = reg.friendCode
                 if let wr = reg.worldRank {
                     userProfile.serverWorldRank = wr
@@ -116,25 +121,19 @@ class FriendsService: ObservableObject {
     // MARK: - Add Friend Logic (через API: код друга выдаётся сервером при регистрации)
     @MainActor
     func addFriend(by code: String, to userProfile: UserProfile) async -> AddFriendResult {
-        let normalized = code.trimmingCharacters(in: .whitespacesAndNewlines).uppercased()
+        let normalized = code.filter { !$0.isWhitespace && $0 != "-" }.uppercased()
         guard normalized.count >= 3 else { return .addFailed }
-        if userProfile.friends.contains(where: { $0.username.lowercased() == normalized.lowercased() }) {
-            return .alreadyFriends
-        }
-        if normalized.uppercased() == userProfile.username.uppercased().replacingOccurrences(of: " ", with: "") {
-            return .cannotAddSelf
-        }
-        let myId = userProfile.username
-        guard !myId.isEmpty else { return .addFailed }
-        await syncServerFriendCode(for: userProfile)
+        guard let myId = try? await AuthService.shared.requireFriendAccount() else { return .addFailed }
+        if normalized == generateFriendCode(for: myId).uppercased() { return .cannotAddSelf }
         let retryDelaysNs: [UInt64] = [0, 400_000_000, 1_200_000_000]
         var friendFromAPI: FriendFromAPI?
         for (i, pause) in retryDelaysNs.enumerated() {
             if i > 0 { try? await Task.sleep(nanoseconds: pause) }
+            guard !Task.isCancelled, AuthService.shared.authUsername == myId else { return .addFailed }
             friendFromAPI = try? await DuelAPIService.shared.addFriend(myUserId: myId, friendCode: normalized)
             if friendFromAPI != nil { break }
         }
-        guard let apiFriend = friendFromAPI else {
+        guard AuthService.shared.authUsername == myId, let apiFriend = friendFromAPI else {
             return .addFailed
         }
         // Повторная проверка на дубликат после ответа API (на случай двойного тапа или повторного ответа сервера)
@@ -153,86 +152,18 @@ class FriendsService: ObservableObject {
     /// Добавить друга по логину (имени): ищем пользователя по имени, получаем его friendCode, добавляем по коду.
     @MainActor
     func addFriend(byUsername username: String, to userProfile: UserProfile) async -> AddFriendResult {
-        let normalized = username.trimmingCharacters(in: .whitespacesAndNewlines)
-            .replacingOccurrences(of: "@", with: "")
-        guard !normalized.isEmpty else { return .addFailed }
-        if userProfile.friends.contains(where: {
-            $0.username.lowercased() == normalized.lowercased() ||
-            ($0.displayName?.lowercased() == normalized.lowercased())
-        }) {
-            return .alreadyFriends
-        }
-        if normalized.lowercased() == userProfile.username.lowercased() {
-            return .cannotAddSelf
-        }
-        let myId = userProfile.username
-        guard !myId.isEmpty else { return .addFailed }
-        await syncServerFriendCode(for: userProfile)
-        let searchDelaysNs: [UInt64] = [0, 500_000_000, 1_500_000_000]
-        var found: FriendFromAPI?
-        for (i, pause) in searchDelaysNs.enumerated() {
-            if i > 0 { try? await Task.sleep(nanoseconds: pause) }
-            do {
-                found = try await DuelAPIService.shared.fetchUserByUsername(normalized)
-            } catch {
-                found = nil
-            }
-            if found != nil { break }
-        }
-        guard let found else {
-            let fallback = await addFriend(by: normalized, to: userProfile)
-            return fallback == .addFailed ? .userNotFound : fallback
-        }
-        guard !found.friendCode.isEmpty else {
-            return .noFriendCode
-        }
-        return await addFriend(by: found.friendCode, to: userProfile)
+        let input = username.trimmingCharacters(in: .whitespacesAndNewlines)
+        let normalized = String(input.drop(while: { $0 == "@" })).precomposedStringWithCanonicalMapping
+        guard !normalized.isEmpty, let myId = try? await AuthService.shared.requireFriendAccount() else { return .addFailed }
+        do {
+            guard let found = try await DuelAPIService.shared.fetchUserByUsername(normalized) else { return .userNotFound }
+            guard myId == AuthService.shared.authUsername else { return .addFailed }
+            if found.username == myId { return .cannotAddSelf }
+            guard !found.friendCode.isEmpty else { return .noFriendCode }
+            return await addFriend(by: found.friendCode, to: userProfile)
+        } catch { return .addFailed }
     }
-    
-    private func createFriendFromCode(_ code: String) -> Friend {
-        // Извлекаем имя из кода (первые 8 символов)
-        let namePart = String(code.prefix(8))
-        let displayName = namePart.replacingOccurrences(of: " ", with: "")
-        
-        // Создаем аватар на основе имени
-        let initial = displayName.prefix(1).uppercased()
-        let avatarEmoji = getAvatarForInitial(initial)
-        
-        // Генерируем более реалистичные данные
-        let level = Int.random(in: 1...30)
-        let xp = level * Int.random(in: 80...120) + Int.random(in: 0...500)
-        let streak = Int.random(in: 0...100)
-        
-        // Более реалистичная дата регистрации (от 1 дня до 2 лет назад)
-        let daysAgo = Int.random(in: 1...730)
-        let joinDate = Date().addingTimeInterval(-Double(daysAgo * 24 * 3600))
-        
-        return Friend(
-            id: UUID(),
-            username: displayName,
-            displayName: nil,
-            avatar: avatarEmoji,
-            level: level,
-            xp: xp,
-            streak: streak,
-            isOnline: Bool.random(),
-            joinDate: joinDate
-        )
-    }
-    
-    private func getAvatarForInitial(_ initial: String) -> String {
-        // Создаем аватар на основе первой буквы имени
-        let emojiMap: [String: String] = [
-            "A": "🇦🇷", "B": "🇧🇷", "C": "🇨🇦", "D": "🇩🇰", "E": "🇪🇸", "F": "🇫🇷",
-            "G": "🇩🇪", "H": "🇭🇷", "I": "🇮🇹", "J": "🇯🇵", "K": "🇰🇷", "L": "🇱🇺",
-            "M": "🇲🇽", "N": "🇳🇱", "O": "🇳🇴", "P": "🇵🇱", "Q": "🇶🇦", "R": "🇷🇺",
-            "S": "🇸🇪", "T": "🇹🇷", "U": "🇺🇸", "V": "🇻🇳", "W": "🇬🇧", "X": "🇨🇳",
-            "Y": "🇾🇪", "Z": "🇿🇦"
-        ]
-        
-        return emojiMap[initial] ?? "👤"
-    }
-    
+
     // MARK: - Profile URL Generation
     func generateProfileURL(for username: String) -> String {
         ShareService.shared.profileURL(username: username).absoluteString
@@ -294,7 +225,7 @@ class FriendsService: ObservableObject {
     @MainActor
     private func generateProfileShareImage(userProfile: UserProfile, profileURL: String, completion: @escaping (UIImage?) -> Void) {
         guard let url = URL(string: profileURL) else { completion(nil); return }
-        completion(ProfileShareBanner.render(username: userProfile.username,
+        completion(ProfileShareBanner.render(username: userProfile.publicName,
             level: userProfile.level, xp: userProfile.xp, streak: userProfile.streak, url: url))
     }
     #endif

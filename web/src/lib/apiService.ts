@@ -225,7 +225,7 @@ class ApiService {
       flag: data.flags.svg || data.flags.png,
       region: data.region,
       subregion: data.subregion,
-      capital: data.capital,
+      capital: data.cca2.toUpperCase() === 'GQ' ? ['Ciudad de la Paz'] : data.capital,
       population: data.population,
       area: data.area,
       languages: data.languages,
@@ -235,7 +235,7 @@ class ApiService {
 
   // Public API methods
   async getAllCountries(language: string = 'ru'): Promise<Country[]> {
-    const cacheKey = 'bundled-countries-v1';
+    const cacheKey = 'bundled-countries-v2';
     const cached = this.getFromCache<Country[]>(cacheKey, language);
     if (cached) return cached;
     const response = await fetch('/data/countries.json');
@@ -250,7 +250,7 @@ class ApiService {
   }
 
   async getCountriesByRegion(region: string, language: string = 'ru'): Promise<Country[]> {
-    const cacheKey = `region-${region}`;
+    const cacheKey = `region-v2-${region}`;
     
     // Try cache first
     const cached = this.getFromCache<Country[]>(cacheKey, language);

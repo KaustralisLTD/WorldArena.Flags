@@ -277,7 +277,7 @@ struct NotificationAchievementIcon: View {
             if let asset = definition.imageAssetName {
                 Image(asset).resizable().scaledToFit().clipShape(Circle())
             } else {
-                JourneyAchievementBadge(definition: definition, unlocked: true)
+                AchievementMedallion(definition: definition, unlocked: true)
             }
         }
         .accessibilityElement(children: .ignore)

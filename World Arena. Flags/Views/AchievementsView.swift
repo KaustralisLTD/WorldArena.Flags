@@ -107,18 +107,9 @@ private struct AchievementCell: View {
     var body: some View {
         VStack(spacing: 8) {
             ZStack {
-                if definition.id.hasPrefix("journey_") {
-                    JourneyAchievementBadge(definition: definition, unlocked: isUnlocked).frame(width: 72, height: 72)
-                } else if let asset = definition.imageAssetName {
-                    Image(asset)
-                        .resizable()
-                        .scaledToFit()
+                if definition.imageAssetName != nil || definition.id.hasPrefix("journey_") {
+                    AchievementMedallion(definition: definition, unlocked: isUnlocked)
                         .frame(width: 72, height: 72)
-                        .saturation(isUnlocked ? 1 : 0)
-                        .shadow(color: (isUnlocked ? definition.color : .clear).opacity(0.45), radius: 12, x: 0, y: 0)
-                        .shadow(color: (isUnlocked ? Color.yellow : Color.clear).opacity(0.25), radius: 18, x: 0, y: 0)
-                        .background(Circle().fill(secondarySystemGroupedBackground))
-                        .clipShape(Circle())
                 } else {
                     Circle()
                         .fill(levelAccent)
@@ -209,16 +200,9 @@ struct AchievementDetailView: View {
     var body: some View {
         VStack(spacing: 16) {
             ZStack {
-                if definition.id.hasPrefix("journey_") {
-                    JourneyAchievementBadge(definition: definition, unlocked: userProfile.isAchievementUnlocked(id: definition.id)).frame(width: 120, height: 120)
-                } else if let asset = definition.imageAssetName {
-                    Image(asset)
-                        .resizable()
-                        .scaledToFit()
-                        .frame(width: 140, height: 140)
-                        .saturation(isUnlocked ? 1 : 0)
-                        .background(Circle().fill(Color(UIColor.secondarySystemGroupedBackground)))
-                        .clipShape(Circle())
+                if definition.imageAssetName != nil || definition.id.hasPrefix("journey_") {
+                    AchievementMedallion(definition: definition, unlocked: isUnlocked)
+                        .frame(width: 120, height: 120)
                 } else {
                     Circle().fill(definition.color).frame(width: 120, height: 120)
                     Image(systemName: definition.icon).foregroundColor(.white).font(.system(size: 44, weight: .bold))
@@ -252,16 +236,19 @@ struct AchievementDetailView: View {
 
 
 
-struct JourneyAchievementBadge: View {
+struct AchievementMedallion: View {
     let definition: AchievementDefinition
     let unlocked: Bool
     var body: some View {
         GeometryReader { geometry in
+            let side = min(geometry.size.width, geometry.size.height)
             ZStack {
-                Circle().fill(LinearGradient(colors: [definition.color.opacity(0.35), .black.opacity(0.8)], startPoint: .topLeading, endPoint: .bottomTrailing))
-                Circle().strokeBorder(LinearGradient(colors: [.white.opacity(0.9), definition.color, .white.opacity(0.3)], startPoint: .topLeading, endPoint: .bottomTrailing), lineWidth: 3)
-                Circle().strokeBorder(definition.color.opacity(0.5), lineWidth: 1).padding(7)
-                Image(systemName: definition.icon).font(.system(size: geometry.size.width * 0.34, weight: .bold)).foregroundStyle(LinearGradient(colors: [.white, definition.color], startPoint: .top, endPoint: .bottom))
+                Circle().fill(Color(red: 0.075, green: 0.085, blue: 0.135))
+                Circle().fill(RadialGradient(colors: [definition.color.opacity(0.82), definition.color.opacity(0.14)],
+                                             center: .topLeading, startRadius: 0, endRadius: side))
+                Circle().strokeBorder(LinearGradient(colors: [.white.opacity(0.9), definition.color, .white.opacity(0.3)], startPoint: .topLeading, endPoint: .bottomTrailing), lineWidth: side * 0.044)
+                Circle().strokeBorder(.white.opacity(0.24), lineWidth: side * 0.012).padding(side * 0.095)
+                Image(systemName: definition.icon).font(.system(size: side * 0.39, weight: .bold)).foregroundStyle(LinearGradient(colors: [.white, .white.opacity(0.82)], startPoint: .top, endPoint: .bottom))
                 Image(systemName: "sparkle").font(.system(size: geometry.size.width * 0.13)).foregroundColor(.white).offset(x: geometry.size.width * 0.27, y: -geometry.size.width * 0.25)
             }.saturation(unlocked ? 1 : 0.15).opacity(unlocked ? 1 : 0.65)
         }.accessibilityHidden(true)

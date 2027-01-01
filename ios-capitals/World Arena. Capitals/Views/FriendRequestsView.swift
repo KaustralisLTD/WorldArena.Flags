@@ -91,7 +91,6 @@ struct FriendRequestsView: View {
                     ForEach(inbox.requests) { item in
                         VStack(alignment: .leading, spacing: 16) {
                             Text(item.displayName).font(.title3.bold())
-                            Text("@\(item.username)").font(.subheadline).foregroundColor(.secondary)
                             Text(text("friends.requests.body"))
                             Button { Task { await inbox.respond(item, accept: true) } } label: {
                                 Label(text("friends.requests.accept"), systemImage: "person.badge.plus")

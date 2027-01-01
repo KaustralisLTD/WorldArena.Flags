@@ -44,7 +44,7 @@ final class AuthService: ObservableObject {
         lastLoginAt = UserDefaults.standard.object(forKey: Self.lastLoginAtKey) as? Date
         biometricEnabled = UserDefaults.standard.bool(forKey: Self.biometricEnabledKey)
         isAuthenticated = (authToken?.isEmpty == false)
-        isGuestMode = !isAuthenticated
+        isGuestMode = !isAuthenticated || UserDefaults.standard.bool(forKey: "auth.networkGuest.v1")
     }
 
     /// Есть ли сохранённые данные для входа по биометрии (после выхода).
@@ -62,6 +62,34 @@ final class AuthService: ObservableObject {
         guard let data = KeychainStorage.load(forKey: Self.biometricRestoreKey),
               let decoded = try? JSONDecoder().decode(BiometricRestoreData.self, from: data) else { return nil }
         return decoded
+    }
+
+    private var guestSessionTask: Task<Void, Error>?
+
+    /// A guest has a server session, but no Apple/Google/email account is required.
+    func ensureGuestSession() async throws {
+        if isAuthenticated && !isGuestMode { return }
+        if isAuthenticated, let lastLoginAt, (0..<(24 * 3600)).contains(Date().timeIntervalSince(lastLoginAt)) { return }
+        if let task = guestSessionTask { return try await task.value }
+        let task = Task { @MainActor in
+            let key = "guest.network.credential.v1"
+            let credential: String
+            if let data = KeychainStorage.load(forKey: key), let stored = String(data: data, encoding: .utf8) {
+                credential = stored
+            } else {
+                credential = (UUID().uuidString + UUID().uuidString).replacingOccurrences(of: "-", with: "").lowercased()
+                guard KeychainStorage.save(data: Data(credential.utf8), forKey: key) else {
+                    throw DuelAPIError.invalidResponse
+                }
+            }
+            let response = try await DuelAPIService.shared.openGuestSession(credential: credential)
+            // Do not overwrite an account if sign-in completed while the guest request was in flight.
+            guard !self.isAuthenticated || self.isGuestMode else { return }
+            self.applyAuth(response: response, guest: true)
+        }
+        guestSessionTask = task
+        defer { guestSessionTask = nil }
+        try await task.value
     }
 
     func register(email: String, password: String, username: String?) async throws {
@@ -161,27 +189,36 @@ final class AuthService: ObservableObject {
         return true
     }
 
-    private func applyAuth(response: AuthResponse) {
+    func requireFriendAccount() async throws -> String {
+        if !isAuthenticated { try await ensureGuestSession() }
+        guard let owner = authUsername, isAuthenticated, !owner.isEmpty else { throw DuelAPIError.invalidResponse }
+        return owner
+    }
+
+    private func applyAuth(response: AuthResponse, guest: Bool = false) {
+        UserDefaults.standard.set(guest, forKey: "auth.networkGuest.v1")
         authToken = response.token
         authEmail = response.user.email
         authUsername = response.user.username
         let now = Date()
         lastLoginAt = now
         isAuthenticated = true
-        isGuestMode = false
+        isGuestMode = guest
 
         UserDefaults.standard.set(response.token, forKey: Self.tokenKey)
         UserDefaults.standard.set(response.user.email, forKey: Self.emailKey)
         UserDefaults.standard.set(response.user.username, forKey: Self.usernameKey)
         UserDefaults.standard.set(now, forKey: Self.lastLoginAtKey)
         if let friendCode = response.user.friendCode {
+            UserDefaults.standard.set(response.user.username, forKey: "user.serverFriendCode.owner")
             UserDefaults.standard.set(friendCode, forKey: "user.serverFriendCode")
         }
-        if biometricEnabled {
+        if biometricEnabled && !guest {
             saveBiometricRestore(token: response.token, email: response.user.email ?? "", username: response.user.username)
         }
 
         UserProfile.shared.username = response.user.username
+        UserProfile.shared.rememberPublicName(response.user.displayName, owner: response.user.username)
         UserProfile.shared.saveToStorage()
     }
 }

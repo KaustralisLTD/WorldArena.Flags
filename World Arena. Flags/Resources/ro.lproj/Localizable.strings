@@ -1777,7 +1777,7 @@
 "shop.equip" = "Echipează";
 "shop.save_error" = "Salvat pe dispozitiv. Avatarul online nu a putut fi actualizat.";
 
-"home.lives.welcome" = "Bonus de bun venit: +3 vieți la fiecare 10 minute în primele 7 zile. Maximum 5 vieți, fără abonament.";
+"home.lives.welcome" = "Începi cu 9 vieți. În primele 7 zile, rezerva se reface până la 9 în fiecare oră.";
 
 "Profile Share CTA" = "Scanează codul QR. Hai să jucăm!";
 
@@ -2005,3 +2005,5 @@
 // Retrospective full streak repair
 "streak.freeze.restore_all" = "Recuperează întreaga serie";
 "streak.freeze.restore_all_help" = "Acoperă toate zilele ratate de la primul joc înregistrat până ieri pentru 3 înghețări. Sau alege o zi ratată și folosește 1 înghețare. Zilele înghețate nu adaugă jocuri sau XP.";
+"profile.nameTaken" = "Acest nume de utilizator este deja folosit. Alege altul.";
+"profile.nameInvalid" = "Introdu un nume de utilizator valid de 1–25 de caractere.";

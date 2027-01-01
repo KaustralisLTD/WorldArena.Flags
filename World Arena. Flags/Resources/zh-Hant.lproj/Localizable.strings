@@ -1776,7 +1776,7 @@
 "shop.equip" = "裝備";
 "shop.save_error" = "已儲存在此裝置上。無法更新線上頭像。";
 
-"home.lives.welcome" = "歡迎獎勵：前7天每10分鐘恢復3顆愛心，最多5顆，無需訂閱。";
+"home.lives.welcome" = "初始有9顆愛心。前7天每小時恢復至9顆。";
 
 "Profile Share CTA" = "掃描 QR 碼，一起來玩！";
 
@@ -2004,3 +2004,5 @@
 // Retrospective full streak repair
 "streak.freeze.restore_all" = "恢復完整連續紀錄";
 "streak.freeze.restore_all_help" = "使用3個凍結道具，補回從首次記錄的遊戲到昨天之間所有錯過的日期。也可以選擇某個錯過的日期，使用1個凍結道具。凍結日期不會增加遊戲次數或XP。";
+"profile.nameTaken" = "此使用者名稱已被使用，請選擇其他名稱。";
+"profile.nameInvalid" = "請輸入1至25個字元的有效使用者名稱。";

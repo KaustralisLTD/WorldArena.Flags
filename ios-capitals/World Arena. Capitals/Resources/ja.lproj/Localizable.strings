@@ -1776,7 +1776,7 @@
 "shop.equip" = "装備する";
 "shop.save_error" = "この端末に保存しました。オンラインのアバターを更新できませんでした。";
 
-"home.lives.welcome" = "ウェルカムボーナス：最初の7日間は10分ごとにライフが3回復。上限5、サブスクリプション不要。";
+"home.lives.welcome" = "ライフは9個からスタート。最初の7日間は1時間ごとに9個まで回復します。";
 
 "20 Capitals" = "20 capitals";
 "50 Capitals" = "50 capitals";
@@ -1804,3 +1804,5 @@
 "appIcon.explanation" = "ホーム画面アイコンの大きな文字の言語を選びます。アプリの言語や App Store のアイコンは変わりません。iOS が確認を表示する場合があります。";
 "appIcon.selected" = "選択済み";
 "appIcon.error" = "アイコンを変更できませんでした。もう一度お試しください。";
+"profile.nameTaken" = "このユーザー名はすでに使われています。別の名前を選んでください。";
+"profile.nameInvalid" = "1～25文字の有効なユーザー名を入力してください。";

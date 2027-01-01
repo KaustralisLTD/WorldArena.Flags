@@ -11,6 +11,11 @@ struct ProfileView: View {
     @EnvironmentObject var gameState: GameState
     @State private var showingSettings = false
     @State private var showingShareSheet = false
+    @State private var showingFriendQR = false
+    @State private var preparingProfile = false
+    @State private var qrCode = ""
+    @State private var qrOwner = ""
+    @State private var qrFailed = false
     @State private var profileShareURL = ShareService.shared.profileShareURL(verifiedFriendCode: nil)
     /// Редактирование профиля (имя, день рождения, аватар) — тап по аватарке в шапке.
     @State private var showingUserProfileEdit = false
@@ -152,7 +157,7 @@ struct ProfileView: View {
             .alert(localizationManager.localizedString("Name"), isPresented: $showFullNameAlert) {
                 Button(localizationManager.localizedString("Close"), role: .cancel) { }
             } message: {
-                Text(userProfile.username)
+                Text(userProfile.publicName)
             }
     }
 
@@ -495,6 +500,24 @@ extension ProfileView {
                     .font(.headline)
                     .foregroundStyle(.white.opacity(0.8))
                 Spacer(minLength: 8)
+                #if os(iOS)
+                Button { prepareProfile(showQR: true) } label: {
+                    Group {
+                        if preparingProfile { ProgressView().tint(.white) }
+                        else { Image(systemName: "qrcode").font(.system(size: 21, weight: .semibold)) }
+                    }
+                    .frame(width: 44, height: 44)
+                    .background(.white.opacity(0.12), in: Circle())
+                }
+                .disabled(preparingProfile)
+                .accessibilityLabel(localizationManager.localizedString("Ваш код друга"))
+                .accessibilityIdentifier("profile.qr")
+                .sheet(isPresented: $showingFriendQR) { friendQRPanel }
+                .alert(localizationManager.localizedString("Server Error"), isPresented: $qrFailed) {
+                    Button(localizationManager.localizedString("Retry")) { prepareProfile(showQR: true) }
+                    Button(localizationManager.localizedString("Close"), role: .cancel) {}
+                } message: { Text(localizationManager.localizedString("Server error. Try again.")) }
+                #endif
                 Button(action: shareProfile) {
                     Image(systemName: "square.and.arrow.up")
                         .font(.system(size: 20, weight: .semibold))
@@ -600,11 +623,11 @@ extension ProfileView {
 
     private var heroIdentity: some View {
         VStack(alignment: .leading, spacing: 6) {
-            Text(userProfile.username)
+            Text(userProfile.publicName)
                 .font(.title2.weight(.bold))
                 .fixedSize(horizontal: false, vertical: true)
                 .accessibilityIdentifier("profile.name")
-            Text("@\(userProfile.username)")
+            Text("@\(userProfile.publicName)")
                 .font(.subheadline)
                 .foregroundStyle(.white.opacity(0.75))
                 .lineLimit(1).truncationMode(.middle)
@@ -821,16 +844,74 @@ extension ProfileView {
     }
     
     #if os(iOS)
-    private func shareProfile() {
-        Task { @MainActor in
-            var code: String?
-            if AuthService.shared.isAuthenticated, let name = AuthService.shared.authUsername {
-                await FriendsService.shared.syncServerFriendCode(for: userProfile, maxAttempts: 1)
-                if let remote = try? await DuelAPIService.shared.fetchUserByUsername(name), !remote.friendCode.isEmpty {
-                    code = remote.friendCode
+    private var friendQRPanel: some View {
+        NavigationView {
+            ScrollView {
+                VStack(spacing: 18) {
+                    if qrOwner == AuthService.shared.authUsername,
+                       let image = generateQRCode(from: generateProfileURL()) {
+                        Text(userProfile.publicName).font(.title2.bold())
+                        Image(uiImage: image)
+                            .interpolation(.none).resizable().scaledToFit()
+                            .padding(32).background(Color.white, in: RoundedRectangle(cornerRadius: 24))
+                            .frame(maxWidth: 350).shadow(color: .black.opacity(0.14), radius: 12, y: 6)
+                            .accessibilityLabel("QR")
+                        Text(qrCode).font(.title3.monospaced().bold()).textSelection(.enabled)
+                    }
+                }.padding(24).frame(maxWidth: .infinity)
+            }
+            .navigationTitle(localizationManager.localizedString("Ваш код друга"))
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .confirmationAction) {
+                    Button(localizationManager.localizedString("Готово")) { showingFriendQR = false }
                 }
             }
-            profileShareURL = ShareService.shared.profileShareURL(verifiedFriendCode: code)
+        }.navigationViewStyle(.stack)
+    }
+
+    private func shareProfile() { prepareProfile(showQR: false) }
+
+    private func prepareProfile(showQR: Bool) {
+        guard !preparingProfile else { return }
+        preparingProfile = true
+        Task { @MainActor in
+            defer { preparingProfile = false }
+            do {
+                let auth = AuthService.shared
+                let owner = try await auth.requireFriendAccount()
+                let cached = FriendsService.shared.generateFriendCode(for: owner)
+                let remote = try await DuelAPIService.shared.fetchUserByUsername(owner)
+                guard auth.authUsername == owner, let remote, remote.username == owner,
+                      !remote.friendCode.isEmpty, cached.isEmpty || cached == remote.friendCode else {
+                    throw DuelAPIError.invalidResponse
+                }
+                // Older clients saved an edited label into username. Repair only a
+                // generated identity on the same verified profile, never a different account.
+                var label = remote.displayName ?? owner
+                let local = userProfile.username
+                if label == owner, local != owner, !cached.isEmpty,
+                   owner.range(of: "(?i)^player_?[a-f0-9]{10,}$", options: .regularExpression) != nil {
+                    try await DuelAPIService.shared.updateMyDisplayName(userId: owner, displayName: local)
+                    guard auth.authUsername == owner else { return }
+                    label = local
+                }
+                if userProfile.username != owner { userProfile.username = owner }
+                userProfile.rememberPublicName(label, owner: owner)
+                qrOwner = owner
+                qrCode = remote.friendCode
+            } catch {
+                // A previously verified code remains scannable without a network.
+                guard showQR, let owner = AuthService.shared.authUsername else {
+                    qrFailed = true
+                    return
+                }
+                qrCode = FriendsService.shared.generateFriendCode(for: owner)
+                guard !qrCode.isEmpty else { qrFailed = true; return }
+                qrOwner = owner
+            }
+            profileShareURL = ShareService.shared.profileURL(username: qrCode)
+            if showQR { showingFriendQR = true; return }
             generateProfileCard { image in
                 self.profileCardImage = image
                 self.showingShareSheet = true
@@ -878,7 +959,7 @@ extension ProfileView {
     
     private func generateProfileCard(completion: @escaping (UIImage?) -> Void) {
         guard let url = URL(string: generateProfileURL()) else { completion(nil); return }
-        completion(ProfileShareBanner.render(username: userProfile.username,
+        completion(ProfileShareBanner.render(username: userProfile.publicName,
             level: userProfile.level, xp: userProfile.xp, streak: userProfile.streak, url: url))
     }
 
@@ -1051,14 +1132,9 @@ struct MonthlyBadge: View {
     var body: some View {
         VStack(spacing: 8) {
             ZStack {
-                if let def = definition, let asset = def.imageAssetName, isUnlocked {
-                    Image(asset)
-                        .resizable()
-                        .scaledToFit()
+                if let def = definition, isUnlocked {
+                    AchievementMedallion(definition: def, unlocked: true)
                         .frame(width: 60, height: 60)
-                        .saturation(1)
-                        .background(Circle().fill(secondarySystemGroupedBackground))
-                        .clipShape(Circle())
                 } else {
                     Circle()
                         .fill(isUnlocked ? Color.blue : Color.gray.opacity(0.3))
@@ -1452,7 +1528,7 @@ struct DuelSummaryView: View {
                         .font(.system(size: 12))
                         .foregroundColor(.secondary)
                 }
-                Text("\(localizationManager.localizedString("You")) · @\(userProfile.username) vs \(resolvedOpponentName(for: entry))")
+                Text("\(localizationManager.localizedString("You")) · @\(userProfile.publicName) vs \(resolvedOpponentName(for: entry))")
                     .font(.system(size: 16, weight: .semibold))
                     .foregroundColor(.primary)
                 Text("\(localizationManager.localizedString("You")): \(entry.myScore)  •  \(resolvedOpponentName(for: entry)): \(entry.opponentScore)")
@@ -1543,7 +1619,7 @@ struct DuelSummaryView: View {
                          : (isIncoming ? localizationManager.localizedString("duel_invite_popup_title") : localizationManager.localizedString("Waiting for opponent")))
                         .font(.system(size: 13, weight: .bold))
                         .foregroundColor(.blue)
-                    Text("\(localizationManager.localizedString("You")) · @\(userProfile.username) vs \(displayOpponent)")
+                    Text("\(localizationManager.localizedString("You")) · @\(userProfile.publicName) vs \(displayOpponent)")
                         .font(.system(size: 16, weight: .semibold))
                         .foregroundColor(.primary)
                     Text(scoreText)

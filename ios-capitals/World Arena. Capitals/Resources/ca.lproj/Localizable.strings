@@ -1650,7 +1650,7 @@
 "shop.equip" = "Equipa";
 "shop.save_error" = "Desat al dispositiu. No s’ha pogut actualitzar l’avatar en línia.";
 
-"home.lives.welcome" = "Bonificació de benvinguda: +3 vides cada 10 minuts durant els primers 7 dies. Fins a 5 vides, sense subscripció.";
+"home.lives.welcome" = "Comences amb 9 vides. Durant els primers 7 dies es recarreguen fins a 9 cada hora.";
 
 "20 Capitals" = "20 capitals";
 "50 Capitals" = "50 capitals";
@@ -1678,3 +1678,5 @@
 "appIcon.explanation" = "Tria l’idioma del text gran de la icona d’inici. No canvia l’idioma de l’app ni la icona de l’App Store. iOS pot mostrar una confirmació.";
 "appIcon.selected" = "Seleccionada";
 "appIcon.error" = "No s’ha pogut canviar la icona. Torna-ho a provar.";
+"profile.nameTaken" = "Aquest nom d’usuari ja està en ús. Tria’n un altre.";
+"profile.nameInvalid" = "Introdueix un nom d’usuari vàlid d’1 a 25 caràcters.";

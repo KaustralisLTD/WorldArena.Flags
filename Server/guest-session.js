@@ -11,9 +11,7 @@ function openGuest(store, credential, meta = {}) {
   return store.db.transaction(() => {
     let row = store.db.prepare('SELECT username FROM guest_credentials WHERE credential_hash=?').get(hash);
     if (!row) {
-      let index = 0, username = 'Player';
-      const taken = store.db.prepare('SELECT 1 FROM users WHERE LOWER(username)=LOWER(?)');
-      while (taken.get(username)) { index += 1; username = 'Player' + String(index).padStart(2, '0'); }
+      const username = require('./social-profile').uniqueName(store.db, 'Player');
       let code;
       do { code = crypto.randomBytes(6).toString('hex').toUpperCase(); }
       while (store.db.prepare('SELECT 1 FROM users WHERE friend_code=?').get(code));
@@ -21,10 +19,10 @@ function openGuest(store, credential, meta = {}) {
       store.db.prepare('INSERT INTO guest_credentials(credential_hash,username) VALUES(?,?)').run(hash,username);
       row = {username};
     }
-    const user = store.db.prepare('SELECT username,friend_code,is_registered,email,auth_provider FROM users WHERE username=?').get(row.username);
+    const user = store.db.prepare('SELECT username,friend_code,display_name,is_registered,email,auth_provider FROM users WHERE username=?').get(row.username);
     // A guest secret must never grant access after this identity is upgraded to an account.
     if (!user || user.is_registered || user.email || (user.auth_provider && user.auth_provider !== 'guest')) return {error:'guest_upgraded'};
-    return {ok:true,token:store.createSession(user.username,meta),user:{username:user.username,friendCode:user.friend_code},awardedRegistrationBonus:false};
+    return {ok:true,token:store.createSession(user.username,meta),user:{username:user.username,displayName:user.display_name,friendCode:user.friend_code},awardedRegistrationBonus:false};
   }).immediate();
 }
 function install(app,store,sessionMeta) {

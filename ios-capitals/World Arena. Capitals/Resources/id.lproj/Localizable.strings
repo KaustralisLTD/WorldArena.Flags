@@ -1776,7 +1776,7 @@
 "shop.equip" = "Pakai";
 "shop.save_error" = "Disimpan di perangkat ini. Gagal memperbarui avatar online.";
 
-"home.lives.welcome" = "Bonus selamat datang: +3 nyawa setiap 10 menit selama 7 hari pertama. Maksimal 5 nyawa, tanpa langganan.";
+"home.lives.welcome" = "Kamu mulai dengan 9 nyawa. Selama 7 hari pertama, nyawa diisi ulang hingga 9 setiap jam.";
 
 "20 Capitals" = "20 capitals";
 "50 Capitals" = "50 capitals";
@@ -1804,3 +1804,5 @@
 "appIcon.explanation" = "Pilih bahasa tulisan besar pada ikon Layar Utama. Bahasa aplikasi dan ikon App Store tidak berubah. iOS mungkin menampilkan konfirmasi.";
 "appIcon.selected" = "Dipilih";
 "appIcon.error" = "Ikon tidak dapat diubah. Coba lagi.";
+"profile.nameTaken" = "Nama pengguna ini sudah digunakan. Pilih nama lain.";
+"profile.nameInvalid" = "Masukkan nama pengguna yang valid dengan 1–25 karakter.";

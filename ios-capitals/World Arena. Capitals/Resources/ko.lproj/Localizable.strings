@@ -1776,7 +1776,7 @@
 "shop.equip" = "착용";
 "shop.save_error" = "기기에 저장했습니다. 온라인 아바타를 업데이트하지 못했습니다.";
 
-"home.lives.welcome" = "환영 보너스: 첫 7일 동안 10분마다 하트 +3개. 최대 5개까지, 구독 없이 제공됩니다.";
+"home.lives.welcome" = "하트 9개로 시작해요. 첫 7일 동안 매시간 하트가 9개까지 충전돼요.";
 
 "20 Capitals" = "20 capitals";
 "50 Capitals" = "50 capitals";
@@ -1804,3 +1804,5 @@
 "appIcon.explanation" = "홈 화면 아이콘의 큰 글자 언어를 선택하세요. 앱 언어와 App Store 아이콘은 바뀌지 않습니다. iOS에서 확인 메시지가 표시될 수 있습니다.";
 "appIcon.selected" = "선택됨";
 "appIcon.error" = "아이콘을 변경하지 못했습니다. 다시 시도하세요.";
+"profile.nameTaken" = "이미 사용 중인 사용자 이름입니다. 다른 이름을 선택하세요.";
+"profile.nameInvalid" = "1~25자의 유효한 사용자 이름을 입력하세요.";

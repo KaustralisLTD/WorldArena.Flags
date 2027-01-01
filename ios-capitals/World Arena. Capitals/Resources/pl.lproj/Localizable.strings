@@ -1759,7 +1759,7 @@
 "shop.equip" = "Załóż";
 "shop.save_error" = "Zapisano na urządzeniu. Nie udało się zaktualizować awatara online.";
 
-"home.lives.welcome" = "Bonus powitalny: +3 życia co 10 minut przez pierwsze 7 dni. Maksymalnie 5 żyć, bez subskrypcji.";
+"home.lives.welcome" = "Zaczynasz z 9 życiami. Przez pierwsze 7 dni ich liczba co godzinę wraca do 9.";
 
 "20 Capitals" = "20 capitals";
 "50 Capitals" = "50 capitals";
@@ -1787,3 +1787,5 @@
 "appIcon.explanation" = "Wybierz język dużego napisu na ikonie ekranu początkowego. Język aplikacji i ikona App Store nie zmienią się. iOS może wyświetlić potwierdzenie.";
 "appIcon.selected" = "Wybrano";
 "appIcon.error" = "Nie udało się zmienić ikony. Spróbuj ponownie.";
+"profile.nameTaken" = "Ta nazwa użytkownika jest już zajęta. Wybierz inną.";
+"profile.nameInvalid" = "Wpisz prawidłową nazwę użytkownika o długości 1–25 znaków.";

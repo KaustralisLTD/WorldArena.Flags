@@ -1761,7 +1761,7 @@
 "shop.equip" = "Anlegen";
 "shop.save_error" = "Auf diesem Gerät gespeichert. Online-Avatar konnte nicht aktualisiert werden.";
 
-"home.lives.welcome" = "Willkommensbonus: +3 Leben alle 10 Minuten in deinen ersten 7 Tagen. Bis zu 5 Leben, ohne Abo.";
+"home.lives.welcome" = "Du startest mit 9 Leben. In den ersten 7 Tagen werden sie stündlich auf 9 aufgefüllt.";
 
 "Profile Share CTA" = "Scanne den QR-Code. Spiel mit!";
 
@@ -2000,3 +2000,5 @@
 // Retrospective full streak repair
 "streak.freeze.restore_all" = "Gesamte Serie wiederherstellen";
 "streak.freeze.restore_all_help" = "Decke für 3 Einfrierungen alle verpassten Tage vom ersten erfassten Spiel bis gestern ab. Oder wähle einen verpassten Tag und nutze 1 Einfrierung. Eingefrorene Tage bringen keine Spiele oder XP.";
+"profile.nameTaken" = "Dieser Benutzername ist bereits vergeben. Wähle einen anderen.";
+"profile.nameInvalid" = "Gib einen gültigen Benutzernamen mit 1–25 Zeichen ein.";

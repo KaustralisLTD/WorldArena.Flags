@@ -1777,7 +1777,7 @@
 "shop.equip" = "Pakai";
 "shop.save_error" = "Disimpan di perangkat ini. Gagal memperbarui avatar online.";
 
-"home.lives.welcome" = "Bonus selamat datang: +3 nyawa setiap 10 menit selama 7 hari pertama. Maksimal 5 nyawa, tanpa langganan.";
+"home.lives.welcome" = "Kamu mulai dengan 9 nyawa. Selama 7 hari pertama, nyawa diisi ulang hingga 9 setiap jam.";
 
 "Profile Share CTA" = "Pindai QR. Ayo main!";
 
@@ -2005,3 +2005,5 @@
 // Retrospective full streak repair
 "streak.freeze.restore_all" = "Pulihkan seluruh rentetan";
 "streak.freeze.restore_all_help" = "Tutup semua hari yang terlewat dari permainan pertama yang tercatat hingga kemarin dengan 3 pembekuan. Atau pilih satu hari yang terlewat dan gunakan 1 pembekuan. Hari yang dibekukan tidak menambah permainan atau XP.";
+"profile.nameTaken" = "Nama pengguna ini sudah digunakan. Pilih nama lain.";
+"profile.nameInvalid" = "Masukkan nama pengguna yang valid dengan 1–25 karakter.";

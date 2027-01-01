@@ -20,7 +20,7 @@ test('request endpoints require the recipient session and reject spoofed identit
   const store = load('db.js', dependencies);
   const routes = new Map();
   const pushes = [];
-  const app = { use() {}, listen() {}, patch() {}, get(route, handler) { routes.set('GET '+route, handler); }, post(route, handler) { routes.set('POST '+route, handler); } };
+  const app = { use() {}, listen() {}, patch(route, handler) { routes.set('PATCH '+route, handler); }, get(route, handler) { routes.set('GET '+route, handler); }, post(route, handler) { routes.set('POST '+route, handler); } };
   const express = () => app; express.json = () => () => {}; express.static = () => () => {};
   load('server.js', name => {
     if (name === './db') return store;
@@ -32,9 +32,9 @@ test('request endpoints require the recipient session and reject spoofed identit
     if (name.includes('mailgun')) return {};
     return dependencies(name);
   });
-  const call = (method, path, token, body = {}) => {
-    const res = { code: 200, status(code) { this.code = code; return this; }, json(value) { this.body = value; return this; } };
-    routes.get(method + ' ' + path)({ headers: { authorization: token ? 'Bearer ' + token : '', 'x-user-id': 'bobqa' }, body }, res);
+  const call = (method, path, token, body = {}, params = {}) => {
+    const res = { code: 200, set() {return this;}, status(code) { this.code = code; return this; }, json(value) { this.body = value; return this; } };
+    routes.get(method + ' ' + path)({ headers: { authorization: token ? 'Bearer ' + token : '', 'x-user-id': 'bobqa' }, body, params }, res);
     return res;
   };
   try {
@@ -43,6 +43,17 @@ test('request endpoints require the recipient session and reject spoofed identit
       store.db.prepare("INSERT INTO auth_sessions(token,username,expires_at) VALUES(?,?,datetime('now','+1 day'))").run(username,username);
     }
     store.db.prepare('UPDATE users SET device_token = ? WHERE username = ?').run('test-token','aliceqa');
+    const aliceCode = store.getUserByUsername('aliceqa').friend_code;
+    const update = (token,displayName) => call('PATCH','/api/v1/users/me',token,{displayName});
+    assert.equal(update(null,'Matvii').code,401);
+    assert.equal(update('aliceqa','Matvii').code,200);
+    assert.equal(update('bobqa','matvii').code,409);
+    assert.equal(update('bobqa','Ірина').code,200);
+    const lookup = username => call('GET','/api/v1/users/by-username/:username','bobqa',{}, {username}).body;
+    assert.equal(lookup('MATVII').friendCode,aliceCode);
+    assert.equal(lookup('ірина').username,'bobqa');
+    assert.equal(call('GET','/api/v1/users/by-code/:code','bobqa',{}, {code:aliceCode}).body.displayName,'Matvii');
+    assert.equal(call('POST','/api/v1/friends/add',null,{friendCode:aliceCode}).code,401);
     const add = () => call('POST','/api/v1/friends/add','bobqa',{friendCode:store.getUserByUsername('aliceqa').friend_code});
     assert.equal(add().code,200); assert.equal(add().code,200);
     assert.equal(pushes.length,1);

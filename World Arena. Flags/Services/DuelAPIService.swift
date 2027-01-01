@@ -321,7 +321,7 @@ final class DuelAPIService {
     }
     
     /// Зарегистрировать пользователя; возвращает friendCode с сервера (сохранять и показывать в «Добавить друзей») и место в мире из БД.
-    func registerUser(userId: String, username: String, deviceToken: String?, stats: [String: Any]? = nil, countryCode: String? = nil) async throws -> (friendCode: String?, worldRank: Int?) {
+    func registerUser(userId: String, username: String, deviceToken: String?, stats: [String: Any]? = nil, countryCode: String? = nil) async throws -> (friendCode: String?, worldRank: Int?, displayName: String?) {
         let url = URL(string: "\(baseURL)/users/register")!
         var request = URLRequest(url: url)
         request.httpMethod = "POST"
@@ -352,7 +352,7 @@ final class DuelAPIService {
         } else {
             worldRank = nil
         }
-        return (code, worldRank)
+        return (code, worldRank, json?["displayName"] as? String)
     }
 
     /// Shared links may contain a server friend code or the player's username.
@@ -366,7 +366,7 @@ final class DuelAPIService {
         let encoded = code.trimmingCharacters(in: .whitespacesAndNewlines)
             .addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? code
         let url = URL(string: "\(baseURL)/users/by-code/\(encoded)")!
-        let (data, response) = try await authorizedData(for: URLRequest(url: url))
+        let (data, response) = try await authorizedData(for: URLRequest(url: url, cachePolicy: .reloadIgnoringLocalCacheData))
         guard let http = response as? HTTPURLResponse else { return nil }
         if http.statusCode == 404 { return nil }
         guard http.statusCode == 200 else { throw DuelAPIError.serverError(String(data: data, encoding: .utf8) ?? "") }
@@ -377,9 +377,9 @@ final class DuelAPIService {
     /// Найти пользователя по логину (имени) для добавления в друзья.
     func fetchUserByUsername(_ username: String) async throws -> FriendFromAPI? {
         let encoded = username.trimmingCharacters(in: .whitespacesAndNewlines)
-            .addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? username
+            .addingPercentEncoding(withAllowedCharacters: .alphanumerics) ?? username
         let url = URL(string: "\(baseURL)/users/by-username/\(encoded)")!
-        let (data, response) = try await authorizedData(for: URLRequest(url: url))
+        let (data, response) = try await authorizedData(for: URLRequest(url: url, cachePolicy: .reloadIgnoringLocalCacheData))
         guard let http = response as? HTTPURLResponse else { return nil }
         if http.statusCode == 404 { return nil }
         guard http.statusCode == 200 else { throw DuelAPIError.serverError(String(data: data, encoding: .utf8) ?? "") }
@@ -414,7 +414,10 @@ final class DuelAPIService {
         request.httpBody = try JSONSerialization.data(withJSONObject: ["displayName": displayName])
         let (_, response) = try await authorizedData(for: request)
         guard let http = response as? HTTPURLResponse, (200...299).contains(http.statusCode) else {
-            throw DuelAPIError.serverError("update display name failed")
+            let conflict = (response as? HTTPURLResponse)?.statusCode == 409
+            let key = conflict ? "profile.nameTaken" : "friends.requests.error"
+            let message = await MainActor.run { LocalizationManager.shared.localizedString(key) }
+            throw NSError(domain: "profile", code: conflict ? 409 : 1, userInfo: [NSLocalizedDescriptionKey: message])
         }
     }
 
@@ -867,12 +870,14 @@ final class DuelAPIService {
 
 struct AuthUserFromAPI {
     let username: String
+    let displayName: String?
     let email: String?
     let friendCode: String?
 
     init?(from json: [String: Any]) {
         guard let username = json["username"] as? String else { return nil }
         self.username = username
+        self.displayName = json["displayName"] as? String
         self.email = json["email"] as? String
         self.friendCode = json["friendCode"] as? String
     }

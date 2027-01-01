@@ -19,6 +19,8 @@ struct ProfileEditView: View {
     @Environment(\.presentationMode) var presentationMode
     @EnvironmentObject var userProfile: UserProfile
     @EnvironmentObject var gameState: GameState
+    @State private var isSavingProfile = false
+    @State private var profileSaveError: String?
     @State private var tempUsername: String = ""
     @State private var selectedAvatar: String = "person.circle.fill"
     @State private var tempBirthday: Date? = nil
@@ -288,7 +290,7 @@ struct ProfileEditView: View {
             }
         }
         .onAppear {
-            tempUsername = userProfile.username
+            tempUsername = userProfile.publicName
             selectedAvatar = userProfile.avatar
             tempBirthday = userProfile.birthday
         }
@@ -320,6 +322,9 @@ struct ProfileEditView: View {
             }
         }
         #endif
+        .alert(LocalizationManager.shared.localizedString("Ошибка"), isPresented: Binding(get: { profileSaveError != nil }, set: { if !$0 { profileSaveError = nil } })) {
+            Button("OK", role: .cancel) { profileSaveError = nil }
+        } message: { Text(profileSaveError ?? "") }
         .sheet(isPresented: $showingAvatarEditor) {
             AvatarEditorView()
                 .environmentObject(userProfile)
@@ -336,24 +341,30 @@ struct ProfileEditView: View {
 
     private func saveProfile() {
         let trimmed = String(tempUsername.prefix(Self.maxUsernameLength)).trimmingCharacters(in: .whitespacesAndNewlines)
-        let newName = trimmed.isEmpty ? LocalizationManager.shared.localizedString("Player") : trimmed
-        userProfile.username = newName
-        // сохраняем только если выбран системный значок; кастомное фото оставляем
-        if userProfile.avatar != "custom_photo" {
-            userProfile.avatar = selectedAvatar
+        let newName = trimmed.precomposedStringWithCanonicalMapping
+        guard !isSavingProfile else { return }
+        guard !newName.isEmpty, newName.rangeOfCharacter(from: CharacterSet(charactersIn: "/\\@?#%").union(.controlCharacters)) == nil else {
+            profileSaveError = LocalizationManager.shared.localizedString("profile.nameInvalid")
+            return
         }
-        userProfile.birthday = tempBirthday
-        userProfile.saveToStorage()
-        userProfile.checkAndAwardBirthdayBonusIfNeeded()
-        // Обновить отображаемое имя на сервере — у друзей при следующей загрузке списка будет новое имя
-        Task {
-            _ = try? await DuelAPIService.shared.updateMyDisplayName(userId: userProfile.username, displayName: newName)
+        isSavingProfile = true
+        Task { @MainActor in
+            defer { isSavingProfile = false }
+            do {
+                if newName != userProfile.publicName || (AuthService.shared.authUsername != nil && userProfile.username != AuthService.shared.authUsername) {
+                    let owner = try await AuthService.shared.requireFriendAccount()
+                    try await DuelAPIService.shared.updateMyDisplayName(userId: owner, displayName: newName)
+                    guard owner == AuthService.shared.authUsername else { return }
+                    userProfile.username = owner
+                    userProfile.rememberPublicName(newName, owner: owner)
+                }
+                if userProfile.avatar != "custom_photo" { userProfile.avatar = selectedAvatar }
+                userProfile.birthday = tempBirthday
+                userProfile.saveToStorage()
+                userProfile.checkAndAwardBirthdayBonusIfNeeded()
+                presentationMode.wrappedValue.dismiss()
+            } catch { profileSaveError = error.localizedDescription }
         }
-        #if os(iOS)
-        let impactFeedback = UIImpactFeedbackGenerator(style: .medium)
-        impactFeedback.impactOccurred()
-        #endif
-        presentationMode.wrappedValue.dismiss()
     }
 
     private func profileInputCard<Content: View>(icon: String, title: String, @ViewBuilder content: () -> Content) -> some View {

@@ -1776,7 +1776,7 @@
 "shop.equip" = "Trang bị";
 "shop.save_error" = "Đã lưu trên thiết bị. Không thể cập nhật ảnh đại diện trực tuyến.";
 
-"home.lives.welcome" = "Quà chào mừng: +3 mạng mỗi 10 phút trong 7 ngày đầu. Tối đa 5 mạng, không cần đăng ký trả phí.";
+"home.lives.welcome" = "Bạn bắt đầu với 9 mạng. Trong 7 ngày đầu, số mạng được hồi lên 9 mỗi giờ.";
 
 "20 Capitals" = "20 capitals";
 "50 Capitals" = "50 capitals";
@@ -1804,3 +1804,5 @@
 "appIcon.explanation" = "Chọn ngôn ngữ chữ lớn trên biểu tượng màn hình chính. Ngôn ngữ ứng dụng và biểu tượng App Store không đổi. iOS có thể hiển thị xác nhận.";
 "appIcon.selected" = "Đã chọn";
 "appIcon.error" = "Không thể đổi biểu tượng. Hãy thử lại.";
+"profile.nameTaken" = "Tên người dùng này đã được sử dụng. Hãy chọn tên khác.";
+"profile.nameInvalid" = "Nhập tên người dùng hợp lệ gồm 1–25 ký tự.";

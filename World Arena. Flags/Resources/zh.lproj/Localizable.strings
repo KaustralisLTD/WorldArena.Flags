@@ -1669,7 +1669,7 @@
 "shop.equip" = "装备";
 "shop.save_error" = "已保存在此设备上。无法更新在线头像。";
 
-"home.lives.welcome" = "欢迎奖励：前7天每10分钟恢复3颗爱心，最多5颗，无需订阅。";
+"home.lives.welcome" = "初始有9颗爱心。前7天每小时恢复至9颗。";
 
 "Profile Share CTA" = "扫描二维码，一起来玩！";
 
@@ -1980,3 +1980,5 @@
 // Retrospective full streak repair
 "streak.freeze.restore_all" = "恢复完整连续记录";
 "streak.freeze.restore_all_help" = "使用3个冻结道具，补回从首次记录的游戏到昨天之间所有错过的日期。也可以选择某个错过的日期，使用1个冻结道具。冻结日期不会增加游戏次数或XP。";
+"profile.nameTaken" = "此用户名已被使用，请选择其他名称。";
+"profile.nameInvalid" = "请输入1至25个字符的有效用户名。";

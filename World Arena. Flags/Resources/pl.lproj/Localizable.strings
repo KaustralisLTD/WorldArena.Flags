@@ -1760,7 +1760,7 @@
 "shop.equip" = "Załóż";
 "shop.save_error" = "Zapisano na urządzeniu. Nie udało się zaktualizować awatara online.";
 
-"home.lives.welcome" = "Bonus powitalny: +3 życia co 10 minut przez pierwsze 7 dni. Maksymalnie 5 żyć, bez subskrypcji.";
+"home.lives.welcome" = "Zaczynasz z 9 życiami. Przez pierwsze 7 dni ich liczba co godzinę wraca do 9.";
 
 "Profile Share CTA" = "Zeskanuj kod QR. Zagrajmy!";
 
@@ -2000,3 +2000,5 @@
 // Retrospective full streak repair
 "streak.freeze.restore_all" = "Przywróć całą serię";
 "streak.freeze.restore_all_help" = "Uzupełnij wszystkie pominięte dni od pierwszej zapisanej gry do wczoraj za 3 zamrożenia. Możesz też wybrać jeden pominięty dzień i użyć 1 zamrożenia. Zamrożone dni nie dodają gier ani XP.";
+"profile.nameTaken" = "Ta nazwa użytkownika jest już zajęta. Wybierz inną.";
+"profile.nameInvalid" = "Wpisz prawidłową nazwę użytkownika o długości 1–25 znaków.";

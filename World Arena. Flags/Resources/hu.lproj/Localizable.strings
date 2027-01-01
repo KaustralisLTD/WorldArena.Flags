@@ -1777,7 +1777,7 @@
 "shop.equip" = "Felvétel";
 "shop.save_error" = "Mentve az eszközön. Az online avatar frissítése sikertelen.";
 
-"home.lives.welcome" = "Üdvözlő bónusz: +3 élet 10 percenként az első 7 napban. Legfeljebb 5 élet, előfizetés nélkül.";
+"home.lives.welcome" = "9 élettel indulsz. Az első 7 napban óránként 9-re töltődnek vissza az életeid.";
 
 "Profile Share CTA" = "Olvasd be a QR-kódot. Játsszunk!";
 
@@ -2005,3 +2005,5 @@
 // Retrospective full streak repair
 "streak.freeze.restore_all" = "Teljes sorozat helyreállítása";
 "streak.freeze.restore_all_help" = "Pótold az első rögzített játéktól tegnapig az összes kihagyott napot 3 fagyasztásért. Vagy válassz egy kihagyott napot, és használj 1 fagyasztást. A fagyasztott napok nem adnak játékot vagy XP-t.";
+"profile.nameTaken" = "Ez a felhasználónév már foglalt. Válassz másikat.";
+"profile.nameInvalid" = "Adj meg egy érvényes, 1–25 karakteres felhasználónevet.";

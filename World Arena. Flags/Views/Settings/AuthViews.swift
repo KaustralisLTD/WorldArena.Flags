@@ -19,7 +19,7 @@ private struct AuthScrollDismissKeyboardModifier: ViewModifier {
 
 struct AuthGatewayView: View {
     var linking = false
-    private var socialIntent: String { linking ? "link" : (mode == .register ? "create" : "login") }
+    private var socialIntent: String { linking ? "link" : "create" }
     enum Mode: String, CaseIterable {
         case login = "Login"
         case register = "Register"

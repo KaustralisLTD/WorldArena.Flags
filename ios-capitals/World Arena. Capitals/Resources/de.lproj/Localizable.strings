@@ -1760,7 +1760,7 @@
 "shop.equip" = "Anlegen";
 "shop.save_error" = "Auf diesem Gerät gespeichert. Online-Avatar konnte nicht aktualisiert werden.";
 
-"home.lives.welcome" = "Willkommensbonus: +3 Leben alle 10 Minuten in deinen ersten 7 Tagen. Bis zu 5 Leben, ohne Abo.";
+"home.lives.welcome" = "Du startest mit 9 Leben. In den ersten 7 Tagen werden sie stündlich auf 9 aufgefüllt.";
 
 "20 Capitals" = "20 capitals";
 "50 Capitals" = "50 capitals";
@@ -1788,3 +1788,5 @@
 "appIcon.explanation" = "Wähle die Sprache der großen Beschriftung auf dem Home-Bildschirm. Die App-Sprache und das App-Store-Symbol bleiben gleich. iOS kann eine Bestätigung anzeigen.";
 "appIcon.selected" = "Ausgewählt";
 "appIcon.error" = "Das Symbol konnte nicht geändert werden. Bitte erneut versuchen.";
+"profile.nameTaken" = "Dieser Benutzername ist bereits vergeben. Wähle einen anderen.";
+"profile.nameInvalid" = "Gib einen gültigen Benutzernamen mit 1–25 Zeichen ein.";

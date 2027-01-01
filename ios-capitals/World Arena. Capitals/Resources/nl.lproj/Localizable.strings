@@ -1763,7 +1763,7 @@
 "shop.equip" = "Aantrekken";
 "shop.save_error" = "Op dit apparaat opgeslagen. Online avatar bijwerken mislukt.";
 
-"home.lives.welcome" = "Welkomstbonus: +3 levens elke 10 minuten tijdens je eerste 7 dagen. Maximaal 5 levens, zonder abonnement.";
+"home.lives.welcome" = "Je begint met 9 levens. De eerste 7 dagen worden ze elk uur aangevuld tot 9.";
 
 "20 Capitals" = "20 capitals";
 "50 Capitals" = "50 capitals";
@@ -1791,3 +1791,5 @@
 "appIcon.explanation" = "Kies de taal van de grote tekst op het beginschermicoon. De apptaal en het App Store-icoon blijven gelijk. iOS kan om bevestiging vragen.";
 "appIcon.selected" = "Geselecteerd";
 "appIcon.error" = "Het icoon kon niet worden gewijzigd. Probeer opnieuw.";
+"profile.nameTaken" = "Deze gebruikersnaam is al in gebruik. Kies een andere.";
+"profile.nameInvalid" = "Voer een geldige gebruikersnaam van 1–25 tekens in.";

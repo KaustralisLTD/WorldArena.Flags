@@ -140,13 +140,20 @@ struct WelcomeLivesTests {
         #expect(!WelcomeLivesPolicy.isActive(joinedAt: joined, now: joined.addingTimeInterval(604800)))
         #expect(!WelcomeLivesPolicy.isActive(joinedAt: joined, now: joined.addingTimeInterval(-1)))
     }
-    @Test func refillsWaitTenMinutesAndCatchUpWithoutOverflow() {
-        #expect(WelcomeLivesPolicy.elapsedRefills(since: 1000, now: 1599) == 0)
-        #expect(WelcomeLivesPolicy.elapsedRefills(since: 1000, now: 1600) == 1)
-        #expect(WelcomeLivesPolicy.elapsedRefills(since: 1000, now: 2200) == 2)
+    @Test func welcomeBalancePreservesExtraLivesAndWorksOffline() {
+        #expect(WelcomeLivesPolicy.restoredBalance(1, since: 1000, now: 4599) == 1)
+        #expect(WelcomeLivesPolicy.restoredBalance(0, since: 1000, now: 4600) == 9)
+        #expect(WelcomeLivesPolicy.restoredBalance(5, since: 1000, now: 4600) == 9)
+        #expect(WelcomeLivesPolicy.restoredBalance(0, since: 1000, now: 87400) == 9)
+        #expect(WelcomeLivesPolicy.restoredBalance(12, since: 1000, now: 87400) == 12)
+    }
+    @Test func welcomeRefillsHourlyWithoutStacking() {
+        #expect(WelcomeLivesPolicy.capacity == 9)
+        #expect(WelcomeLivesPolicy.elapsedRefills(since: 1000, now: 4599) == 0)
+        #expect(WelcomeLivesPolicy.elapsedRefills(since: 1000, now: 4600) == 1)
         #expect(WelcomeLivesPolicy.elapsedRefills(since: 1000, now: 900) == 0)
         #expect(WelcomeLivesPolicy.elapsedRefills(since: 0, now: 9000) == 0)
-        #expect(WelcomeLivesPolicy.elapsedRefills(since: 1000, now: 99999999) == 2)
+        #expect(WelcomeLivesPolicy.elapsedRefills(since: 1000, now: 99999999) == 1)
     }
 }
 

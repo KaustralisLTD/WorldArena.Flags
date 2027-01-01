@@ -1790,7 +1790,7 @@
 "shop.equip" = "Equip";
 "shop.save_error" = "Saved on this device. Could not update your online avatar.";
 
-"home.lives.welcome" = "Welcome bonus: +3 hearts every 10 minutes during your first 7 days. Up to 5 hearts; no subscription needed.";
+"home.lives.welcome" = "Your first 7 days start with 9 hearts. Every hour, hearts refill up to 9.";
 
 // Explicit friend request consent
 "friends.requests.title" = "Friend requests";
@@ -1917,3 +1917,5 @@
 "appIcon.explanation" = "Choose the language of the large label on your Home Screen icon. This does not change the app language or the App Store icon. iOS may display a confirmation.";
 "appIcon.selected" = "Selected";
 "appIcon.error" = "The icon could not be changed. Please try again.";
+"profile.nameTaken" = "This username is already in use. Choose another name.";
+"profile.nameInvalid" = "Enter a valid username of 1–25 characters.";

@@ -1776,7 +1776,7 @@
 "shop.equip" = "Isuot";
 "shop.save_error" = "Na-save sa device. Hindi ma-update ang avatar online.";
 
-"home.lives.welcome" = "Welcome bonus: +3 buhay bawat 10 minuto sa unang 7 araw. Hanggang 5 buhay; hindi kailangan ng subscription.";
+"home.lives.welcome" = "Magsisimula ka sa 9 na buhay. Sa unang 7 araw, babalik sa 9 ang buhay mo bawat oras.";
 
 "20 Capitals" = "20 capitals";
 "50 Capitals" = "50 capitals";
@@ -1804,3 +1804,5 @@
 "appIcon.explanation" = "Piliin ang wika ng malaking teksto sa icon ng Home Screen. Hindi magbabago ang wika ng app o icon sa App Store. Maaaring magpakita ng kumpirmasyon ang iOS.";
 "appIcon.selected" = "Napili";
 "appIcon.error" = "Hindi mabago ang icon. Subukan muli.";
+"profile.nameTaken" = "Ginagamit na ang username na ito. Pumili ng iba.";
+"profile.nameInvalid" = "Maglagay ng wastong username na may 1–25 character.";

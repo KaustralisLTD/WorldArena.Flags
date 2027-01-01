@@ -1777,7 +1777,7 @@
 "shop.equip" = "装備する";
 "shop.save_error" = "この端末に保存しました。オンラインのアバターを更新できませんでした。";
 
-"home.lives.welcome" = "ウェルカムボーナス：最初の7日間は10分ごとにライフが3回復。上限5、サブスクリプション不要。";
+"home.lives.welcome" = "ライフは9個からスタート。最初の7日間は1時間ごとに9個まで回復します。";
 
 "Profile Share CTA" = "QRを読み取って、一緒に遊ぼう！";
 
@@ -2005,3 +2005,5 @@
 // Retrospective full streak repair
 "streak.freeze.restore_all" = "連続記録をすべて復元";
 "streak.freeze.restore_all_help" = "最初に記録されたプレイ日から昨日までの未プレイ日を、フリーズ3個ですべて補えます。または、未プレイ日を選んでフリーズ1個を使えます。凍結した日はプレイ回数やXPに加算されません。";
+"profile.nameTaken" = "このユーザー名はすでに使われています。別の名前を選んでください。";
+"profile.nameInvalid" = "1～25文字の有効なユーザー名を入力してください。";

@@ -1,4 +1,4 @@
-const publicPaths = new Set(['/health', '/campaigns', '/auth/register', '/auth/login', '/auth/social-login', '/auth/reset-password/request', '/auth/reset-password/confirm']);
+const publicPaths = new Set(['/health', '/campaigns', '/auth/guest', '/auth/register', '/auth/login', '/auth/social-login', '/auth/reset-password/request', '/auth/reset-password/confirm']);
 function sessionBoundary(authenticate) {
   return (req,res,next) => {
     if (publicPaths.has(req.path)) return next();

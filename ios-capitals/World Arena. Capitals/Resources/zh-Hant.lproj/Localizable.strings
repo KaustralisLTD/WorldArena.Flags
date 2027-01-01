@@ -1775,7 +1775,7 @@
 "shop.equip" = "裝備";
 "shop.save_error" = "已儲存在此裝置上。無法更新線上頭像。";
 
-"home.lives.welcome" = "歡迎獎勵：前7天每10分鐘恢復3顆愛心，最多5顆，無需訂閱。";
+"home.lives.welcome" = "初始有9顆愛心。前7天每小時恢復至9顆。";
 
 "20 Capitals" = "20 capitals";
 "50 Capitals" = "50 capitals";
@@ -1803,3 +1803,5 @@
 "appIcon.explanation" = "選擇主畫面圖示大字的語言。這不會更改 App 語言或 App Store 圖示。iOS 可能會顯示確認提示。";
 "appIcon.selected" = "已選取";
 "appIcon.error" = "無法更改圖示，請再試一次。";
+"profile.nameTaken" = "此使用者名稱已被使用，請選擇其他名稱。";
+"profile.nameInvalid" = "請輸入1至25個字元的有效使用者名稱。";

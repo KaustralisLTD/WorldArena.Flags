@@ -1761,7 +1761,7 @@
 "shop.equip" = "Equipar";
 "shop.save_error" = "Salvo neste dispositivo. Não foi possível atualizar o avatar online.";
 
-"home.lives.welcome" = "Bônus de boas-vindas: +3 vidas a cada 10 minutos nos primeiros 7 dias. Até 5 vidas, sem assinatura.";
+"home.lives.welcome" = "Você começa com 9 vidas. Nos primeiros 7 dias, elas se recarregam até 9 a cada hora.";
 
 "20 Capitals" = "20 capitals";
 "50 Capitals" = "50 capitals";
@@ -1789,3 +1789,5 @@
 "appIcon.explanation" = "Escolha o idioma do texto grande no ícone da Tela de Início. O idioma do app e o ícone da App Store não mudam. O iOS pode mostrar uma confirmação.";
 "appIcon.selected" = "Selecionado";
 "appIcon.error" = "Não foi possível alterar o ícone. Tente novamente.";
+"profile.nameTaken" = "Este nome de usuário já está em uso. Escolha outro.";
+"profile.nameInvalid" = "Digite um nome de usuário válido de 1 a 25 caracteres.";

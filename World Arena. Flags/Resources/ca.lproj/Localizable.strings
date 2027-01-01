@@ -1653,7 +1653,7 @@
 "shop.equip" = "Equipa";
 "shop.save_error" = "Desat al dispositiu. No s’ha pogut actualitzar l’avatar en línia.";
 
-"home.lives.welcome" = "Bonificació de benvinguda: +3 vides cada 10 minuts durant els primers 7 dies. Fins a 5 vides, sense subscripció.";
+"home.lives.welcome" = "Comences amb 9 vides. Durant els primers 7 dies es recarreguen fins a 9 cada hora.";
 
 "Profile Share CTA" = "Escaneja el QR. Juguem!";
 
@@ -1966,3 +1966,5 @@
 // Retrospective full streak repair
 "streak.freeze.restore_all" = "Recupera tota la ratxa";
 "streak.freeze.restore_all_help" = "Cobreix tots els dies perduts des de la primera partida registrada fins ahir per 3 congelacions. O tria un dia perdut i fes servir 1 congelació. Els dies congelats no afegeixen partides ni XP.";
+"profile.nameTaken" = "Aquest nom d’usuari ja està en ús. Tria’n un altre.";
+"profile.nameInvalid" = "Introdueix un nom d’usuari vàlid d’1 a 25 caràcters.";

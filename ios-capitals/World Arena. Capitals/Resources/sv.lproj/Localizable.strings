@@ -1776,7 +1776,7 @@
 "shop.equip" = "Ta på";
 "shop.save_error" = "Sparat på enheten. Kunde inte uppdatera din avatar online.";
 
-"home.lives.welcome" = "Välkomstbonus: +3 liv var 10:e minut under dina första 7 dagar. Upp till 5 liv, utan prenumeration.";
+"home.lives.welcome" = "Du börjar med 9 liv. De första 7 dagarna fylls de på till 9 varje timme.";
 
 "20 Capitals" = "20 capitals";
 "50 Capitals" = "50 capitals";
@@ -1804,3 +1804,5 @@
 "appIcon.explanation" = "Välj språk för den stora texten på hemskärmsikonen. Appens språk och App Store-ikonen ändras inte. iOS kan visa en bekräftelse.";
 "appIcon.selected" = "Vald";
 "appIcon.error" = "Ikonen kunde inte ändras. Försök igen.";
+"profile.nameTaken" = "Det här användarnamnet är upptaget. Välj ett annat.";
+"profile.nameInvalid" = "Ange ett giltigt användarnamn med 1–25 tecken.";

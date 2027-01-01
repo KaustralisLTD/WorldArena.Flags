@@ -1776,7 +1776,7 @@
 "shop.equip" = "Echipează";
 "shop.save_error" = "Salvat pe dispozitiv. Avatarul online nu a putut fi actualizat.";
 
-"home.lives.welcome" = "Bonus de bun venit: +3 vieți la fiecare 10 minute în primele 7 zile. Maximum 5 vieți, fără abonament.";
+"home.lives.welcome" = "Începi cu 9 vieți. În primele 7 zile, rezerva se reface până la 9 în fiecare oră.";
 
 "20 Capitals" = "20 capitals";
 "50 Capitals" = "50 capitals";
@@ -1804,3 +1804,5 @@
 "appIcon.explanation" = "Alege limba textului mare de pe pictograma ecranului principal. Limba aplicației și pictograma App Store nu se schimbă. iOS poate afișa o confirmare.";
 "appIcon.selected" = "Selectat";
 "appIcon.error" = "Pictograma nu a putut fi schimbată. Încearcă din nou.";
+"profile.nameTaken" = "Acest nume de utilizator este deja folosit. Alege altul.";
+"profile.nameInvalid" = "Introdu un nume de utilizator valid de 1–25 de caractere.";

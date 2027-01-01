@@ -431,7 +431,7 @@ struct DuelOpponentPickerView: View {
             do {
                 challengeId = try await DuelAPIService.shared.createChallenge(
                     opponentId: friend.username,
-                    opponentName: friend.username,
+                    opponentName: friend.displayNameOrUsername,
                     seed: seed,
                     challengerName: myName,
                     challengerId: myName,
@@ -454,7 +454,7 @@ struct DuelOpponentPickerView: View {
                 challengerId: myName,
                 challengerName: myName,
                 opponentId: friend.username,
-                opponentName: friend.username,
+                opponentName: friend.displayNameOrUsername,
                 seed: seed,
                 createdAt: Date(),
                 challengerScore: nil,
@@ -606,7 +606,7 @@ struct FriendProfileView: View {
                 }
                 Text(friend.displayNameOrUsername)
                     .font(.system(size: 24, weight: .bold))
-                Text("@\(friend.username)")
+                Text("@\(friend.displayNameOrUsername)")
                     .font(.system(size: 14, weight: .medium))
                     .foregroundColor(.secondary)
 
@@ -819,7 +819,7 @@ struct FriendProfileView: View {
             do {
                 challengeId = try await DuelAPIService.shared.createChallenge(
                     opponentId: friend.username,
-                    opponentName: friend.username,
+                    opponentName: friend.displayNameOrUsername,
                     seed: seed,
                     challengerName: myName,
                     challengerId: myName,
@@ -842,7 +842,7 @@ struct FriendProfileView: View {
                 challengerId: myName,
                 challengerName: myName,
                 opponentId: friend.username,
-                opponentName: friend.username,
+                opponentName: friend.displayNameOrUsername,
                 seed: seed,
                 createdAt: Date(),
                 challengerScore: nil,
@@ -1082,7 +1082,7 @@ struct ProfileByLinkView: View {
                 }
                 Text(friend.displayNameOrUsername)
                     .font(.system(size: 24, weight: .bold))
-                Text("@\(friend.username)")
+                Text("@\(friend.displayNameOrUsername)")
                     .font(.system(size: 14, weight: .medium))
                     .foregroundColor(.secondary)
                 VStack(alignment: .leading, spacing: 8) {
@@ -1134,6 +1134,7 @@ struct ProfileByLinkView: View {
         errorMessage = nil
         defer { isLoading = false }
         do {
+            _ = try await AuthService.shared.requireFriendAccount()
             guard let api = try await loadProfile(friendCode) else {
                 errorMessage = lm.localizedString("Пользователь не найден")
                 return

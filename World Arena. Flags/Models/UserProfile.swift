@@ -111,6 +111,17 @@ extension Color: @retroactive Codable {
 // MARK: - User Profile Model
 @MainActor
 class UserProfile: ObservableObject {
+    // Network identity is stable. A public label belongs only to its account.
+    var publicName: String {
+        UserDefaults.standard.string(forKey: "profile.displayName." + username) ?? username
+    }
+
+    func rememberPublicName(_ label: String?, owner: String) {
+        guard username == owner, let label, !label.isEmpty, publicName != label else { return }
+        objectWillChange.send()
+        UserDefaults.standard.set(label, forKey: "profile.displayName." + owner)
+    }
+
     @Published var username: String = "Player" { didSet {
         if oldValue.precomposedStringWithCanonicalMapping.lowercased() != username.precomposedStringWithCanonicalMapping.lowercased() { levelJourney = nil }
         saveIfReady()

@@ -11,6 +11,7 @@ const dataDir = path.join(__dirname, 'data');
 if (!fs.existsSync(dataDir)) fs.mkdirSync(dataDir, { recursive: true });
 const dbPath = process.env.DUEL_DB_PATH || path.join(dataDir, 'duel.db');
 const db = new Database(dbPath);
+db.function('unicode_lower', { deterministic: true }, value => typeof value === 'string' ? value.normalize('NFC').toLowerCase() : value);
 db.pragma('foreign_keys = ON');
 
 db.exec(`
@@ -212,15 +213,7 @@ function randomResetCode() {
 }
 
 function buildSafeUsername(base) {
-  let clean = (base || 'player').trim().toLowerCase().replace(/[^a-z0-9_]/g, '');
-  if (!clean) clean = `player_${Math.floor(Math.random() * 100000)}`;
-  let candidate = clean;
-  let i = 1;
-  while (db.prepare('SELECT 1 FROM users WHERE username = ?').get(candidate)) {
-    i += 1;
-    candidate = `${clean}_${i}`;
-  }
-  return candidate;
+  return require('./social-profile').uniqueName(db, base);
 }
 
 function clipSessionText(v, maxLen) {
@@ -409,7 +402,7 @@ function registerUser({ userId, username, deviceToken = null, stats = {} }) {
   if (row) {
     const dbUsername = row.username;
     updateUserToken.run(deviceToken, dbUsername);
-    updateDisplayName.run(dbUsername, dbUsername);
+    // Stats synchronization must never overwrite an edited display name.
     const hasStats = [stats.level, stats.xp, stats.streak, stats.totalGamesPlayed, stats.correctAnswers, stats.bestTime, stats.achievements].some(v => v != null);
     if (hasStats)
       {
@@ -510,7 +503,7 @@ function getCanonicalUsername(raw) {
   if (exact) return exact.username;
   const ci = db.prepare(`
     SELECT username FROM users
-    WHERE LOWER(username) = LOWER(?)
+    WHERE unicode_lower(username) = unicode_lower(?)
     ORDER BY datetime(created_at) ASC, username ASC
   `).all(t);
   if (ci.length === 0) return null;
@@ -619,11 +612,24 @@ function clearBirthdayGiftsForUser(username) {
   db.prepare('DELETE FROM birthday_gifts WHERE (receiver_username = ? OR LOWER(receiver_username) = LOWER(?)) AND year = ?').run(u, u, year);
 }
 
+// Display names are public search aliases, never authentication identifiers.
+function findProfile(raw) {
+  const account = getCanonicalUsername(raw);
+  if (account) return account;
+  const rows = db.prepare('SELECT username FROM users WHERE unicode_lower(display_name)=unicode_lower(?) LIMIT 2').all(raw.trim());
+  return rows.length === 1 ? rows[0].username : null;
+}
+
 function setDisplayName(username, displayName) {
   const u = getCanonicalUsername(username);
   if (!u || !displayName) return false;
-  updateDisplayName.run((displayName || '').trim(), u);
-  return true;
+  const names = require('./social-profile');
+  const label = displayName.trim().normalize('NFC');
+  if (!label || names.clean(label) !== label) return false;
+  return db.transaction(() => {
+    if (names.uniqueName(db, label, u) !== label) return false;
+    return updateDisplayName.run(label, u).changes === 1;
+  }).immediate();
 }
 
 function setUserAvatar(username, avatar, avatarPhotoBase64) {
@@ -1003,6 +1009,7 @@ module.exports = {
   getUserByUsername,
   getWorldRank,
   getCanonicalUsername,
+  findProfile,
   normalizeUsernameId,
   getUserByFriendCode,
   addFriend,
@@ -1024,6 +1031,7 @@ module.exports = {
   createNudge,
   getNudgesForUser,
   markNudgesRead,
+  createSession,
   getSession,
   getAuthSessionsForUser,
   registerAuthUser,
