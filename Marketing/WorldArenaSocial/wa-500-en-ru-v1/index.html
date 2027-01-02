@@ -1,0 +1,42 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>World Arena · Screen room</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;background:#0d1924;color:#fff8e9;max-width:1280px;font:16px/1.44 -apple-system,BlinkMacSystemFont,Arial,sans-serif;padding:0 4vw 32px}button,input,select{font:inherit;color:inherit;background:#20384a;border:0;border-radius:13px;padding:12px 16px;cursor:pointer}select{max-width:100%}button:hover,select:hover{background:#36536a}button:focus-visible,input:focus-visible{outline:2px solid #ffc96e}button:disabled{opacity:.9;cursor:default}header,.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}header{padding:24px 0;border-bottom:1px solid #304658;justify-content:space-between}strong{font-weight:1000;font-size:21px;letter-spacing:-.7px}b,small,a{color:#c1fc6f}small{font-size:13px;letter-spacing:1px;font-weight:800}h1{font-size:clamp(25px,3vw,44px);line-height:1.04;letter-spacing:-.04em;margin:15px 0 24px}h2{font-size:20px}p{color:#c6d6df}button.on{color:#10202a;background:#c1fc6f;font-weight:700}main{display:grid;grid-template-columns: minmax(270px,37%) 1fr;gap:5%;margin-top:24px}video{display:block;width:100%;max-height:77vh;aspect-ratio:9/16;border-radius:23px;background:#10222e}article{padding:18px 0}.box{background:#172c3c;border-radius:22px;padding:20px;margin:17px 0}#quiz{max-width:830px;margin:28px auto}.ans{margin:9px 0;text-align:left;width:100%;padding:16px 21px;font-weight:650;font-size:19px}.ans.bad{background:#833a3b}#ex img{width:128px;border-radius:7px;display:block;margin:15px 0}#count{flex:1;text-align:right;color:#cddced}a{margin-right:15px;text-underline-offset:5px}input{min-width:100px;flex:1}footer{margin-top:24px;color:#93aabc;font-size:14px}section[hidden],main[hidden]{display:none}#copy{white-space:pre-line}#vselect{width:100%;margin-bottom:20px}#vsel{display:flex;gap:6px;flex-wrap:wrap;margin:15px auto}#vsel button{padding:7px 11px;font-size:14px}#qtitle{font-size:clamp(23px,3vw,36px);line-height:1.22}.label{margin-top:19px;font-weight:700}#qnav{margin-top:20px} @media(max-width:740px){body{padding:0 15px 25px}main{display:block}header{padding:14px 0}video{max-height:68vh}header button,select{font-size:14px;padding:10px}article{padding:20px 0}#quiz{margin:15px auto}#count{text-align:left}#vsel{display:none}}
+</style>
+<header><strong><b>●</b> WORLD ARENA</strong><nav class="row"><button id="vtab" class="on">30 роликов</button><button id="qtab">500 вопросов</button></nav><div class="row"><button id="ru" class="on">RU</button><button id="en">EN</button></div></header>
+<main id="videos"><div><video controls playsinline preload="metadata" id="v"></video></div><article><select id="vselect" aria-label="Выбор ролика"></select><small id="meta"></small><h1 id="title"></h1><div id="copy" class="box"></div><div class="row"><button id="prev">←</button><button id="next">Следующий →</button><a id="srt">SRT</a><a id="still">PNG</a><a id="src" target="_blank" rel="noopener">Источник ↗</a></div><div id="vsel"></div></article></main>
+<section id="quiz" hidden><div class="row"><select id="topic" aria-label="Тема"><option value="">Все темы</option><option value="flags">Флаги</option><option value="geography">География</option><option value="capitals">Столицы</option><option value="landmarks">Достопримечательности</option></select><select id="level" aria-label="Сложность"><option value="">Все уровни</option><option value="easy">Легко</option><option value="medium">Средне</option><option value="hard">Сложно</option></select><input id="find" placeholder="Поиск по тексту или ID"></div>
+<div class="row" id="qnav"><button id="back">←</button><button id="rand">Случайный</button><button id="forward">→</button><span id="count"></span></div><article><small id="ref"></small><h1 id="qtitle"></h1><div id="choices"></div><div id="ex"></div></article></section>
+<footer>EN + RU · Черновики для просмотра · Синтезированная озвучка · Без публикации</footer>
+<script src="library.js"></script><script>
+const $=s=>document.getElementById(s)
+let lang='ru',vi=0,qi=0,qs=[]
+function set(id,content){$(id).textContent=content}
+function btn(t,parent,fun,c=''){let el=document.createElement('button');el.className=c;el.textContent=t;el.onclick=fun;$(parent).appendChild(el);return el}
+function play(i){
+ vi=(i+30)%30;let clips=library.m.filter(x=>x.lang===lang),r=clips[vi]
+ $('v').src=r.video;$('vselect').replaceChildren();$('vsel').replaceChildren()
+ clips.forEach((v,n)=>{let o=new Option((n+1)+' · '+v.title,n);$('vselect').add(o);btn(String(n+1).padStart(2,'0'),'vsel',()=>play(n),n===vi?'on':'')})
+ $('vselect').value=vi
+ set('meta',r.id+'  /  '+r.duration_seconds.toFixed(1)+' s   /   1080 × 1920');set('title',r.title);set('copy',r.segments.slice(0,2).join(' ')+'\n\n'+r.options.join('  ·  ')+'\n\n'+r.segments.slice(2).join(' '))
+ $('srt').href=r.subtitle;$('still').href=r.answer_card;$('src').href=r.sources[0]
+}
+function ask(i){
+ $('choices').replaceChildren();$('ex').replaceChildren();$('ex').className=''
+ if(!qs.length){set('qtitle','Нет совпадений');set('ref','');set('count','0');return}
+ qi=(i+qs.length)%qs.length;let r=qs[qi]
+ set('count',(qi+1)+' / '+qs.length);set('ref',r.id+'  ·  '+r.topic.toUpperCase()+'  ·  '+r.level.toUpperCase());set('qtitle',r.question)
+ r.options.forEach((s,n)=>btn('ABCD'[n]+'    '+s,'choices',()=>{
+ Array.from($('choices').children).forEach((el,k)=>{el.disabled=true;el.classList.toggle('on',k===r.correct_index);el.classList.toggle('bad',n===k&&n!==r.correct_index)})
+ $('ex').className='box';set('ex',r.explanation)
+ if(r.answer_asset){let img=document.createElement('img');img.src=r.answer_asset;img.alt=r.correct;$('ex').appendChild(img)}
+ let refs=document.createElement('div');refs.className='label';[r.source,...r.additional_sources].forEach((url,k)=>{let el=document.createElement('a');el.href=url;el.target='_blank';el.rel='noopener';el.textContent='['+(k+1)+'] ↗';refs.appendChild(el)});$('ex').appendChild(refs)
+ },'ans'))
+}
+function filter(q=0){qs=library.q.filter(r=>r.language===lang&&(!$('topic').value||$('topic').value===r.topic)&&(!$('level').value||$('level').value===r.level)&&(r.id+' '+r.question+' '+r.options.join(' ')).toLowerCase().includes($('find').value.trim().toLowerCase()));ask(q)}
+$('prev').onclick=()=>play(vi-1);$('next').onclick=()=>play(vi+1);$('vselect').onchange=e=>play(+e.target.value)
+$('back').onclick=()=>ask(qi-1);$('forward').onclick=()=>ask(qi+1);$('rand').onclick=()=>ask(Math.floor(Math.random()*qs.length))
+for(let id of ['topic','level','find'])$(id).oninput=()=>filter()
+for(let id of ['ru','en'])$(id).onclick=()=>{lang=id;for(let s of ['ru','en'])$(s).classList.toggle('on',s===id);play(vi);filter(qi)}
+function mode(v){$('v').pause();$('videos').hidden=!v;$('quiz').hidden=v;$('vtab').classList.toggle('on',v);$('qtab').classList.toggle('on',!v)}
+$('vtab').onclick=()=>mode(true);$('qtab').onclick=()=>mode(false);play(0);filter()
+</script></html>

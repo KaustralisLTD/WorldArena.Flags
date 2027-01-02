@@ -1,0 +1,706 @@
+[
+  {
+    "id": "PilotSydneyShellsEN",
+    "version_id": "wa27-pilot-v1-PilotSydneyShellsEN",
+    "topic": "SydneyShells",
+    "kind": "city",
+    "code": "au",
+    "lang": "en",
+    "episode": 1,
+    "title": "One roof, one hidden shape",
+    "description": "Can you reverse-engineer the sails of the Sydney Opera House? Pick a shape before the reveal.",
+    "segments": [
+      "One shape. Which one?",
+      "Imagine the roof of the Sydney Opera House. Which shape gave its sails their curves?",
+      "A sphere!",
+      "The sails look different. They all fit on the surface of one sphere.",
+      "Try another landmark in World Arena."
+    ],
+    "voiceover": "One shape. Which one? Imagine the roof of the Sydney Opera House. Which shape gave its sails their curves? A sphere! The sails look different. They all fit on the surface of one sphere. Try another landmark in World Arena.",
+    "answer": "SPHERE",
+    "options": [
+      "Cone",
+      "Sphere",
+      "Cylinder"
+    ],
+    "correct_index": 1,
+    "labels": [],
+    "sources": [
+      "https://www.sydneyoperahouse.com/our-story/the-spherical-solution",
+      "https://www.arup.com/en-us/projects/designing-the-sydney-opera-house/"
+    ],
+    "visual": {
+      "type": "pair",
+      "en": [
+        "Cone",
+        "Sphere · ✓",
+        "Cylinder"
+      ],
+      "ru": [
+        "Конус",
+        "Шар · ✓",
+        "Цилиндр"
+      ]
+    },
+    "game_url": "https://capital.worldarena.games/",
+    "cta_text": "Try another landmark in World Arena.",
+    "music": null,
+    "mixed_audio": "",
+    "planned_at": null,
+    "status": "draft",
+    "ready_to_publish": false,
+    "native_audit_required": true,
+    "beats": [
+      {
+        "index": 0,
+        "text": "One shape. Which one?",
+        "from_frame": 0,
+        "duration_frames": 54,
+        "captions": [
+          {
+            "text": "One shape. Which one?",
+            "from_frame": 0,
+            "to_frame": 54,
+            "startMs": 0,
+            "endMs": 1800,
+            "timestampMs": null,
+            "confidence": null
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "text": "Imagine the roof of the Sydney Opera House. Which shape gave its sails their curves?",
+        "from_frame": 54,
+        "duration_frames": 270,
+        "captions": [
+          {
+            "text": "Imagine the roof\nof the Sydney Opera House.",
+            "from_frame": 54,
+            "to_frame": 147,
+            "startMs": 1800,
+            "endMs": 4900,
+            "timestampMs": null,
+            "confidence": null
+          },
+          {
+            "text": "Which shape gave\nits sails their curves?",
+            "from_frame": 147,
+            "to_frame": 234,
+            "startMs": 4900,
+            "endMs": 7800,
+            "timestampMs": null,
+            "confidence": null
+          },
+          {
+            "text": "Which shape gave\nits sails their curves?",
+            "from_frame": 234,
+            "to_frame": 324,
+            "startMs": 7800,
+            "endMs": 10800,
+            "timestampMs": null,
+            "confidence": null
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "text": "A sphere!",
+        "from_frame": 324,
+        "duration_frames": 48,
+        "captions": [
+          {
+            "text": "A sphere!",
+            "from_frame": 324,
+            "to_frame": 372,
+            "startMs": 10800,
+            "endMs": 12400,
+            "timestampMs": null,
+            "confidence": null
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "text": "The sails look different. They all fit on the surface of one sphere.",
+        "from_frame": 372,
+        "duration_frames": 186,
+        "captions": [
+          {
+            "text": "The sails look different.",
+            "from_frame": 372,
+            "to_frame": 432,
+            "startMs": 12400,
+            "endMs": 14400,
+            "timestampMs": null,
+            "confidence": null
+          },
+          {
+            "text": "They all fit on\nthe surface of one sphere.",
+            "from_frame": 432,
+            "to_frame": 558,
+            "startMs": 14400,
+            "endMs": 18600,
+            "timestampMs": null,
+            "confidence": null
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "text": "Try another landmark in World Arena.",
+        "from_frame": 558,
+        "duration_frames": 84,
+        "captions": [
+          {
+            "text": "Try another landmark\nin World Arena.",
+            "from_frame": 558,
+            "to_frame": 642,
+            "startMs": 18600,
+            "endMs": 21400,
+            "timestampMs": null,
+            "confidence": null
+          }
+        ]
+      }
+    ],
+    "duration_frames": 642,
+    "duration_seconds": 21.4,
+    "pause_frames": [
+      234,
+      324
+    ],
+    "fps": 30,
+    "subtitle": "subtitles/PilotSydneyShellsEN.srt",
+    "answer_card": "visuals/PilotSydneyShellsEN.png",
+    "question_id": "WA27-P005-en"
+  },
+  {
+    "id": "PilotSydneyShellsRU",
+    "version_id": "wa27-pilot-v1-PilotSydneyShellsRU",
+    "topic": "SydneyShells",
+    "kind": "city",
+    "code": "au",
+    "lang": "ru",
+    "episode": 1,
+    "title": "Что скрывают «паруса» Сиднея?",
+    "description": "Попробуй мысленно собрать крышу Сиднейской оперы из одной фигуры. Какую выберешь?",
+    "segments": [
+      "Угадай фигуру!",
+      "Представь крышу Сиднейской оперы. Какую форму взяли за основу «парусов»?",
+      "Шар!",
+      "«Паруса» кажутся разными. Все они — части поверхности одного шара.",
+      "Сыграй ещё раунд в World Arena."
+    ],
+    "voiceover": "Угадай фигуру! Представь крышу Сиднейской оперы. Какую форму взяли за основу «парусов»? Шар! «Паруса» кажутся разными. Все они — части поверхности одного шара. Сыграй ещё раунд в World Arena.",
+    "answer": "ШАР",
+    "options": [
+      "Конус",
+      "Шар",
+      "Цилиндр"
+    ],
+    "correct_index": 1,
+    "labels": [],
+    "sources": [
+      "https://www.sydneyoperahouse.com/our-story/the-spherical-solution",
+      "https://www.arup.com/en-us/projects/designing-the-sydney-opera-house/"
+    ],
+    "visual": {
+      "type": "pair",
+      "en": [
+        "Cone",
+        "Sphere · ✓",
+        "Cylinder"
+      ],
+      "ru": [
+        "Конус",
+        "Шар · ✓",
+        "Цилиндр"
+      ]
+    },
+    "game_url": "https://capital.worldarena.games/",
+    "cta_text": "Сыграй ещё раунд в World Arena.",
+    "music": null,
+    "mixed_audio": "",
+    "planned_at": null,
+    "status": "draft",
+    "ready_to_publish": false,
+    "native_audit_required": true,
+    "beats": [
+      {
+        "index": 0,
+        "text": "Угадай фигуру!",
+        "from_frame": 0,
+        "duration_frames": 51,
+        "captions": [
+          {
+            "text": "Угадай фигуру!",
+            "from_frame": 0,
+            "to_frame": 51,
+            "startMs": 0,
+            "endMs": 1700,
+            "timestampMs": null,
+            "confidence": null
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "text": "Представь крышу Сиднейской оперы. Какую форму взяли за основу «парусов»?",
+        "from_frame": 51,
+        "duration_frames": 261,
+        "captions": [
+          {
+            "text": "Представь крышу\nСиднейской оперы.",
+            "from_frame": 51,
+            "to_frame": 132,
+            "startMs": 1700,
+            "endMs": 4400,
+            "timestampMs": null,
+            "confidence": null
+          },
+          {
+            "text": "Какую форму взяли за\nоснову «парусов»?",
+            "from_frame": 132,
+            "to_frame": 222,
+            "startMs": 4400,
+            "endMs": 7400,
+            "timestampMs": null,
+            "confidence": null
+          },
+          {
+            "text": "Какую форму взяли за\nоснову «парусов»?",
+            "from_frame": 222,
+            "to_frame": 312,
+            "startMs": 7400,
+            "endMs": 10400,
+            "timestampMs": null,
+            "confidence": null
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "text": "Шар!",
+        "from_frame": 312,
+        "duration_frames": 48,
+        "captions": [
+          {
+            "text": "Шар!",
+            "from_frame": 312,
+            "to_frame": 360,
+            "startMs": 10400,
+            "endMs": 12000,
+            "timestampMs": null,
+            "confidence": null
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "text": "«Паруса» кажутся разными. Все они — части поверхности одного шара.",
+        "from_frame": 360,
+        "duration_frames": 192,
+        "captions": [
+          {
+            "text": "«Паруса» кажутся разными.",
+            "from_frame": 360,
+            "to_frame": 423,
+            "startMs": 12000,
+            "endMs": 14100,
+            "timestampMs": null,
+            "confidence": null
+          },
+          {
+            "text": "Все они — части\nповерхности одного шара.",
+            "from_frame": 423,
+            "to_frame": 552,
+            "startMs": 14100,
+            "endMs": 18400,
+            "timestampMs": null,
+            "confidence": null
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "text": "Сыграй ещё раунд в World Arena.",
+        "from_frame": 552,
+        "duration_frames": 84,
+        "captions": [
+          {
+            "text": "Сыграй ещё раунд\nв World Arena.",
+            "from_frame": 552,
+            "to_frame": 636,
+            "startMs": 18400,
+            "endMs": 21200,
+            "timestampMs": null,
+            "confidence": null
+          }
+        ]
+      }
+    ],
+    "duration_frames": 636,
+    "duration_seconds": 21.2,
+    "pause_frames": [
+      222,
+      312
+    ],
+    "fps": 30,
+    "subtitle": "subtitles/PilotSydneyShellsRU.srt",
+    "answer_card": "visuals/PilotSydneyShellsRU.png",
+    "question_id": "WA27-P005-ru"
+  },
+  {
+    "id": "PilotFalkirkLiftEN",
+    "version_id": "wa27-pilot-v1-PilotFalkirkLiftEN",
+    "topic": "FalkirkLift",
+    "kind": "city",
+    "code": "gb",
+    "lang": "en",
+    "episode": 2,
+    "title": "What rides Scotland’s giant wheel?",
+    "description": "One half-turn takes you to a different level. Guess what travels in the Falkirk Wheel’s gondolas.",
+    "segments": [
+      "Going up?",
+      "You’re in Scotland at the Falkirk Wheel. What rides in its two gondolas?",
+      "Boats! And they stay afloat.",
+      "Each gondola holds water. Half a turn carries a boat up to the next level.",
+      "Test your geography in World Arena."
+    ],
+    "voiceover": "Going up? You’re in Scotland at the Falkirk Wheel. What rides in its two gondolas? Boats! And they stay afloat. Each gondola holds water. Half a turn carries a boat up to the next level. Test your geography in World Arena.",
+    "answer": "BOATS",
+    "options": [
+      "Trains",
+      "Cargo containers",
+      "Boats"
+    ],
+    "correct_index": 2,
+    "labels": [],
+    "sources": [
+      "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+      "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/falkirk-wheel"
+    ],
+    "visual": {
+      "type": "pair",
+      "en": [
+        "Trains",
+        "Cargo containers",
+        "Boats · ✓"
+      ],
+      "ru": [
+        "Поезда",
+        "Контейнеры",
+        "Суда · ✓"
+      ]
+    },
+    "game_url": "https://flags.worldarena.games/",
+    "cta_text": "Test your geography in World Arena.",
+    "music": null,
+    "mixed_audio": "",
+    "planned_at": null,
+    "status": "draft",
+    "ready_to_publish": false,
+    "native_audit_required": true,
+    "beats": [
+      {
+        "index": 0,
+        "text": "Going up?",
+        "from_frame": 0,
+        "duration_frames": 48,
+        "captions": [
+          {
+            "text": "Going up?",
+            "from_frame": 0,
+            "to_frame": 48,
+            "startMs": 0,
+            "endMs": 1600,
+            "timestampMs": null,
+            "confidence": null
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "text": "You’re in Scotland at the Falkirk Wheel. What rides in its two gondolas?",
+        "from_frame": 48,
+        "duration_frames": 258,
+        "captions": [
+          {
+            "text": "You’re in Scotland\nat the Falkirk Wheel.",
+            "from_frame": 48,
+            "to_frame": 138,
+            "startMs": 1600,
+            "endMs": 4600,
+            "timestampMs": null,
+            "confidence": null
+          },
+          {
+            "text": "What rides\nin its two gondolas?",
+            "from_frame": 138,
+            "to_frame": 216,
+            "startMs": 4600,
+            "endMs": 7200,
+            "timestampMs": null,
+            "confidence": null
+          },
+          {
+            "text": "What rides\nin its two gondolas?",
+            "from_frame": 216,
+            "to_frame": 306,
+            "startMs": 7200,
+            "endMs": 10200,
+            "timestampMs": null,
+            "confidence": null
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "text": "Boats! And they stay afloat.",
+        "from_frame": 306,
+        "duration_frames": 69,
+        "captions": [
+          {
+            "text": "Boats! And they stay afloat.",
+            "from_frame": 306,
+            "to_frame": 375,
+            "startMs": 10200,
+            "endMs": 12500,
+            "timestampMs": null,
+            "confidence": null
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "text": "Each gondola holds water. Half a turn carries a boat up to the next level.",
+        "from_frame": 375,
+        "duration_frames": 171,
+        "captions": [
+          {
+            "text": "Each gondola holds water.",
+            "from_frame": 375,
+            "to_frame": 438,
+            "startMs": 12500,
+            "endMs": 14600,
+            "timestampMs": null,
+            "confidence": null
+          },
+          {
+            "text": "Half a turn carries a boat\nup to the next level.",
+            "from_frame": 438,
+            "to_frame": 546,
+            "startMs": 14600,
+            "endMs": 18200,
+            "timestampMs": null,
+            "confidence": null
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "text": "Test your geography in World Arena.",
+        "from_frame": 546,
+        "duration_frames": 84,
+        "captions": [
+          {
+            "text": "Test your geography\nin World Arena.",
+            "from_frame": 546,
+            "to_frame": 630,
+            "startMs": 18200,
+            "endMs": 21000,
+            "timestampMs": null,
+            "confidence": null
+          }
+        ]
+      }
+    ],
+    "duration_frames": 630,
+    "duration_seconds": 21.0,
+    "pause_frames": [
+      216,
+      306
+    ],
+    "fps": 30,
+    "subtitle": "subtitles/PilotFalkirkLiftEN.srt",
+    "answer_card": "visuals/PilotFalkirkLiftEN.png",
+    "question_id": "WA27-P006-en"
+  },
+  {
+    "id": "PilotFalkirkLiftRU",
+    "version_id": "wa27-pilot-v1-PilotFalkirkLiftRU",
+    "topic": "FalkirkLift",
+    "kind": "city",
+    "code": "gb",
+    "lang": "ru",
+    "episode": 2,
+    "title": "Что поднимает Фолкеркское колесо?",
+    "description": "Пол-оборота — и ты на другом уровне. Угадай, что перевозят две кабины этого шотландского колеса.",
+    "segments": [
+      "Вам наверх?",
+      "Перед нами Фолкеркское колесо в Шотландии. Что поднимают две его кабины?",
+      "Суда! Они остаются на плаву.",
+      "В каждой кабине есть вода. Пол-оборота — и судно уже на другом уровне.",
+      "Проверь себя в World Arena."
+    ],
+    "voiceover": "Вам наверх? Перед нами Фолкеркское колесо в Шотландии. Что поднимают две его кабины? Суда! Они остаются на плаву. В каждой кабине есть вода. Пол-оборота — и судно уже на другом уровне. Проверь себя в World Arena.",
+    "answer": "СУДА",
+    "options": [
+      "Поезда",
+      "Контейнеры",
+      "Суда"
+    ],
+    "correct_index": 2,
+    "labels": [],
+    "sources": [
+      "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+      "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/falkirk-wheel"
+    ],
+    "visual": {
+      "type": "pair",
+      "en": [
+        "Trains",
+        "Cargo containers",
+        "Boats · ✓"
+      ],
+      "ru": [
+        "Поезда",
+        "Контейнеры",
+        "Суда · ✓"
+      ]
+    },
+    "game_url": "https://flags.worldarena.games/",
+    "cta_text": "Проверь себя в World Arena.",
+    "music": null,
+    "mixed_audio": "",
+    "planned_at": null,
+    "status": "draft",
+    "ready_to_publish": false,
+    "native_audit_required": true,
+    "beats": [
+      {
+        "index": 0,
+        "text": "Вам наверх?",
+        "from_frame": 0,
+        "duration_frames": 48,
+        "captions": [
+          {
+            "text": "Вам наверх?",
+            "from_frame": 0,
+            "to_frame": 48,
+            "startMs": 0,
+            "endMs": 1600,
+            "timestampMs": null,
+            "confidence": null
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "text": "Перед нами Фолкеркское колесо в Шотландии. Что поднимают две его кабины?",
+        "from_frame": 48,
+        "duration_frames": 258,
+        "captions": [
+          {
+            "text": "Перед нами Фолкеркское\nколесо в Шотландии.",
+            "from_frame": 48,
+            "to_frame": 144,
+            "startMs": 1600,
+            "endMs": 4800,
+            "timestampMs": null,
+            "confidence": null
+          },
+          {
+            "text": "Что поднимают две его кабины?",
+            "from_frame": 144,
+            "to_frame": 216,
+            "startMs": 4800,
+            "endMs": 7200,
+            "timestampMs": null,
+            "confidence": null
+          },
+          {
+            "text": "Что поднимают две его кабины?",
+            "from_frame": 216,
+            "to_frame": 306,
+            "startMs": 7200,
+            "endMs": 10200,
+            "timestampMs": null,
+            "confidence": null
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "text": "Суда! Они остаются на плаву.",
+        "from_frame": 306,
+        "duration_frames": 69,
+        "captions": [
+          {
+            "text": "Суда! Они остаются на плаву.",
+            "from_frame": 306,
+            "to_frame": 375,
+            "startMs": 10200,
+            "endMs": 12500,
+            "timestampMs": null,
+            "confidence": null
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "text": "В каждой кабине есть вода. Пол-оборота — и судно уже на другом уровне.",
+        "from_frame": 375,
+        "duration_frames": 171,
+        "captions": [
+          {
+            "text": "В каждой кабине есть вода.",
+            "from_frame": 375,
+            "to_frame": 438,
+            "startMs": 12500,
+            "endMs": 14600,
+            "timestampMs": null,
+            "confidence": null
+          },
+          {
+            "text": "Пол-оборота — и судно\nуже на другом уровне.",
+            "from_frame": 438,
+            "to_frame": 546,
+            "startMs": 14600,
+            "endMs": 18200,
+            "timestampMs": null,
+            "confidence": null
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "text": "Проверь себя в World Arena.",
+        "from_frame": 546,
+        "duration_frames": 72,
+        "captions": [
+          {
+            "text": "Проверь себя в World Arena.",
+            "from_frame": 546,
+            "to_frame": 618,
+            "startMs": 18200,
+            "endMs": 20600,
+            "timestampMs": null,
+            "confidence": null
+          }
+        ]
+      }
+    ],
+    "duration_frames": 618,
+    "duration_seconds": 20.6,
+    "pause_frames": [
+      216,
+      306
+    ],
+    "fps": 30,
+    "subtitle": "subtitles/PilotFalkirkLiftRU.srt",
+    "answer_card": "visuals/PilotFalkirkLiftRU.png",
+    "question_id": "WA27-P006-ru"
+  }
+]

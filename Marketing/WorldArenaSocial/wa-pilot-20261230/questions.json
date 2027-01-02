@@ -1,0 +1,322 @@
+[
+  {
+    "id": "WA27-P001-en",
+    "concept_id": "WA27-P001",
+    "language": "en",
+    "topic": "flags",
+    "level": "medium",
+    "country_code": "CA",
+    "question": "How many points does the maple leaf on Canada’s flag have?",
+    "options": [
+      "9",
+      "13",
+      "11",
+      "15"
+    ],
+    "correct_index": 2,
+    "correct": "11",
+    "distractors": [
+      "9",
+      "13",
+      "15"
+    ],
+    "explanation": "An earlier design had 13 points. The simpler outline is easier to recognise from a distance when the flag flutters.",
+    "source": "https://www.canada.ca/en/canadian-heritage/services/flag-canada-description.html",
+    "additional_sources": [
+      "https://www.canada.ca/en/canadian-heritage/campaigns/national-flag-canada-day/about/did-you-know.html"
+    ]
+  },
+  {
+    "id": "WA27-P001-ru",
+    "concept_id": "WA27-P001",
+    "language": "ru",
+    "topic": "flags",
+    "level": "medium",
+    "country_code": "CA",
+    "question": "Сколько острых концов у кленового листа на флаге Канады?",
+    "options": [
+      "9",
+      "13",
+      "11",
+      "15"
+    ],
+    "correct_index": 2,
+    "correct": "11",
+    "distractors": [
+      "9",
+      "13",
+      "15"
+    ],
+    "explanation": "На раннем эскизе их было 13. Контур упростили, чтобы лист было легче узнать издалека, когда флаг развевается.",
+    "source": "https://www.canada.ca/en/canadian-heritage/services/flag-canada-description.html",
+    "additional_sources": [
+      "https://www.canada.ca/en/canadian-heritage/campaigns/national-flag-canada-day/about/did-you-know.html"
+    ]
+  },
+  {
+    "id": "WA27-P002-en",
+    "concept_id": "WA27-P002",
+    "language": "en",
+    "topic": "capitals",
+    "level": "easy",
+    "country_code": "MT",
+    "question": "The Knights of St John laid the first stone of Malta’s new capital in 1566. Which city was it?",
+    "options": [
+      "Mdina",
+      "Valletta",
+      "Victoria",
+      "Sliema"
+    ],
+    "correct_index": 1,
+    "correct": "Valletta",
+    "distractors": [
+      "Mdina",
+      "Victoria",
+      "Sliema"
+    ],
+    "explanation": "The stone was laid in March 1566. One of the first buildings in the new city was the Grand Master’s Palace.",
+    "source": "https://whc.unesco.org/en/list/131/",
+    "additional_sources": [
+      "https://president.gov.mt/services/"
+    ]
+  },
+  {
+    "id": "WA27-P002-ru",
+    "concept_id": "WA27-P002",
+    "language": "ru",
+    "topic": "capitals",
+    "level": "easy",
+    "country_code": "MT",
+    "question": "В 1566 году рыцари ордена Святого Иоанна заложили новую столицу Мальты. Какой это город?",
+    "options": [
+      "Мдина",
+      "Валлетта",
+      "Виктория",
+      "Слима"
+    ],
+    "correct_index": 1,
+    "correct": "Валлетта",
+    "distractors": [
+      "Мдина",
+      "Виктория",
+      "Слима"
+    ],
+    "explanation": "Первый камень заложили в марте 1566 года. Одним из первых зданий в городе стал Дворец великого магистра.",
+    "source": "https://whc.unesco.org/en/list/131/",
+    "additional_sources": [
+      "https://president.gov.mt/services/"
+    ]
+  },
+  {
+    "id": "WA27-P003-en",
+    "concept_id": "WA27-P003",
+    "language": "en",
+    "topic": "geography",
+    "level": "hard",
+    "country_code": "GL",
+    "question": "Which island has the Ilulissat Icefjord on its west coast?",
+    "options": [
+      "Iceland",
+      "Baffin Island",
+      "Ellesmere Island",
+      "Greenland"
+    ],
+    "correct_index": 3,
+    "correct": "Greenland",
+    "distractors": [
+      "Iceland",
+      "Baffin Island",
+      "Ellesmere Island"
+    ],
+    "explanation": "Here the Sermeq Kujalleq glacier carries ice from Greenland’s ice sheet to the sea.",
+    "source": "https://whc.unesco.org/en/list/1149/",
+    "additional_sources": []
+  },
+  {
+    "id": "WA27-P003-ru",
+    "concept_id": "WA27-P003",
+    "language": "ru",
+    "topic": "geography",
+    "level": "hard",
+    "country_code": "GL",
+    "question": "У западного берега какого острова находится ледниковый фьорд Илулиссат?",
+    "options": [
+      "Исландия",
+      "Баффинова Земля",
+      "Элсмир",
+      "Гренландия"
+    ],
+    "correct_index": 3,
+    "correct": "Гренландия",
+    "distractors": [
+      "Исландия",
+      "Баффинова Земля",
+      "Элсмир"
+    ],
+    "explanation": "Здесь ледник Сермек-Куяллек выносит лёд с ледникового щита Гренландии к морю.",
+    "source": "https://whc.unesco.org/en/list/1149/",
+    "additional_sources": []
+  },
+  {
+    "id": "WA27-P004-en",
+    "concept_id": "WA27-P004",
+    "language": "en",
+    "topic": "capitals",
+    "level": "medium",
+    "country_code": "LV",
+    "question": "Which capital is known for the Art Nouveau façades along Alberta Street?",
+    "options": [
+      "Riga",
+      "Tallinn",
+      "Vilnius",
+      "Helsinki"
+    ],
+    "correct_index": 0,
+    "correct": "Riga",
+    "distractors": [
+      "Tallinn",
+      "Vilnius",
+      "Helsinki"
+    ],
+    "explanation": "Art Nouveau buildings line the entire street. Look for sculpted figures and curling ornaments above the windows.",
+    "source": "https://whc.unesco.org/en/list/852/",
+    "additional_sources": [
+      "https://www.latvia.travel/en/sight/alberta-street"
+    ]
+  },
+  {
+    "id": "WA27-P004-ru",
+    "concept_id": "WA27-P004",
+    "language": "ru",
+    "topic": "capitals",
+    "level": "medium",
+    "country_code": "LV",
+    "question": "В какой столице на улице Альберта можно увидеть целую галерею фасадов в стиле модерн?",
+    "options": [
+      "Рига",
+      "Таллин",
+      "Вильнюс",
+      "Хельсинки"
+    ],
+    "correct_index": 0,
+    "correct": "Рига",
+    "distractors": [
+      "Таллин",
+      "Вильнюс",
+      "Хельсинки"
+    ],
+    "explanation": "Дома в стиле модерн стоят по всей улице. На фасадах можно разглядеть скульптуры и затейливые завитки.",
+    "source": "https://whc.unesco.org/en/list/852/",
+    "additional_sources": [
+      "https://www.latvia.travel/en/sight/alberta-street"
+    ]
+  },
+  {
+    "id": "WA27-P005-en",
+    "concept_id": "WA27-P005",
+    "language": "en",
+    "topic": "landmarks",
+    "level": "hard",
+    "country_code": "AU",
+    "question": "Which shape gave the Sydney Opera House roof shells their curves?",
+    "options": [
+      "Cone",
+      "Sphere",
+      "Cylinder",
+      "Ellipsoid"
+    ],
+    "correct_index": 1,
+    "correct": "Sphere",
+    "distractors": [
+      "Cone",
+      "Cylinder",
+      "Ellipsoid"
+    ],
+    "explanation": "The shells look different, yet their curves all come from sections of the same sphere.",
+    "source": "https://www.sydneyoperahouse.com/our-story/the-spherical-solution",
+    "additional_sources": [
+      "https://www.arup.com/en-us/projects/designing-the-sydney-opera-house/"
+    ]
+  },
+  {
+    "id": "WA27-P005-ru",
+    "concept_id": "WA27-P005",
+    "language": "ru",
+    "topic": "landmarks",
+    "level": "hard",
+    "country_code": "AU",
+    "question": "Какую фигуру взяли за основу для «парусов» крыши Сиднейской оперы?",
+    "options": [
+      "Конус",
+      "Шар",
+      "Цилиндр",
+      "Эллипсоид"
+    ],
+    "correct_index": 1,
+    "correct": "Шар",
+    "distractors": [
+      "Конус",
+      "Цилиндр",
+      "Эллипсоид"
+    ],
+    "explanation": "«Паруса» выглядят по-разному, но их форму получили из участков поверхности одного и того же шара.",
+    "source": "https://www.sydneyoperahouse.com/our-story/the-spherical-solution",
+    "additional_sources": [
+      "https://www.arup.com/en-us/projects/designing-the-sydney-opera-house/"
+    ]
+  },
+  {
+    "id": "WA27-P006-en",
+    "concept_id": "WA27-P006",
+    "language": "en",
+    "topic": "landmarks",
+    "level": "medium",
+    "country_code": "GB",
+    "question": "What does the Falkirk Wheel lift in Scotland?",
+    "options": [
+      "Rail carriages",
+      "Freight containers",
+      "Boats",
+      "Canal gates"
+    ],
+    "correct_index": 2,
+    "correct": "Boats",
+    "distractors": [
+      "Rail carriages",
+      "Freight containers",
+      "Canal gates"
+    ],
+    "explanation": "Two water-filled gondolas carry boats between different levels on the route between the Forth & Clyde and Union canals.",
+    "source": "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+    "additional_sources": [
+      "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/falkirk-wheel"
+    ]
+  },
+  {
+    "id": "WA27-P006-ru",
+    "concept_id": "WA27-P006",
+    "language": "ru",
+    "topic": "landmarks",
+    "level": "medium",
+    "country_code": "GB",
+    "question": "Что поднимает Фолкеркское колесо в Шотландии?",
+    "options": [
+      "Вагоны",
+      "Контейнеры",
+      "Суда",
+      "Ворота шлюза"
+    ],
+    "correct_index": 2,
+    "correct": "Суда",
+    "distractors": [
+      "Вагоны",
+      "Контейнеры",
+      "Ворота шлюза"
+    ],
+    "explanation": "Две камеры с водой переносят суда с одного уровня на другой на пути между каналами Форт — Клайд и Юнион.",
+    "source": "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+    "additional_sources": [
+      "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/falkirk-wheel"
+    ]
+  }
+]

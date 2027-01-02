@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+ <defs><radialGradient id="o" cx=".28" cy=".2" r=".86"><stop stop-color="#298582"/><stop offset="1" stop-color="#083445"/></radialGradient></defs>
+ <rect width="1080" height="1920" fill="#f6f3e9"/>
+ <text x="78" y="125" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#102e35">WORLD ARENA</text> <text x="790" y="125" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="700" fill="#102e35">EN   /   01</text>
+ <path d="M78 159 L962 159" fill="none" stroke="#102e35" stroke-width="3"/>
+ <text x="78" y="231" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#2451d8">SYDNEY   /   AUSTRALIA</text>
+ <text x="73" y="341" font-family="Arial, Helvetica, sans-serif" font-size="104" font-weight="700" fill="#102e35">One sphere</text>
+ <text x="78" y="411" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" fill="#2451d8">for all the sails</text>
+ <rect x="60" y="458" width="920" height="738" rx="44" fill="#102e35"/>
+
+<g transform="translate(520 815) scale(.93) rotate(-17)">
+ <circle r="323" fill="url(#o)" stroke="#74c9c0" stroke-width="2"/>
+ <g stroke="#86dfce" opacity=".42" stroke-width="2" fill="none">
+ <ellipse rx="50" ry="323"/><ellipse rx="100" ry="323"/><ellipse rx="150" ry="323"/><ellipse rx="200" ry="323"/><ellipse rx="250" ry="323"/><ellipse rx="300" ry="323"/>
+ <ellipse cy="-256" rx="196.95938667654303" ry="35.45268960177774"/><ellipse cy="-192" rx="259.74025487012983" ry="46.75324587662337"/><ellipse cy="-128" rx="296.5552225134469" ry="53.37994005242044"/><ellipse cy="-64" rx="316.5959570177737" ry="56.98727226319926"/><ellipse cy="0" rx="323" ry="58.14"/><ellipse cy="64" rx="316.5959570177737" ry="56.98727226319926"/><ellipse cy="128" rx="296.5552225134469" ry="53.37994005242044"/><ellipse cy="192" rx="259.74025487012983" ry="46.75324587662337"/><ellipse cy="256" rx="196.95938667654303" ry="35.45268960177774"/></g>
+ <path d="M-284 149 Q-278 -142 -26 -322 Q-78 -92 -19 142 Q-119 106 -284 149Z" fill="#6ba2fc" stroke="#dcf6fa" stroke-width="3"/>
+ <path d="M-16 141 Q-26 -34 162 -279 Q268 -106 232 122 Q104 77 -16 141Z" fill="#d8f76d" stroke="#fff9cd" stroke-width="4"/>
+ <path d="M-293 146 Q-182 -128 -26 -322 M-160 116 Q-122 -148 -26 -322 M-92 115 Q-124 -110 -26 -322 M-16 141 Q71 -87 162 -279 M87 99 Q128 -128 162 -279 M180 109 Q211 -98 162 -279" fill="none" opacity=".4" stroke="#102e35" stroke-width="3"/>
+ <circle r="342" fill="none" stroke="#7ea69f" stroke-dasharray="2 12" stroke-width="5"/>
+</g>
+<g transform="translate(80 981)">
+ <path d="M0 123 L21 98H170L188 79H412L451 100H548L566 123Z" fill="#4a979b"/>
+ <path d="M83 100 Q65 21 3 -59 Q143 -46 228 100Z" fill="#88b8ee"/>
+ <path d="M178 100 Q165 -33 84 -132 Q263 -90 307 100Z" fill="#f3f5cb"/>
+ <path d="M217 100 Q251 -3 371 -45 Q308 47 308 100Z" fill="#d2ea9c"/>
+ <path d="M333 101 Q322 29 284 -27 Q399 3 437 101Z" fill="#a2c2e9"/>
+ <path d="M399 101 Q425 20 507 4 L462 101Z" fill="#eaffbc"/>
+ <path d="M7 140H626M68 158H233 M273 158H484" fill="none" stroke="#75c5c6" stroke-width="5" stroke-linecap="round"/>
+</g>
+ <text x="76" y="1297" font-family="Arial, Helvetica, sans-serif" font-size="49" font-weight="500" fill="#102e35">Every sail on the Opera House roof</text><text x="76" y="1365" font-family="Arial, Helvetica, sans-serif" font-size="49" font-weight="500" fill="#102e35">follows the curve of a different</text><text x="76" y="1433" font-family="Arial, Helvetica, sans-serif" font-size="49" font-weight="500" fill="#102e35">piece of the same sphere.</text>
+ <path d="M78 1508 L962 1508" fill="none" stroke="#b3c2b9" stroke-width="3"/>
+ <rect x="76" y="1556" width="852" height="109" rx="55" fill="#d8f76d"/>
+ <text x="121" y="1625" font-family="Arial, Helvetica, sans-serif" font-size="45" font-weight="700" fill="#102e35">Play — link in bio</text>
+ <path d="M810 1634L860 1586M816 1586H860V1630" stroke="#102e35" fill="none" stroke-width="8" stroke-linejoin="round"/>
+ </svg>
